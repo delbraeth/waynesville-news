@@ -3,6 +3,7 @@ title: "Bentino's Pizza's menu"
 date: 2026-11-28
 dek: "Create-your-own and specialty pizzas, calzones, pasta, hoagies, gyros, salads and appetizers at the pizzeria on South Main Street, with prices as posted on Nov. 28, 2026."
 section: "Around town"
+menu: true
 published: true
 ---
 

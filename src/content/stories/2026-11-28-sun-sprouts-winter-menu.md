@@ -3,6 +3,7 @@ title: "Sun Sprouts Cafe's winter menu"
 date: 2026-11-28
 dek: "Smoothies, avocado toast, sandwiches, grain bowls, soups and take-and-bake pot pies at the made-from-scratch cafe on the bike path in Corwin, with prices as of Nov. 28, 2026."
 section: "Around town"
+menu: true
 published: true
 ---
 

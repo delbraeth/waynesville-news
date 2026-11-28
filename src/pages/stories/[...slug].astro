@@ -30,7 +30,7 @@ const corrections = correctionsData.items.filter((c) => c.page === `/stories/${e
   showInfoBar={false}
   jsonLd={newsArticle({ title: d.title, dek: d.dek, date: d.date, updated: d.updated, url: Astro.url.pathname, image: shareImage })}
 >
-  <article class="reading story">
+  <article class:list={["reading", "story", { "story-menu": d.menu }]}>
     <p class="kicker">{d.section ?? "Story"}</p>
     <h1>{d.title}</h1>
     {d.dek && <p class="dek">{d.dek}</p>}
