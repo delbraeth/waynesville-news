@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync } from 'node:fs';
+import rehypeMenu from './src/lib/rehype-menu.mjs';
 
 const readJson = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
 
@@ -24,6 +25,10 @@ export default defineConfig({
   site: 'https://waynesville.news',
   build: {
     format: 'directory', // clean URLs: /schools/ not /schools.html
+  },
+  // Menu posts (`menu: true` in a story's frontmatter) get a printed-menu layout.
+  markdown: {
+    rehypePlugins: [rehypeMenu],
   },
   integrations: [
     sitemap({

@@ -3,6 +3,7 @@ title: "B&B Carryout & Diner's menu"
 date: 2026-11-28
 dek: "Breakfast sandwiches and combos, biscuits and gravy, fried chicken, subs, burgers, grill sandwiches and pizza at the carryout on State Route 73, with prices as posted on Nov. 28, 2026."
 section: "Around town"
+menu: true
 published: true
 ---
 

@@ -30,6 +30,11 @@ const stories = defineCollection({
     imageAlt: z.string().optional(),
     imageCredit: z.string().optional(),
     published: z.boolean().default(false),
+    // Menu post: true = a restaurant menu typed out as Markdown lists
+    // ("- **Item** — description. $8.00"); src/lib/rehype-menu.mjs lays each
+    // item out with a dotted leader to its price. Link it from the directory
+    // with "menu" in directory-manual.json.
+    menu: z.boolean().default(false),
     // Podcast flag: true = read this story in the next daily episode (within a
     // week of its date); "YYYY-MM-DD" = read it in that day's episode. The
     // episode reads podcastText if given, otherwise the title and dek.
