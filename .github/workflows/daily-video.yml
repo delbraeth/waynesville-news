@@ -4,11 +4,16 @@ name: Daily video brief
 # daily audio is recorded. The MP4 and thumbnail are stored on Cloudflare R2
 # at <R2_PUBLIC_URL>/video/<date>.mp4 and .jpg (the same bucket and secrets as
 # the daily audio), and are also attached to this run as a 14-day download
-# ("video-<date>" under Artifacts). The editor uploads to YouTube by hand.
+# ("video-<date>" under Artifacts).
 #
-# It posts nothing anywhere public and commits nothing. Fail-safe: the brief,
-# the email and the audio never wait on it; a day with no recording is a quiet
-# skip. See scripts/video/README.md.
+# After storing it, the run lists the video in src/data/video-index.json and
+# pushes claude/daily and main (same pattern as the daily audio), which rebuilds
+# the site so /podcast.xml (Apple Podcasts), /facebook.xml (Zapier → Facebook)
+# and /video.xml (Zapier → YouTube) carry it, from the Nov. 29, 2026 edition on
+# (src/lib/video.js). Fail-safe: the brief, the email and the audio never wait
+# on it; a day with no recording is a quiet skip, and if no video is listed by
+# noon Eastern the feeds fall back to the MP3 and the graphic. See
+# scripts/video/README.md.
 on:
   workflow_run:
     workflows: ["Daily audio brief"]
@@ -21,7 +26,7 @@ on:
         default: ""
 
 permissions:
-  contents: read
+  contents: write # commits src/data/video-index.json
   actions: write # lets actions/cache save the speech model and map tiles between runs
 
 concurrency:
@@ -37,6 +42,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           ref: main
+          fetch-depth: 0 # full history, to merge and push the video-index.json commit
       - uses: actions/setup-node@v5
         with:
           node-version: "24"
@@ -98,3 +104,46 @@ jobs:
             aws s3 cp "video-out/thumbnail-$DATE.jpg" "s3://$R2_BUCKET/video/$DATE.jpg" --endpoint-url "$EP" --content-type image/jpeg --region auto
           fi
           echo "stored: ${R2_PUBLIC_URL%/}/video/$DATE.mp4" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ -z "$R2_PUBLIC_URL" ]; then echo "::warning::R2_PUBLIC_URL not set; not listing the video"; exit 0; fi
+          # ?v= changes on every render, so a re-render isn't masked by a copy
+          # a podcast app or Zapier already fetched under the old URL.
+          V="$(date -u +%Y%m%d%H%M%S)"
+          {
+            echo "VIDEO_URL=${R2_PUBLIC_URL%/}/video/$DATE.mp4?v=$V"
+            if [ -f "video-out/thumbnail-$DATE.jpg" ]; then echo "VIDEO_THUMB=${R2_PUBLIC_URL%/}/video/$DATE.jpg?v=$V"; fi
+            echo "VIDEO_BYTES=$(stat -c %s "$MP4")"
+            echo "VIDEO_SECONDS=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$MP4" | awk '{printf "%d", $1 + 0.5}')"
+          } >> "$GITHUB_ENV"
+      - name: List the video in video-index.json (claude/daily and main)
+        if: env.VIDEO_URL != ''
+        env:
+          DATE: ${{ steps.d.outputs.date }}
+        run: |
+          set -euo pipefail
+          git config user.name "waynesville-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          # Same pattern as the daily audio: commit on top of claude/daily so
+          # the daily fast-forward promotion keeps working, then fast-forward
+          # main. GITHUB_TOKEN pushes don't trigger workflows, so this can't
+          # loop; Cloudflare still deploys main.
+          ok=0
+          for attempt in 1 2 3; do
+            git fetch origin claude/daily main
+            git checkout -q -f -B record origin/claude/daily
+            if ! git merge-base --is-ancestor origin/main HEAD; then
+              git merge --no-edit -m "Merge main into claude/daily" origin/main
+            fi
+            node -e '
+              const fs = require("fs"); const p = "src/data/video-index.json";
+              const ix = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : { items: {} };
+              ix.items = ix.items || {};
+              const e = process.env;
+              ix.items[e.DATE] = { url: e.VIDEO_URL, ...(e.VIDEO_THUMB ? { thumb: e.VIDEO_THUMB } : {}), bytes: Number(e.VIDEO_BYTES), seconds: Number(e.VIDEO_SECONDS), stored: new Date().toISOString() };
+              fs.writeFileSync(p, JSON.stringify(ix, null, 2) + "\n");'
+            git add src/data/video-index.json
+            git diff --cached --quiet || git commit -m "video: list $DATE brief"
+            if git push origin HEAD:claude/daily; then ok=1; break; fi
+            echo "push attempt $attempt failed, retrying..." && sleep 5
+          done
+          if [ "$ok" != "1" ]; then echo "::error::The video was stored but listing it failed."; exit 1; fi
+          git push origin HEAD:main

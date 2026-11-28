@@ -57,6 +57,25 @@ New briefs reach the Waynesville News Facebook page through a **Zapier** Zap tha
 and posts each new item. Nothing in this repo or its GitHub Actions posts to Facebook; to pause, change
 or debug those posts, go to the Zap in Zapier.
 
+**Video (from the Nov. 29, 2026 edition on).** Each daily brief item carries the day's video instead
+of the header graphic: the MP4 (`https://audio.waynesville.news/video/<date>.mp4?v=…`) in
+`<enclosure>`/`<media:content>`, and its thumbnail in `<media:thumbnail>`. Set the Zap's action to
+**Facebook Pages → Create Page Video** with the video URL = the item's enclosure URL and the
+description = the item's Description. An edition waits for its video (listed in
+`src/data/video-index.json` by the Daily video brief workflow, about 10 minutes after the audio); if
+none comes by noon Eastern it posts with the graphic as before. Breaking and feature items still use
+graphics. The logic is in `src/lib/video.js`.
+
+**YouTube.** `https://waynesville.news/video.xml` (built by `src/pages/video.xml.js`) carries one
+item per edition with a video, newest first: a YouTube-ready `<title>` (100 characters at most), a
+plain-text `<description>`, the MP4 in `<enclosure>` and the thumbnail. A second Zap (trigger: RSS
+by Zapier → New item in feed; action: YouTube → Upload Video, video = the enclosure URL, title and
+description from the item) uploads each new edition once.
+
+**Apple Podcasts.** `/podcast.xml` episodes from Nov. 29, 2026 on carry the MP4 (`video/mp4`)
+instead of the MP3, with the MP3 kept as a `podcast:alternateEnclosure`. Earlier episodes keep their
+MP3. Apple supports MP4 enclosures from self-hosted feeds; its HLS video route is partner-host only.
+
 **Use `https://waynesville.news/facebook.xml`** (built by `src/pages/facebook.xml.js`) for the Zap.
 It carries the last 10 daily briefs, one item per edition, and each item has:
 

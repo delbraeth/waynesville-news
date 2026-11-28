@@ -1,8 +1,17 @@
-// Podcast feed for the audio Daily Brief: one episode per brief that has a
-// recording in src/data/audio-index.json. Submit https://waynesville.news/podcast.xml
-// to Apple Podcasts / Spotify; they poll it for new episodes.
+// Podcast feed for the Daily Brief: one episode per brief that has a recording
+// in src/data/audio-index.json. Submitted to Apple Podcasts, which polls it.
+// From VIDEO_FROM (Nov. 29, 2026) on, an episode carries the day's video
+// (src/data/video-index.json) instead of the MP3, and is held until the video
+// is listed; if it never comes, a build after noon Eastern releases the MP3
+// (see src/lib/video.js). Earlier episodes keep their MP3, so apps don't
+// download them again. A video episode also lists its MP3 as a
+// podcast:alternateEnclosure, for apps that offer an audio-only choice (Apple
+// ignores it). Apple accepts MP4 enclosures from self-hosted feeds ("Video
+// podcasts using RSS", podcasters.apple.com/support/3684); its newer HLS video
+// route is only open to partner hosting companies.
 import { getCollection } from "astro:content";
 import audioIndex from "../data/audio-index.json";
+import { videoFor, wantsVideo, pastVideoDeadline } from "../lib/video.js";
 
 const esc = (s = "") =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -14,15 +23,24 @@ export async function GET(context) {
   const abs = (u) => (/^https?:\/\//.test(u) ? u : site + u);
   const items = audioIndex.items ?? {};
 
+  const now = new Date();
+  const hasAudio = (b) => items[b.id]?.url && items[b.id]?.bytes;
   const briefs = (await getCollection("briefs"))
-    .filter((b) => b.data.published && !b.data.demo && items[b.id]?.url && items[b.id]?.bytes)
+    .filter((b) => b.data.published && !b.data.demo)
+    .filter((b) =>
+      wantsVideo(b.id) ? videoFor(b.id) || (hasAudio(b) && pastVideoDeadline(b.data.date, now)) : hasAudio(b),
+    )
     .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 
   const episodes = briefs.map((b) => {
-    const a = items[b.id];
+    const v = wantsVideo(b.id) ? videoFor(b.id) : null;
+    const a = items[b.id] ?? {};
+    const media = v
+      ? { url: v.url, bytes: v.bytes, type: "video/mp4", seconds: v.seconds ?? a.seconds }
+      : { url: a.url, bytes: a.bytes, type: "audio/mpeg", seconds: a.seconds };
     const page = `${site}/briefs/${b.id}/`;
     const desc = `${b.data.dek ?? ""}${a.sponsor ? ` Supported by ${a.sponsor}.` : ""} Read the full edition, with links to every source: ${page}`.trim();
-    const pub = new Date(a.recorded || b.data.date).toUTCString();
+    const pub = new Date((v && v.stored) || a.recorded || b.data.date).toUTCString();
     return `    <item>
       <title>${esc(b.data.title)}</title>
       <link>${esc(page)}</link>
@@ -30,8 +48,12 @@ export async function GET(context) {
       <pubDate>${pub}</pubDate>
       <description>${esc(desc)}</description>
       <itunes:summary>${esc(desc)}</itunes:summary>
-      <enclosure url="${esc(abs(a.url))}" length="${a.bytes}" type="audio/mpeg"/>
-      <itunes:duration>${hms(a.seconds)}</itunes:duration>
+      <enclosure url="${esc(abs(media.url))}" length="${media.bytes}" type="${media.type}"/>
+      <itunes:duration>${hms(media.seconds)}</itunes:duration>${v && a.url && a.bytes ? `
+      <podcast:alternateEnclosure type="audio/mpeg" length="${a.bytes}" title="Audio only">
+        <podcast:source uri="${esc(abs(a.url))}"/>
+      </podcast:alternateEnclosure>` : ""}${v?.thumb ? `
+      <itunes:image href="${esc(abs(v.thumb))}"/>` : ""}
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>`;

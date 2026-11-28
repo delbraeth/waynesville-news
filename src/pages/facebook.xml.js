@@ -15,6 +15,7 @@ import { getPublicBriefs } from "../lib/briefs.js";
 import { renderBriefCard, cardPath, renderBreakingCard, breakingCardPath, breakingTime, renderFeatureCard, featureCardPath, featureTime } from "../lib/brief-card.js";
 import { getPublishedStories } from "../lib/stories.js";
 import audioIndex from "../data/audio-index.json";
+import { videoFor, wantsVideo, videoReady } from "../lib/video.js";
 
 // Zapier posts an item once, the first time it sees it, so an edition is held
 // out of this feed until its audio is recorded (daily-audio.yml pushes
@@ -26,8 +27,15 @@ const audioFor = (id) => {
   const a = audioIndex.items?.[id];
   return a?.url ? a : null;
 };
+// From VIDEO_FROM (Nov. 29, 2026) on, an edition posts as a video: it waits for
+// the day's video (listed about 10 minutes after the audio) and carries the MP4
+// in <enclosure>/<media:content> instead of the graphic, for a Zapier "Create
+// Page Video" step. If the video never comes, the noon fallback posts the
+// graphic as before (src/lib/video.js).
 const isReady = (b, now) =>
-  audioFor(b.id) || now.getTime() >= b.data.date.getTime() + RELEASE_WITHOUT_AUDIO_UTC_HOUR * 3600 * 1000;
+  wantsVideo(b.id)
+    ? videoReady(b.id, b.data.date, now)
+    : audioFor(b.id) || now.getTime() >= b.data.date.getTime() + RELEASE_WITHOUT_AUDIO_UTC_HOUR * 3600 * 1000;
 
 const esc = (s = "") =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -99,6 +107,13 @@ export async function GET(context) {
       const img = `${site}${cardPath(b.id)}`;
       const bytes = (await renderBriefCard(b)).length;
       const audio = audioFor(b.id);
+      const video = wantsVideo(b.id) ? videoFor(b.id) : null;
+      const media = video
+        ? `      <enclosure url="${esc(video.url)}" length="${video.bytes}" type="video/mp4" />
+      <media:content url="${esc(video.url)}" medium="video" type="video/mp4" width="1920" height="1080"${video.seconds ? ` duration="${video.seconds}"` : ""} />${video.thumb ? `
+      <media:thumbnail url="${esc(video.thumb)}" width="1920" height="1080" />` : ""}`
+        : `      <enclosure url="${esc(img)}" length="${bytes}" type="image/png" />
+      <media:content url="${esc(img)}" medium="image" type="image/png" width="1200" height="630" />`;
       const mins = audio?.seconds ? ` (${Math.max(1, Math.round(audio.seconds / 60))} min)` : "";
       const caption = [
         b.data.dek ?? "",
@@ -111,8 +126,7 @@ export async function GET(context) {
       <guid isPermaLink="true">${esc(page)}</guid>
       <pubDate>${b.data.date.toUTCString()}</pubDate>
       <description>${esc(caption)}</description>
-      <enclosure url="${esc(img)}" length="${bytes}" type="image/png" />
-      <media:content url="${esc(img)}" medium="image" type="image/png" width="1200" height="630" />
+${media}
     </item>`;
     }),
   );

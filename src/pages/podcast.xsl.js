@@ -41,7 +41,7 @@ export async function GET() {
           h2 { font-size:1.1rem; border-bottom:1px solid var(--rule); padding-bottom:.4rem; margin-top:2rem; }
           .ep { padding:1rem 0; border-bottom:1px solid var(--rule); }
           .ep h3 { font-size:1.05rem; margin:0 0 .25rem; }
-          .ep audio { width:100%; margin-top:.5rem; }
+          .ep audio, .ep video { width:100%; margin-top:.5rem; } .ep video { aspect-ratio:16/9; background:#000; }
         </style>
       </head>
       <body>
@@ -63,7 +63,14 @@ export async function GET() {
             <div class="ep">
               <h3><a href="{link}"><xsl:value-of select="title"/></a></h3>
               <div class="muted" style="font-size:.85rem"><xsl:value-of select="substring(pubDate, 1, 16)"/> · <xsl:value-of select="itunes:duration"/></div>
-              <audio controls="controls" preload="none" src="{enclosure/@url}"></audio>
+              <xsl:choose>
+                <xsl:when test="starts-with(enclosure/@type, 'video/')">
+                  <video controls="controls" preload="none" playsinline="playsinline" poster="{itunes:image/@href}" src="{enclosure/@url}"></video>
+                </xsl:when>
+                <xsl:otherwise>
+                  <audio controls="controls" preload="none" src="{enclosure/@url}"></audio>
+                </xsl:otherwise>
+              </xsl:choose>
             </div>
           </xsl:for-each>
         </main>
