@@ -40,7 +40,8 @@
     "refresh:nwctp": "node scripts/fetch-nwctp.mjs",
     "refresh:closings": "node scripts/fetch-closings.mjs; node scripts/fetch-board-recap.mjs",
     "refresh:board-recap": "node scripts/fetch-board-recap.mjs",
-    "check:identical": "node scripts/check-identical.mjs"
+    "check:identical": "node scripts/check-identical.mjs",
+    "refresh:all": "node scripts/refresh-all.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.11",
