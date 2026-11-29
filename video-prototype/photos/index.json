@@ -149,10 +149,31 @@
       "credit": "Waynesville News",
       "use": "specific",
       "place": "Museum at the Friends Home, 115 S. Fourth St., Waynesville",
-      "width": 300,
-      "height": 300,
-      "needsOriginal": true,
-      "notes": "Brick building with the columned two-story porch, from the front walk."
+      "width": 1280,
+      "height": 960,
+      "notes": "Front of the 1905 Friends Home from the street: red brick, columned porch, \"FRIENDS HOME\" and 1905 over the door, the red 'Mary's Ghost' historical marker on the lawn. Late-afternoon light, late fall. Editor's photo, Nov. 2026 (1280 px; a 2400 px original would be better).",
+      "focus": "center"
+    },
+    {
+      "file": "ours-gazebo-1.webp",
+      "topics": [
+        "christmas",
+        "holiday",
+        "downtown",
+        "gazebo"
+      ],
+      "source": "ours",
+      "credit": "Waynesville News",
+      "use": "specific",
+      "place": "The gazebo on Main Street, downtown Waynesville",
+      "width": 1280,
+      "height": 960,
+      "focus": "center",
+      "season": {
+        "from": "11-20",
+        "to": "01-06"
+      },
+      "notes": "The Main Street gazebo decorated for Christmas: garland, gold bows, large ornaments, a tree, a rocking chair and a mailbox, under a clear late-afternoon sky. No people. Editor's photo, Nov. 2026 (1280 px; a 2400 px original would be better). Christmas season only."
     },
     {
       "file": "airshow-1.webp",
