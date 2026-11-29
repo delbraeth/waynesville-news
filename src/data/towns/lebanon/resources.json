@@ -1,5 +1,435 @@
 {
-  "_note": "Living in Waynesville resource center (/resources/). Hand-kept. Facts only as each official or organization page publishes them; every entry has a source URL and the date it was verified. No private individuals' names or direct lines (department staff emails stay off). Phones are written as published. Re-verify entries older than ~90 days. Leave a field out rather than guess.",
-  "updated": "",
-  "sections": []
+  "_note": "Living in Lebanon resource center (/resources/). Hand-kept. Facts only as each official or organization page publishes them; every entry has a source URL and the date it was verified. No private individuals' names or direct lines (department staff emails stay off). Phones are written as published. Re-verify entries older than ~90 days. Leave a field out rather than guess. Lebanon, Ohio 45036 only (not the Village of South Lebanon). Turtlecreek Township and the Lebanon Public Library are not listed yet: their websites blocked automated checks on 2026-11-29, so nothing from them is verified.",
+  "updated": "2026-11-29",
+  "sections": [
+    {
+      "id": "emergency",
+      "title": "Emergencies & public safety",
+      "items": [
+        {
+          "name": "Emergency: police, fire, medical",
+          "what": "For any emergency. In Lebanon, 911 calls are answered by dispatchers at the Lebanon Police Department, who send police, fire or paramedics.",
+          "phone": "911",
+          "source": "https://www.lebanonohio.gov/departments/police/faqs.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Lebanon Police Division (non-emergency)",
+          "what": "Non-emergency police calls, impounded vehicles, and the city's after-hours number for water, sewer and electric emergencies. The city's Communications Center dispatches police, fire and EMS 24 hours a day. Fingerprinting and WebCheck background checks Monday–Friday, 8 a.m.–4 p.m. Email and social media aren't monitored 24/7, so call to report an incident.",
+          "phone": "513-932-2010",
+          "address": "25 W. Silver Street, Lebanon",
+          "link": "https://www.lebanonohio.gov/departments/police/index.php",
+          "links": [
+            {"label": "Police FAQs", "url": "https://www.lebanonohio.gov/departments/police/faqs.php"},
+            {"label": "Fingerprints & background checks", "url": "https://www.lebanonohio.gov/departments/police/fingerprints___background_checks.php"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/police/faqs.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Lebanon Fire Division (non-emergency)",
+          "what": "Fire and EMS for the City of Lebanon. Station 41 is at 601 N. Broadway, next to the Warren County Fairgrounds; Station 42 is at 3116 Lebanon Road, next to the Ohio State Patrol post. Fire inspections, CPR classes, smoke detectors and other safety programs.",
+          "phone": "513-932-2222",
+          "address": "601 N. Broadway, Lebanon",
+          "link": "https://www.lebanonohio.gov/departments/fire___ems/index.php",
+          "links": [
+            {"label": "Stations", "url": "https://www.lebanonohio.gov/departments/fire___ems/stations.php"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/fire___ems/stations.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Warren County Sheriff's Office",
+          "phone": "513-695-1280",
+          "address": "822 Memorial Drive, Lebanon",
+          "link": "https://sheriff.warrencountyohio.gov/",
+          "source": "https://sheriff.warrencountyohio.gov/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "988 Suicide & Crisis Lifeline",
+          "what": "Free, confidential support 24 hours a day. Call or text 988.",
+          "phone": "988",
+          "link": "https://988lifeline.org/",
+          "source": "https://988lifeline.org/",
+          "verified": "2026-11-05"
+        },
+        {
+          "name": "Veterans Crisis Line",
+          "what": "Free, confidential support 24/7 for veterans, service members, National Guard and Reserve members, and their families and friends. Dial 988, then press 1; text 838255; or chat online. You don't need VA benefits or VA health care to use it.",
+          "phone": "988",
+          "link": "https://www.veteranscrisisline.net/",
+          "source": "https://www.veteranscrisisline.net/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Weather alerts and road conditions",
+          "what": "National Weather Service forecast and alerts for Lebanon, and OHGO for state-route traffic and closures. The city's tornado siren is tested the first Wednesday of each month at noon; don't call 911 for storm information.",
+          "link": "https://forecast.weather.gov/MapClick.php?lat=39.4353&lon=-84.203",
+          "links": [
+            {"label": "NWS forecast", "url": "https://forecast.weather.gov/MapClick.php?lat=39.4353&lon=-84.203"},
+            {"label": "OHGO", "url": "https://www.ohgo.com/"},
+            {"label": "County road closures", "url": "https://engineer.warrencountyohio.gov/Information/NewsReleases/Index"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/police/faqs.php",
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "city",
+      "title": "City of Lebanon",
+      "intro": "Lebanon runs its own electric, water, sewer and stormwater utilities, all billed by the city's Service Department.",
+      "items": [
+        {
+          "name": "City Building",
+          "what": "City offices, Council Chambers and the Lebanon Municipal Court.",
+          "phone": "513-932-3060",
+          "address": "50 S. Broadway, Lebanon",
+          "link": "https://www.lebanonohio.gov/i_want_to/contact/index.php",
+          "source": "https://www.lebanonohio.gov/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Service Department (utility accounts and billing)",
+          "what": "Starts and stops electric, water, sewer and trash service, and answers billing and service questions. Utility service and tax hours Monday–Friday, 8 a.m.–4:30 p.m.; payment window Monday–Friday, 9 a.m.–4:30 p.m. Renters must bring a deposit and a copy of the lease in person; homeowners can email the utility application.",
+          "phone": "513-933-7200",
+          "address": "50 S. Broadway, Lebanon",
+          "link": "https://www.lebanonohio.gov/departments/service/index.php",
+          "links": [
+            {"label": "utilities@lebanonohio.gov", "url": "mailto:utilities@lebanonohio.gov"},
+            {"label": "Sign up for service", "url": "https://www.lebanonohio.gov/departments/service/utility_service_rates/sign_up_for_utility_service.php"},
+            {"label": "Rates", "url": "https://www.lebanonohio.gov/departments/service/utility_service_rates/index.php"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/service/index.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Paying your utility bill",
+          "what": "Pay online by MasterCard or Visa through Invoice Cloud, where you can also view bills and usage and switch to emailed bills (you'll need your account number and last bill amount). Automatic payment from a checking account is available with the city's ACH form. Or pay in person at the payment window in the City Building.",
+          "phone": "513-933-7200",
+          "links": [
+            {"label": "Pay online", "url": "https://www.invoicecloud.com/portal/2/Site.aspx?G=04fdb11b-26e0-4d23-8423-3205466050fe"},
+            {"label": "Payment options", "url": "https://www.lebanonohio.gov/departments/service/payment_window/index.php"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/service/payment_window/index.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Power outages and utility emergencies",
+          "what": "Report an electric outage or trouble during business hours to the city. After hours, on weekends and holidays, call the police non-emergency line, which calls out crews for electric, water and sewer problems. Stay away from downed lines.",
+          "phone": "513-932-3060",
+          "links": [
+            {"label": "After hours: 513-932-2010", "url": "tel:5139322010"},
+            {"label": "Report an outage", "url": "https://www.lebanonohio.gov/departments/electric/report_an_outage.php"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/electric/report_an_outage.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Trash, recycling and yard waste",
+          "what": "Rumpke collects trash and recycling for the city under a city contract, billed with city utilities. Residents can get a 90-gallon trash cart and a 65-gallon recycling cart. Pickup is delayed one day only for Christmas Day and New Year's Day. Rumpke also takes yard waste at the curb, bundled in 4-foot sections or bagged. Call Rumpke to schedule a large-item pickup, including mattresses.",
+          "phone": "513-933-7200",
+          "link": "https://www.lebanonohio.gov/departments/service/refuse___recycling/index.php",
+          "links": [
+            {"label": "Rumpke: 1-800-582-3107", "url": "tel:18005823107"},
+            {"label": "Refuse rates", "url": "https://www.lebanonohio.gov/departments/service/utility_service_rates/refuse_collection_rates.php"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/service/refuse___recycling/index.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Water and sewer",
+          "what": "The city's Water Distribution and Sewer Collection Division delivers water bought from Greater Cincinnati Water Works and runs the sanitary and storm sewers. Questions about water service or a water bill go to the Service Department. The annual water quality report is online, or call the division to have one mailed.",
+          "phone": "513-933-7200",
+          "link": "https://www.lebanonohio.gov/departments/water___wastewater/index.php",
+          "links": [
+            {"label": "Water quality reports", "url": "https://www.lebanonohio.gov/departments/water___wastewater/water_service/index.php"},
+            {"label": "Mailed copy: 513-228-3600", "url": "tel:5132283600"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/water___wastewater/water_service/index.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Leaf collection",
+          "what": "City crews collect leaves October through December, zone by zone. Rake leaves into the street no earlier than one day before and no later than 7 a.m. on the first day of your scheduled pickup, about 12 inches from the curb so rainwater can reach the storm drains. No bags, branches or yard trimmings in the piles.",
+          "phone": "513-228-3701",
+          "link": "https://www.lebanonohio.gov/departments/public_works/leaf_collection.php",
+          "source": "https://www.lebanonohio.gov/departments/public_works/leaf_collection.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Streets and snow",
+          "what": "Public Works plows and salts city streets: major roads and dangerous hills first, then streets that meet them, then residential streets, cul-de-sacs and alleys. The city doesn't plow private roads or new subdivision streets without their final layer of asphalt; the city's page lists them. Don't shovel or plow snow around fire hydrants or mailboxes. Office hours Monday–Friday, 7:30 a.m.–4 p.m.",
+          "phone": "513-228-3701",
+          "link": "https://www.lebanonohio.gov/departments/public_works/snow_response.php",
+          "links": [
+            {"label": "Public Works", "url": "https://www.lebanonohio.gov/departments/public_works/index.php"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/public_works/snow_response.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "City income tax",
+          "what": "Lebanon's income tax rate is 1.5% (since Jan. 1, 2024). Every resident 18 and older must file a city return each year, even if no tax is owed; the 2025 return was due April 15, 2026. File online or make an appointment for filing help. Office hours Monday–Friday, 8 a.m.–4:30 p.m.",
+          "phone": "513-933-7205",
+          "link": "https://www.lebanonohio.gov/departments/finance/tax_information/index.php",
+          "links": [
+            {"label": "incometax@lebanonohio.gov", "url": "mailto:incometax@lebanonohio.gov"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/finance/tax_information/index.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Lebanon Municipal Court",
+          "what": "Serves the City of Lebanon and Turtlecreek Township. On the second floor of the City Building. Case records, hearing calendar and warrant list are on the court's site.",
+          "phone": "513-933-7210",
+          "address": "50 S. Broadway, Lebanon",
+          "link": "https://www.lebanonohio.gov/departments/municipal_court/index.php",
+          "links": [
+            {"label": "Court records and calendar", "url": "https://court.lebanonohio.gov/"}
+          ],
+          "source": "https://www.lebanonohio.gov/departments/municipal_court/index.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "City Council and meetings",
+          "what": "Seven members, elected to staggered four-year terms. Regular meetings the second and fourth Tuesday of each month, and work sessions the first Tuesday and third Monday, in Council Chambers at 50 S. Broadway. Meetings air on Lebanon Channel 6 (altafiber) and YouTube.",
+          "link": "https://www.lebanonohio.gov/government/city_council.php",
+          "links": [
+            {"label": "Agendas & minutes", "url": "https://www.lebanonohio.gov/government/agendas___minutes/index.php"},
+            {"label": "City news", "url": "https://www.lebanonohio.gov/newslist.php"},
+            {"label": "Codified ordinances", "url": "https://codelibrary.amlegal.com/codes/lebanonoh/latest/overview"}
+          ],
+          "source": "https://www.lebanonohio.gov/government/city_council.php",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Planning, zoning and permits",
+          "phone": "513-228-3170",
+          "link": "https://www.lebanonohio.gov/departments/planning___development/index.php",
+          "links": [
+            {"label": "Permits", "url": "https://www.lebanonohio.gov/departments/planning___development/permits.php"},
+            {"label": "Zoning", "url": "https://www.lebanonohio.gov/departments/planning___development/zoning.php"},
+            {"label": "Property maintenance: 513-228-3157", "url": "tel:5132283157"}
+          ],
+          "source": "https://www.lebanonohio.gov/",
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "county",
+      "title": "Warren County",
+      "items": [
+        {
+          "name": "Board of Commissioners",
+          "what": "Weekly sessions, agendas and resolutions.",
+          "phone": "513-695-1250",
+          "address": "406 Justice Drive, Lebanon",
+          "link": "https://commissioners.warrencountyohio.gov/",
+          "source": "https://commissioners.warrencountyohio.gov/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Board of Elections",
+          "what": "Voter registration, absentee ballots, polling places and results.",
+          "phone": "513-695-1358",
+          "address": "520 Justice Drive, Lebanon",
+          "link": "https://vote.warrencountyohio.gov/",
+          "source": "https://vote.warrencountyohio.gov/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "County Auditor: real estate",
+          "what": "Property values, tax records and parcel lookups.",
+          "phone": "513-695-1235",
+          "address": "406 Justice Drive, Lebanon",
+          "link": "https://auditor.warrencountyohio.gov/",
+          "source": "https://auditor.warrencountyohio.gov/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "County Engineer",
+          "what": "County roads and bridges, road-closure notices.",
+          "phone": "513-695-3301",
+          "address": "210 W. Main Street, Lebanon",
+          "link": "https://engineer.warrencountyohio.gov/",
+          "source": "https://engineer.warrencountyohio.gov/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Warren County Department of Human Services",
+          "what": "Medicaid, food and cash assistance, Medicaid rides to medical appointments, and adult protective services. Open Monday–Friday, 7 a.m.–4:30 p.m., except holidays. Adult Protective Services after-hours hotline: 513-695-1600.",
+          "phone": "513-695-1420",
+          "address": "416 S. East Street, Lebanon",
+          "link": "https://www.warrencountyohio.gov/HumanServices/",
+          "source": "https://www.warrencountyohio.gov/HumanServices/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Solid Waste District",
+          "what": "Recycling drop-off locations, household hazardous waste events and other disposal help for county residents.",
+          "link": "https://www.warrencountyohio.gov/Solidwaste/",
+          "source": "https://www.warrencountyohio.gov/Solidwaste/",
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "help",
+      "title": "Community help",
+      "items": [
+        {
+          "name": "United Way 211 (help line, 24/7)",
+          "what": "Dial 211 (or 513-721-7900) any time to reach a trained specialist who connects you to local help, including food. Warren County is in United Way of Greater Cincinnati's 211 area.",
+          "phone": "211",
+          "link": "https://www.uwgc.org/find-help/united-way-211/",
+          "links": [
+            {"label": "Search 211 resources", "url": "https://www.uwgc211.org/"}
+          ],
+          "source": "https://www.uwgc.org/find-help/united-way-211/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Lebanon Food Pantry",
+          "what": "Warren County residents can come once a month for a three-day supply of food and necessities, plus personal care, household, pet and baby items from a free shop and gently used clothing and linens. No ID needed; households at or below 200% of the federal poverty level qualify for ongoing help. Open Monday, Wednesday and Friday, 9 a.m.–noon; Wednesday, 6–8 p.m.; and the first Monday of the month, 6–8 p.m. (except September). Closed when Lebanon City Schools close for weather. The pantry doesn't give money for rent or utilities but can refer you to other help.",
+          "phone": "513-932-3617",
+          "address": "190 New St., Lebanon",
+          "link": "https://www.lebanonfoodpantry.org/get-help/",
+          "links": [
+            {"label": "FAQ", "url": "https://www.lebanonfoodpantry.org/faq/"},
+            {"label": "Give", "url": "https://www.lebanonfoodpantry.org/give/"}
+          ],
+          "source": "https://www.lebanonfoodpantry.org/faq/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Warren County Community Services: help for families",
+          "what": "Help for income-eligible households with utility bills, including homes facing disconnection, and HEAP energy-assistance applications; Head Start and Early Head Start (income guidelines apply) and gold-rated early learning centers; and a list of food pantries in the county.",
+          "phone": "513-695-2100",
+          "address": "645 Oak Street, Lebanon",
+          "link": "https://www.wccsi.org/",
+          "links": [
+            {"label": "Utility and energy help", "url": "https://www.wccsi.org/programs-services/community-assistance/"},
+            {"label": "Early learning and Head Start", "url": "https://www.wccsi.org/programs-services/early-learning-centers/"},
+            {"label": "Food pantries", "url": "https://www.wccsi.org/food-pantries/"}
+          ],
+          "source": "https://www.wccsi.org/programs-services/community-assistance/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Elderly Services Program (Warren County Community Services)",
+          "what": "Help for Warren County residents 60 and older who need help with daily tasks such as bathing, cooking or transportation and aren't covered by another payer such as Medicaid, Medicare, insurance or hospice. A care manager visits to build a care plan. Services can include home-delivered meals, minor home repairs such as ramps and grab bars, and more. Many seniors pay nothing; others pay part on a sliding scale. To apply, call the intake line.",
+          "phone": "513-695-2271",
+          "address": "645 Oak Street, Lebanon",
+          "link": "https://www.wccsi.org/programs-services/care-management-elderly-services-program-esp/",
+          "source": "https://www.wccsi.org/programs-services/care-management-elderly-services-program-esp/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Warren County Community Services: senior meals and rides",
+          "what": "Meals on Wheels and senior nutrition, and rides for adults 60 and older to doctors, clinics and therapy in Warren County and bordering counties, in wheelchair-accessible vans. Request services through WCCS care management.",
+          "phone": "513-695-2100",
+          "address": "645 Oak Street, Lebanon",
+          "links": [
+            {"label": "Senior nutrition: 513-695-2256", "url": "https://www.wccsi.org/programs-services/senior-nutrition/"},
+            {"label": "Senior transportation", "url": "https://www.wccsi.org/programs-services/senior-transportation/"}
+          ],
+          "source": "https://www.wccsi.org/programs-services/senior-transportation/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Warren County Transit Service",
+          "what": "Low-cost, curb-to-curb public rides for anyone in Warren County, any age or income, Monday–Friday, 6 a.m.–6:30 p.m. (closed weekends and major holidays). $3 one way anywhere in the county; $1.50 for riders 65 and older or with a disability who complete the reduced-fare application. Schedule at least 48 hours ahead; pay the driver.",
+          "phone": "1-888-297-0990",
+          "link": "https://www.warrencountyohio.gov/HumanServices/SupportiveServices/Transportation/Index",
+          "source": "https://www.warrencountyohio.gov/HumanServices/SupportiveServices/Transportation/Index",
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "schools",
+      "title": "Schools & library",
+      "items": [
+        {
+          "name": "Lebanon City Schools district office",
+          "what": "Registration, calendars and district contacts. New-student registration is by appointment at the district office. School closings and delays are announced only by text (SchoolMessenger), on the district website and on its Facebook page, usually by 5:30 a.m.",
+          "phone": "513-934-5770",
+          "address": "160 Miller Road, Lebanon",
+          "link": "https://www.lebanonschools.org/contact/",
+          "links": [
+            {"label": "ContactLebanon@LebanonSchools.org", "url": "mailto:ContactLebanon@lebanonschools.org"},
+            {"label": "Registration: 513-934-5762", "url": "https://www.lebanonschools.org/departments/student-registration/"},
+            {"label": "Calendars", "url": "https://www.lebanonschools.org/district-calendars/"},
+            {"label": "Delays & closings", "url": "https://www.lebanonschools.org/resources/delays-and-closings/"}
+          ],
+          "source": "https://www.lebanonschools.org/contact/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Safety Tip Line (call or text, 24/7)",
+          "what": "Lebanon City Schools' tip line for reporting safety concerns.",
+          "phone": "844-723-3764",
+          "link": "https://www.lebanonschools.org/safety-tip-line/",
+          "source": "https://www.lebanonschools.org/contact/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Lebanon High School",
+          "what": "Grades 9–12. School hours 7:25 a.m.–2:25 p.m. Attendance line: 513-934-5113.",
+          "phone": "513-934-5100",
+          "address": "1916 Drake Road, Lebanon",
+          "link": "https://www.lebanonschools.org/lebanon-high-school/",
+          "source": "https://www.lebanonschools.org/lebanon-high-school/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Lebanon Junior High",
+          "what": "Grades 7–8. School hours 7:10 a.m.–1:57 p.m. Attendance line: 513-934-5302.",
+          "phone": "513-934-5300",
+          "address": "160A Miller Road, Lebanon",
+          "link": "https://www.lebanonschools.org/lebanon-junior-high/",
+          "source": "https://www.lebanonschools.org/lebanon-junior-high/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Berry Intermediate",
+          "what": "Grades 5–6. School hours 8:30 a.m.–3:20 p.m.; students may enter at 8:15 a.m.",
+          "phone": "513-934-5700",
+          "address": "23 Oakwood Avenue, Lebanon",
+          "link": "https://www.lebanonschools.org/berry-intermediate/",
+          "source": "https://www.lebanonschools.org/berry-intermediate/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Donovan Elementary",
+          "what": "Grades 3–4. School hours 9:15 a.m.–4 p.m.; students may enter at 9 a.m.",
+          "phone": "513-934-5400",
+          "address": "401 Justice Drive, Lebanon",
+          "link": "https://www.lebanonschools.org/donovan-elementary/",
+          "source": "https://www.lebanonschools.org/donovan-elementary/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Bowman Primary",
+          "what": "Preschool through grade 2. Grades 1–2: 9:15 a.m.–4 p.m. Morning kindergarten 9:15 a.m.–noon; afternoon kindergarten 1:15–4 p.m. Preschool Monday–Thursday on kindergarten hours.",
+          "phone": "513-934-5800",
+          "address": "825 Hart Road, Lebanon",
+          "link": "https://www.lebanonschools.org/bowman-primary/",
+          "source": "https://www.lebanonschools.org/bowman-primary/",
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Lebanon City Schools transportation",
+          "what": "School buses and riders. Bus route changes show in the My Ride K-12 app; allow 72 business hours. After a move, file a change of address at the district office first.",
+          "phone": "513-934-5838",
+          "link": "https://www.lebanonschools.org/departments/transportation/",
+          "source": "https://www.lebanonschools.org/departments/transportation/",
+          "verified": "2026-11-29"
+        }
+      ]
+    }
+  ]
 }

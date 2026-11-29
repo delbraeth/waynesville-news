@@ -1,5 +1,251 @@
 {
-  "_note": "Walking, hiking and running trails in and near Waynesville, shown on /trails/. Every fact comes from the trail owner's own page or map (listed in `source`) and carries the date it was checked (`verified`). Fields: name, what (for readers), optional length, difficulty, surface, blaze, uses (any of walk, hike, run, bike, horse), address, website, links [{label,url}], source [urls], verified (YYYY-MM-DD). Trails in a section's optional `trails` table use name/length/difficulty/blaze only. Never guess a length, hour or rule; leave it out and point readers to the source. Not yet included because their official pages could not be checked: Fort Ancient Earthworks (Ohio History Connection site refuses automated fetches) and Spring Valley Wildlife Area (ODNR page moved; boardwalk status unconfirmed).",
-  "updated": "",
-  "sections": []
+  "_note": "Walking, hiking and running trails in and near Lebanon, shown on /trails/. Every fact comes from the trail owner's own page or map (listed in `source`) and carries the date it was checked (`verified`). Fields: name, what (for readers), optional length, difficulty, surface, blaze, uses (any of walk, hike, run, bike, horse), address, website, links [{label,url}], source [urls], verified (YYYY-MM-DD). Trails in a section's optional `trails` table use name/length/difficulty/blaze only. Never guess a length, hour or rule; leave it out and point readers to the source. None of the owners' pages rate trail difficulty, so no difficulty is shown. Not yet included because their official pages could not be checked: Fort Ancient Earthworks & Nature Preserve (Ohio History Connection and fortancient.org refuse automated fetches), and the planned paved segments and Bowman Trail shown on the city's 2025 trail map (marked \"Trail Opens Fall 2025\"; current status not posted). Lengths of Colonial Park's French Run Trail, the Aylor-Cook Trail and Armco Park's trails are not posted on the owners' pages.",
+  "updated": "2026-11-29",
+  "sections": [
+    {
+      "id": "paved",
+      "title": "Paved trail: downtown to the Little Miami",
+      "intro": "Lebanon's paved multi-use trail runs from downtown to the Little Miami Scenic Trail, good for walking, running and biking. Distances are from the city's paved trail map.",
+      "items": [
+        {
+          "name": "Countryside YMCA Bike Trail",
+          "what": "The City of Lebanon's paved trail starts downtown near the LM&M train station, runs through Harmon Park, crosses Turtle Creek, continues through the city's southern neighborhoods to the Countryside YMCA and connects with the Little Miami Scenic Trail at the South Lebanon Trail Access. The city's map puts it at 8.2 miles from downtown to the Little Miami Scenic Trail (about a 45-minute bike ride or a 3-hour walk), 3.4 miles from downtown to the Premier Health Bike Park and 6.1 miles from the bike park to the Little Miami. The map shows parking downtown, at the Countryside YMCA (with restrooms) and at the bike park (with restrooms and a bike repair station), and marks the steep inclines.",
+          "length": "8.2 mi, downtown to the Little Miami Scenic Trail",
+          "surface": "Paved",
+          "uses": [
+            "walk",
+            "run",
+            "bike"
+          ],
+          "address": "125 E. South St., Lebanon, OH 45036",
+          "website": "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+          "links": [
+            {
+              "label": "Lebanon paved trail map (PDF)",
+              "url": "https://lebanonohio.gov/Departments/Parks and Recreation/Lebanon Paved Mulit-Use Trails.pdf"
+            }
+          ],
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+            "https://lebanonohio.gov/Departments/Parks and Recreation/Lebanon Paved Mulit-Use Trails.pdf"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Little Miami Scenic Trail",
+          "what": "A paved, multi-use trail that runs about 78 miles from Beechmont Avenue in Anderson Township to Springfield, through Loveland, Morrow, Oregonia, Corwin, Xenia and Yellow Springs. Lebanon's paved trail meets it at the South Lebanon Trail Access, where the state trail map shows parking and picnic tables. It is part of the Buckeye Trail and the North Country National Scenic Trail. Horses are allowed in Greene County only.",
+          "length": "About 78 miles",
+          "surface": "Paved",
+          "uses": [
+            "walk",
+            "run",
+            "bike"
+          ],
+          "website": "https://www.miamivalleytrails.org/trails/little-miami-scenic-trail",
+          "links": [
+            {
+              "label": "Trail map (PDF)",
+              "url": "https://littlemiamistatepark.org/images/documents/maps/Little_Miami_Scenic_Trail_map.pdf"
+            }
+          ],
+          "source": [
+            "https://www.miamivalleytrails.org/trails/little-miami-scenic-trail",
+            "https://littlemiamistatepark.org/images/documents/maps/Little_Miami_Scenic_Trail_map.pdf",
+            "https://lebanonohio.gov/Departments/Parks and Recreation/Lebanon Paved Mulit-Use Trails.pdf"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "city-parks",
+      "title": "Lebanon city parks",
+      "intro": "City of Lebanon parks open half an hour before dawn and close half an hour after dusk, and all pets must be on a leash (city park rules).",
+      "items": [
+        {
+          "name": "Miller Ecological Park",
+          "what": "A 97-acre city park, dedicated in 2013 as Lebanon's only ecological park, with nearly 3 miles of gravel and natural-surface trails through wildflower meadows and prairie. The park's trail map marks a 3.15-mile (5K) loop. Also a nature playscape, the Shawn Steinke Memorial Labyrinth, butterfly and rain gardens, a bird-watching blind and the Martha Savage Welcome Center (opened 2023), with restrooms and a picnic shelter. Nature programs are held generally on the second Saturday of each month at 10 a.m.",
+          "length": "3.15-mile loop (5K)",
+          "surface": "Gravel and natural surface",
+          "uses": [
+            "walk",
+            "hike",
+            "run"
+          ],
+          "hours": "Half an hour before dawn to half an hour after dusk",
+          "address": "755 Miller Road, Lebanon, OH 45036",
+          "website": "https://lebanonohio.gov/departments/parks___recreation/city_parks/miller_ecological_park.php",
+          "links": [
+            {
+              "label": "Trail map (PDF)",
+              "url": "https://lebanonohio.gov/Departments/Parks and Recreation/Miller Park Trail Map 3.15 Directional.pdf"
+            }
+          ],
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/mep_park_information___features.php",
+            "https://lebanonohio.gov/Departments/Parks and Recreation/Miller Park Trail Map 3.15 Directional.pdf",
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_rules.php"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Colonial Park",
+          "what": "The centerpiece of Lebanon's park system: 136 acres, mostly wooded with several creeks, and the French Run Trail looping through it. Four entrances: East (499 Monroe Road), North (201 Monroe Road, with a skate park), South (425 N. East St., with the city's only swinging bridge) and West (720 N. Broadway, with a fishing pond). The city doesn't post the trail's length.",
+          "uses": [
+            "walk",
+            "hike"
+          ],
+          "hours": "Half an hour before dawn to half an hour after dusk",
+          "address": "425 N. East St., Lebanon, OH 45036 (South entrance)",
+          "website": "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_rules.php"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Harmon Park",
+          "what": "Lebanon's oldest park, along Turtle Creek, with a gravel walking path, playground, tennis and pickleball courts, sledding hills and a free nine-hole disc golf course. The paved Countryside YMCA Trail runs through it.",
+          "surface": "Gravel walking path",
+          "uses": [
+            "walk",
+            "run"
+          ],
+          "hours": "Half an hour before dawn to half an hour after dusk",
+          "address": "260 S. East St., Lebanon, OH 45036",
+          "website": "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_rules.php"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Turtlecreek Nature Preserve",
+          "what": "A mostly wooded city preserve with several creeks and the Aylor-Cook Trail, near downtown. The city doesn't post the trail's length.",
+          "uses": [
+            "walk",
+            "hike"
+          ],
+          "hours": "Half an hour before dawn to half an hour after dusk",
+          "address": "201 Water St., Lebanon, OH 45036",
+          "website": "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_rules.php"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "bike-park",
+      "title": "Premier Health Bike Park",
+      "items": [
+        {
+          "name": "Premier Health Atrium Medical Center Bike Park",
+          "what": "A free, 112-acre City of Lebanon bike park off Bypass 48 and I-71, near the Countryside YMCA. Its 0.75-mile perimeter trail of compacted rock and gravel suits biking, hiking and jogging for all ages and abilities. For riders there are two paved pump tracks, a skills area, jump lines, a 1-mile cyclocross course and mountain bike trails. The dirt trails and features close when wet; the park posts trail status on its Facebook page. No motorized vehicles beyond the paved parking lot.",
+          "length": "0.75-mile perimeter trail",
+          "surface": "Compacted rock and gravel",
+          "uses": [
+            "walk",
+            "run",
+            "bike"
+          ],
+          "address": "475 E. Turtlecreek-Union Road, Lebanon, OH 45036",
+          "website": "https://www.lebanonohio.gov/departments/parks___recreation/city_parks/lebanon_bike_park.php",
+          "links": [
+            {
+              "label": "Bike park features",
+              "url": "https://lebanonohio.gov/departments/parks___recreation/city_parks/bike_park_features.php"
+            },
+            {
+              "label": "Trail status (Facebook)",
+              "url": "https://www.facebook.com/lebanonbikepark"
+            }
+          ],
+          "source": [
+            "https://www.lebanonohio.gov/departments/parks___recreation/city_parks/lebanon_bike_park.php",
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/bike_park_features.php"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "county",
+      "title": "Warren County parks nearby",
+      "intro": "Warren County Park District parks a short drive from downtown Lebanon.",
+      "items": [
+        {
+          "name": "Keever Trails",
+          "what": "A quiet Warren County Park District park: 51 acres of meadows and woods with 2 miles of hiking trails, minutes from Lebanon, Mason and Monroe.",
+          "length": "2 mi of trails",
+          "uses": [
+            "walk",
+            "hike"
+          ],
+          "hours": "Daily, dawn to dusk",
+          "address": "3975 Keever Pass, Lebanon, OH 45036",
+          "website": "https://www.warrencountyparks.com/keever-trails/",
+          "source": [
+            "https://www.warrencountyparks.com/keever-trails/"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Armco Park",
+          "what": "A 311-acre Warren County Park District park five miles west of Lebanon, with a 110-acre lake, hiking trails, a nature playscape, disc golf and flush restrooms. The park map names the Woodland Trail and the Solar Pollinator Habitat Discovery Trail. The park's Native American earthworks are not open to the public. Open 365 days a year, weather permitting; closing times change through the year.",
+          "uses": [
+            "walk",
+            "hike"
+          ],
+          "hours": "8 a.m.–5:30 p.m. from the end of daylight saving time through Jan. 21",
+          "address": "1223 N. State Route 741, Lebanon, OH 45036",
+          "website": "https://www.warrencountyparks.com/warren-county-armco-park/",
+          "links": [
+            {
+              "label": "Park map (PDF)",
+              "url": "https://www.warrencountyparks.com/media/user/trail-maps/park map.pdf"
+            },
+            {
+              "label": "Park hours by season",
+              "url": "https://www.warrencountyparks.com/hidden-page-example/armco-park-hours/"
+            }
+          ],
+          "source": [
+            "https://www.warrencountyparks.com/warren-county-armco-park/",
+            "https://www.warrencountyparks.com/hidden-page-example/armco-park-hours/",
+            "https://www.warrencountyparks.com/media/user/trail-maps/park map.pdf"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Landen-Deerfield Park",
+          "what": "A 95-acre Warren County Park District park in the Landen-Maineville area. The quiet northern half, along Simpson Creek, has about two miles of multi-use mountain bike and hiking trails maintained by the Cincinnati Off-Road Alliance; share the trail. The southern half has ballfields, a playground, a sprayground and a perimeter walking and cycling path.",
+          "length": "About 2 mi of trails",
+          "uses": [
+            "walk",
+            "hike",
+            "bike"
+          ],
+          "hours": "Daily, dawn to dusk",
+          "address": "2258 US-22, Maineville, OH 45039",
+          "website": "https://www.warrencountyparks.com/landen-deerfield-park/",
+          "links": [
+            {
+              "label": "Trail condition report (Facebook)",
+              "url": "https://www.facebook.com/landenmtb/"
+            }
+          ],
+          "source": [
+            "https://www.warrencountyparks.com/landen-deerfield-park/"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    }
+  ]
 }

@@ -17,7 +17,19 @@
   "visit": {
     "dekHtml": "A historic village between Dayton and Cincinnati: antiques and shops on Main Street, the Little Miami Scenic Trail,\n      Caesar Creek State Park next door, and festivals worth the drive.",
     "shopsTile": "shops in the Waynesville area, many on Main Street.",
-    "trailsTile": "Walk, hike or run: the Little Miami Scenic Trail and Caesar Creek's trails."
+    "trailsTile": "Walk, hike or run: the Little Miami Scenic Trail and Caesar Creek's trails.",
+    "planTiles": [
+      {
+        "href": "/directory/#stay",
+        "title": "Places to stay",
+        "text": "Historic inns, a guest house, campgrounds and nearby hotels."
+      },
+      {
+        "href": "/visit/#more",
+        "title": "Saturday-night rodeo",
+        "text": "Fox Hollow Rodeo, every Saturday at 6 p.m., year round."
+      }
+    ]
   },
   "trails": {
     "dekHtml": "Where to walk, hike and run: a flat paved rail-trail next door in Corwin, lake and gorge trails at Caesar Creek,\n      and park trails a short drive away in Centerville, Sugarcreek and Springboro."

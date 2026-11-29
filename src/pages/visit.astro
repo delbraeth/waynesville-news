@@ -28,8 +28,7 @@ const plan = [
   { href: "/events/?when=weekend", title: "This weekend", text: "What's on Friday through Sunday, in town and nearby." },
   { href: "/directory/#food", title: "Where to eat", text: `${count("food")} restaurants, cafes and spots in the ${town.name} area.` },
   { href: "/directory/#shop", title: "Shops & antiques", text: `${count("shop")} ${copy.visit?.shopsTile || `shops in the ${town.name} area.`}` },
-  { href: "/directory/#stay", title: "Places to stay", text: "Historic inns, a guest house, campgrounds and nearby hotels." },
-  { href: "/visit/#more", title: "Saturday-night rodeo", text: "Fox Hollow Rodeo, every Saturday at 6 p.m., year round." },
+  ...(copy.visit?.planTiles ?? []), // the town's own draws (copy.json)
   { href: "/trails/", title: "Trails", text: copy.visit?.trailsTile || "Where to walk, hike or run." },
   { href: "/holiday-lights/", title: "Holiday Lights", text: "Light displays and holiday events, in season." },
 ];

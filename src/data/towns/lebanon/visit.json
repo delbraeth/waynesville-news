@@ -1,5 +1,435 @@
 {
-  "_note": "Visiting Waynesville (/visit/). Hand-kept. Facts only from official sources (village, township, county, ODNR, Chamber, Merchants, event organizers), each with a verified date. Organizations and businesses only; no private individuals. Checked monthly by scripts/check-resources.mjs.",
-  "updated": "",
-  "sections": []
+  "_note": "Visiting Lebanon (/visit/). Hand-kept. Facts only from official sources (City of Lebanon, Warren County Park District, the Chamber, event organizers and each attraction's own website), each with a verified date. Organizations and businesses only; no private individuals. Checked monthly by scripts/check-resources.mjs. Glendower Historic Mansion is not listed as a place to visit: the Warren County Historical Society sold it in September 2023 and moved its furnishings to a display at the Harmon Museum (the Chamber's tourism page still describes it as open). Fort Ancient is left out until the Ohio History Connection's page can be checked (it refuses automated fetches). Don't link lebanoncountrymusicfestival.com: on 2026-11-29 it served an unrelated gambling page.",
+  "updated": "2026-11-29",
+  "sections": [
+    {
+      "id": "getting-here",
+      "title": "Getting here & parking",
+      "items": [
+        {
+          "name": "Driving to downtown",
+          "what": "Lebanon is midway between Cincinnati and Dayton. I-75 is seven miles west of the city and I-71 borders it to the south; Routes 48 and 42 run north–south and Routes 63 and 123 east–west.",
+          "source": [
+            "https://lebanonohio.gov/residents/about_lebanon.php"
+          ],
+          "verified": "2026-11-29",
+          "website": "https://lebanonohio.gov/visitors/index.php"
+        },
+        {
+          "name": "Parking downtown",
+          "what": "Public lots a block or so off Broadway, shown on the city's downtown parking map, including lots at Main and Mechanic streets (behind City Hall) and at Main and Sycamore streets. There's also street parking. For the train, two handicap spaces are on South Street next to the railroad ticket office.",
+          "links": [
+            {
+              "label": "Downtown parking map (City of Lebanon, PDF)",
+              "url": "https://lebanonohio.gov/Residents/Downtown Public Parking Lots 2.pdf"
+            }
+          ],
+          "source": [
+            "https://lebanonohio.gov/Residents/Downtown Public Parking Lots 2.pdf",
+            "https://lebanonrr.com/parking/"
+          ],
+          "verified": "2026-11-29",
+          "website": "https://lebanonohio.gov/Residents/Downtown Public Parking Lots 2.pdf"
+        },
+        {
+          "name": "Carriage Parade parking and shuttle",
+          "what": "On parade day, park free at Citygate Church (1004 Columbus Ave.) and take the Chamber's free, handicap-accessible shuttle, which drops off at Ohio Means Jobs (300 E. Silver St.). The shuttle is free; donations are welcome and help pay for it.",
+          "address": "1004 Columbus Ave., Lebanon, OH 45036",
+          "source": [
+            "https://www.lebanonchamber.org/carriage-parade-visitors/"
+          ],
+          "verified": "2026-11-29",
+          "website": "https://www.lebanonchamber.org/carriage-parade-visitors/"
+        }
+      ]
+    },
+    {
+      "id": "downtown",
+      "title": "Historic downtown",
+      "items": [
+        {
+          "name": "Downtown shops and dining",
+          "what": "Specialty shops, antique stores, boutiques and restaurants along Broadway and the cross streets, especially Mulberry and Main. The city's downtown map lists them with addresses. Hours vary by shop, so check before you go.",
+          "source": [
+            "https://lebanonohio.gov/charm/Downtown Map Brochure.pdf"
+          ],
+          "verified": "2026-11-29",
+          "website": "https://lebanonohio.gov/visitors/lebanon_charm/index.php",
+          "links": [
+            {
+              "label": "Downtown map (City of Lebanon, PDF)",
+              "url": "https://lebanonohio.gov/charm/Downtown Map Brochure.pdf"
+            },
+            {
+              "label": "Our directory: shops",
+              "url": "/directory/#shop"
+            },
+            {
+              "label": "Our directory: food",
+              "url": "/directory/#food"
+            }
+          ]
+        },
+        {
+          "name": "The Golden Lamb",
+          "what": "Ohio's longest continually operating business, serving food and lodging on Broadway since 1803. Twelve U.S. presidents and Charles Dickens and Mark Twain are among its past guests. It's a restaurant and an inn with 17 historic rooms (on the second to fourth floors, with no elevator), and its fourth-floor museum rooms tell the story of its innkeepers and Shaker culture. Smart casual dress is recommended in the dining rooms.",
+          "hours": "Restaurant: Monday–Saturday, 11:30 a.m.–9 p.m.; Sunday, noon–8 p.m. Christmas Eve noon–7:30 p.m.; closed Christmas Day and Jan. 1–2.",
+          "address": "27 S. Broadway, Lebanon, OH 45036",
+          "phone": "513-932-5065",
+          "website": "https://www.goldenlamb.com/",
+          "source": [
+            "https://www.goldenlamb.com/about-us/our-story/",
+            "https://www.goldenlamb.com/dine/restaurant-information/",
+            "https://www.goldenlamb.com/stay/hotel-and-room-information/",
+            "https://www.goldenlamb.com/about-us/faqs/"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "DORA (outdoor refreshment area)",
+          "what": "Adults 21 and older can buy a drink from a participating downtown bar or restaurant and carry it within the marked boundaries. Each business shows a window decal saying whether drinks may come inside, and \"No alcohol beyond this point\" signs mark the edge. The DORA stays active during festivals, outside the festival beer garden.",
+          "hours": "Monday–Thursday, 6 p.m.–midnight; Friday, 5 p.m.–midnight; Saturday–Sunday, noon–midnight",
+          "source": [
+            "https://lebanonohio.gov/visitors/dora.php"
+          ],
+          "verified": "2026-11-29",
+          "website": "https://lebanonohio.gov/visitors/dora.php"
+        },
+        {
+          "name": "Lebanon Farmers Market",
+          "what": "Locally grown or produced vegetables, fruit, baked goods, meat, eggs, flowers and artisan goods, in the parking lot next to Bicentennial Park at Mulberry and Cherry streets.",
+          "hours": "Thursdays, 4–7 p.m., mid-May through mid-October",
+          "address": "135 E. Mulberry St., Lebanon, OH 45036",
+          "website": "https://lebanonohio.gov/departments/parks___recreation/lebanon_farmers_market.php",
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/lebanon_farmers_market.php",
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Christmas Tree Park",
+          "what": "A downtown mini-park with a garden and fountain, home to Lebanon's community Christmas tree, decorated each season with ornaments made by local schoolchildren. The downtown tree lighting is held there each year on the first Friday after Thanksgiving.",
+          "address": "100 S. Broadway, Lebanon, OH 45036",
+          "website": "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "title": "History & museums",
+      "items": [
+        {
+          "name": "Harmon Museum",
+          "what": "The Warren County Historical Society's museum fills four floors of Harmon Hall (built in 1913): a recreated 1800s town square with 12 shops, a Shaker gallery, archaeology and textile collections, a farm heritage gallery and four art galleries. Furniture and artifacts from Glendower Historic Mansion, which the society sold in 2023, are on display at the front of the museum. Self-guided; groups of 10 or more need a reservation. Use the rear entrance; the library lot behind the building has parking. Admission: adults $10, seniors (65+) $8, children 5–17 $6, under 5 free, family of four $20, active military free.",
+          "hours": "Tuesday–Saturday, 10 a.m.–4 p.m., year-round. Closed Sundays, Mondays, July 4, Christmas Day and New Year's Day. General museum closed Dec. 12 and 19, 2026, for Yuletide on the Town Square.",
+          "address": "105 S. Broadway, Lebanon, OH 45036",
+          "phone": "513-932-1817",
+          "website": "https://www.wchsmuseum.org/harmonmuseum.html",
+          "links": [
+            {
+              "label": "Glendower display",
+              "url": "https://www.wchsmuseum.org/glendowerexhibit.html"
+            },
+            {
+              "label": "Holiday events",
+              "url": "https://www.wchsmuseum.org/holiday.html"
+            }
+          ],
+          "source": [
+            "https://www.wchsmuseum.org/harmonmuseum.html",
+            "https://www.wchsmuseum.org/glendowerexhibit.html",
+            "https://www.wchsmuseum.org/ourproperties.html"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "1795 Beedle Log Cabin",
+          "what": "Built in 1795, the oldest house and oldest standing structure in Warren County, and the first Shaker meeting place west of the Allegheny Mountains (1805). The Historical Society moved it next to the Harmon Museum and restored it in 2020. Free kids' crafts on the first Saturday of each month in season. To see it on another day, ask at the Harmon Museum office.",
+          "hours": "Saturdays, 11 a.m.–1 p.m., April–November (free)",
+          "address": "141 S. Broadway, Lebanon, OH 45036",
+          "phone": "513-932-1817",
+          "website": "https://www.wchsmuseum.org/beedle.html",
+          "source": [
+            "https://www.wchsmuseum.org/beedle.html"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Historical marker walking tour",
+          "what": "A map of the Rotary Club of Lebanon's historic sign program, a bicentennial gift to the city in 2002, with markers around downtown from the City Hall site and the Golden Lamb to the old courthouse and jail.",
+          "website": "https://lebanonohio.gov/charm/Rotary Sign Map.pdf",
+          "links": [
+            {
+              "label": "Walking-tour map (City of Lebanon, PDF)",
+              "url": "https://lebanonohio.gov/charm/Rotary Sign Map.pdf"
+            }
+          ],
+          "source": [
+            "https://lebanonohio.gov/charm/Rotary Sign Map.pdf"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "railroad",
+      "title": "LM&M Railroad",
+      "items": [
+        {
+          "name": "LM&M Railroad",
+          "what": "Historic train rides from downtown Lebanon in vintage passenger cars behind a historic diesel locomotive, run by the nonprofit Cincinnati Scenic Railway. The Turtle Creek Valley Flyer is a 1-hour, 15-minute round trip through the Warren County countryside (from $15 coach, $20 deluxe), with themed and food-and-drink trains through the year. The train runs most weekends and select weekdays; call with schedule questions. Coach cars have bench seats and heat; deluxe cars are climate-controlled.",
+          "address": "16 E. South St., Lebanon, OH 45036",
+          "phone": "513-933-8022",
+          "website": "https://lebanonrr.com/",
+          "links": [
+            {
+              "label": "All train rides",
+              "url": "https://lebanonrr.com/train-rides/"
+            },
+            {
+              "label": "Parking",
+              "url": "https://lebanonrr.com/parking/"
+            }
+          ],
+          "source": [
+            "https://lebanonrr.com/",
+            "https://lebanonrr.com/train-rides/turtle-creek-valley-flyer/",
+            "https://lebanonrr.com/holiday-special-events/north-pole-express/"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "trail",
+      "title": "Trails & parks",
+      "items": [
+        {
+          "name": "Countryside YMCA Bike Trail",
+          "what": "Lebanon's paved trail starts downtown near the LM&M train station and runs 8.2 miles, through Harmon Park and past the Countryside YMCA, to the Little Miami Scenic Trail at the South Lebanon Trail Access (about a 45-minute bike ride, per the city's map).",
+          "address": "125 E. South St., Lebanon, OH 45036",
+          "website": "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+          "links": [
+            {
+              "label": "Paved trail map (PDF)",
+              "url": "https://lebanonohio.gov/Departments/Parks and Recreation/Lebanon Paved Mulit-Use Trails.pdf"
+            },
+            {
+              "label": "Our trail guide",
+              "url": "/trails/#paved"
+            }
+          ],
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+            "https://lebanonohio.gov/Departments/Parks and Recreation/Lebanon Paved Mulit-Use Trails.pdf"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Miller Ecological Park",
+          "what": "A 97-acre city park with nearly 3 miles of gravel and natural-surface trails, including a 3.15-mile (5K) loop, plus a nature playscape, labyrinth, gardens and a welcome center with restrooms.",
+          "address": "755 Miller Road, Lebanon, OH 45036",
+          "website": "https://lebanonohio.gov/departments/parks___recreation/city_parks/miller_ecological_park.php",
+          "links": [
+            {
+              "label": "Our trail guide",
+              "url": "/trails/#city-parks"
+            }
+          ],
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php",
+            "https://lebanonohio.gov/Departments/Parks and Recreation/Miller Park Trail Map 3.15 Directional.pdf"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Ida Juris Bennett Dog Park",
+          "what": "A two-acre, fenced dog park run by the City of Lebanon.",
+          "address": "225 Cook Road, Lebanon, OH 45036",
+          "website": "https://lebanonohio.gov/business_detail_T12_R56.php",
+          "source": [
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "more",
+      "title": "More to do",
+      "items": [
+        {
+          "name": "Lebanon Theatre Company",
+          "what": "Live theater downtown. Its holiday show, \"The Game's Afoot or Holmes for the Holidays,\" runs Dec. 11–20, 2026: Fridays and Saturdays at 7:30 p.m., Sundays at 2 p.m.",
+          "address": "10 S. Mechanic St., Lebanon, OH 45036",
+          "phone": "513-228-0932",
+          "website": "https://www.ltcplays.com/",
+          "source": [
+            "https://www.ltcplays.com/"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Premier Health Atrium Medical Center Bike Park",
+          "what": "A free, 112-acre City of Lebanon bike park for all ages and skill levels, from balance bikes up: paved pump tracks, a skills area, jump lines, a 1-mile cyclocross course, mountain bike trails and a 0.75-mile gravel perimeter trail for walking and jogging. Dirt trails close when wet; check the park's Facebook page.",
+          "address": "475 E. Turtlecreek-Union Road, Lebanon, OH 45036",
+          "website": "https://www.lebanonohio.gov/departments/parks___recreation/city_parks/lebanon_bike_park.php",
+          "links": [
+            {
+              "label": "Trail status (Facebook)",
+              "url": "https://www.facebook.com/lebanonbikepark"
+            },
+            {
+              "label": "Our trail guide",
+              "url": "/trails/#bike-park"
+            }
+          ],
+          "source": [
+            "https://www.lebanonohio.gov/departments/parks___recreation/city_parks/lebanon_bike_park.php",
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/bike_park_features.php",
+            "https://lebanonohio.gov/departments/parks___recreation/city_parks/park_listing.php"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Armco Park",
+          "what": "A 311-acre Warren County Park District park five miles west of Lebanon, with a 110-acre lake (boat rentals and fishing, fees apply), an 18-hole executive golf course, disc golf, hiking trails, a nature playscape and playgrounds. Open 365 days a year, weather permitting.",
+          "address": "1223 N. State Route 741, Lebanon, OH 45036",
+          "phone": "513-695-3980",
+          "website": "https://www.warrencountyparks.com/warren-county-armco-park/",
+          "links": [
+            {
+              "label": "Park hours by season",
+              "url": "https://www.warrencountyparks.com/hidden-page-example/armco-park-hours/"
+            },
+            {
+              "label": "Our trail guide",
+              "url": "/trails/#county"
+            }
+          ],
+          "source": [
+            "https://www.warrencountyparks.com/warren-county-armco-park/",
+            "https://www.warrencountyparks.com/hidden-page-example/armco-park-hours/"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Festivals worth planning around",
+      "intro": "Dates change each year; each organizer's own site has the current schedule. Our events calendar lists them as dates are announced.",
+      "items": [
+        {
+          "name": "Lebanon Horse-Drawn Carriage Parade & Christmas Festival",
+          "what": "The Chamber's holiday tradition: dozens of decorated horse-drawn carriages through historic downtown in a daylight parade and a candlelight parade, plus a Christmas festival and market with food trucks, local vendors and pictures with Santa. The 37th annual parade is Saturday, Dec. 5, 2026: parades at 1 and 7 p.m., festival 10 a.m.–8 p.m. Free parking and shuttle from Citygate Church (see Getting here).",
+          "source": [
+            "https://www.lebanonchamber.org/carriage-parade-visitors/"
+          ],
+          "verified": "2026-11-29",
+          "website": "https://www.lebanonchamber.org/carriage-parade-visitors/",
+          "phone": "513-932-1100"
+        },
+        {
+          "name": "North Pole Express (LM&M Railroad)",
+          "what": "The railroad's most popular event: a 1-hour, 15-minute holiday train ride with Santa and his elves in decorated cars. Every child gets a souvenir bell and a holiday cookie; hot chocolate is sold at the station. Rides began Nov. 20, 2026; tickets from $40 coach and $50 deluxe.",
+          "address": "16 E. South St., Lebanon, OH 45036",
+          "phone": "513-933-8022",
+          "website": "https://lebanonrr.com/holiday-special-events/north-pole-express/",
+          "source": [
+            "https://lebanonrr.com/holiday-special-events/north-pole-express/",
+            "https://lebanonrr.com/"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Yuletide on the Town Square (Harmon Museum)",
+          "what": "The museum's 1800s town square decorated for the holidays, Dec. 1–31, 2026, alongside \"A Mid-Century Modern Christmas.\" Costumed villagers and shopkeepers on Dec. 12 and 19, 10 a.m.–4 p.m. (tickets needed those days only: family of four $12, ages 12 and up $5, ages 4–11 $3, under 4 and active military free). Santa visits the Beedle Log Cabin on Dec. 12, 2–4 p.m.",
+          "address": "105 S. Broadway, Lebanon, OH 45036",
+          "phone": "513-932-1817",
+          "website": "https://www.wchsmuseum.org/holiday.html",
+          "source": [
+            "https://www.wchsmuseum.org/holiday.html"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "3rd Fridays on Mulberry",
+          "what": "The Chamber's downtown summer concert series on Mulberry Street, the third Friday of June, July and August, with live music, food trucks and local vendors.",
+          "source": [
+            "https://www.lebanonchamber.org/third-fridays/"
+          ],
+          "verified": "2026-11-29",
+          "website": "https://www.lebanonchamber.org/third-fridays/"
+        },
+        {
+          "name": "Chocolate Walk",
+          "what": "A spring evening of downtown shopping with chocolate samples at participating stores. Free to attend; VIP tickets add gourmet samples at each stop. The 2026 walk was Saturday, April 18, 4–7 p.m.",
+          "source": [
+            "https://www.lebanonchamber.org/chocolate-walk/"
+          ],
+          "verified": "2026-11-29",
+          "website": "https://www.lebanonchamber.org/chocolate-walk/"
+        },
+        {
+          "name": "Lebanon Country Music Festival",
+          "what": "A yearly downtown festival with a full day of live country music, food trucks, vendors and kids' activities. The Chamber's page doesn't list the next date yet.",
+          "source": [
+            "https://www.lebanonchamber.org/country-music-festival/"
+          ],
+          "verified": "2026-11-29",
+          "website": "https://www.lebanonchamber.org/country-music-festival/"
+        }
+      ]
+    },
+    {
+      "id": "info",
+      "title": "Visitor information",
+      "items": [
+        {
+          "name": "Lebanon Area Chamber of Commerce",
+          "what": "Runs the Carriage Parade, 3rd Fridays on Mulberry and the Chocolate Walk, and has a community guide for visitors.",
+          "address": "27 N. Mechanic St., Lebanon, OH 45036",
+          "phone": "513-932-1100",
+          "website": "https://www.lebanonchamber.org/",
+          "links": [
+            {
+              "label": "Tourism page",
+              "url": "https://www.lebanonchamber.org/tourism/"
+            }
+          ],
+          "source": [
+            "https://www.lebanonchamber.org/",
+            "https://www.lebanonchamber.org/tourism/"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "City of Lebanon visitor pages",
+          "what": "The city's \"Lebanon Charm\" pages, with the downtown map, parking map, DORA details and the park listing.",
+          "website": "https://lebanonohio.gov/visitors/index.php",
+          "source": [
+            "https://lebanonohio.gov/visitors/index.php"
+          ],
+          "verified": "2026-11-29"
+        },
+        {
+          "name": "Warren County Convention & Visitors Bureau",
+          "what": "The county tourism office (\"Ohio's Largest Playground\"), with countywide attractions, dining and lodging.",
+          "address": "5412 Courseview Dr., Suite 220, Mason, OH 45040",
+          "phone": "513-204-1900",
+          "website": "https://www.ohioslargestplayground.com",
+          "source": [
+            "https://www.ohioslargestplayground.com/"
+          ],
+          "verified": "2026-11-29"
+        }
+      ]
+    }
+  ]
 }

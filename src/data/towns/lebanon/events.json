@@ -1,4 +1,634 @@
 {
-  "_note": "Real venues and sources, verified against each listed source on 2026-11-28; Warren County tourism calendar re-checked 2026-11-28 (daily automated refresh). Wayne Local school dates per The Spartan (September, October and November 2026) and the district Community Events & Activities newsletter (October 2026) and Board Meeting Recap (October and November 2026). Waynesville Elementary book fair, PTO meeting and Holiday Shop dates per the school’s upcoming-events graphic (November 2026). Mary L. Cook Public Library programs per the library's monthly newsletter (November 2026). Recurring items (rodeo, commissioners, ghost walk, Lions Club meetings on the 2nd and 4th Tuesdays) show the next occurrence. Warren County Park District events page SUSPENDED as a source per Cap'n (2026-10-03): it sits behind a Cloudflare bot challenge (403 since 2026-09-24). Do not fetch it or report it as failing; its items from the 2026-09-23 check are kept until they expire. Resume only when Cap'n provides a working source. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Waynesville area vs. regional: an event counts as Waynesville-area when its venue names Waynesville, Corwin, Harveysburg, Oregonia, Ridgeville, Lytle, Mount Holly, Crosswick, Caesar Creek or ZIP 45068/45054/45065 (see src/lib/events.js); always put the town in the venue. Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online survey about Waynesville, or an out-of-town group serving Waynesville families). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
-  "items": []
+  "_note": "Real venues and sources, verified against each listed source on 2026-11-29: Lebanon Area Chamber of Commerce (carriage parade page), City of Lebanon events calendar, news posts and City Council page, Lebanon Public Library event pages, Harmon Museum / Warren County Historical Society pages and events calendar, LM&M Railroad event pages and booking calendar, and the Turtlecreek Township Board of Trustees page and calendar. Recurring meetings (City Council on the 2nd and 4th Tuesdays, Turtlecreek trustees on the 2nd Monday and last Tuesday) are listed per date through February. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Lebanon area vs. regional: an event counts as Lebanon-area when its venue names Lebanon or Turtlecreek (one word) or ZIP 45036 (see src/lib/events.js and the town's localPlaces); always put the town in the venue. South Lebanon is a separate village: set \"local\": false on its events, since its name contains \"Lebanon\". Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online program from a Lebanon organization). For sign-ups, use \"registrationUrl\" plus \"signup\": {\"required\": true} (optional \"opens\": \"YYYY-MM-DD\"). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
+  "items": [
+    {
+      "title": "Holiday Exhibits at the Harmon Museum",
+      "dateISO": "2026-12-01T10:00:00-05:00",
+      "endISO": "2026-12-31T16:00:00-05:00",
+      "dateLabel": "Dec 1–31 · Tue–Sat 10 AM–4 PM",
+      "venue": "Harmon Museum, 105 S. Broadway, Lebanon",
+      "category": "Family",
+      "source": "https://www.wchsmuseum.org/onview.html",
+      "note": "All December, the Warren County Historical Society's Harmon Museum shows three holiday exhibits: Yuletide on the Town Square, its 1800s town square decked for the season; A Mid-Century Christmas with Russel Wright, with vintage dinnerware and retro decor; and Antique Christmas Ornaments from the collection. Museum hours are Tuesday to Saturday, 10 a.m. to 4 p.m.; the museum is closed Christmas Day. On Dec. 12 and 19 the general museum is closed for the ticketed Yuletide costumed character days.",
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "title": "Yoga at the Harmon Museum",
+      "dateISO": "2026-12-02T09:00:00-05:00",
+      "endISO": "2027-02-24T10:00:00-05:00",
+      "dateLabel": "Wednesdays · 9:00–10:00 AM",
+      "venue": "Harmon Museum, 105 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/yoga.html",
+      "note": "Weekly Wednesday-morning yoga class at the Harmon Museum. Sign up online or pay at the door.",
+      "cost": "$5 per class"
+    },
+    {
+      "title": "Bookish Ornament Workshop",
+      "dateISO": "2026-12-02T17:30:00-05:00",
+      "endISO": "2026-12-02T19:00:00-05:00",
+      "dateLabel": "Wed, Dec 2 · 5:30 PM–7:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17279920",
+      "note": "Paint and assemble a wooden, book-themed ornament. Ages 13 and up. Registration required on the library's event page.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17279920",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "Lebanon Giving Tree: gifts due at the City Building",
+      "dateISO": "2026-12-03T00:00:00-05:00",
+      "dateLabel": "Thu, Dec 3 · gift return deadline",
+      "venue": "Lebanon City Building, 50 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.lebanonohio.gov/news_detail_T8_R768.php",
+      "note": "Thursday, Dec. 3 is the deadline to return gifts for the City of Lebanon's Giving Tree, now in its 35th year, which provides clothing to children in the Lebanon School District from birth to age 18. Donations by check or gift cards to local stores are also welcome. Recipients pick up gifts on Dec. 12. Questions: the Giving Tree Coordinator, 513-228-3735 or givingtree@lebanonohio.gov."
+    },
+    {
+      "title": "Christmas Book Bedazzling (Special Edition Beyond the Book Club)",
+      "dateISO": "2026-12-03T17:30:00-05:00",
+      "endISO": "2026-12-03T19:15:00-05:00",
+      "dateLabel": "Thu, Dec 3 · 5:30 PM–7:15 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17057774",
+      "note": "A crossover book club and craft night: discuss this month's book, Spare by Prince Harry, while making bedazzled book gifts to take home. Ages 18 and up. Copies of the book are available on request in the library's Technology Center or as an eBook. Registration required.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17057774",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "North Pole Express (LM&M Railroad)",
+      "dateISO": "2026-12-03T18:00:00-05:00",
+      "endISO": "2026-12-23T20:15:00-05:00",
+      "dateLabel": "Select days through Dec 23",
+      "venue": "LM&M Railroad, 16 E. South St., Lebanon",
+      "category": "Family",
+      "source": "https://lebanonrr.com/holiday-special-events/north-pole-express/",
+      "note": "A 1 hour 15 minute ride on a train decorated with holiday lights, with Santa and his elves aboard. Every child gets a souvenir bell and a holiday cookie, and hot chocolate is sold at the station to take on board. Departures run on select days through Dec. 23, from midday into the evening; see the railroad's booking calendar for each day's times. Tickets are sold online; questions: (513) 933-8022.",
+      "cost": "Coach Class from $40, Deluxe Class from $50",
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "title": "Lebanon Horse-Drawn Carriage Parade & Christmas Festival",
+      "dateISO": "2026-12-05T10:00:00-05:00",
+      "endISO": "2026-12-05T20:00:00-05:00",
+      "dateLabel": "Sat, Dec 5 · festival 10 AM–8 PM; parades 1 PM and 7 PM",
+      "venue": "Downtown Lebanon",
+      "category": "Festival",
+      "source": "https://www.lebanonchamber.org/carriage-parade-visitors/",
+      "note": "The 37th annual Horse-Drawn Carriage Parade fills historic downtown Lebanon with decorated, horse-drawn carriages: the Daylight Parade at 1:00 p.m. and the Candlelight Parade at 7:00 p.m. The Christmas Festival and Market runs 10 a.m. to 8 p.m. with food trucks, local vendors, holiday shopping and pictures with Santa. Free parking at Citygate Church, 1004 Columbus Ave., with free shuttles to downtown (drop-off at OhioMeansJobs, 300 E. Silver St.); donations for the shuttle are welcome. Presented by the Lebanon Area Chamber of Commerce and MANE, Inc.",
+      "accessibility": "The free parking shuttles are handicap accessible.",
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "title": "Using AI for Ancestry: A Beginner's Guide to Smart Genealogy",
+      "dateISO": "2026-12-08T18:00:00-05:00",
+      "endISO": "2026-12-08T19:15:00-05:00",
+      "dateLabel": "Tue, Dec 8 · 6:00 PM–7:15 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/18004686",
+      "note": "Practical, non-intimidating ways to use new technology to help with family history research. Ages 18 and up. Registration required.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/18004686",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "Lebanon City Council — Regular Meeting",
+      "dateISO": "2026-12-08T19:00:00-05:00",
+      "dateLabel": "Tue, Dec 8 · 7:00 PM",
+      "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
+      "category": "Government",
+      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
+    },
+    {
+      "title": "Stuffie Sleepover",
+      "dateISO": "2026-12-10T17:00:00-05:00",
+      "endISO": "2026-12-10T19:00:00-05:00",
+      "dateLabel": "Thu, Dec 10 · 5:00 PM–7:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17662842",
+      "note": "Kids drop off a favorite stuffed animal for a holiday sleepover with the library's mascot, F. Scott Fitzbearald, and Elliott the Elf, then pick it up the next day with a photo album of its overnight adventures. Registered families get an email with drop-off and pick-up instructions a week ahead. Register once per stuffed animal. For kids up to age 11.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17662842",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "Twinkle Trot 5K Run/Walk",
+      "dateISO": "2026-12-10T18:30:00-05:00",
+      "endISO": "2026-12-10T20:30:00-05:00",
+      "dateLabel": "Thu, Dec 10 · 6:30 PM",
+      "venue": "Bicentennial Park, 135 E. Mulberry St., Lebanon",
+      "category": "Sports",
+      "source": "https://www.lebanonohio.gov/calendar.php",
+      "note": "The City of Lebanon's festive 3-mile run/walk through twinkling holiday lights downtown. Free; pre-registration is required on the city's online form.",
+      "cost": "Free",
+      "tags": [
+        "holiday"
+      ],
+      "registrationUrl": "https://lebanonoh.rja.revize.com/forms/12991",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "Yuletide on the Town Square: Costumed Character Days",
+      "dateISO": "2026-12-12T10:00:00-05:00",
+      "endISO": "2026-12-19T16:00:00-05:00",
+      "dateLabel": "Sat, Dec 12 & Sat, Dec 19 · 10 AM–4 PM",
+      "venue": "Harmon Museum, 105 S. Broadway, Lebanon",
+      "category": "Family",
+      "source": "https://www.wchsmuseum.org/holiday.html",
+      "note": "Costumed villagers and shopkeepers welcome visitors to the Harmon Museum's 1800s town square, with gifts for the kids and festive cheer, and a 1950s hostess greets guests at A Mid-Century Modern Christmas (free). Tickets are required on these two days only; buy them online or at the door. Santa visits the Beedle Log Cabin on Dec. 12 from 2 to 4 p.m.",
+      "cost": "Family (group of 4) $12, individual (12+) $5, child (4–11) $3, under 4 and active military free",
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "title": "Free Horse-Drawn Carriage Rides Downtown",
+      "dateISO": "2026-12-12T13:00:00-05:00",
+      "endISO": "2026-12-12T18:00:00-05:00",
+      "dateLabel": "Sat, Dec 12 · 1:00 PM–6:00 PM",
+      "venue": "Lebanon City Building, 50 S. Broadway, Lebanon",
+      "category": "Family",
+      "source": "https://www.lebanonohio.gov/calendar.php",
+      "note": "Free horse-drawn carriage rides around downtown Lebanon from the City of Lebanon. Rides start and end in front of the City Building, 50 S. Broadway.",
+      "cost": "Free",
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "title": "3D Holiday Ornaments for Kids (1:00 session)",
+      "dateISO": "2026-12-12T13:00:00-05:00",
+      "endISO": "2026-12-12T14:00:00-05:00",
+      "dateLabel": "Sat, Dec 12 · 1:00 PM–2:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17056806",
+      "note": "A hands-on, beginner-friendly class in the library's Tech Center: design and 3D-print up to five holiday ornaments, including a Christmas tree, a snowman and a spinning ornament. Ages 8–14; children 10 and under must come with an adult. Registration required; a second session follows at 3:00.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17056806",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "Santa at the Beedle Log Cabin",
+      "dateISO": "2026-12-12T14:00:00-05:00",
+      "endISO": "2026-12-12T16:00:00-05:00",
+      "dateLabel": "Sat, Dec 12 · 2:00 PM–4:00 PM",
+      "venue": "Beedle Log Cabin, 141 S. Broadway, Lebanon",
+      "category": "Family",
+      "source": "https://www.lebanonohio.gov/calendar.php",
+      "note": "Visit with Santa at the 1795 Beedle Log Cabin and share your holiday wishes. Brought to you by the City of Lebanon, on the same day as the Harmon Museum's Yuletide on the Town Square costumed character day.",
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "title": "3D Holiday Ornaments for Kids (3:00 session)",
+      "dateISO": "2026-12-12T15:00:00-05:00",
+      "endISO": "2026-12-12T16:00:00-05:00",
+      "dateLabel": "Sat, Dec 12 · 3:00 PM–4:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17056790",
+      "note": "A hands-on, beginner-friendly class in the library's Tech Center: design and 3D-print up to five holiday ornaments, including a Christmas tree, a snowman and a spinning ornament. Ages 8–14; children 10 and under must come with an adult. Registration required.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17056790",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "Turtlecreek Township Trustees — Regular Meeting",
+      "dateISO": "2026-12-14T19:00:00-05:00",
+      "dateLabel": "Mon, Dec 14 · 7:00 PM",
+      "venue": "Turtlecreek Township Administration Building, 670 N. State Route 123, Lebanon",
+      "category": "Government",
+      "source": "https://turtlecreektwpwcoh.gov/board-of-trustees/",
+      "note": "The Turtlecreek Township Board of Trustees meets the 2nd Monday of each month at 7:00 p.m. and the last Tuesday at 8:00 a.m. To speak, call the township office at (513) 932-4902 to be added to the agenda by 8:00 a.m. the day before; scheduled visitors get three minutes."
+    },
+    {
+      "title": "Lunch & Learn: Yuletides from Lebanon's Past",
+      "dateISO": "2026-12-16T11:30:00-05:00",
+      "endISO": "2026-12-16T13:00:00-05:00",
+      "dateLabel": "Wed, Dec 16 · 11:30 AM–1:00 PM",
+      "venue": "Armstrong Conference Center, 121 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/lunch.html",
+      "note": "A Harmon Museum Lunch & Learn on how Lebanon residents celebrated the winter season, with historical holiday traditions, vintage local celebrations and archive treasures from Warren County's past. Seating and the museum open at 11 a.m., lunch is served at 11:30 and the talk starts at noon. Lunch tickets must be bought by a week before; lecture-only tickets are sold up to the event or at the door.",
+      "cost": "$25 WCHS members, $30 non-members (lunch, lecture and museum admission); lecture only $5 members, $8 non-members"
+    },
+    {
+      "title": "Kids Craft Club Holiday Party",
+      "dateISO": "2026-12-17T18:00:00-05:00",
+      "endISO": "2026-12-17T19:00:00-05:00",
+      "dateLabel": "Thu, Dec 17 · 6:00 PM–7:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/16896294",
+      "note": "Kids make holiday and seasonal crafts with a cup of hot cocoa. Stop by anytime from 6 to 7 p.m., while supplies last. Ages 12 and under; all children must come with an adult. Registration is open on the library's event page.",
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "title": "Classic Movies at the Museum: Charade (1963)",
+      "dateISO": "2026-12-18T19:00:00-05:00",
+      "endISO": "2026-12-18T21:00:00-05:00",
+      "dateLabel": "Fri, Dec 18 · 7:00 PM–9:00 PM",
+      "venue": "Armstrong Conference Center, 121 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/movies.html",
+      "note": "The Harmon Museum's classic film series shows Charade, with Audrey Hepburn and Cary Grant. Admission includes free popcorn, candy and other refreshments; tickets are sold online."
+    },
+    {
+      "title": "Christmas Concert: The Bones of Cincinnatus",
+      "dateISO": "2026-12-19T19:00:00-05:00",
+      "endISO": "2026-12-19T20:00:00-05:00",
+      "dateLabel": "Sat, Dec 19 · 7:00 PM–8:00 PM",
+      "venue": "Armstrong Conference Center, 121 S. Broadway, Lebanon",
+      "category": "Family",
+      "source": "https://www.wchsmuseum.org/holiday.html",
+      "note": "The trombone ensemble The Bones of Cincinnatus plays holiday season classics arranged for trombones, presented by the Harmon Museum. Tickets online.",
+      "cost": "Adults $10, students $5",
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "title": "Turtlecreek Township Trustees — Regular Meeting",
+      "dateISO": "2026-12-29T08:00:00-05:00",
+      "dateLabel": "Tue, Dec 29 · 8:00 AM",
+      "venue": "Turtlecreek Township Administration Building, 670 N. State Route 123, Lebanon",
+      "category": "Government",
+      "source": "https://turtlecreektwpwcoh.gov/board-of-trustees/",
+      "note": "The Turtlecreek Township Board of Trustees meets the 2nd Monday of each month at 7:00 p.m. and the last Tuesday at 8:00 a.m. To speak, call the township office at (513) 932-4902 to be added to the agenda by 8:00 a.m. the day before; scheduled visitors get three minutes."
+    },
+    {
+      "title": "Jeff Kinney Virtual Author Talk",
+      "dateISO": "2027-01-07T16:00:00-05:00",
+      "endISO": "2027-01-07T17:00:00-05:00",
+      "dateLabel": "Thu, Jan 7 · 4:00 PM–5:00 PM",
+      "venue": "Online (Lebanon Public Library)",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17976671",
+      "note": "An online conversation with Diary of a Wimpy Kid author Jeff Kinney as he introduces the series' 21st book, Fight or Flight, hosted by the Lebanon Public Library. All ages. Register online to get the link.",
+      "registrationUrl": "https://libraryc.org/lebanonlibrary/229138",
+      "signup": {
+        "required": true
+      },
+      "local": true
+    },
+    {
+      "title": "Homeschool Hangout: Marble Racing",
+      "dateISO": "2027-01-08T11:00:00-05:00",
+      "endISO": "2027-01-08T12:00:00-05:00",
+      "dateLabel": "Fri, Jan 8 · 11:00 AM–12:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17819819",
+      "note": "Build a track and race marbles while learning the basics of energy, gravity and engineering. Ages 8 and up; children must come with an adult. Registration opens Dec. 1.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17819819",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-01"
+      }
+    },
+    {
+      "title": "Classic Movies at the Museum: Frankenstein (1931)",
+      "dateISO": "2027-01-08T19:00:00-05:00",
+      "endISO": "2027-01-08T21:00:00-05:00",
+      "dateLabel": "Fri, Jan 8 · 7:00 PM–9:00 PM",
+      "venue": "Armstrong Conference Center, 121 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/movies.html",
+      "note": "The Harmon Museum's classic film series shows Frankenstein, directed by James Whale. Admission includes free popcorn, candy and other refreshments; tickets are sold online."
+    },
+    {
+      "title": "The Science of Optical Illusions (1:00 session)",
+      "dateISO": "2027-01-09T13:00:00-05:00",
+      "endISO": "2027-01-09T14:00:00-05:00",
+      "dateLabel": "Sat, Jan 9 · 1:00 PM–2:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17436103",
+      "note": "How optical illusions work, how our brains take shortcuts, and how illusions show up in art, nature and everyday life; then build your own illusion to take home. Ages 8–14; children 10 and under must come with an adult. Registration opens Dec. 1; a second session follows at 3:00.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17436103",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-01"
+      }
+    },
+    {
+      "title": "The Science of Optical Illusions (3:00 session)",
+      "dateISO": "2027-01-09T15:00:00-05:00",
+      "endISO": "2027-01-09T16:00:00-05:00",
+      "dateLabel": "Sat, Jan 9 · 3:00 PM–4:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17436078",
+      "note": "How optical illusions work, how our brains take shortcuts, and how illusions show up in art, nature and everyday life; then build your own illusion to take home. Ages 8–14; children 10 and under must come with an adult. Registration opens Dec. 1.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17436078",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-01"
+      }
+    },
+    {
+      "title": "Turtlecreek Township Trustees — Regular Meeting",
+      "dateISO": "2027-01-11T19:00:00-05:00",
+      "dateLabel": "Mon, Jan 11 · 7:00 PM",
+      "venue": "Turtlecreek Township Administration Building, 670 N. State Route 123, Lebanon",
+      "category": "Government",
+      "source": "https://turtlecreektwpwcoh.gov/board-of-trustees/",
+      "note": "The Turtlecreek Township Board of Trustees meets the 2nd Monday of each month at 7:00 p.m. and the last Tuesday at 8:00 a.m. To speak, call the township office at (513) 932-4902 to be added to the agenda by 8:00 a.m. the day before; scheduled visitors get three minutes."
+    },
+    {
+      "title": "Create a 3D Printed Lithophane",
+      "dateISO": "2027-01-12T18:00:00-05:00",
+      "endISO": "2027-01-12T19:00:00-05:00",
+      "dateLabel": "Tue, Jan 12 · 6:00 PM–7:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17819266",
+      "note": "Learn to turn a digital photo into a 3D-printed lithophane, a piece of plastic that shows an image when lit from behind. Covers choosing photos and basic photo editing; the print is picked up later. Ages 12 and up. Registration opens Dec. 1.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17819266",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-01"
+      }
+    },
+    {
+      "title": "Lebanon City Council — Regular Meeting",
+      "dateISO": "2027-01-12T19:00:00-05:00",
+      "dateLabel": "Tue, Jan 12 · 7:00 PM",
+      "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
+      "category": "Government",
+      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
+    },
+    {
+      "title": "Kids Craft Club: Sock Snowmen",
+      "dateISO": "2027-01-14T18:00:00-05:00",
+      "endISO": "2027-01-14T19:00:00-05:00",
+      "dateLabel": "Thu, Jan 14 · 6:00 PM–7:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17437423",
+      "note": "This month the club makes sock snowmen. Stop by anytime from 6 to 7 p.m. Ages 12 and under. Registration opens Dec. 1 on the library's event page."
+    },
+    {
+      "title": "Violins of Hope at the Harmon Museum",
+      "dateISO": "2027-01-15T10:00:00-05:00",
+      "endISO": "2027-01-29T16:00:00-05:00",
+      "dateLabel": "Jan 15–29 · Tue–Sat 10 AM–4 PM",
+      "venue": "Harmon Museum, 105 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/events.html",
+      "note": "A collection of violins, violas and cellos gathered since the end of World War II, many of which belonged to Jews before and during the war, on view at the Harmon Museum. Museum hours are Tuesday to Saturday, 10 a.m. to 4 p.m."
+    },
+    {
+      "title": "Opening Reception: The Work of Christian Casas",
+      "dateISO": "2027-01-15T18:30:00-05:00",
+      "endISO": "2027-01-15T20:30:00-05:00",
+      "dateLabel": "Fri, Jan 15 · 6:30 PM–8:30 PM",
+      "venue": "Harmon Museum, 105 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/events.html",
+      "note": "Free opening reception for the Harmon Museum's exhibition of work by Christian Casas, a Cuban-American artist, curator and educator from Hialeah, Florida. The exhibition runs through Feb. 27.",
+      "cost": "Free"
+    },
+    {
+      "title": "Harmon Museum Gallery Lecture Series",
+      "dateISO": "2027-01-16T11:00:00-05:00",
+      "endISO": "2027-01-30T12:30:00-05:00",
+      "dateLabel": "Sat, Jan 16, 23 & 30 · 11:00 AM–12:30 PM",
+      "venue": "Armstrong Conference Center, 121 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/classes.html",
+      "note": "Three 90-minute Saturday-morning lectures on the Harmon Museum's 85-year collection: American paintings, furniture and sculpture, including Shaker decorative arts (Jan. 16); contemporary and folk art (Jan. 23); and European paintings, sculpture and ceramics (Jan. 30). Sign up through the museum.",
+      "cost": "Members $45, non-members $50, students of any age $20"
+    },
+    {
+      "title": "Craft Class: TBR Jar",
+      "dateISO": "2027-01-16T14:00:00-05:00",
+      "endISO": "2027-01-16T15:30:00-05:00",
+      "dateLabel": "Sat, Jan 16 · 2:00 PM–3:30 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17281679",
+      "note": "Kick off a year of reading by making a To Be Read jar that picks your next book at random: cut out book covers, attach them to miniature book pages and decorate your jar. Ages 13 and up. Registration opens Dec. 1.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17281679",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-01"
+      }
+    },
+    {
+      "title": "Black Bag Bingo at the Harmon Museum",
+      "dateISO": "2027-01-16T19:00:00-05:00",
+      "endISO": "2027-01-16T22:00:00-05:00",
+      "dateLabel": "Sat, Jan 16 · doors 5 PM, bingo 7 PM",
+      "venue": "Armstrong Conference Center, 121 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/bingo.html",
+      "note": "Play bingo for designer handbags from brands like Coach, Kate Spade, Cole Haan and Michael Kors. Doors open at 5:00 p.m., early bird bingo starts at 6:15 and bingo at 7:00. Admission includes one deck of 20 bingo sheets; bring cash for extra decks, raffle tickets and split-the-pot. Complimentary snacks; drinks for sale; no outside alcohol. Reserve a table by buying 8 tickets. Park in the library lot behind the building.",
+      "cost": "General admission $45; early bird + general admission $50 (plus ticketing fee)"
+    },
+    {
+      "title": "Lunch & Learn: The Forgotten Founder — Dr. Joseph Warren",
+      "dateISO": "2027-01-20T11:30:00-05:00",
+      "endISO": "2027-01-20T13:00:00-05:00",
+      "dateLabel": "Wed, Jan 20 · 11:30 AM–1:00 PM",
+      "venue": "Armstrong Conference Center, 121 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/lunch.html",
+      "note": "A Harmon Museum Lunch & Learn on Dr. Joseph Warren and America's War for Independence, presented by the executive director of the Mercer County Historical Society. Seating at 11 a.m., lunch at 11:30, talk at noon. Lunch tickets must be bought by a week before; lecture-only tickets are sold up to the event or at the door.",
+      "cost": "$25 WCHS members, $30 non-members (lunch, lecture and museum admission); lecture only $5 members, $8 non-members"
+    },
+    {
+      "title": "SAT Prep Series: The SAT Website & Practice Questions",
+      "dateISO": "2027-01-20T15:30:00-05:00",
+      "endISO": "2027-01-20T17:00:00-05:00",
+      "dateLabel": "Wed, Jan 20 · 3:30 PM–5:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17508685",
+      "note": "First of three SAT prep classes: explore the official SAT website's features and work through real test questions. Come to any or all sessions (Jan. 20, Jan. 27 and Jan. 30). Ages 14–18; bring your own calculator. Registration required.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17508685",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "The Science of Flight (1:00 session)",
+      "dateISO": "2027-01-23T13:00:00-05:00",
+      "endISO": "2027-01-23T14:00:00-05:00",
+      "dateLabel": "Sat, Jan 23 · 1:00 PM–2:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17436351",
+      "note": "Learn the basics of lift, thrust, weight and drag, from historic aircraft to racing drones, then build a record-breaking paper airplane. Ages 8–14; children 10 and under must come with an adult. Registration opens Dec. 1; a second session follows at 3:00.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17436351",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-01"
+      }
+    },
+    {
+      "title": "The Science of Flight (3:00 session)",
+      "dateISO": "2027-01-23T15:00:00-05:00",
+      "endISO": "2027-01-23T16:00:00-05:00",
+      "dateLabel": "Sat, Jan 23 · 3:00 PM–4:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17436401",
+      "note": "Learn the basics of lift, thrust, weight and drag, from historic aircraft to racing drones, then build a record-breaking paper airplane. Ages 8–14; children 10 and under must come with an adult. Registration opens Dec. 1.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17436401",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-01"
+      }
+    },
+    {
+      "title": "Turtlecreek Township Trustees — Regular Meeting",
+      "dateISO": "2027-01-26T08:00:00-05:00",
+      "dateLabel": "Tue, Jan 26 · 8:00 AM",
+      "venue": "Turtlecreek Township Administration Building, 670 N. State Route 123, Lebanon",
+      "category": "Government",
+      "source": "https://turtlecreektwpwcoh.gov/board-of-trustees/",
+      "note": "The Turtlecreek Township Board of Trustees meets the 2nd Monday of each month at 7:00 p.m. and the last Tuesday at 8:00 a.m. To speak, call the township office at (513) 932-4902 to be added to the agenda by 8:00 a.m. the day before; scheduled visitors get three minutes."
+    },
+    {
+      "title": "Lebanon City Council — Regular Meeting",
+      "dateISO": "2027-01-26T19:00:00-05:00",
+      "dateLabel": "Tue, Jan 26 · 7:00 PM",
+      "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
+      "category": "Government",
+      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
+    },
+    {
+      "title": "SAT Prep Series: Test-Taking Tips & Strategies",
+      "dateISO": "2027-01-27T15:30:00-05:00",
+      "endISO": "2027-01-27T17:00:00-05:00",
+      "dateLabel": "Wed, Jan 27 · 3:30 PM–5:00 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17508686",
+      "note": "Second of three SAT prep classes: proven strategies for each section of the SAT, with more real practice questions. Come to any or all sessions. Ages 14–18; bring your own calculator. Registration required.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17508686",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "Little Explorers Playtime",
+      "dateISO": "2027-01-29T09:00:00-05:00",
+      "endISO": "2027-01-29T11:00:00-05:00",
+      "dateLabel": "Fri, Jan 29 · 9:00 AM–11:00 AM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/18009474",
+      "note": "A relaxed drop-in morning for children ages 0–5 and their caregivers, with toys, building materials, sensory activities, puzzles and imaginative play stations, plus complimentary coffee for grown-ups. Come and go as you like; children must come with an adult."
+    },
+    {
+      "title": "SAT Prep Series: Full-Length Practice Test",
+      "dateISO": "2027-01-30T10:00:00-05:00",
+      "endISO": "2027-01-30T12:45:00-05:00",
+      "dateLabel": "Sat, Jan 30 · 10:00 AM–12:45 PM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/17508687",
+      "note": "Last of three SAT prep classes: a full-length SAT practice exam under timed conditions. Come to any or all sessions. Ages 14–18; bring your own calculator. Registration required.",
+      "registrationUrl": "https://lebanonpl.libnet.info/event/17508687",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "Turtlecreek Township Trustees — Regular Meeting",
+      "dateISO": "2027-02-08T19:00:00-05:00",
+      "dateLabel": "Mon, Feb 8 · 7:00 PM",
+      "venue": "Turtlecreek Township Administration Building, 670 N. State Route 123, Lebanon",
+      "category": "Government",
+      "source": "https://turtlecreektwpwcoh.gov/board-of-trustees/",
+      "note": "The Turtlecreek Township Board of Trustees meets the 2nd Monday of each month at 7:00 p.m. and the last Tuesday at 8:00 a.m. To speak, call the township office at (513) 932-4902 to be added to the agenda by 8:00 a.m. the day before; scheduled visitors get three minutes."
+    },
+    {
+      "title": "Lebanon City Council — Regular Meeting",
+      "dateISO": "2027-02-09T19:00:00-05:00",
+      "dateLabel": "Tue, Feb 9 · 7:00 PM",
+      "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
+      "category": "Government",
+      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
+    },
+    {
+      "title": "Lunch & Learn: E. Kimberlin, \"Little Libbie\"",
+      "dateISO": "2027-02-17T11:30:00-05:00",
+      "endISO": "2027-02-17T13:00:00-05:00",
+      "dateLabel": "Wed, Feb 17 · 11:30 AM–1:00 PM",
+      "venue": "Armstrong Conference Center, 121 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/lunch.html",
+      "note": "A Harmon Museum Lunch & Learn on Elizabeth Kimberlin with the authors of the \"Little Libbie\" books. Seating at 11 a.m., lunch at 11:30, talk at noon. Lunch tickets must be bought by a week before; lecture-only tickets are sold up to the event or at the door.",
+      "cost": "$25 WCHS members, $30 non-members (lunch, lecture and museum admission); lecture only $5 members, $8 non-members"
+    },
+    {
+      "title": "Black Bag Bingo at the Harmon Museum",
+      "dateISO": "2027-02-20T19:00:00-05:00",
+      "endISO": "2027-02-20T22:00:00-05:00",
+      "dateLabel": "Sat, Feb 20 · doors 5 PM, bingo 7 PM",
+      "venue": "Armstrong Conference Center, 121 S. Broadway, Lebanon",
+      "category": "Community",
+      "source": "https://www.wchsmuseum.org/bingo.html",
+      "note": "Play bingo for designer handbags from brands like Coach, Kate Spade, Cole Haan and Michael Kors. Doors open at 5:00 p.m., early bird bingo starts at 6:15 and bingo at 7:00. Admission includes one deck of 20 bingo sheets; bring cash for extra decks, raffle tickets and split-the-pot. Complimentary snacks; drinks for sale; no outside alcohol. Reserve a table by buying 8 tickets. Park in the library lot behind the building. Tickets for this one go on sale by noon the Tuesday after the Jan. 16 bingo.",
+      "cost": "General admission $45; early bird + general admission $50 (plus ticketing fee)"
+    },
+    {
+      "title": "Turtlecreek Township Trustees — Regular Meeting",
+      "dateISO": "2027-02-23T08:00:00-05:00",
+      "dateLabel": "Tue, Feb 23 · 8:00 AM",
+      "venue": "Turtlecreek Township Administration Building, 670 N. State Route 123, Lebanon",
+      "category": "Government",
+      "source": "https://turtlecreektwpwcoh.gov/board-of-trustees/",
+      "note": "The Turtlecreek Township Board of Trustees meets the 2nd Monday of each month at 7:00 p.m. and the last Tuesday at 8:00 a.m. To speak, call the township office at (513) 932-4902 to be added to the agenda by 8:00 a.m. the day before; scheduled visitors get three minutes."
+    },
+    {
+      "title": "Lebanon City Council — Regular Meeting",
+      "dateISO": "2027-02-23T19:00:00-05:00",
+      "dateLabel": "Tue, Feb 23 · 7:00 PM",
+      "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
+      "category": "Government",
+      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
+    },
+    {
+      "title": "Little Explorers Playtime",
+      "dateISO": "2027-02-26T09:00:00-05:00",
+      "endISO": "2027-02-26T11:00:00-05:00",
+      "dateLabel": "Fri, Feb 26 · 9:00 AM–11:00 AM",
+      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
+      "category": "Library",
+      "source": "https://lebanonpl.libnet.info/event/18009475",
+      "note": "A relaxed drop-in morning for children ages 0–5 and their caregivers, with toys, building materials, sensory activities, puzzles and imaginative play stations, plus complimentary coffee for grown-ups. Come and go as you like; children must come with an adult."
+    }
+  ]
 }
