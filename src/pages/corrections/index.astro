@@ -1,4 +1,5 @@
 ---
+import town from "../../lib/town.js";
 // Corrections policy and the public log (src/data/corrections.json).
 import Base from "../../layouts/Base.astro";
 import data from "../../data/corrections.json";
@@ -7,7 +8,7 @@ type Item = { date: string; page?: string; what: string; wrong: string; right: s
 const items = (data.items as Item[]).slice().sort((a, b) => b.date.localeCompare(a.date));
 const fmt = (iso: string) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 ---
-<Base title="Corrections · Waynesville News" description="How Waynesville News corrects mistakes, and a public log of every correction to a brief, story, listing or page." showInfoBar={false}>
+<Base title={`Corrections · ${town.siteName}`} description="How Waynesville News corrects mistakes, and a public log of every correction to a brief, story, listing or page." showInfoBar={false}>
   <div class="reading">
     <p class="kicker">About</p>
     <h1>Corrections</h1>

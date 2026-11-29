@@ -1,4 +1,5 @@
 ---
+import town from "../lib/town.js";
 // Churches & places of worship in the Waynesville area. Hand-kept data in
 // src/data/churches.json; every fact comes from the church's own website (or
 // its denomination's official locator) and carries a verified date. Clergy and
@@ -55,7 +56,7 @@ const towns = ([...new Set(churches.map((c) => c.town).filter(Boolean))] as stri
 const listMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent("Church directory");
 ---
 <Base
-  title="Churches in Waynesville · Waynesville News"
+  title={`Churches in ${town.name} · ${town.siteName}`}
   description="Churches and places of worship in Waynesville, Corwin, Harveysburg and nearby: addresses, service times and ministries open to the community, checked against each church's own website."
   showInfoBar={false}
 >

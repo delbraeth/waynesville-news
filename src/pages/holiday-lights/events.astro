@@ -1,4 +1,5 @@
 ---
+import town from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
 import HolidayHeader from "../../components/HolidayHeader.astro";
 import { holidayEvents } from "../../lib/holiday.js";
@@ -7,7 +8,7 @@ import { eventList } from "../../lib/structuredData.js";
 const events = holidayEvents();
 ---
 <Base
-  title="Holiday Events · Holiday Guide · Waynesville News"
+  title={`Holiday Events · Holiday Guide · ${town.siteName}`}
   description="Tree lightings, Santa visits, Christmas in the Village and other holiday events in and around Waynesville, Ohio."
   showInfoBar={false}
   jsonLd={events.length ? eventList(events) : undefined}

@@ -1,4 +1,5 @@
 ---
+import town from "../lib/town.js";
 import Base from "../layouts/Base.astro";
 import { upcomingEvents, TRICK_OR_TREAT } from "../lib/events.js";
 
@@ -17,7 +18,7 @@ for (const e of items) {
 }
 ---
 <Base
-  title="Trick-or-Treat Guide · Waynesville News"
+  title={`Trick-or-Treat Guide · ${town.siteName}`}
   description="Every trick-or-treat and trunk-or-treat in and around Waynesville this Halloween, in one list: dates, times and places."
   showInfoBar={false}
 >

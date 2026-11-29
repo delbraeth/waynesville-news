@@ -1,4 +1,5 @@
 ---
+import town from "../lib/town.js";
 import Base from "../layouts/Base.astro";
 import supporters from "../data/supporters.json";
 import site from "../data/site.json";
@@ -13,7 +14,7 @@ const telHref = (p: string) => "tel:" + p.replace(/[^\d+]/g, "");
 const prettyUrl = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 ---
 <Base
-  title="Supporters · Waynesville News"
+  title={`Supporters · ${town.siteName}`}
   description="The local businesses that help keep the Waynesville News free and independent."
   showInfoBar={false}
 >

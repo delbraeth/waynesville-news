@@ -9,6 +9,7 @@
 //   - <media:thumbnail>: the thumbnail JPG.
 import { getPublicBriefs } from "../lib/briefs.js";
 import { videoFor, wantsVideo } from "../lib/video.js";
+import town from "../lib/town.js";
 
 const esc = (s = "") =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -18,7 +19,7 @@ const dateFmt = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric
 // "Waynesville Daily Brief, Nov. 29: <headline>", cut at a word to fit 100.
 export function youtubeTitle(b) {
   const day = dateFmt.format(b.data.date).replace(/^(\w{3}) /, (m, mo) => (mo === "May" ? "May " : `${mo}. `));
-  let t = `Waynesville Daily Brief, ${day}: ${b.data.title}`.replace(/[<>]/g, "");
+  let t = `${town.name} Daily Brief, ${day}: ${b.data.title}`.replace(/[<>]/g, "");
   if (t.length > 100) t = t.slice(0, 99).replace(/\s+\S*$/, "") + "…";
   return t;
 }
@@ -53,10 +54,10 @@ export async function GET(context) {
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Waynesville News — Daily Brief video (for YouTube)</title>
+    <title>${town.siteName} — Daily Brief video (for YouTube)</title>
     <link>${site}/</link>
     <atom:link href="${site}/video.xml" rel="self" type="application/rss+xml" />
-    <description>The Waynesville Daily Brief as a video, one item per edition.</description>
+    <description>The ${town.name} Daily Brief as a video, one item per edition.</description>
     <language>en-us</language>
 ${items.join("\n")}
   </channel>

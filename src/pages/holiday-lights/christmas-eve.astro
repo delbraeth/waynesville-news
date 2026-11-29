@@ -12,7 +12,7 @@ const year = lights.season?.label ?? "";
 const churchMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent("Christmas Eve service");
 ---
 <Base
-  title="Christmas Eve Services · Holiday Guide · Waynesville News"
+  title={`Christmas Eve Services · Holiday Guide · ${town.siteName}`}
   description={`Christmas Eve church services in ${areaList()}, ${town.state}, by time, with links to each church.`}
   showInfoBar={false}
   noindex={services.length === 0}

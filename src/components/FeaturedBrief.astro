@@ -1,7 +1,8 @@
 ---
+import town from "../lib/town.js";
 interface Props { title: string; dek?: string; dateLabel: string; href: string; listen?: string; }
 const { title, dek, dateLabel, href, listen } = Astro.props;
-const submitHref = "mailto:editor@waynesville.news?subject=" + encodeURIComponent("Story or event tip") +
+const submitHref = `mailto:${town.publisher.email}?subject=` + encodeURIComponent("Story or event tip") +
   "&body=" + encodeURIComponent("What's happening:\n\nDate and time (for events):\n\nWhere:\n\nLink or source (if any):\n\nYour name and how to reach you (not published):\n");
 ---
 <div class="featured">

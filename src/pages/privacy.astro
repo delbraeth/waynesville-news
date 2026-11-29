@@ -1,11 +1,12 @@
 ---
+import town from "../lib/town.js";
 // Privacy: what the site does and doesn't collect. Every statement here was
 // checked against the code on 2026-11-07 (no analytics or ad scripts, no
 // cookies, no third-party requests while browsing; two localStorage keys).
 // Update this page if any of that changes.
 import Base from "../layouts/Base.astro";
 ---
-<Base title="Privacy · Waynesville News" description="What Waynesville News collects (very little) and what it doesn't: no ads, no tracking, no cookies. How the email newsletter, forms and search handle your information." showInfoBar={false}>
+<Base title={`Privacy · ${town.siteName}`} description="What Waynesville News collects (very little) and what it doesn't: no ads, no tracking, no cookies. How the email newsletter, forms and search handle your information." showInfoBar={false}>
   <div class="reading">
     <p class="kicker">About</p>
     <h1>Privacy</h1>

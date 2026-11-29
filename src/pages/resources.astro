@@ -1,4 +1,5 @@
 ---
+import town from "../lib/town.js";
 import Base from "../layouts/Base.astro";
 import data from "../data/resources.json";
 import { slug } from "../lib/slug.js";
@@ -22,7 +23,7 @@ import orgData from "../data/organizations.json";
 const hasOrgs = orgData.items.length > 0;
 ---
 <Base
-  title="Living in Waynesville · Waynesville News"
+  title={`Living in ${town.name} · ${town.siteName}`}
   description="Phone numbers, offices and how-tos for Waynesville, Ohio: village utilities and trash, township, county offices, schools, library and emergency numbers."
   showInfoBar={false}
 >

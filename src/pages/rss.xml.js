@@ -1,6 +1,7 @@
 import rss from '@astrojs/rss';
 import { getPublicBriefs, recentBriefs } from '../lib/briefs.js';
 import { getPublishedStories, storyHref } from '../lib/stories.js';
+import town from "../lib/town.js";
 
 export async function GET(context) {
   const { briefs } = await getPublicBriefs();
@@ -20,8 +21,8 @@ export async function GET(context) {
     })),
   ].sort((a, b) => b.pubDate.getTime() - a.pubDate.getTime());
   return rss({
-    title: 'Waynesville News',
-    description: "Waynesville, two square miles, surrounded by reality since 1797.",
+    title: town.siteName,
+    description: town.tagline,
     site: context.site,
     items,
     customData: `<language>en-us</language>`,
