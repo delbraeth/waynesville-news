@@ -1,4 +1,5 @@
-// Pull Waynesville Spartans schedule + results from MaxPreps.
+// Pull the town's high-school schedule + results from MaxPreps (town.json
+// schools.athletics.maxpreps and feeds.sports).
 //
 // Scrapes each sport's own schedule page directly (varsity + JV), rather than
 // the school's general hub page. The hub page exposes a __NEXT_DATA__ blob
@@ -21,9 +22,9 @@
 import { writeFile } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
-import { dataFile } from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 
-const UA = "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)";
+const UA = `Mozilla/5.0 (${town.name}DailyBrief/1.0; ${town.domain})`;
 const OUT = dataFile("sports.json");
 const LOOKBACK_DAYS = 7;
 const LOOKAHEAD_DAYS = 7;
@@ -33,26 +34,18 @@ const LOOKAHEAD_DAYS = 7;
 // BOTH a boys team (/soccer/) and a girls team (/soccer/girls/) — an
 // earlier version tracked only the girls pages and silently missed every
 // boys soccer game, so keep both, clearly labeled.
-const SCHEDULE_PAGES = [
-  { sport: "Football", level: "Varsity", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/football/schedule/" },
-  { sport: "Football", level: "JV", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/football/jv/schedule/" },
-  { sport: "Volleyball", level: "Varsity", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/volleyball/schedule/" },
-  { sport: "Volleyball", level: "JV", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/volleyball/jv/schedule/" },
-  { sport: "Boys Soccer", level: "Varsity", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/soccer/schedule/" },
-  { sport: "Boys Soccer", level: "JV", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/soccer/jv/schedule/" },
-  { sport: "Girls Soccer", level: "Varsity", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/soccer/girls/schedule/" },
-  { sport: "Girls Soccer", level: "JV", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/soccer/girls/jv/schedule/" },
-  // Winter (added 2026-11-12). Fall pages can stay: a finished season just
-  // yields nothing in the 7-day window. Wrestling is mostly tournaments,
-  // which MaxPreps lists without a vs/@ row, so only its duals appear here.
-  // MaxPreps had no Waynesville bowling or swimming schedule pages (301) as
-  // of 2026-11-12; add them if they appear.
-  { sport: "Boys Basketball", level: "Varsity", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/basketball/schedule/" },
-  { sport: "Boys Basketball", level: "JV", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/basketball/jv/schedule/" },
-  { sport: "Girls Basketball", level: "Varsity", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/basketball/girls/schedule/" },
-  { sport: "Girls Basketball", level: "JV", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/basketball/girls/jv/schedule/" },
-  { sport: "Wrestling", level: "Varsity", url: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/wrestling/schedule/" },
-];
+// The town's MaxPreps schedule pages (town.json feeds.sports.pages, under
+// schools.athletics.maxpreps). Fall pages can stay all year: a finished
+// season just yields nothing in the 7-day window. Wrestling is mostly
+// tournaments, which MaxPreps lists without a vs/@ row, so only its duals
+// appear. Waynesville had no MaxPreps bowling or swimming pages (301) as of
+// 2026-11-12, nor Lebanon as of 2026-11-29; add them if they appear.
+const SPORT_NAMES = { football: "Football", volleyball: "Volleyball", soccer: "Boys Soccer", "soccer/girls": "Girls Soccer", basketball: "Boys Basketball", "basketball/girls": "Girls Basketball", wrestling: "Wrestling" };
+const SCHEDULE_PAGES = (town.feeds?.sports?.pages ?? []).map((p) => {
+  const jv = p.endsWith("/jv");
+  const key = jv ? p.slice(0, -3) : p;
+  return { sport: SPORT_NAMES[key] ?? key, level: jv ? "JV" : "Varsity", url: `${town.schools.athletics.maxpreps}${p}/schedule/` };
+});
 
 const ROW_RE = /<tr[^>]*>([\s\S]*?)<\/tr>/g;
 const DATE_CELL_RE = /aria-label="(\d{1,2}\/\d{1,2}) (\d{1,2}:\d{2}(?:am|pm)) (vs|at) [^"]+"[^>]*href="([^"]+)"/;
@@ -129,9 +122,10 @@ function parseSchedule(html, sport, level) {
 // start times, and MaxPreps stays the source for matchups and scores. Rows with a
 // malformed date (one golf row read "0206-08-24") are skipped. A failed fetch
 // just means no school labels or times this run.
-const ATHLETICS_FEED = "https://waynesvillesports.com/api/sport-events";
+const ATHLETICS_FEED = town.feeds?.sports?.athleticsFeed ?? null; // null: no school feed
 
 async function fetchAthletics() {
+  if (!ATHLETICS_FEED) return [];
   try {
     const res = await fetch(ATHLETICS_FEED, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20_000) });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -248,11 +242,11 @@ async function main() {
   const orphaned = allUpcoming.length - upcoming.length;
 
   const note =
-    `Waynesville Spartans schedule + results (MaxPreps), past ${LOOKBACK_DAYS} days / next ${LOOKAHEAD_DAYS} days. ` +
+    `${town.name} ${town.schools.mascot} schedule + results (MaxPreps), past ${LOOKBACK_DAYS} days / next ${LOOKAHEAD_DAYS} days. ` +
     `Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the ` +
     `school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced ` +
     `verbatim from MaxPreps' own markup; each links to their game page. Start times, "scrimmage" and "canceled" come ` +
-    `from the school's athletics site (waynesvillesports.com) when it lists the game; "maxprepsTime" is MaxPreps' time when they differ.` +
+    (ATHLETICS_FEED ? `from the school's athletics site (${new URL(ATHLETICS_FEED).hostname}) when it lists the game; "maxprepsTime" is MaxPreps' time when they differ.` : `from MaxPreps (the school's athletics site has no feed we read).`) +
     (failures.length ? ` Fetch failures this run (skipped, not treated as fatal): ${failures.join("; ")}.` : "");
 
   await write({ results, upcoming }, note);

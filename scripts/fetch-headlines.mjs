@@ -12,9 +12,12 @@
 import { writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
-import { dataFile } from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 
-const QUERY = '("Waynesville" OR "Warren County") Ohio';
+const QUERY = town.feeds.headlines.query;
+// Words that mark an item as another place with the same name (Lebanon, PA;
+// the country), from town.json feeds.headlines.exclude.
+const EXCLUDE = (town.feeds.headlines.exclude ?? []).map((w) => w.toLowerCase());
 const FEED = `https://news.google.com/rss/search?q=${encodeURIComponent(QUERY)}&hl=en-US&gl=US&ceid=US:en`;
 const LIMIT = 8;
 // Sources that only ever publish listings, not journalism. NFHS Network pages
@@ -146,7 +149,7 @@ async function enrichWithExcerpts(items) {
 }
 
 async function main() {
-  const res = await fetch(FEED, { headers: { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" }, signal: AbortSignal.timeout(20_000) });
+  const res = await fetch(FEED, { headers: { "User-Agent": `${town.name}DailyBrief/1.0 (${town.domain})` }, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const xml = await res.text();
 
@@ -168,6 +171,7 @@ async function main() {
       return !isNaN(t) && t >= cutoff; // drop undated or stale-dated items rather than risk showing them
     })
     .filter((i) => !BLOCKED_SOURCES.has((i.source || "").trim().toLowerCase()))
+    .filter((i) => !EXCLUDE.some((w) => `${i.title} ${i.source}`.toLowerCase().includes(w)))
     .filter((i) => {
       // Funeral-home obituary pages get re-crawled by Google long after the
       // person's actual obituary year, which gives old content a fresh-looking
