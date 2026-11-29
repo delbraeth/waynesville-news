@@ -16,14 +16,15 @@
 import { readFile, writeFile, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { dayBite } from "./day-bite.mjs";
+import { dataFile, contentFile } from "./lib/town.mjs";
 
 const ROOT = new URL("../", import.meta.url);
-const cfg = JSON.parse(await readFile(new URL("src/data/audio.json", ROOT), "utf8"));
+const cfg = JSON.parse(await readFile(dataFile("audio.json"), "utf8"));
 const args = process.argv.slice(2);
 const arg = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
 
 async function latestPublishedBrief() {
-  const dir = new URL("src/content/briefs/", ROOT);
+  const dir = contentFile("briefs/");
   const files = (await readdir(dir)).filter((f) => /^\d{4}-\d{2}-\d{2}\.md$/.test(f)).sort().reverse();
   for (const f of files) {
     const t = await readFile(new URL(f, dir), "utf8");
@@ -58,10 +59,10 @@ function section(md, heading) {
 }
 
 async function buildScript(date) {
-  const custom = new URL(`src/content/audio/${date}.txt`, ROOT);
+  const custom = contentFile(`audio/${date}.txt`);
   if (existsSync(custom)) return (await readFile(custom, "utf8")).trim();
 
-  const md = await readFile(new URL(`src/content/briefs/${date}.md`, ROOT), "utf8");
+  const md = await readFile(contentFile(`briefs/${date}.md`), "utf8");
   const day = new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
   const parts = [`Good morning, Waynesville! It's ${day}.`];
 
@@ -120,7 +121,7 @@ const fm = (t) => {
   return o;
 };
 export async function flaggedStories(date, index) {
-  const dir = new URL("src/content/stories/", ROOT);
+  const dir = contentFile("stories/");
   if (!existsSync(dir)) return [];
   const usedElsewhere = new Set(Object.entries(index.items ?? {})
     .filter(([d]) => d !== date).flatMap(([, v]) => v.stories ?? []));
@@ -140,7 +141,7 @@ export async function flaggedStories(date, index) {
   }
   return out;
 }
-const audioIndex = JSON.parse(await readFile(new URL("src/data/audio-index.json", ROOT), "utf8"));
+const audioIndex = JSON.parse(await readFile(dataFile("audio-index.json"), "utf8"));
 const stories = await flaggedStories(date, audioIndex);
 const storiesText = stories.length
   ? (stories.length === 1 ? "Also from Waynesville News: " : "Also from Waynesville News today. ") + stories.map((s) => s.text).join(" ") + " The full stor" + (stories.length === 1 ? "y is" : "ies are") + " at waynesville dot news."
@@ -228,7 +229,7 @@ export function pickHouseSpot(spots = [], date) {
   return pick ?? drawHouseSpot(spots, date, []);
 }
 
-const supporters = JSON.parse(await readFile(new URL("src/data/supporters.json", ROOT), "utf8"));
+const supporters = JSON.parse(await readFile(dataFile("supporters.json"), "utf8"));
 const sponsor = pickSponsor(supporters, date);
 const houseSpot = sponsor ? null : pickHouseSpot(cfg.houseSpots, date);
 if (houseSpot) console.log(`house spot: ${houseSpot.id}`);

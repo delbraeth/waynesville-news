@@ -14,10 +14,11 @@
 // in a brief (the privacy gate rejects smore.com). Cite the recap and link
 // the district's Board of Education page instead.
 import { readFile, writeFile } from "node:fs/promises";
+import { dataFile } from "./lib/town.mjs";
 
 const PAGE = "https://www.wayne-local.com/departments/board-of-education/";
 const UA = "WaynesvilleDailyBrief/1.0 (waynesville.news)";
-const OUT = new URL("../src/data/board-recap-feed.json", import.meta.url);
+const OUT = dataFile("board-recap-feed.json");
 const MAX_TEXT = 16000;
 
 const get = async (url) => {

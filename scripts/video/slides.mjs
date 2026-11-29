@@ -22,7 +22,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { buildMap, workZoneLines, drivingRoute } from "./maps.mjs";
-import town from "../lib/town.mjs";
+import town, { dataFilePath, contentFilePath } from "../lib/town.mjs";
 const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const read = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
@@ -116,7 +116,7 @@ const kicker = (text, r) => `<div class="kicker it" data-r="${r}">${esc(text)}</
 const helmet = '<img class="mark-h" src="spartans-helmet.svg" alt="">';
 // Editor-made graphic for a date (src/data/video-graphics.json), or null.
 export function graphicFor(root, date) {
-  const f = path.join(root, "src/data/video-graphics.json");
+  const f = dataFilePath("video-graphics.json");
   if (!fs.existsSync(f)) return null;
   return (read(f).items ?? []).find((g) => g.date === date && g.image) ?? null;
 }
@@ -166,16 +166,16 @@ function pick(sents, max = 3, budget = 380) {
 
 export async function buildSlides({ root, date, paras, sents, tilesDir }) {
   const D = (p) => path.join(root, p);
-  const md = fs.readFileSync(D(`src/content/briefs/${date}.md`), "utf8");
-  const weather = read(D("src/data/weather.json"));
-  const roads = read(D("src/data/roads.json"));
+  const md = fs.readFileSync(contentFilePath(`briefs/${date}.md`), "utf8");
+  const weather = read(dataFilePath("weather.json"));
+  const roads = read(dataFilePath("roads.json"));
   const places = read(path.join(path.dirname(new URL(import.meta.url).pathname), "places.json")).places;
-  const supporters = read(D("src/data/supporters.json")).items ?? [];
+  const supporters = read(dataFilePath("supporters.json")).items ?? [];
   const L = leads(md);
   const home = places.find((p) => p.home);
   const firstSent = paras.map((_, pi) => sents.findIndex((s) => s.para === pi));
   const count = paras.map((_, pi) => sents.filter((s) => s.para === pi).length);
-  const audioCfg = read(D("src/data/audio.json"));
+  const audioCfg = read(dataFilePath("audio.json"));
   const norm = (x) => x.toLowerCase().replace(/[^a-z]/g, "");
   const spotHeads = [...(audioCfg.houseSpots ?? []).map((h) => h.text), audioCfg.housePromo ?? ""].filter(Boolean).map((t) => norm(t).slice(0, 40));
   const isHouse = (p) => spotHeads.some((h) => h.length > 20 && norm(p).includes(h));

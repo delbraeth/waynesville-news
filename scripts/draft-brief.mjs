@@ -14,12 +14,13 @@ import { dropPastEventPosts } from "./lib/fb-past-events.mjs";
 import { isFridayET, buildWeekendPlanner } from "./lib/weekend-planner.mjs";
 import { isWednesdayET, pickFeature, featureSection } from "./lib/what-we-do.mjs";
 import { isScheduleChange, CLOSING_WINDOW_HOURS } from "./lib/closings.mjs";
-import town from "./lib/town.mjs";
+import town, { dataFile, contentFile } from "./lib/town.mjs";
 const SCH = town.schools, ATH = town.schools.athletics, GOV = town.government;
 const NWS_URL = `https://forecast.weather.gov/MapClick.php?lat=${town.center.lat}&lon=${town.center.lon}`;
 
 const root = new URL("..", import.meta.url);
-const readJSON = async (p) => JSON.parse(await readFile(new URL(p, root), "utf8"));
+// "src/data/x.json" means the town's (or the county's) data file x.json.
+const readJSON = async (p) => JSON.parse(await readFile(p.startsWith("src/data/") ? dataFile(p.slice("src/data/".length)) : new URL(p, root), "utf8"));
 
 const now = new Date();
 // Today's date in EASTERN time, not UTC — toISOString() would roll to
@@ -34,7 +35,7 @@ const iso = new Intl.DateTimeFormat("en-CA", {
 // published. If the daily workflow runs more than once in a day (retry,
 // manual re-run, race with a same-day publish), this must be a no-op, not a
 // silent overwrite of real content with a blank TODO scaffold.
-const targetPath = new URL(`src/content/briefs/${iso}.md`, root);
+const targetPath = contentFile(`briefs/${iso}.md`);
 if (existsSync(targetPath)) {
   console.log(`src/content/briefs/${iso}.md already exists — not overwriting. Skipping draft generation.`);
   process.exit(0);
@@ -229,7 +230,7 @@ const trickOrTreatCount = events.items
 // Holiday Lights guide: promoted inside its season window when it has anything in it.
 let holidayLine = "";
 try {
-  const hl = JSON.parse(readFileSync(new URL("../src/data/holiday-lights.json", import.meta.url), "utf8"));
+  const hl = JSON.parse(readFileSync(dataFile("holiday-lights.json"), "utf8"));
   const todayStr = todayStart.toLocaleDateString("sv-SE", { timeZone: "America/New_York" });
   const s = hl.season ?? {};
   const inSeason = s.showFrom && s.showUntil && todayStr >= s.showFrom && todayStr <= s.showUntil;
@@ -741,7 +742,7 @@ ${askBlock}
 await writeFile(targetPath, draft);
 if (wwdPick && !(whatWeDo.history ?? []).some((h) => h.date === iso)) {
   whatWeDo.history = [...(whatWeDo.history ?? []), { date: iso, id: wwdPick.id }];
-  await writeFile(new URL("src/data/what-we-do.json", root), JSON.stringify(whatWeDo, null, 2) + "\n");
+  await writeFile(dataFile("what-we-do.json"), JSON.stringify(whatWeDo, null, 2) + "\n");
   console.log(`What We Do Wednesday: ${wwdPick.name}`);
 }
 console.log(`Unpublished brief written: src/content/briefs/${iso}.md  (${soon.length} events, ${caesarSoon.length} Caesar Creek, next meeting ${meeting.whenLabel})`);

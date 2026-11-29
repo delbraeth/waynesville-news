@@ -16,10 +16,10 @@
 // Descriptions are ODOT's own text, reproduced verbatim (trimmed to length).
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
-import town from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 
-const OUT = new URL("../src/data/roads.json", import.meta.url);
+const OUT = dataFile("roads.json");
 const UA = { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" };
 const CENTER = town.center; // the town center (src/data/town.json)
 const RADIUS_MI = 8;

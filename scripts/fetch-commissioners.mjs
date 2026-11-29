@@ -10,13 +10,14 @@
 // they are percent-encoded so the links work everywhere.
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const BASE = "https://commissioners.warrencountyohio.gov";
 const INDEX_URL = `${BASE}/News/AgendaMinutes/Index`;
 // Minutes post a few weeks after the meeting, so keep enough dates that the
 // latest minutes are still in the window.
 const CAP = 6; // most recent meeting dates kept
-const OUT = new URL("../src/data/commissioners.json", import.meta.url);
+const OUT = dataFile("commissioners.json");
 const NOTE =
   "Warren County Commissioners — most recently posted agendas, minutes and resolutions, grouped by meeting date (dates/labels/links only, reproduced from the county's index; the documents are scanned PDFs on the county site).";
 

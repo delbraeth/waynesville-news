@@ -12,8 +12,9 @@
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
 import { isScheduleChange, CLOSING_WINDOW_HOURS } from "./lib/closings.mjs";
+import { dataFile } from "./lib/town.mjs";
 
-const OUT = new URL("../src/data/closings.json", import.meta.url);
+const OUT = dataFile("closings.json");
 // Testing: `node scripts/fetch-closings.mjs --dry --hours 9000 --page 20` reads an
 // older listing page with a wider window and prints matches without writing.
 const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : null; };

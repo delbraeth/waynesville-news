@@ -16,9 +16,10 @@ import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
 import { PDFParse } from "pdf-parse";
 import { createWorker } from "tesseract.js";
+import { dataFile } from "./lib/town.mjs";
 
 const MEETINGS_URL = "https://www.villageofwaynesville.org/meetings/";
-const OUT = new URL("../src/data/village-minutes.json", import.meta.url);
+const OUT = dataFile("village-minutes.json");
 const UA = { "User-Agent": "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)" };
 const MAX_VOTES = 6;
 const MAX_MINUTES_PAGES = 10; // safety cap; minutes packets have run 5-7 pages historically

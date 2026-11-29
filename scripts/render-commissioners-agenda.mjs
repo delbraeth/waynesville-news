@@ -20,9 +20,10 @@ import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { dataFile } from "./lib/town.mjs";
 
 const run = promisify(execFile);
-const DATA = new URL("../src/data/commissioners.json", import.meta.url);
+const DATA = dataFile("commissioners.json");
 const OUT_DIR = join(tmpdir(), "commissioners-agenda");
 
 const todayET = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York" }).format(new Date());

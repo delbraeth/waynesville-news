@@ -4,7 +4,7 @@
 // it is exercised for real by the scheduled GitHub Action.
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
-import town from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 
 const LAT = town.center.lat;
 const LON = town.center.lon;
@@ -83,14 +83,14 @@ async function main() {
   };
 
   await writeFile(
-    new URL("../src/data/weather.json", import.meta.url),
+    dataFile("weather.json"),
     JSON.stringify(data, null, 2) + "\n"
   );
   console.log(`weather.json updated: ${data.tempF}° ${data.condition}` +
     (alerts === null ? " (alerts: unknown)" : ` (alerts: ${alerts.length})`));
 }
 
-const OUT = new URL("../src/data/weather.json", import.meta.url);
+const OUT = dataFile("weather.json");
 
 main().catch(async (e) => {
   console.error("weather refresh failed:", e.message);

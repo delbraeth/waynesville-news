@@ -9,12 +9,13 @@
 import { writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const HOME_URL = "https://waynesvilleshops.com/";
 const CAP = 6;
 const CRAWL_DELAY_MS = 20_000;
 const TOTAL_BUDGET_MS = 3 * 60_000; // don't let a slow site block the workflow indefinitely
-const OUT = new URL("../src/data/shops-events.json", import.meta.url);
+const OUT = dataFile("shops-events.json");
 const UA = { "User-Agent": "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)" };
 
 const write = (data, note) =>

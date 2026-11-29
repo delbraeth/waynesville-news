@@ -10,11 +10,12 @@
 import { writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const INDEX_URL = "https://prosecutor.warrencountyohio.gov/Public/Press/Index";
 const BASE = "https://prosecutor.warrencountyohio.gov";
 const LOOKBACK_DAYS = 7;
-const OUT = new URL("../src/data/prosecutor-press.json", import.meta.url);
+const OUT = dataFile("prosecutor-press.json");
 
 // Decode entities, then strip literal angle brackets — these titles are
 // interpolated into auto-published Markdown where raw HTML would render.

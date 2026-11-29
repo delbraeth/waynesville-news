@@ -10,8 +10,9 @@
 // (entities decoded, tags stripped, trimmed to length) — never paraphrased.
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
-const OUT = new URL("../src/data/notices.json", import.meta.url);
+const OUT = dataFile("notices.json");
 const UA = { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" };
 const VILLAGE_URL = "https://www.villageofwaynesville.org/news/";
 const TOWNSHIP_URL = "https://waynetwpwarrencooh.gov/wp-json/wp/v2/posts?per_page=10&_fields=id,date,link,title,excerpt";

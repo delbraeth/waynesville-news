@@ -21,9 +21,10 @@
 import { writeFile } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const UA = "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)";
-const OUT = new URL("../src/data/sports.json", import.meta.url);
+const OUT = dataFile("sports.json");
 const LOOKBACK_DAYS = 7;
 const LOOKAHEAD_DAYS = 7;
 
@@ -261,7 +262,7 @@ async function main() {
 // Editor score corrections and cancellations (src/data/sports-overrides.json) win over MaxPreps.
 function applyOverrides(results) {
   let overrides = [];
-  try { overrides = JSON.parse(readFileSync(new URL("../src/data/sports-overrides.json", import.meta.url), "utf8")).items ?? []; } catch { /* optional */ }
+  try { overrides = JSON.parse(readFileSync(dataFile("sports-overrides.json"), "utf8")).items ?? []; } catch { /* optional */ }
   return results.map((g) => {
     const o = overrides.find((x) =>
       g.dateISO.slice(0, 10) === x.date &&

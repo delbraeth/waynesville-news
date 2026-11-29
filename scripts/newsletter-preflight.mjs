@@ -14,6 +14,7 @@
 // send-newsletter.mjs; this only avoids pointless waiting.
 import { readFile, appendFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
+import { dataFile, contentFile } from "./lib/town.mjs";
 
 const root = new URL("..", import.meta.url);
 const iso = new Intl.DateTimeFormat("en-CA", {
@@ -23,7 +24,7 @@ const iso = new Intl.DateTimeFormat("en-CA", {
 const out = { send: "false", date: iso, url: `https://waynesville.news/briefs/${iso}/`, marker: "" };
 
 async function decide() {
-  const path = new URL(`src/content/briefs/${iso}.md`, root);
+  const path = contentFile(`briefs/${iso}.md`);
   if (!existsSync(path)) return `no brief for ${iso}`;
   const raw = await readFile(path, "utf8");
   const head = /^---\r?\n([\s\S]*?)\r?\n---/.exec(raw)?.[1] ?? "";
@@ -31,7 +32,7 @@ async function decide() {
   if (get("published") !== "true") return "brief is not published";
   if (get("demo") === "true") return "demo brief";
   try {
-    const st = JSON.parse(await readFile(new URL("src/data/newsletter-sent.json", root), "utf8"));
+    const st = JSON.parse(await readFile(dataFile("newsletter-sent.json"), "utf8"));
     if (st.lastSent === iso) return `${iso} already sent`;
   } catch { /* no record yet */ }
 

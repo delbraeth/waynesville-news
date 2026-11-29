@@ -12,6 +12,7 @@
 import { writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const QUERY = '("Waynesville" OR "Warren County") Ohio';
 const FEED = `https://news.google.com/rss/search?q=${encodeURIComponent(QUERY)}&hl=en-US&gl=US&ceid=US:en`;
@@ -34,7 +35,7 @@ const LOOKBACK_DAYS = 7; // Google News ranks by relevance, not recency — a
 // query can surface months-old articles (an obituary notice, a stale event
 // writeup) mixed in with today's news. Filter to the same window used
 // elsewhere in this pipeline before capping to LIMIT.
-const OUT = new URL("../src/data/suggested-headlines.json", import.meta.url);
+const OUT = dataFile("suggested-headlines.json");
 // The runner is UTC; between 7 PM ET and midnight UTC on Dec 31 its year is
 // already next year, which would drop every current-year item.
 const etYear = () =>

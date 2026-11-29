@@ -16,6 +16,7 @@ import { writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
 import { dedupePosts } from "./lib/fb-dedupe.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 // Public RSS-bridge feeds. Not secrets — unauthenticated feed URLs. To change
 // a source, regenerate its feed and swap the URL. `label` is also the
@@ -24,14 +25,14 @@ const FEEDS = [
   {
     label: "fb-schools", // facebook.com/waynelocalschools
     url: "https://rss.app/feeds/eZlZu4grcHXQYIpD.xml",
-    out: new URL("../src/data/fb-schools.json", import.meta.url),
+    out: dataFile("fb-schools.json"),
     what: "recent district posts",
     note: "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
   },
   {
     label: "fb-caesar-creek", // facebook.com/CaesarCreekStatePark
     url: "https://rss.app/feeds/dT9ew5lQ8k75PcvI.xml",
-    out: new URL("../src/data/fb-caesar-creek.json", import.meta.url),
+    out: dataFile("fb-caesar-creek.json"),
     what: "recent Caesar Creek State Park posts",
     note: "Recent Caesar Creek State Park Facebook posts via rss.app bridge. Title + link + short excerpt; the park's own words. Fail-safe: kept from last run if the bridge is down.",
   },
@@ -42,7 +43,7 @@ const FEEDS = [
     // never auto-listed, because posts can name people who were arrested.
     label: "x-sheriff", // x.com/WCSO_Ohio
     url: "https://rss.app/feeds/FI52HFVA1u71V7kB.xml",
-    out: new URL("../src/data/sheriff.json", import.meta.url),
+    out: dataFile("sheriff.json"),
     what: "recent Warren County Sheriff posts",
     note: "Recent Warren County Sheriff's Office posts on X (@WCSO_Ohio) via rss.app bridge. Background for the writer only; never auto-listed in the brief. Fail-safe: kept from last run if the bridge is down.",
   },
@@ -52,7 +53,7 @@ const FEEDS = [
     // other source covers.
     label: "fb-athletics", // facebook.com/waynesvilleAth
     url: "https://rss.app/feeds/BewlRMoO6R0bSmMm.xml",
-    out: new URL("../src/data/fb-athletics.json", import.meta.url),
+    out: dataFile("fb-athletics.json"),
     what: "recent Waynesville Spartans Athletics posts",
     note: "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
   },
@@ -62,7 +63,7 @@ const FEEDS = [
     // is the official stand-in and takes priority over the Friends group.
     label: "fb-wcpd", // facebook.com/WarrenCountyParkDistrict
     url: "https://rss.app/feeds/yOjfVwcTtGVSkhVW.xml",
-    out: new URL("../src/data/fb-wcpd.json", import.meta.url),
+    out: dataFile("fb-wcpd.json"),
     what: "recent Warren County Park District posts",
     note: "Recent Warren County Park District Facebook posts via rss.app bridge. Title + link + short excerpt; the Park District's own words. Fail-safe: kept from last run if the bridge is down.",
   },
@@ -72,7 +73,7 @@ const FEEDS = [
     // reachable stand-in. It is NOT the Park District itself — attribute it so.
     label: "fb-wcpd-friends", // facebook.com/FriendsWCPD
     url: "https://rss.app/feeds/cTEtys64i58eRDTL.xml",
-    out: new URL("../src/data/fb-wcpd-friends.json", import.meta.url),
+    out: dataFile("fb-wcpd-friends.json"),
     what: "recent Friends of Warren County Park District posts",
     note: "Recent Friends of Warren County Park District Facebook posts via rss.app bridge. Title + link + short excerpt; the group's own words. Fail-safe: kept from last run if the bridge is down.",
   },
@@ -82,7 +83,7 @@ const FEEDS = [
     // the fire department has no feed of its own.
     label: "fb-township", // facebook.com/waynetownshipus
     url: "https://rss.app/feeds/7WeXbMIpfivHy05e.xml",
-    out: new URL("../src/data/fb-township.json", import.meta.url),
+    out: dataFile("fb-township.json"),
     what: "recent Wayne Township posts",
     note: "Recent Wayne Township (Warren Co.) Facebook posts via rss.app bridge. Title + link + short excerpt; the township's own words. Fail-safe: kept from last run if the bridge is down.",
   },

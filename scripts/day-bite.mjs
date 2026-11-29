@@ -4,9 +4,9 @@
 //
 //   node scripts/day-bite.mjs [YYYY-MM-DD] [days]   print the bites for a range
 import { readFileSync } from "node:fs";
-import town from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 
-const data = JSON.parse(readFileSync(new URL("../src/data/day-bites.json", import.meta.url), "utf8"));
+const data = JSON.parse(readFileSync(dataFile("day-bites.json"), "utf8"));
 
 // Waynesville, Ohio (same point the weather uses).
 const LAT = town.center.lat, LON = town.center.lon, TZ = town.timezone;

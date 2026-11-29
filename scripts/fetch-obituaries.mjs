@@ -6,11 +6,12 @@
 import { writeFile, readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const INDEX_URL = "https://www.stubbsconner.com/obituaries/";
 const BASE = "https://www.stubbsconner.com";
 const LOOKBACK_DAYS = 7;
-const OUT = new URL("../src/data/obituaries.json", import.meta.url);
+const OUT = dataFile("obituaries.json");
 
 const write = (items, note) =>
   writeFile(OUT, JSON.stringify({ _note: note, updated: new Date().toISOString(), items }, null, 2) + "\n");

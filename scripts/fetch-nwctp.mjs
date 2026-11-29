@@ -18,8 +18,9 @@
 // previous file is left untouched — never emptied, because it is the baseline
 // the next run diffs against. check:staleness flags it if failures persist.
 import { readFile, writeFile } from "node:fs/promises";
+import { dataFile } from "./lib/town.mjs";
 
-const OUT = new URL("../src/data/nwctp.json", import.meta.url);
+const OUT = dataFile("nwctp.json");
 const HUB = "https://northwarrencountytransportationplan-burgessniple.hub.arcgis.com";
 const SITE_ID = "ef1881134f464a43bcd072d6ab490aa5";
 const OWNER = "taylor.franco@burgessniple.com"; // the project's publishing account, per the site item

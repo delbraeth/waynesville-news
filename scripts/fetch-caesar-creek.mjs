@@ -18,6 +18,7 @@
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
 import { parseSignup } from "./lib/signup.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const API_URL =
   "https://ohiodnr.gov/wps/odx-common/content/search/odnr.en?q=authoringTemplate:Event&size=2000";
@@ -25,7 +26,7 @@ const CALENDAR_URL =
   "https://ohiodnr.gov/go-and-do/plan-a-visit/events-calendar/events-calendar?keyword=Caesar%20Creek";
 const KEYWORD = "caesar creek";
 const HORIZON_DAYS = 60; // how far ahead to cache; the brief shows a shorter window
-const OUT = new URL("../src/data/caesar-creek-events.json", import.meta.url);
+const OUT = dataFile("caesar-creek-events.json");
 const UA = { "User-Agent": "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)" };
 
 const write = (data, note) =>

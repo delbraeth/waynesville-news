@@ -9,6 +9,7 @@ import { writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
 import { parseSignup } from "./lib/signup.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const CALENDAR_URL = "https://marylcook-main-oh.whofi.com/calendar/full";
 const FEED_URL = "https://marylcook-main-oh.whofi.com/calendar/fetch_calendar_events";
@@ -18,7 +19,7 @@ const CAP = 8;
 // the next CALENDAR_DAYS, each with sign-up details read from its own page.
 const CALENDAR_DAYS = 45;
 const UA = { "User-Agent": "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)" };
-const OUT = new URL("../src/data/library-events.json", import.meta.url);
+const OUT = dataFile("library-events.json");
 
 const write = (data, note) =>
   writeFile(OUT, JSON.stringify({ _note: note, updated: new Date().toISOString(), ...data }, null, 2) + "\n");

@@ -10,7 +10,7 @@ const day = (d) => d.toISOString().slice(0, 10);
 
 export async function GET() {
   const { briefs, isDemoMode } = await getPublicBriefs();
-  const stories = (await getCollection("stories")).filter((s) => s.data.published);
+  const stories = (await getCollection("stories")).filter((s) => s.data.published).sort((a, b) => a.id.localeCompare(b.id));
   const cutoff = Date.now() - 2 * 86400000 - 86400000; // two days, plus a day of slack for midnight-UTC dates
   const items = [
     ...(isDemoMode ? [] : briefs).map((b) => ({ url: `${SITE}/briefs/${b.id}/`, date: b.data.date, title: b.data.title })),

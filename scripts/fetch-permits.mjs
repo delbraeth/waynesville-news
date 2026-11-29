@@ -18,10 +18,11 @@ import { writeFile, readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const BASE = "https://www.warrencountyohio.gov";
 const INDEX_URL = `${BASE}/bldginsp/BuildingElectrical/MonthlyReport/Index`;
-const OUT = new URL("../src/data/permits.json", import.meta.url);
+const OUT = dataFile("permits.json");
 const UA = { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" };
 const JURISDICTIONS = /^(wayne|village of waynesville|village of corwin)$/i;
 
