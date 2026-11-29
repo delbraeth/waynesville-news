@@ -21,12 +21,15 @@ Astro site for https://waynesville.news. Cloudflare deploys `main` on every push
 - **Breaking news to Facebook:** a story in `src/content/stories/` with `breaking: true` and `breakingAt`. See DEPLOY.md §6.
 - **Feature stories to Facebook** (previews, profiles, anything not urgent): `feature: true` (optional `featureAt`) instead of `breaking`, for a dark "Feature" graphic and no "BREAKING" caption. See DEPLOY.md §6.
 
+## What We Do Wednesday
+Every Wednesday the brief spotlights one Waynesville News feature, from the rotation in `src/data/what-we-do.json` (Holiday Lights first on Dec. 2, 2026; Churches pinned to Dec. 16). The draft adds a `## What We Do Wednesday` section with an editor note naming the feature and where to find a current detail. Write 2–4 sentences for readers: start with the feature's name in bold, give one concrete detail from that day's data, and link it. Facts only. To change the order, reorder `items`; to fix a date, add `"on": ["YYYY-MM-DD"]`.
+
 ## Daily audio script (`src/content/audio/<date>.txt`)
 The video makes one slide per paragraph and shows the brief's own text while the script is read, so the two have to match.
-- **One paragraph per topic, in this order:** opening, weather, the three lead items in the brief's order, schools, local government, roads (when there's road news), events or around town, then the sign-off.
-- **Cue each paragraph:** the weather paragraph opens with the forecast ("It's a mostly sunny start, with a high near 50"). The first lead opens "Our top story:". Section paragraphs open "In schools,", "In local government,", "On the roads," and "Looking ahead," or "Around town,".
+- **One paragraph per topic, in this order:** opening, weather, the three lead items in the brief's order, schools, local government, roads (when there's road news), events or around town, on Wednesdays the What We Do Wednesday paragraph, then the sign-off.
+- **Cue each paragraph:** the weather paragraph opens with the forecast ("It's a mostly sunny start, with a high near 50"). The first lead opens "Our top story:". Section paragraphs open "In schools,", "In local government,", "On the roads," and "Looking ahead," or "Around town,". The Wednesday feature opens "This week's What We Do Wednesday:" and ends with its spoken link ("waynesville dot news slash holiday lights").
 - **Leads match the brief:** each lead paragraph covers the same facts as its lead item, and nothing more. Put a fact in both or in neither; for example, don't tuck the forecast into an unrelated lead. A story that takes more than about four spoken sentences needs a lead item of three or more sentences, so its slide doesn't sit half empty.
-- **Length is a guide, not a limit:** about 2½–3 minutes (roughly 2,400–3,000 characters). Quality comes first: say what the day needs, clearly. `make-audio` hard-caps the whole episode at `maxChars` in `src/data/audio.json`.
+- **Length is a guide, not a limit:** about 2½–3 minutes (roughly 2,400–3,000 characters). Quality comes first: say what the day needs, clearly. `make-audio` hard-caps the whole episode at `maxChars` in `src/data/audio.json`, trimming from the end, so on Wednesdays leave room for the feature paragraph.
 - **Write for the ear:** no links, parentheses, abbreviations or bracketed tags. Pauses between paragraphs are added automatically (`paragraphPause` in `src/data/audio.json`).
 - **Check before calling it done:** after the audio and video are made, listen and look. If the video gate stops a render, fix the script or brief and say what happened.
 

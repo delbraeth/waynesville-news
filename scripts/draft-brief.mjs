@@ -12,6 +12,7 @@ import { nextCommissionersMeeting } from "../src/lib/nextMeeting.js";
 import { nextTownshipMeeting } from "../src/lib/nextTownshipMeeting.js";
 import { dropPastEventPosts } from "./lib/fb-past-events.mjs";
 import { isFridayET, buildWeekendPlanner } from "./lib/weekend-planner.mjs";
+import { isWednesdayET, pickFeature, featureSection } from "./lib/what-we-do.mjs";
 import { isScheduleChange, CLOSING_WINDOW_HOURS } from "./lib/closings.mjs";
 
 const root = new URL("..", import.meta.url);
@@ -635,6 +636,13 @@ const weekendBlock = isFridayET(now)
     })
   : null;
 
+// Recurring Wednesday series: What We Do Wednesday spotlights one Waynesville
+// News feature (src/data/what-we-do.json); the pick is logged after the draft
+// is written so the rotation moves on.
+const whatWeDo = isWednesdayET(now) ? await readJSON("src/data/what-we-do.json").catch(() => null) : null;
+const wwdPick = whatWeDo ? pickFeature(whatWeDo, iso) : null;
+const wwdBlock = wwdPick ? featureSection(wwdPick) : null;
+
 // Standing reader call-out at the foot of every brief. Questions go to the
 // editor's inbox; answers run in later editions once the editor has checked them.
 const ASK_SUBJECT = "Ask the Brief";
@@ -715,7 +723,7 @@ ${safetyBlock}
 ${listSrc("Public Safety")}
 ${sheriffPosts.length ? `\n<!-- Editor note (stripped before publication): recent Warren County Sheriff's Office posts on X (@WCSO_Ohio). Background only; nothing here is published unless you write it. Mention a post only if it affects Waynesville, Wayne Township, Corwin, Caesar Creek or nearby roads, or is a countywide public-safety notice readers can act on (road hazards, scams, missing persons, drug take-back days, safety events). Attribute to the Sheriff's Office and link the post. Never name a suspect or arrested person, never describe a crime beyond what the Sheriff states, and skip promotions, ceremonies and retweets. Delete this note when done.\n${sheriffPosts.slice(0, 6).map((p) => `- ${p.dateLabel}: ${noUrls(`${p.title} ${p.excerpt ?? ""}`).replace(/-->/g, "—>").slice(0, 400)} (link: ${p.link})`).join("\n")}\n-->\n` : ""}
 ${roadsBlock ? `\n${roadsBlock}\n` : ""}
-## This week's events
+${wwdBlock ? `## What We Do Wednesday\n${wwdBlock}\n\n` : ""}## This week's events
 ${eventsBlock}
 ${seasonalLine}
 See the [full events calendar](/events/).
@@ -728,6 +736,11 @@ ${askBlock}
 `;
 
 await writeFile(targetPath, draft);
+if (wwdPick && !(whatWeDo.history ?? []).some((h) => h.date === iso)) {
+  whatWeDo.history = [...(whatWeDo.history ?? []), { date: iso, id: wwdPick.id }];
+  await writeFile(new URL("src/data/what-we-do.json", root), JSON.stringify(whatWeDo, null, 2) + "\n");
+  console.log(`What We Do Wednesday: ${wwdPick.name}`);
+}
 console.log(`Unpublished brief written: src/content/briefs/${iso}.md  (${soon.length} events, ${caesarSoon.length} Caesar Creek, next meeting ${meeting.whenLabel})`);
 const scaffoldWords = draft.split(/^---$/m).slice(2).join("---").replace(/<!--[\s\S]*?-->/g, "").replace(/\(https?:\/\/[^)]*\)/g, "").split(/\s+/).filter(Boolean).length;
 console.log(`Draft length before writing: ~${scaffoldWords} words of the 1,500-word budget (leaves ~${Math.max(0, 1500 - scaffoldWords)} for the written items).`);

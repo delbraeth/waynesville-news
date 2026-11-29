@@ -26,6 +26,8 @@ To render a day by hand: Actions → Daily video brief → Run workflow, with a 
    - lead stories, each matched to the brief lead it shares the most words with
    - schools, local government, roads, around town, filled from those brief sections
    - sponsor (`supporters.json`), house spot, flagged stories, sign-off
+   - on Wednesdays, What We Do Wednesday: a paragraph opening "This week's What We Do
+     Wednesday:" gets a slide from the brief's section of that name
    - anything unmatched shows the paragraph's own first sentence
    Every fact on screen comes from the brief or a data file. Lines appear
    as the narrator reaches them; captions highlight each word.
