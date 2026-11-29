@@ -15,6 +15,7 @@ import { isFridayET, buildWeekendPlanner } from "./lib/weekend-planner.mjs";
 import { isWednesdayET, pickFeature, featureSection } from "./lib/what-we-do.mjs";
 import { isScheduleChange, CLOSING_WINDOW_HOURS } from "./lib/closings.mjs";
 import town from "./lib/town.mjs";
+const SCH = town.schools, ATH = town.schools.athletics;
 const NWS_URL = `https://forecast.weather.gov/MapClick.php?lat=${town.center.lat}&lon=${town.center.lon}`;
 
 const root = new URL("..", import.meta.url);
@@ -181,11 +182,11 @@ const latestCommissioners = [
 
 const SOURCES = {
   Schools: [
-    "Wayne Local BoardDocs — https://go.boarddocs.com/oh/waylo/Board.nsf/Public",
-    "District news — https://www.wayne-local.com/district-news",
-    "Spartans / MaxPreps — https://www.maxpreps.com/oh/waynesville/waynesville-spartans/",
+    `${SCH.short} BoardDocs — ${SCH.board.url}`,
+    `District news — ${SCH.newsUrl}`,
+    `${SCH.mascot} / MaxPreps — ${ATH.maxpreps}`,
     "Mary L. Cook Library — https://www.mlcook.lib.oh.us/",
-    "Wayne Local Schools Facebook — https://www.facebook.com/waynelocalschools",
+    `${SCH.district} Facebook — ${SCH.facebook}`,
   ],
   "Local Government": [
     "Commissioners agendas/minutes — https://commissioners.warrencountyohio.gov/News/AgendaMinutes/Index",
@@ -384,7 +385,7 @@ const sportsBlock = (allResults || allUpcoming || fbAthletics.length)
       allResults ? `**Results**\n${allResults}` : null,
       allUpcoming ? `**Upcoming**\n${allUpcoming}` : null,
       fbAthletics.length
-        ? "**From Spartans Athletics on Facebook**\n" +
+        ? `**From ${ATH.shortName} on Facebook**\n` +
           fbAthletics.slice(0, 2).map((p) => `- **${p.dateLabel}** — ${clip(noUrls(`${p.title} ${p.excerpt}`), 30)} (${link("post", p.link)})`).join("\n")
         : null,
     ].filter(Boolean).join("\n\n")
@@ -433,7 +434,7 @@ const signupBlock = signupSoon.length
 // here carries the substance, reproduced from the district's own post and
 // attributed to it, with a link back.
 const fbBlock = fbSchools.length
-  ? "**From Wayne Local Schools on Facebook**\n" +
+  ? `**From ${SCH.district} on Facebook**\n` +
     fbSchools.slice(0, 3).map((p) => `- **${p.dateLabel}** — ${clip(noUrls(`${p.title} ${p.excerpt}`), 30)} (${link("post", p.link)})`).join("\n")
   : null;
 
@@ -470,7 +471,7 @@ const closingItems = [
 ];
 const closingsBlock = closingItems.length
   ? "<!-- Editor note (stripped before publication): make this the lead item. Confirm the day in the district's post first; a post can be about a later date. -->\n" +
-    "**Wayne Local Schools schedule change**\n" +
+    `**${SCH.district} schedule change**\n` +
     closingItems.map((c) => `- ${c.text} (${c.label}; ${link(c.src, c.link)})`).join("\n")
   : null;
 
@@ -604,10 +605,10 @@ const recapFeedNote = (() => {
   const todayET = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
   const ageDays = (Date.parse(todayET) - Date.parse(recapFeed.firstSeen)) / 86400000;
   if (ageDays < 0 || ageDays > 1) return null;
-  return `<!-- Editor note (stripped before publication): NEW Wayne Local Board of Education recap (${recapFeed.meetingDateLabel} meeting), posted on the district's Board of Education page. ` +
+  return `<!-- Editor note (stripped before publication): NEW ${SCH.short} Board of Education recap (${recapFeed.meetingDateLabel} meeting), posted on the district's Board of Education page. ` +
     `Skip it if yesterday's brief already covered this meeting. Otherwise use it in Schools and/or as a lead item: the most newsworthy decisions (levies, finances, contracts, policy, staffing, construction) first, ` +
     `facts only as the recap states them, attributed to "the district's board meeting recap". Name only board members and district staff in their public roles; never name students, community members who spoke, or private individuals (name a donating business instead of a person). ` +
-    `Cite "Wayne Local Board Meeting Recap (${recapFeed.meetingDateLabel})" and link ${recapFeed.page} — never a smore.com link. Delete this note when done.\n\n` +
+    `Cite "${SCH.short} Board Meeting Recap (${recapFeed.meetingDateLabel})" and link ${recapFeed.page} — never a smore.com link. Delete this note when done.\n\n` +
     recapFeed.text.replace(/-->/g, "—>") + "\n-->";
 })();
 
@@ -702,7 +703,7 @@ ${closingsBlock ? `\n${closingsBlock}\n` : ""}${editorTips.length ? `\n<!-- Edit
 3. TODO — third item. *(link the source)*
 ${weekendBlock ? `\n## Weekend planner\n${weekendBlock}\n` : ""}
 ## Schools
-TODO — Wayne Local board, Spartans, closings, library programs. Check:
+TODO — ${SCH.short} board, ${SCH.mascot}, closings, library programs. Check:
 ${listSrc("Schools")}
 ${recapFeedNote ? `\n${recapFeedNote}\n` : ""}${boardRecapSchoolsBlock ? `\n${boardRecapSchoolsBlock}\n` : ""}${fbBlock ? `\n${fbBlock}\n` : ""}${libraryBlock ? `\n**Library programs** (Mary L. Cook Public Library)\n${libraryBlock}\n` : ""}${signupBlock ? `\n**Sign up soon** (registration needed; full list on /events/)\n${signupBlock}\n` : ""}
 ${sportsBlock ? `\n## This week in sports\n${sportsBlock}\n` : ""}

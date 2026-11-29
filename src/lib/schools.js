@@ -10,16 +10,17 @@
 import gcal from "../data/school-calendar.json";
 import manual from "../data/school-calendar-manual.json";
 import closings from "../data/closings.json";
+import town from "./town.js";
 
-const ET = "America/New_York";
+const ET = town.timezone;
 export const etDate = (d = new Date()) => d.toLocaleDateString("en-CA", { timeZone: ET });
 const addDays = (iso, n) => new Date(Date.parse(iso + "T12:00:00Z") + n * 86400000).toISOString().slice(0, 10);
 const weekday = (iso) => new Date(iso + "T12:00:00Z").getUTCDay(); // 0 Sun … 6 Sat
 export const fmtDay = (iso, opts = { weekday: "short", month: "short", day: "numeric" }) =>
   new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { ...opts, timeZone: "UTC" });
 
-export const DISTRICT_NEWS = "https://www.wayne-local.com/district-news";
-export const CALENDAR_PAGE = "https://www.wayne-local.com/calendars/wayne-local-schools/";
+export const DISTRICT_NEWS = town.schools.newsUrl;
+export const CALENDAR_PAGE = town.schools.calendarUrl;
 export const CALENDAR_PDF = manual.source;
 
 // One list of calendar entries. Timed entries (board meetings) get a date in

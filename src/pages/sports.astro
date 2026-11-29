@@ -10,12 +10,14 @@ import swimming from "../data/swimming.json";
 import fbAthletics from "../data/fb-athletics.json";
 import { etDate, fmtDay } from "../lib/schools.js";
 import { mergeSameSlotGames, gameLabel, needsSlotNote, SAME_SLOT_NOTE } from "../lib/sports.js";
+import town from "../lib/town.js";
+const A = town.schools.athletics, MASCOT = town.schools.mascot;
 
 const sources = [
-  { name: "MaxPreps — Waynesville", href: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/", what: "scores and schedules, all sports" },
-  { name: "Waynesville Spartans Athletics", href: "https://www.waynesvillesports.com/", what: "team schedules, results, athletic news" },
+  { name: A.maxprepsLabel, href: A.maxpreps, what: "scores and schedules, all sports" },
+  { name: A.name, href: A.website, what: "team schedules, results, athletic news" },
   { name: "swimmeet.com", href: "https://www.swimmeet.com/ohio/", what: "Ohio swimming & diving meet results" },
-  { name: "Waynesville Spartans Athletics — Facebook", href: "https://www.facebook.com/waynesvilleAth", what: "game recaps, schedules and team news" },
+  { name: `${A.name} — Facebook`, href: A.facebook, what: "game recaps, schedules and team news" },
   { name: "OHSAA", href: "https://www.ohsaa.org/", what: "tournament brackets and playoff tickets" },
 ];
 
@@ -49,11 +51,11 @@ const posts = (fbAthletics.items ?? []).slice(0, 5).map((p: any) => {
 const items = await sectionFeed(["This week in sports"], { limit: 6 });
 const dfmt = new Intl.DateTimeFormat("en-US", { weekday: "short", month: "long", day: "numeric", timeZone: "UTC" });
 ---
-<Base title="Sports · Waynesville News" description="Waynesville Spartans scores, schedules and playoff news, plus youth sports tryouts and send-offs in Waynesville, Ohio." showInfoBar={false}>
+<Base title={`Sports · ${town.siteName}`} description={`${town.name} ${MASCOT} scores, schedules and playoff news, plus youth sports tryouts and send-offs in ${town.name}, ${town.state}.`} showInfoBar={false}>
   <div class="reading">
     <p class="kicker">Section</p>
     <h1>Sports</h1>
-    <p class="dek">Spartans scores and schedules, playoff news, and youth sports around Waynesville.</p>
+    <p class="dek">{MASCOT} scores and schedules, playoff news, and youth sports around {town.name}.</p>
 
     <section class="sp-sec" aria-labelledby="sp-up">
       <h2 id="sp-up">Coming up</h2>
@@ -62,7 +64,7 @@ const dfmt = new Intl.DateTimeFormat("en-US", { weekday: "short", month: "long",
           {upcoming.map((g: any) => (
             <li>
               <span class="sp-when">{fmtDay(g.dateISO.slice(0, 10))} · {timeOf(g.dateISO)}</span>
-              <span class="sp-tag">Spartans</span>
+              <span class="sp-tag">{MASCOT}</span>
               <span><a href={g.link} target="_blank" rel="noopener">{gameLabel(g)}</a>{needsSlotNote(g) && <span class="sp-venue"> · {SAME_SLOT_NOTE}</span>}</span>
             </li>
           ))}
@@ -105,12 +107,12 @@ const dfmt = new Intl.DateTimeFormat("en-US", { weekday: "short", month: "long",
           ))}
         </ul>
       )}
-      <p class="small">Scores from MaxPreps and, for swimming and diving meets, swimmeet.com, checked daily; the full season is on <a href="https://www.maxpreps.com/oh/waynesville/waynesville-spartans/" target="_blank" rel="noopener">MaxPreps</a>.</p>
+      <p class="small">Scores from MaxPreps and, for swimming and diving meets, swimmeet.com, checked daily; the full season is on <a href={A.maxpreps} target="_blank" rel="noopener">MaxPreps</a>.</p>
     </section>
 
     {posts.length > 0 && (
       <section class="sp-sec" aria-labelledby="sp-fb">
-        <h2 id="sp-fb">From Spartans Athletics</h2>
+        <h2 id="sp-fb">From {A.shortName}</h2>
         <ul class="sp-list">
           {posts.map((p: any) => (
             <li>
@@ -119,7 +121,7 @@ const dfmt = new Intl.DateTimeFormat("en-US", { weekday: "short", month: "long",
             </li>
           ))}
         </ul>
-        <p class="small">Posts from the <a href="https://www.facebook.com/waynesvilleAth" target="_blank" rel="noopener">Waynesville Spartans Athletics</a> Facebook page, checked daily.</p>
+        <p class="small">Posts from the <a href={A.facebook} target="_blank" rel="noopener">{A.name}</a> Facebook page, checked daily.</p>
       </section>
     )}
 

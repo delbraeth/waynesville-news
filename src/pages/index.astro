@@ -16,11 +16,12 @@ import audioIndex from "../data/audio-index.json";
 import orgData from "../data/organizations.json";
 import directoryData from "../data/directory.json";
 import { upcomingEvents } from "../lib/events.js";
+import town from "../lib/town.js";
 
 // "Find what you need": one tile per community section, each with a live count
 // so the homepage reads as a dashboard, not just an archive.
 const tiles = [
-  { href: "/schools/", title: "Schools", text: "Today's status, this week, the school calendar, board meetings and Spartans sports." },
+  { href: "/schools/", title: "Schools", text: `Today's status, this week, the school calendar, board meetings and ${town.schools.mascot} sports.` },
   { href: "/visit/", title: "Visiting Waynesville", text: "Parking, restrooms, Main Street shops, the trail, Caesar Creek and the festivals." },
   { href: "/trails/", title: "Trails", text: "Walk, hike or run: the Little Miami Scenic Trail, Caesar Creek's trails and nearby park loops." },
   { href: "/events/", title: "Events", text: `${upcomingEvents().length} coming up, with a this-weekend view and add-to-calendar links.` },
