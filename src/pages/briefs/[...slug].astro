@@ -3,10 +3,10 @@ import town from "../../lib/town.js";
 import { getPublicBriefs } from "../../lib/briefs.js";
 import Base from "../../layouts/Base.astro";
 import { render } from "astro:content";
-import site from "../../data/site.json";
+import site from "@data/site.json";
 import SubscribeBox from "../../components/SubscribeBox.astro";
-import audioIndex from "../../data/audio-index.json";
-import audioCfg from "../../data/audio.json";
+import audioIndex from "@data/audio-index.json";
+import audioCfg from "@data/audio.json";
 import { newsArticle } from "../../lib/structuredData.js";
 import { cardPath } from "../../lib/brief-card.js";
 
@@ -33,7 +33,7 @@ const podLinks = [
 const dateFmt = new Intl.DateTimeFormat("en-US", {
   weekday: "long", month: "long", day: "numeric", year: "numeric",
 });
-import correctionsData from "../../data/corrections.json";
+import correctionsData from "@data/corrections.json";
 const corrections = correctionsData.items.filter((c) => c.page === `/briefs/${entry.id}/`);
 ---
 <Base

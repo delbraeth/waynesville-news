@@ -14,7 +14,7 @@
 import { getPublicBriefs } from "../lib/briefs.js";
 import { renderBriefCard, cardPath, renderBreakingCard, breakingCardPath, breakingTime, renderFeatureCard, featureCardPath, featureTime } from "../lib/brief-card.js";
 import { getPublishedStories } from "../lib/stories.js";
-import audioIndex from "../data/audio-index.json";
+import audioIndex from "@data/audio-index.json";
 import { videoFor, wantsVideo, videoReady } from "../lib/video.js";
 import town from "../lib/town.js";
 

@@ -6,11 +6,11 @@ import town from "../lib/town.js";
 // church staff may be named in their church roles (`staff`, editor's rule
 // 2026-11-12); members and volunteers are never named.
 import Base from "../layouts/Base.astro";
-import data from "../data/churches.json";
+import data from "@data/churches.json";
 import { slug } from "../lib/slug.js";
 import { christmasEveLine } from "../lib/holiday.js";
 import { upcomingEvents } from "../lib/events.js";
-import orgData from "../data/organizations.json";
+import orgData from "@data/organizations.json";
 const hasOrgs = orgData.items.length > 0;
 
 type Church = {

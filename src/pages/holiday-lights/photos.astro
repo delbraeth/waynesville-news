@@ -2,8 +2,8 @@
 import town, { areaList } from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
 import HolidayHeader from "../../components/HolidayHeader.astro";
-import photoData from "../../data/holiday-photos.json";
-import directory from "../../data/directory.json";
+import photoData from "@data/holiday-photos.json";
+import directory from "@data/directory.json";
 import { slug } from "../../lib/slug.js";
 
 type Photo = { image: string; alt: string; kind: "home" | "business"; business?: string; place?: string; message?: string; added: string };

@@ -1,8 +1,8 @@
 ---
 import town from "../lib/town.js";
 import Base from "../layouts/Base.astro";
-import supporters from "../data/supporters.json";
-import site from "../data/site.json";
+import supporters from "@data/supporters.json";
+import site from "@data/site.json";
 
 const patreonUrl = site.patreon?.url?.trim() || "";
 const tier = site.businessSupport ?? {};

@@ -5,9 +5,9 @@ import town from "../lib/town.js";
 // with a source and a verified date). The "plan your day" links and the
 // upcoming big events are built from the directory and events data.
 import Base from "../layouts/Base.astro";
-import data from "../data/visit.json";
+import data from "@data/visit.json";
 import { slug } from "../lib/slug.js";
-import directory from "../data/directory.json";
+import directory from "@data/directory.json";
 import { upcomingEvents, isLocalEvent } from "../lib/events.js";
 
 type Link = { label: string; url: string };

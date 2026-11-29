@@ -10,7 +10,7 @@
 // podcasts using RSS", podcasters.apple.com/support/3684); its newer HLS video
 // route is only open to partner hosting companies.
 import { getCollection } from "astro:content";
-import audioIndex from "../data/audio-index.json";
+import audioIndex from "@data/audio-index.json";
 import town, { areaList } from "../lib/town.js";
 import { videoFor, wantsVideo, pastVideoDeadline } from "../lib/video.js";
 

@@ -3,10 +3,10 @@
 // up on the home and events pages while it has upcoming events, so it
 // disappears on its own once the season is over. Tag community trick-or-treats,
 // trunk-or-treats and treat walks open to kids, not haunted attractions.
-import eventsData from "../data/events.json";
+import eventsData from "@data/events.json";
 import town, { localRegex } from "./town.js";
-import libraryData from "../data/library-events.json";
-import caesarData from "../data/caesar-creek-events.json";
+import libraryData from "@data/library-events.json";
+import caesarData from "@data/caesar-creek-events.json";
 
 export const TRICK_OR_TREAT = "trick-or-treat";
 

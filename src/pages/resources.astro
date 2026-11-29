@@ -1,7 +1,7 @@
 ---
 import town from "../lib/town.js";
 import Base from "../layouts/Base.astro";
-import data from "../data/resources.json";
+import data from "@data/resources.json";
 import { slug } from "../lib/slug.js";
 
 type Link = { label: string; url: string };
@@ -17,9 +17,9 @@ const tel = (p: string) => "tel:" + p.replace(/[^0-9]/g, "");
 const fmt = (iso?: string) =>
   iso ? new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" }) : "";
 const updated = fmt(data.updated);
-import churchData from "../data/churches.json";
+import churchData from "@data/churches.json";
 const hasChurches = churchData.items.length > 0;
-import orgData from "../data/organizations.json";
+import orgData from "@data/organizations.json";
 const hasOrgs = orgData.items.length > 0;
 ---
 <Base

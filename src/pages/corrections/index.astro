@@ -2,7 +2,7 @@
 import town from "../../lib/town.js";
 // Corrections policy and the public log (src/data/corrections.json).
 import Base from "../../layouts/Base.astro";
-import data from "../../data/corrections.json";
+import data from "@data/corrections.json";
 
 type Item = { date: string; page?: string; what: string; wrong: string; right: string };
 const items = (data.items as Item[]).slice().sort((a, b) => b.date.localeCompare(a.date));
