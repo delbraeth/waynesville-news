@@ -1,17 +1,17 @@
 ---
-import town from "../../lib/town.js";
+import town, { copy } from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
 
-const EDITOR = "editor@waynesville.news";
+const EDITOR = town.publisher.email;
 const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("Event submission")}`;
 ---
-<Base title={`Submit an Event · ${town.siteName}`} description="Send an event to the Waynesville News calendar: community suppers, festivals, meetings, school and church events in and around Waynesville, Ohio." noindex showInfoBar={false}>
+<Base title={`Submit an Event · ${town.siteName}`} description={`Send an event to the ${town.siteName} calendar: community suppers, festivals, meetings, school and church events in and around ${town.name}, ${town.state}.`} noindex showInfoBar={false}>
   <div class="reading">
     <p class="kicker">Events</p>
     <h1>Submit an event</h1>
     <p class="dek">
       Church supper, club meeting, fundraiser, school or scout event? Events open to the public in and around
-      Waynesville are listed free on our <a href="/events/">events calendar</a>.
+      {town.name} are listed free on our <a href="/events/">events calendar</a>.
     </p>
 
     <p>
@@ -43,7 +43,7 @@ const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("Event submissi
       </div>
 
       <label>Place and address <span class="req" aria-hidden="true">*</span>
-        <input name="venue" required placeholder="e.g. Waynesville Elementary, 659 Dayton Rd" />
+        <input name="venue" required placeholder={`e.g. ${copy.venueExample || town.name}`} />
       </label>
 
       <label>Who's putting it on <span class="req" aria-hidden="true">*</span>

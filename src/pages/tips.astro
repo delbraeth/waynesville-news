@@ -4,7 +4,7 @@ import town, { areaList } from "../lib/town.js";
 // mail app (mailto:): no server, no third-party form service, nothing stored.
 import Base from "../layouts/Base.astro";
 
-const EDITOR = "editor@waynesville.news";
+const EDITOR = town.publisher.email;
 const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("News tip")}`;
 ---
 <Base title={`Send a Tip · ${town.siteName}`} description={`Send the ${town.siteName} a news tip: something happening in ${areaList("or")} that people should know about.`} showInfoBar={false}>
@@ -13,7 +13,7 @@ const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("News tip")}`;
     <h1>Send a tip</h1>
     <p class="dek">
       Road work, a new business, a closing, a school or village decision, something odd on Main Street?
-      If people in Waynesville should know about it, tell us.
+      If people in {town.name} should know about it, tell us.
     </p>
     <p>
       Fill in what you know and press <strong>Create email</strong>. Your email app opens with everything filled in;

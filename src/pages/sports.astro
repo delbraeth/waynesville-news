@@ -94,7 +94,7 @@ const dfmt = new Intl.DateTimeFormat("en-US", { weekday: "short", month: "long",
             <li>
               <span class="sp-when">{fmtDay(g.dateISO.slice(0, 10))}</span>
               <span class={`sp-tag sp-${(g.result ?? "").toLowerCase()}`}>{g.result ?? "Final"}</span>
-              <a href={g.link} target="_blank" rel="noopener">{gameTitle(g)}{g.scrimmage ? " scrimmage" : ""}: Waynesville {g.wayneScore}, {g.opponent} {g.opponentScore}</a>
+              <a href={g.link} target="_blank" rel="noopener">{gameTitle(g)}{g.scrimmage ? " scrimmage" : ""}: {town.name} {g.wayneScore}, {g.opponent} {g.opponentScore}</a>
               <span class="sp-venue">({g.isHome ? "home" : "away"})</span>
             </li>
           ))}

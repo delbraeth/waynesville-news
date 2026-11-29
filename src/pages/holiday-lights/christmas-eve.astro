@@ -9,7 +9,7 @@ import { slug } from "../../lib/slug.js";
 
 const services = christmasEveServices();
 const year = lights.season?.label ?? "";
-const churchMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent("Christmas Eve service");
+const churchMail = "mailto:" + town.publisher.email + "?subject=" + encodeURIComponent("Christmas Eve service");
 ---
 <Base
   title={`Christmas Eve Services · Holiday Guide · ${town.siteName}`}
@@ -20,7 +20,7 @@ const churchMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponen
 >
   <div class="reading">
     <HolidayHeader title="Christmas Eve Services" current="eve">
-      Christmas Eve services at churches in and around Waynesville, earliest first.
+      Christmas Eve services at churches in and around {town.name}, earliest first.
     </HolidayHeader>
 
     {services.length > 0 ? (

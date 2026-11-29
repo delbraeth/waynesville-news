@@ -1,5 +1,5 @@
 ---
-import town from "../lib/town.js";
+import town, { copy } from "../lib/town.js";
 // Churches & places of worship in the Waynesville area. Hand-kept data in
 // src/data/churches.json; every fact comes from the church's own website (or
 // its denomination's official locator) and carries a verified date. Clergy and
@@ -52,19 +52,19 @@ const eventsFor = (c: Church) => {
 
 // Waynesville first, then the outlying towns alphabetically.
 const towns = ([...new Set(churches.map((c) => c.town).filter(Boolean))] as string[])
-  .sort((a, b) => (b === "Waynesville" ? 1 : 0) - (a === "Waynesville" ? 1 : 0) || a.localeCompare(b));
-const listMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent("Church directory");
+  .sort((a, b) => (b === town.name ? 1 : 0) - (a === town.name ? 1 : 0) || a.localeCompare(b));
+const listMail = "mailto:" + town.publisher.email + "?subject=" + encodeURIComponent("Church directory");
 ---
 <Base
   title={`Churches in ${town.name} · ${town.siteName}`}
-  description="Churches and places of worship in Waynesville, Corwin, Harveysburg and nearby: addresses, service times and ministries open to the community, checked against each church's own website."
+  description={copy.descriptions?.churches || `Churches and places of worship in and around ${town.name}: addresses, service times and ministries open to the community, checked against each church's own website.`}
   showInfoBar={false}
 >
   <div class="reading">
     <p class="kicker">Community</p>
     <h1>Churches &amp; Places of Worship</h1>
     <p class="dek">
-      Congregations in and around Waynesville, with service times and the ministries they open to the whole community,
+      Congregations in and around {town.name}, with service times and the ministries they open to the whole community,
       from food pantries to youth groups.
     </p>
     <p class="small">
@@ -133,7 +133,7 @@ const listMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent(
     </div>
 
     <p class="small">
-      {hasOrgs && <>Clubs, teams and volunteer groups: <a href="/community/">community organizations</a>. </>}Need help with food, utilities or rides? See <a href="/resources/#help">Living in Waynesville</a>.
+      {hasOrgs && <>Clubs, teams and volunteer groups: <a href="/community/">community organizations</a>. </>}Need help with food, utilities or rides? See <a href="/resources/#help">Living in {town.name}</a>.
       Looking for a business? The <a href="/directory/">business directory</a>.
     </p>
   </div>

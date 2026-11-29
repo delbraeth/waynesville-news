@@ -1,5 +1,5 @@
 ---
-import town from "../lib/town.js";
+import town, { copy } from "../lib/town.js";
 import Base from "../layouts/Base.astro";
 import directory from "@data/directory.json";
 import supporters from "@data/supporters.json";
@@ -44,7 +44,7 @@ import { groupItems } from "../lib/directoryGroups.js";
 // Bigger sections render as subgroups (src/lib/directoryGroups.js).
 const subgroups = (id: string, list: Item[]) => groupItems(id, list) ?? [{ label: "", items: list }];
 const correctMail = (name: string) =>
-  "mailto:editor@waynesville.news?subject=" + encodeURIComponent(`Directory correction: ${name}`) +
+  "mailto:" + town.publisher.email + "?subject=" + encodeURIComponent(`Directory correction: ${name}`) +
   "&body=" + encodeURIComponent("What should change (hours, phone, website, description, address, closed/moved)?\n\n");
 
 const updated = directory.updated
@@ -65,21 +65,21 @@ const supporterKeys = new Set(
 );
 const isSupporter = (i: Item) => supporterKeys.has(nameKey(i.name));
 const supporterCount = items.filter(isSupporter).length;
-const listMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent("Business directory listing");
+const listMail = "mailto:" + town.publisher.email + "?subject=" + encodeURIComponent("Business directory listing");
 import churchData from "@data/churches.json";
 const hasChurches = churchData.items.length > 0;
 ---
 <Base
   title={`Local Business Directory · ${town.siteName}`}
-  description="Plumbers, electricians, landscapers, accountants, salons, shops and restaurants serving Waynesville, Ohio — a free local business directory."
+  description={`Plumbers, electricians, landscapers, accountants, salons, shops and restaurants serving ${town.name}, ${town.state} — a free local business directory.`}
   showInfoBar={false}
 >
   <div class="reading">
     <p class="kicker">Local business</p>
     <h1>Business Directory</h1>
     <p class="dek">
-      Where to eat and who to call in and around Waynesville — restaurants first, then trades and home
-      services, health, professional services and shops. {items.length} businesses, {localCount} of them in the Waynesville area.
+      Where to eat and who to call in and around {town.name} — restaurants first, then trades and home
+      services, health, professional services and shops. {items.length} businesses, {localCount} of them in the {town.name} area.
     </p>
 
     <div class="callout">
@@ -99,7 +99,7 @@ const hasChurches = churchData.items.length > 0;
         <input id="dir-q" type="search" placeholder="Search: plumber, tax, salon, pizza…" autocomplete="off" />
       </label>
       <label class="dir-local">
-        <input id="dir-local" type="checkbox" /> Waynesville area only
+        <input id="dir-local" type="checkbox" /> {town.name} area only
       </label>
       {supporterCount > 0 && (
         <label class="dir-local">
@@ -136,7 +136,7 @@ const hasChurches = churchData.items.length > 0;
               <div class="dir-name">
                 {primaryLink(i) ? <a href={primaryLink(i)} target="_blank" rel="noopener">{i.name}</a> : i.name}
                 {isSupporter(i) && <a class="dir-supporter" href="/supporters/" title={`This business helps fund the ${town.siteName}`}>★ Supporter</a>}
-                {i.local && <span class="dir-badge">Waynesville area</span>}
+                {i.local && <span class="dir-badge">{town.name} area</span>}
               </div>
               {tags(i).length > 0 && <div class="dir-kinds">{tags(i).join(" · ")}</div>}
               {i.about && <p class="dir-about">{i.about}</p>}
@@ -167,7 +167,7 @@ const hasChurches = churchData.items.length > 0;
     <div class="sp-join">
       <h3>Add or fix a listing</h3>
       <p>
-        Run a business that serves Waynesville, Corwin, Harveysburg or the rest of Wayne Township? Listings are free.
+        Run a business that serves {copy.directoryServes || `${town.name} and nearby`}? Listings are free.
         <a href={listMail}>Email the editor</a> with your business name, what you do, your town, phone, and website or social pages.
       </p>
       <p class="small muted">

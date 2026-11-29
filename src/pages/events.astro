@@ -1,5 +1,5 @@
 ---
-import town from "../lib/town.js";
+import town, { copy } from "../lib/town.js";
 import Base from "../layouts/Base.astro";
 import SeasonalGuide from "../components/SeasonalGuide.astro";
 import eventsData from "@data/events.json";
@@ -21,7 +21,7 @@ const signupText = (e: any) => {
 
 const evergreen = eventsData.items.filter((e) => e.evergreen).map((e) => ({ ...e, _local: isLocalEvent(e) }));
 const regionalCount = upcoming.filter((e) => !e._local).length;
-const submitMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent("Event for the calendar");
+const submitMail = "mailto:" + town.publisher.email + "?subject=" + encodeURIComponent("Event for the calendar");
 
 // Category filter: every category among upcoming events, most common first.
 const catCounts = new Map<string, number>();
@@ -58,12 +58,12 @@ const [ty, tm] = todayISO.split("-").map(Number);
 const months = [monthGrid(ty, tm - 1), monthGrid(tm === 12 ? ty + 1 : ty, tm % 12)];
 const dayLabel = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "short", month: "short", day: "numeric", timeZone: "UTC" });
 ---
-<Base title={`Events & Things to Do · ${town.siteName}`} description="What's happening in Waynesville, Ohio: festivals, downtown shopping weekends, library and school events, Caesar Creek and big regional draws, with a this-weekend view and add-to-calendar links." showInfoBar={false} jsonLd={upcoming.length ? eventList(upcoming) : undefined}>
+<Base title={`Events & Things to Do · ${town.siteName}`} description={copy.descriptions?.events || `What's happening in and around ${town.name}, ${town.state}: festivals, library and school events and big regional draws, with a this-weekend view and add-to-calendar links.`} showInfoBar={false} jsonLd={upcoming.length ? eventList(upcoming) : undefined}>
   <div class="reading">
     <p class="kicker">Events</p>
     <h1>Events &amp; Things to Do</h1>
     <p class="dek">
-      Everything happening in and around Waynesville, verified against each event’s own source.
+      Everything happening in and around {town.name}, verified against each event’s own source.
     </p>
 
     <SeasonalGuide />
@@ -92,7 +92,7 @@ const dayLabel = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateStrin
         <label><input type="radio" name="ev-when" value="weekend" /> This weekend</label>
       </fieldset>
       {regionalCount > 0 && (
-        <label class="dir-local"><input id="ev-local" type="checkbox" /> Waynesville area only</label>
+        <label class="dir-local"><input id="ev-local" type="checkbox" /> {town.name} area only</label>
       )}
       {categories.length > 1 && (
         <label class="ev-cat-pick">Type
@@ -109,7 +109,7 @@ const dayLabel = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateStrin
       </fieldset>
     </div>
     {regionalCount > 0 && (
-      <p class="small ev-filter-note">“Waynesville area only” hides {regionalCount} regional {regionalCount === 1 ? "event" : "events"} elsewhere in Warren County.</p>
+      <p class="small ev-filter-note">“{town.name} area only” hides {regionalCount} regional {regionalCount === 1 ? "event" : "events"} elsewhere in Warren County.</p>
     )}
     <p id="ev-weekend-note" class="small ev-filter-note" hidden></p>
     <p id="ev-empty" class="ev-empty" hidden>Nothing on the calendar for this weekend yet. <a href="/events/submit/">Know of something?</a></p>
@@ -185,7 +185,7 @@ const dayLabel = (iso: string) => new Date(iso + "T12:00:00Z").toLocaleDateStrin
       <h3>Add your event</h3>
       <p>
         Church supper, club meeting, fundraiser, school or scout event? Events open to the public in and around
-        Waynesville are listed free.
+        {town.name} are listed free.
       </p>
       <p><a class="btn" href="/events/submit/">Submit an event</a></p>
       <p class="small">Or <a href={submitMail}>email the editor</a> with the name, date and time, place, cost and a link or flyer.</p>

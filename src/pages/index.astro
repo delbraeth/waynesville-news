@@ -16,16 +16,16 @@ import audioIndex from "@data/audio-index.json";
 import orgData from "@data/organizations.json";
 import directoryData from "@data/directory.json";
 import { upcomingEvents } from "../lib/events.js";
-import town from "../lib/town.js";
+import town, { copy } from "../lib/town.js";
 
 // "Find what you need": one tile per community section, each with a live count
 // so the homepage reads as a dashboard, not just an archive.
 const tiles = [
   { href: "/schools/", title: "Schools", text: `Today's status, this week, the school calendar, board meetings and ${town.schools.mascot} sports.` },
-  { href: "/visit/", title: `Visiting ${town.name}`, text: "Parking, restrooms, Main Street shops, the trail, Caesar Creek and the festivals." },
-  { href: "/trails/", title: "Trails", text: "Walk, hike or run: the Little Miami Scenic Trail, Caesar Creek's trails and nearby park loops." },
+  { href: "/visit/", title: `Visiting ${town.name}`, text: copy.home?.visitTile || "Parking, shops, where to eat, trails and the festivals." },
+  { href: "/trails/", title: "Trails", text: copy.home?.trailsTile || "Where to walk, hike or run, with lengths and surfaces." },
   { href: "/events/", title: "Events", text: `${upcomingEvents().length} coming up, with a this-weekend view and add-to-calendar links.` },
-  { href: "/resources/", title: `Living in ${town.name}`, text: "Utilities, trash, village and township offices, schools and emergency numbers." },
+  { href: "/resources/", title: `Living in ${town.name}`, text: copy.home?.resourcesTile || "Utilities, trash, city and township offices, schools and emergency numbers." },
   { href: "/directory/", title: "Business directory", text: `${directoryData.items.length} local businesses, from antiques to auto repair.` },
   churchData.items.length && { href: "/churches/", title: "Churches", text: `${churchData.items.length} congregations, with service times and community ministries.` },
   orgData.items.length && { href: "/community/", title: "Clubs, teams & nonprofits", text: `${orgData.items.length} groups: youth sports, boosters, scouts, service clubs and more.` },
@@ -86,7 +86,7 @@ const listen = audio?.seconds ? `${Math.max(1, Math.round(audio.seconds / 60))} 
 
     {isDemoMode && (
       <section class="section">
-        <p class="kicker">This morning in Waynesville</p>
+        <p class="kicker">This morning in {town.name}</p>
         <HeadlineList items={headlines.thisMorning} numbered={true} />
       </section>
     )}

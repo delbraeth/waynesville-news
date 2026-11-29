@@ -44,14 +44,14 @@ const KINDS = [
 const needs = (data.needs as Need[]).filter((n) => n.added && needEnd(n) >= today);
 const asks = upcomingEvents("volunteer");
 
-const EDITOR = "editor@waynesville.news";
+const EDITOR = town.publisher.email;
 const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("Volunteer need")}`;
 ---
-<Base title={`Volunteer in ${town.name} · ${town.siteName}`} description="Ways to volunteer and help in Waynesville, Ohio: current asks from local groups, the food pantry, youth sports and schools, history and senior programs, and a form to post a volunteer need." showInfoBar={false}>
+<Base title={`Volunteer in ${town.name} · ${town.siteName}`} description={`Ways to volunteer and help in ${town.name}, ${town.state}: current asks from local groups, the food pantry, youth sports and schools, history and senior programs, and a form to post a volunteer need.`} showInfoBar={false}>
   <div class="reading">
     <p class="kicker">Community</p>
     <h1>Volunteer</h1>
-    <p class="dek">Ways to pitch in around Waynesville, from the food pantry to the ball fields.</p>
+    <p class="dek">Ways to pitch in around {town.name}, from the food pantry to the ball fields.</p>
     <p class="small">
       Each group's details come from its own website and link to its listing on our <a href="/community/">community page</a>.
       Running a group that needs help? <a href="#post">Post a volunteer need</a>.
@@ -111,7 +111,7 @@ const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("Volunteer need
       <h2 id="vol-post">Post a volunteer need</h2>
       <p>
         Need hands for a supper, a cleanup, a drive or a season? Fill this in and press <strong>Create email</strong>; your email app
-        opens with it written out. We list needs from groups serving Waynesville after checking them, and take them down when they're filled
+        opens with it written out. We list needs from groups serving {town.name} after checking them, and take them down when they're filled
         or their date passes.
       </p>
       <form id="vol-form" class="submit-form" novalidate>

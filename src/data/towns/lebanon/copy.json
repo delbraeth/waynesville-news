@@ -1,0 +1,20 @@
+{
+  "_note": "Per-town wording for the site pages: the sentences that name this town's own places (villages, parks, roads, groups), which a setting like the town name can't fill in. Plain text, except keys ending in Html, which are HTML. Rules: facts only, each checked on the place's own website. A new town starts with these empty (scripts/new-town.mjs) and the pages fall back to general wording until they're written. Lebanon (2026-11-29): only facts checked on the organization's own site; the rest falls back to general wording.",
+  "descriptions": {},
+  "home": {},
+  "visit": {},
+  "trails": {},
+  "neighborhoods": "Lebanon, Turtlecreek Township",
+  "directoryServes": "Lebanon or Turtlecreek Township",
+  "venueExample": "Council Chambers, 50 S. Broadway",
+  "aroundTown": [
+    {
+      "name": "Lebanon Area Chamber of Commerce",
+      "href": "https://www.lebanonchamber.org/",
+      "what": "new businesses, member news"
+    }
+  ],
+  "about": {
+    "whoHtml": "Lebanon News is edited and published by Patrick Cassidy, who also publishes Waynesville News."
+  }
+}

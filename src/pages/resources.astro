@@ -1,5 +1,5 @@
 ---
-import town from "../lib/town.js";
+import town, { copy } from "../lib/town.js";
 import Base from "../layouts/Base.astro";
 import data from "@data/resources.json";
 import { slug } from "../lib/slug.js";
@@ -24,19 +24,19 @@ const hasOrgs = orgData.items.length > 0;
 ---
 <Base
   title={`Living in ${town.name} · ${town.siteName}`}
-  description="Phone numbers, offices and how-tos for Waynesville, Ohio: village utilities and trash, township, county offices, schools, library and emergency numbers."
+  description={copy.descriptions?.resources || `Phone numbers, offices and how-tos for ${town.name}, ${town.state}: utilities and trash, city and township offices, county offices, schools, library and emergency numbers.`}
   showInfoBar={false}
 >
   <div class="reading">
     <p class="kicker">Resources</p>
-    <h1>Living in Waynesville</h1>
+    <h1>Living in {town.name}</h1>
     <p class="dek">
       The numbers and offices you need, in one place: utilities and trash, village and township offices, the county,
       schools, the library and who to call in an emergency.
     </p>
     <p class="small">
       Every entry comes from the office's own website and shows when we last checked it (updated {updated}).
-      Spot something wrong? <a href="mailto:editor@waynesville.news?subject=Resource%20correction">Tell the editor</a>.
+      Spot something wrong? <a href={`mailto:${town.publisher.email}?subject=Resource%20correction`}>Tell the editor</a>.
     </p>
 
     <nav class="res-toc" aria-label="On this page">

@@ -36,7 +36,7 @@ const entries: Entry[] = [
     k: ["church worship", c.tradition, c.town, c.address, c.services, ...(c.ministries ?? [])].join(" "),
   })),
   ...resourceData.sections.flatMap((s: any) => s.items.map((it: any) => ({
-    n: it.name, u: `/resources/#${slug(it.name)}`, t: "Living in Waynesville · " + s.title,
+    n: it.name, u: `/resources/#${slug(it.name)}`, t: `Living in ${town.name} · ` + s.title,
     d: short(it.what ?? ""), k: [it.what, it.address, s.title].join(" "),
   }))),
   ...visitData.sections.flatMap((s: any) => s.items.map((it: any) => ({
@@ -47,13 +47,13 @@ const entries: Entry[] = [
 ---
 <Base
   title={`Search · ${town.siteName}`}
-  description="Search Waynesville News: the business directory, community groups, churches, resources, the visitor guide, and every Daily Brief and story."
+  description={`Search ${town.siteName}: the business directory, community groups, churches, resources, the visitor guide, and every Daily Brief and story.`}
   noindex
   showInfoBar={false}
 >
   <div class="reading">
     <p class="kicker">Search</p>
-    <h1>Search Waynesville News</h1>
+    <h1>Search {town.siteName}</h1>
     <p class="dek">Businesses, groups, churches, resources and every daily brief. Try a business, a street, a team or a meeting.</p>
     <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
     <div id="search" class="site-search"></div>
@@ -67,7 +67,7 @@ const entries: Entry[] = [
     <p class="small muted" style="margin-top:2rem;">Prefer browsing? See the <a href="/briefs/archive/">full archive by month</a>.</p>
   </div>
   <script is:inline src="/pagefind/pagefind-ui.js"></script>
-  <script is:inline define:vars={{ entries }}>
+  <script is:inline define:vars={{ entries, SEARCH_LABEL: `Search ${town.siteName}` }}>
     // Normalize for matching: case, "&" vs "and", apostrophes ("Roscoe's" = "roscoes").
     function norm(s) {
       return (s || "").toLowerCase().replace(/&/g, " and ").replace(/['’]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
@@ -133,7 +133,7 @@ const entries: Entry[] = [
       var drawer = host.querySelector(".pagefind-ui__drawer");
       if (form && drawer) form.insertBefore(box, drawer); else host.parentNode.insertBefore(box, host.nextSibling);
       if (input) {
-        input.setAttribute("aria-label", "Search Waynesville News");
+        input.setAttribute("aria-label", SEARCH_LABEL);
         input.addEventListener("input", function () { run(input.value); });
       }
       host.addEventListener("click", function (ev) {
