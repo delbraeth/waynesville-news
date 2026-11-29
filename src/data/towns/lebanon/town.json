@@ -1,0 +1,128 @@
+{
+  "_note": "Per-town settings (editor's decision 2026-11-29: one codebase for Waynesville, Lebanon and later towns). Everything that names this town or is specific to it moves here over the coming PRs, so another town is mostly a different copy of this file. Read by the site through src/lib/town.js and by scripts through scripts/lib/town.mjs. localPlaces and localZips decide what counts as \"<town> area\" (directory listings, events); eventsLocalExtra adds places that count only for events. center is the point for the weather forecast, road-work radius and sunrise times. schools: the public school district and its teams, used for the Schools and Sports pages, the school status box and their source links. area: the places the site covers, joined as \"A, B and C\" in descriptions (areaList in the loaders). siteDescription and footerArea: the default page description and the footer line. publisher: what search engines are told about the newsroom (structured data). government: the city or village and the township, with their meeting and news links. government.township.schedule: when the trustees meet (weeks of the month, weekday 0=Sun…6=Sat, hour in local 24-hour time). sources: the daily refresh list for this town, run in order by `npm run refresh:all`; \"county\" ones are the same for every Warren County town, \"town\" ones are this town's own sources. hidden: true keeps the whole site out of search engines (robots.txt disallows everything and every page says noindex) until launch. Lebanon (editor, 2026-11-29): launch Jan. 1, 2027; masthead name, newsletter, Facebook page and inbox are still the editor's to set up, so siteName is a working name and those fields are empty.",
+  "id": "lebanon",
+  "name": "Lebanon",
+  "state": "Ohio",
+  "hidden": true,
+  "comingNote": "Lebanon’s daily news starts Jan. 1, 2027. This is a preview, not yet public.",
+  "siteName": "Lebanon News",
+  "domain": "lebanonoh.news",
+  "siteUrl": "https://lebanonoh.news",
+  "tagline": "",
+  "siteDescription": "Hyperlocal daily news for Lebanon, OH, Turtlecreek Township & Warren County — schools, government, and the events around town.",
+  "footerArea": "Lebanon, Turtlecreek Township & Warren County",
+  "area": [
+    "Lebanon",
+    "Turtlecreek Township"
+  ],
+  "timezone": "America/New_York",
+  "center": {
+    "lat": 39.4353,
+    "lon": -84.203
+  },
+  "localPlaces": [
+    "lebanon",
+    "turtlecreek"
+  ],
+  "localZips": [
+    "45036"
+  ],
+  "eventsLocalExtra": [],
+  "schools": {
+    "district": "Lebanon City Schools",
+    "short": "Lebanon City Schools",
+    "newsUrl": "https://www.lebanonschools.org/district-news/",
+    "calendarUrl": "",
+    "board": {
+      "name": "Lebanon City Schools Board of Education",
+      "url": "https://www.lebanonschools.org/board-of-education/"
+    },
+    "facebook": "https://www.facebook.com/LebanonCitySchools",
+    "mascot": "Warriors",
+    "athletics": {
+      "name": "Lebanon Warriors Athletics",
+      "shortName": "Warriors Athletics",
+      "website": "https://www.lebanonathletics.org/",
+      "facebook": "https://facebook.com/322529928372971",
+      "maxpreps": "https://www.maxpreps.com/oh/lebanon/lebanon-warriors/",
+      "maxprepsLabel": "MaxPreps — Lebanon"
+    }
+  },
+  "publisher": {
+    "description": "Daily local news for Lebanon, Ohio and Turtlecreek Township: schools, local government, events, businesses and community.",
+    "email": "",
+    "facebook": "",
+    "areaServed": [
+      {
+        "@type": "City",
+        "name": "Lebanon",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Lebanon",
+          "addressRegion": "OH",
+          "postalCode": "45036",
+          "addressCountry": "US"
+        }
+      },
+      {
+        "@type": "AdministrativeArea",
+        "name": "Turtlecreek Township, Warren County, Ohio"
+      }
+    ]
+  },
+  "government": {
+    "city": {
+      "name": "City of Lebanon",
+      "council": "Lebanon City Council",
+      "meetingsUrl": "https://www.lebanonohio.gov/government/agendas___minutes/city_council_meeting_agendas___minutes/2026.php",
+      "newsUrl": "https://www.lebanonohio.gov/newslist.php"
+    },
+    "township": {
+      "name": "Turtlecreek Township",
+      "trustees": "Turtlecreek Township Trustees",
+      "meetingPlace": "670 N. State Route 123, Lebanon",
+      "url": "https://turtlecreektwpwcoh.gov/board-of-trustees/",
+      "covers": "Lebanon area",
+      "facebook": "",
+      "fire": {
+        "name": "Turtlecreek Township Fire Department",
+        "area": "Turtlecreek Township",
+        "url": "https://turtlecreektwpwcoh.gov/fire-ems/"
+      },
+      "schedule": {
+        "rules": [
+          {
+            "weeks": [
+              2
+            ],
+            "weekday": 1,
+            "hour": 19,
+            "timeLabel": "7:00 PM"
+          },
+          {
+            "weeks": [
+              -1
+            ],
+            "weekday": 2,
+            "hour": 8,
+            "timeLabel": "8:00 AM"
+          }
+        ],
+        "label": "2nd Mon · 7:00 PM & last Tue · 8:00 AM"
+      }
+    }
+  },
+  "sources": {
+    "county": [
+      "commissioners",
+      "safety",
+      "roads",
+      "elections",
+      "permits",
+      "nwctp"
+    ],
+    "town": [
+      "weather"
+    ]
+  }
+}

@@ -1,11 +1,15 @@
 {
-  "_note": "Town registry for the one-codebase plan. Each build or script run serves one town, chosen by the TOWN environment variable (default below). data: the folder holding that town's data files, including its town.json settings. content: the folder holding its briefs/, stories/ and audio/. countyData: where the county-wide data lives (commissioners, prosecutor, permits and so on), shared by every town. Waynesville keeps the original src/data and src/content paths so the daily routine, workflows and CLAUDE.md keep working; new towns get src/data/towns/<id>/ and src/content/towns/<id>/. countyFiles: the data files that are county-wide; scripts read and write them in countyData for every town (dataFile() in src/lib/town.js), and everything else in the town's own data folder.",
+  "_note": "Town registry for the one-codebase plan. Each build or script run serves one town, chosen by the TOWN environment variable (default below). data: the folder holding that town's data files, including its town.json settings. content: the folder holding its briefs/, stories/ and audio/. countyData: where the county-wide data lives (commissioners, prosecutor, permits and so on), shared by every town. Waynesville keeps the original src/data and src/content paths so the daily routine, workflows and CLAUDE.md keep working; new towns get src/data/towns/<id>/ and src/content/towns/<id>/. countyFiles: the data files that are county-wide; scripts read and write them in countyData for every town (dataFile() in src/lib/town.js), and everything else in the town's own data folder. To add a town: node scripts/new-town.mjs <id> (folders and emptied data files), then write its town.json by hand.",
   "default": "waynesville",
   "countyData": "src/data",
   "towns": {
     "waynesville": {
       "data": "src/data",
       "content": "src/content"
+    },
+    "lebanon": {
+      "data": "src/data/towns/lebanon",
+      "content": "src/content/towns/lebanon"
     }
   },
   "countyFiles": [

@@ -1,0 +1,4 @@
+{
+  "_note": "Editor-supplied facts for upcoming briefs. scripts/draft-brief.mjs puts each item whose from–until window includes the brief's date into the draft as an editor note under 'This morning in Waynesville'. Facts here came from the editor and are cleared to use as written (attribute them to the named source). Remove items once their window has passed.",
+  "items": []
+}
