@@ -1,6 +1,5020 @@
 {
-  "_note": "Local business directory. Built by scripts/fetch-directory.mjs from the Waynesville Area Chamber of Commerce's public member directory (name, location, phone, website, and the Chamber's description, as published) plus hand-added listings in directory-manual.json. Contact names, emails and hours are deliberately not copied from the Chamber; an hours line appears only when the owner supplied it (hours + hoursChecked in directory-manual.json). Do not edit by hand — edit directory-manual.json and re-run `npm run refresh:directory` (or `npm run refresh:directory -- --manual-only` to merge manual edits without re-reading the Chamber site).",
-  "updated": "",
-  "sections": [],
-  "items": []
+  "_note": "Local business directory. Built by scripts/import-chamber-pdf.mjs from the Lebanon Area Chamber of Commerce's public member directory (name, location, phone, website and chamber page, as published, from the member directory pages the editor saved as PDFs) plus hand-added listings in directory-manual.json. Contact names, emails and hours are deliberately not copied from the Chamber; an hours line appears only when the owner supplied it (hours + hoursChecked in directory-manual.json). Do not edit by hand — edit directory-manual.json and re-run `npm run refresh:directory -- --manual-only`; to refresh the chamber listings, save new PDFs and re-run scripts/import-chamber-pdf.mjs.",
+  "updated": "2026-11-29T06:49:46.605Z",
+  "sections": [
+    {
+      "id": "food",
+      "label": "Restaurants, food & drink"
+    },
+    {
+      "id": "home",
+      "label": "Home, construction & trades"
+    },
+    {
+      "id": "auto",
+      "label": "Automotive"
+    },
+    {
+      "id": "health",
+      "label": "Health, wellness & beauty"
+    },
+    {
+      "id": "pro",
+      "label": "Professional & financial services"
+    },
+    {
+      "id": "realestate",
+      "label": "Real estate & moving"
+    },
+    {
+      "id": "tech",
+      "label": "Technology, media & printing"
+    },
+    {
+      "id": "shop",
+      "label": "Shopping & specialty retail"
+    },
+    {
+      "id": "stay",
+      "label": "Places to stay"
+    },
+    {
+      "id": "venues",
+      "label": "Event venues & party rentals"
+    },
+    {
+      "id": "fun",
+      "label": "Arts, recreation & experiences"
+    },
+    {
+      "id": "farm",
+      "label": "Farms & agriculture"
+    },
+    {
+      "id": "pets",
+      "label": "Pets & veterinary"
+    },
+    {
+      "id": "faith",
+      "label": "Churches & places of worship"
+    },
+    {
+      "id": "other",
+      "label": "Other services"
+    }
+  ],
+  "items": [
+    {
+      "id": "chamber-4925247",
+      "name": "1st National Bank",
+      "location": "1000 E. Main St, Lebanon, OH 45036",
+      "phone": "513-932-3221",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/1st-national-bank-4925247",
+      "website": "https://www.bankwith1st.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925475",
+      "name": "22three Inc",
+      "location": "2053 S US Route 42, Lebanon, OH 45036",
+      "phone": "513-228-0656",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/22three-inc-4925475",
+      "website": "https://www.22three.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925351",
+      "name": "360 Restoration LLC",
+      "location": "2930 McIntire Road, Morrow, OH 45152",
+      "phone": "513-499-0166",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/360-restoration-llc-4925351",
+      "website": "https://www.360restorationllc.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925437",
+      "name": "A&S Party Rental",
+      "location": "300 Conover Drive, Franklin, OH 45005",
+      "phone": "937-885-5454",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/a-s-party-rental-4925437",
+      "website": "https://www.asplayzone.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925467",
+      "name": "Above Standard Cleaning LLC",
+      "location": "155 Myers Creek Lane, Springboro, OH 45066",
+      "phone": "513-370-1031",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/above-standard-cleaning-llc-4925467",
+      "website": "http://www.abovestandardcleaners.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925241",
+      "name": "Acapulco Mexican Restaurant",
+      "location": "916 Columbus Ave Ste 7, Lebanon, OH 45036",
+      "phone": "513-228-0200",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/acapulco-mexican-restaurant-4925241",
+      "website": "https://acapulcocinci.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925472",
+      "name": "Action Staffing",
+      "location": "1001 W. Main St, Lebanon, OH 45036",
+      "phone": "513-836-3620",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/action-staffing-4925472",
+      "website": "https://action-staffing.net/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925175",
+      "name": "ADVICS Manufacturing Ohio Inc.",
+      "location": "1650 Kingsview Dr, Lebanon, OH 45036",
+      "phone": "513-932-7878",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/advics-manufacturing-ohio-inc-4925175",
+      "website": "https://advics-ohio.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925567",
+      "name": "AMC Rail",
+      "location": "PO Box 831, Lebanon, OH 45036",
+      "phone": "513-933-8022",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/amc-rail-4925567",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925531",
+      "name": "American Windows and Roofing",
+      "location": "7577 Central Parke Blvd, Suite 211, Mason",
+      "phone": "833-609-0094",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/american-windows-and-roofing-4925531",
+      "website": "http://americanwindowsandroofing.com/mason",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925543",
+      "name": "Angie DeMarco - Life Coach",
+      "location": "2155 Bone Rd, Lebanon, OH 45036",
+      "phone": "419-236-9869",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/angie-demarco-life-coach-4925543",
+      "website": "https://angiedemarco.mykajabi.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925490",
+      "name": "Anna's Gourmet Popcorn",
+      "location": "2 S. Broadway, Lebanon, OH 45036",
+      "phone": "513-480-1206",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/anna-s-gourmet-popcorn-4925490",
+      "website": "https://www.annasgourmetpopcorn.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925347",
+      "name": "Art & Stone Monument Company",
+      "location": "777 W. Main Street, Suite B, Lebanon, OH 45036",
+      "phone": "513-228-1777",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/art-stone-monument-company-4925347",
+      "website": "https://www.art2stone.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925408",
+      "name": "ArtScape Lebanon",
+      "location": "409 N Broadway, Lebanon, OH 45036",
+      "phone": "513-409-4228",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/artscape-lebanon-4925408",
+      "website": "http://artscapelebanon.org/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925486",
+      "name": "Aspen Dental",
+      "location": "658 Corwin Nixon Blvd, South Lebanon, OH 45065",
+      "phone": "513-494-3111",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/aspen-dental-4925486",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925569",
+      "name": "At Your Service Roofing",
+      "location": "6064 Branch Hill-Guinea Pike, Milford, OH 45150",
+      "phone": "513-988-3183",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/at-your-service-roofing-4925569",
+      "website": "http://aysroofing.com/milford-oh-roofing-company",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925278",
+      "name": "Atrium Medical Center",
+      "location": "One Medical Center Dr, Middletown, OH 45005",
+      "phone": "513-974-5121",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/atrium-medical-center-4925278",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925420",
+      "name": "Avid Signs Plus",
+      "location": "650 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-932-7446",
+      "sections": [
+        "tech"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/avid-signs-plus-4925420",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925489",
+      "name": "B_tekproducts",
+      "location": "235 Harmon Ave, Lebanon, OH 45036",
+      "phone": "513-658-0589",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/b-tekproducts-4925489",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925372",
+      "name": "Bailey Lane",
+      "location": "113 E Mulberry St, Lebanon, OH 45036",
+      "phone": "513-540-9439",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/bailey-lane-4925372",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925271",
+      "name": "Baker and Assoc. Inc",
+      "location": "",
+      "phone": "",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/baker-and-assoc-inc-4925271",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925505",
+      "name": "BambooMoves Yoga",
+      "location": "",
+      "phone": "614-832-9005",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/bamboomoves-yoga-4925505",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925363",
+      "name": "Barbie & Matt Woehrmyer Realtors",
+      "location": "142 Olde Stone Court, Lebanon, OH 45036",
+      "phone": "513-850-3272",
+      "sections": [
+        "realestate"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/barbie-matt-woehrmyer-realtors-4925363",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925497",
+      "name": "Bare Bliss Laser and Electrolysis",
+      "location": "",
+      "phone": "513-917-5940",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/bare-bliss-laser-and-electrolysis-4925497",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925500",
+      "name": "Bath Masters",
+      "location": "",
+      "phone": "513-603-3711",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/bath-masters-4925500",
+      "website": "http://www.thebathmasters.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925212",
+      "name": "Beavercreek Rentals Inc. DBA Kosins Tents & Events",
+      "location": "1660 Thomas Paine Pkwy, Dayton, OH 45459",
+      "phone": "937-312-1613",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/beavercreek-rentals-inc-dba-kosins-tents-events-4925212",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4924883",
+      "name": "Blue Hippo Carwash",
+      "location": "1360 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-807-0077",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/blue-hippo-carwash-4924883",
+      "website": "https://bluehippolebanon.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925253",
+      "name": "Blue Sky Construction Management LLC",
+      "location": "2460 GREENTREE RD Box 13, Lebanon, OH 45036",
+      "phone": "513-885-2711",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/blue-sky-construction-management-llc-4925253",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925352",
+      "name": "Blume",
+      "location": "",
+      "phone": "513-934-7629",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/blume-4925352",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4924886",
+      "name": "Bob Pulte Chevrolet",
+      "location": "909 Columbus Ave P.O. Box 814, Lebanon, OH 45036",
+      "phone": "513-932-0303",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/bob-pulte-chevrolet-4924886",
+      "website": "https://www.bobpulte.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925510",
+      "name": "Bold Career Consulting, LLC",
+      "location": "",
+      "phone": "513-327-8168",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/bold-career-consulting-llc-4925510",
+      "website": "http://boldcareerconsulting.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925220",
+      "name": "Bowlings Flooring LLC",
+      "location": "35 Nunner Road, Maineville, OH 45039",
+      "phone": "513-583-8700",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/bowlings-flooring-llc-4925220",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925534",
+      "name": "Bri Marcum, Comey & Shepherd Realtors",
+      "location": "",
+      "phone": "513-378-1540",
+      "sections": [
+        "realestate"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/bri-marcum-comey-shepherd-realtors-4925534",
+      "website": "http://brimarcum.comey.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925304",
+      "name": "Bricker Graydon LLP",
+      "location": "",
+      "phone": "513-870-6700",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/bricker-graydon-llp-4925304",
+      "website": "https://www.bricker.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925455",
+      "name": "Broadway Bagels and Coffeehouse",
+      "location": "4 S Broadway, Lebanon, OH 45036",
+      "phone": "513-836-3058",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/broadway-bagels-and-coffeehouse-4925455",
+      "website": "https://www.broadwaybagels45036.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925325",
+      "name": "Broadway Barrel House",
+      "location": "402 N. Broadway St., Lebanon, OH 45036",
+      "phone": "513-934-7799",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/broadway-barrel-house-4925325",
+      "website": "https://broadwaybarrelhouse.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925237",
+      "name": "Broadway Family Medicine, Inc",
+      "location": "1470 N Broadway Ste 100, Lebanon, OH 45036",
+      "phone": "513-932-1936",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/broadway-family-medicine-inc-4925237",
+      "website": "https://www.broadway1936.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925538",
+      "name": "Broadway Makers Retreat",
+      "location": "",
+      "phone": "937-825-2475",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/broadway-makers-retreat-4925538",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925459",
+      "name": "Byers Chiropractic Inc.",
+      "location": "139 St Rt 42, Waynesville, OH 45068",
+      "phone": "513-897-0997",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/byers-chiropractic-inc-4925459",
+      "website": "https://www.drjimbyers.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925339",
+      "name": "Camp Joy",
+      "location": "10117 Old 3C HWY P.O. Box 157, Clarksville, OH 45113",
+      "phone": "937-289-2031",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/camp-joy-4925339",
+      "website": "http://camp-joy.org/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925344",
+      "name": "Camp Lebanon Children's Camp and Retreat",
+      "location": "4464 Emmons Rd, Oregonia, OH 45054",
+      "phone": "513-267-1525",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/camp-lebanon-children-s-camp-and-retreat-4925344",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925560",
+      "name": "Career Club",
+      "location": "",
+      "phone": "513-910-5973",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/career-club-4925560",
+      "website": "http://career.club/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925520",
+      "name": "Caring Transitions of South Dayton",
+      "location": "",
+      "phone": "513-383-0421",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/caring-transitions-of-south-dayton-4925520",
+      "website": "http://www.caringtransitionssdayton.com/?",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925361",
+      "name": "Carli's Cookies",
+      "location": "25 N. Mechanic St, Lebanon, OH 45036",
+      "phone": "513-520-4983",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/carli-s-cookies-4925361",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925493",
+      "name": "Carozza's Service Center",
+      "location": "690 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-934-1715",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/carozza-s-service-center-4925493",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925432",
+      "name": "Cartridge Brewing",
+      "location": "1411 Grandin Rd, Maineville, OH 45039",
+      "phone": "513-310-3603",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/cartridge-brewing-4925432",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925465",
+      "name": "Casper& Casper",
+      "location": "3735 S. Dixie Highway, Middletown, OH 45005",
+      "phone": "513-424-2401",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/casper-casper-4925465",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925335",
+      "name": "CC's Blooms",
+      "location": "5381 Applewood Ln, Lebanon, OH 45036",
+      "phone": "317-767-4273",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/cc-s-blooms-4925335",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925513",
+      "name": "Cedar City Veterinary Care",
+      "location": "",
+      "phone": "513-812-0015",
+      "sections": [
+        "pets"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/cedar-city-veterinary-care-4925513",
+      "website": "http://www.cedarcityvet.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925316",
+      "name": "Cedar Oaks Wellness Center",
+      "location": "5778 State Route 350, Oregonia, OH 45054",
+      "phone": "513-643-8067",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/cedar-oaks-wellness-center-4925316",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925353",
+      "name": "Cedarbrook Campground",
+      "location": "760 Franklin Rd, Lebanon, OH 45036",
+      "phone": "513-932-7717",
+      "sections": [
+        "stay"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/cedarbrook-campground-4925353",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925519",
+      "name": "Centric Furniture & Design",
+      "location": "",
+      "phone": "937-304-1633",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/centric-furniture-design-4925519",
+      "website": "http://centricfurniture.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925503",
+      "name": "Chad Blanton Realtor - Coldwell Banker Heritage",
+      "location": "",
+      "phone": "513-520-6333",
+      "sections": [
+        "realestate"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/chad-blanton-realtor-coldwell-banker-heritage-4925503",
+      "website": "http://www.chadblanton.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925376",
+      "name": "Charles H Hamilton Co.",
+      "location": "5875 S SR 48 P.O. Box 99, Maineville, OH 45039",
+      "phone": "513-683-2442",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/charles-h-hamilton-co-4925376",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925483",
+      "name": "Cincinnati Camp Cedar Resort",
+      "location": "",
+      "phone": "513-701-9635",
+      "sections": [
+        "stay"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/cincinnati-camp-cedar-resort-4925483",
+      "website": "http://visitcampcedar.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925553",
+      "name": "Clifft's Exteriors",
+      "location": "",
+      "phone": "513-377-7389",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/clifft-s-exteriors-4925553",
+      "website": "https://www.clifftsexterior.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925326",
+      "name": "Climate Control Specialists LLC",
+      "location": "740 S US Route 42, Lebanon, OH 45036",
+      "phone": "513-282-6300",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/climate-control-specialists-llc-4925326",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925545",
+      "name": "CMIT Solutions of Dayton South",
+      "location": "",
+      "phone": "937-518-6590",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/cmit-solutions-of-dayton-south-4925545",
+      "website": "http://cmitsolutions.com/dayton-south-oh-1226",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925390",
+      "name": "Coffee Caravan",
+      "location": "706 Deerfield Rd, Lebanon, OH 45036",
+      "phone": "513-680-2640",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/coffee-caravan-4925390",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925515",
+      "name": "CoinHub",
+      "location": "",
+      "phone": "513-228-0239",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/coinhub-4925515",
+      "website": "http://www.coinhubmedia.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925340",
+      "name": "Coldwell Banker Heritage",
+      "location": "1160 E. Main St. Suite 1, Lebanon, OH 45036",
+      "phone": "937-218-4697",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/coldwell-banker-heritage-4925340",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925277",
+      "name": "Coldwell Banker Realty",
+      "location": "",
+      "phone": "513-256-6584",
+      "sections": [
+        "realestate"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/coldwell-banker-realty-4925277",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925295",
+      "name": "Companion",
+      "location": "",
+      "phone": "435-841-9390",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/companion-4925295",
+      "website": "http://www.companionsystems.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925265",
+      "name": "CompuNet Clinical Laboratories",
+      "location": "2308 Sandridge Dr, Moraine, OH 45439",
+      "phone": "513-974-8340",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/compunet-clinical-laboratories-4925265",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4924906",
+      "name": "Conger Construction Group",
+      "location": "2020 McKinley Blvd P.O. Box 1069, Lebanon, OH 45036",
+      "phone": "513-932-1206",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/conger-construction-group-4924906",
+      "website": "https://www.congerbuilt.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925370",
+      "name": "Connor Electric Inc",
+      "location": "757 N Liberty-Keuter Rd, Lebanon, OH 45036",
+      "phone": "513-932-5798",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/connor-electric-inc-4925370",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925292",
+      "name": "Cost Construction Company",
+      "location": "1153 A Comanche Place, Lebanon, OH 45036",
+      "phone": "513-609-7652",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/cost-construction-company-4925292",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925324",
+      "name": "Country Attic Treasures",
+      "location": "",
+      "phone": "513-494-2075",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/country-attic-treasures-4925324",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925191",
+      "name": "Country Kitchen",
+      "location": "3150 SR 350, Lebanon, OH 45036",
+      "phone": "513-932-7680",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/country-kitchen-4925191",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925236",
+      "name": "Countryside Integrative Health",
+      "location": "990 Belvedere Dr Ste B, Lebanon, OH 45036",
+      "phone": "513-836-8844",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/countryside-integrative-health-4925236",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925334",
+      "name": "Coyne Insurance Agency",
+      "location": "342 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-932-3796",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/coyne-insurance-agency-4925334",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4924966",
+      "name": "Creech's Garden Center",
+      "location": "818 S. US Rt 42, Lebanon, OH 45036",
+      "phone": "513-932-8155",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/creech-s-garden-center-4924966",
+      "website": "http://creechsgarden.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925221",
+      "name": "Cronin CDJR",
+      "location": "951 Main St., Lebanon, OH 45036",
+      "phone": "513-932-2717",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/cronin-cdjr-4925221",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925097",
+      "name": "Custom Concrete",
+      "location": "139 Harmon Ave, Lebanon, OH 45036",
+      "phone": "513-932-3121",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/custom-concrete-4925097",
+      "website": "https://customconcrete.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925445",
+      "name": "D&E Machine",
+      "location": "",
+      "phone": "513-932-2184",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/d-e-machine-4925445",
+      "website": "http://demachine.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925507",
+      "name": "Dan the Carpet Man Flooring",
+      "location": "",
+      "phone": "513-228-0203",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/dan-the-carpet-man-flooring-4925507",
+      "website": "http://dancarpetman.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925449",
+      "name": "Davidson's Jewelers",
+      "location": "762 East Main St, Lebanon, OH 45036",
+      "phone": "513-932-3936",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/davidson-s-jewelers-4925449",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925406",
+      "name": "DDL Basketball",
+      "location": "",
+      "phone": "513-282-5493",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/ddl-basketball-4925406",
+      "website": "http://ddlbasketball.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925572",
+      "name": "Decorating Den Interiors",
+      "location": "",
+      "phone": "513-502-9865",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/decorating-den-interiors-4925572",
+      "website": "http://www.abby.decoratingden.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925509",
+      "name": "Detail Dr. Mobile Auto Detailing Services",
+      "location": "",
+      "phone": "937-919-3583",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/detail-dr-mobile-auto-detailing-services-4925509",
+      "website": "http://www.detaildrmobile.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925514",
+      "name": "Digital Dominance Graphics",
+      "location": "",
+      "phone": "513-582-2480",
+      "sections": [
+        "tech"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/digital-dominance-graphics-4925514",
+      "website": "http://www.ohiosignshops.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925469",
+      "name": "Dimalanta Design Group",
+      "location": "",
+      "phone": "513-934-7287",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/dimalanta-design-group-4925469",
+      "website": "https://www.dimalantamarketing.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925571",
+      "name": "Discover Health and Wellness",
+      "location": "",
+      "phone": "937-567-2131",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/discover-health-and-wellness-4925571",
+      "website": "http://www.discoverhwllc.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925540",
+      "name": "District 1",
+      "location": "",
+      "phone": "513-997-7589",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/district-1-4925540",
+      "website": "http://www.district1.shop/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4945284",
+      "name": "Diversified Graphics",
+      "location": "",
+      "phone": "419-443-0820",
+      "sections": [
+        "fun",
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/diversified-graphics-4945284",
+      "website": "http://www.diversified-graphics.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925307",
+      "name": "Doc's Place",
+      "location": "12 W. Mulberry, Lebanon, OH 45036",
+      "phone": "513-228-0485",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/doc-s-place-4925307",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925312",
+      "name": "Doyle Hughes Development, LLC",
+      "location": "5378 Cox Smith Road, Mason, OH 45040",
+      "phone": "404-787-1170",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/doyle-hughes-development-llc-4925312",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925198",
+      "name": "Dr. Barton Girdwood DDS Specialist in Orthodontics",
+      "location": "600 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-932-7675",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/dr-barton-girdwood-dds-specialist-in-orthodontics-4925198",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925434",
+      "name": "Dr. James M. Schirmer DDS LLC",
+      "location": "1726 Deerfield Rd, Lebanon, OH 45036",
+      "phone": "513-932-9991",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/dr-james-m-schirmer-dds-llc-4925434",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925350",
+      "name": "DSK Enterprises/Cashmere Bath",
+      "location": "726 East Main Street Suite F #159, Lebanon",
+      "phone": "513-696-9332",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/dsk-enterprises-cashmere-bath-4925350",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925320",
+      "name": "DTB Distributors, Inc",
+      "location": "3530 North State Rte 741, Lebanon, OH 45036",
+      "phone": "937-743-2272",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/dtb-distributors-inc-4925320",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925338",
+      "name": "DUNN & TAYLOR CPAS",
+      "location": "1425 W MAIN ST, Lebanon, OH 45036",
+      "phone": "513-932-5831",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/dunn-taylor-cpas-4925338",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925332",
+      "name": "E-BEAM Services Inc.",
+      "location": "2775 Henkle Dr, Lebanon, OH 45036",
+      "phone": "513-933-0031",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/e-beam-services-inc-4925332",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925565",
+      "name": "E&L Roofing",
+      "location": "",
+      "phone": "937-974-0839",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/e-l-roofing-4925565",
+      "website": "http://elroofing.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925199",
+      "name": "Earzlink Hearing Care",
+      "location": "849 N Broadway Ste 200, Lebanon, OH 45036",
+      "phone": "937-402-3000",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/earzlink-hearing-care-4925199",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925466",
+      "name": "East Main Productions",
+      "location": "109 N Mechanic St, Lebanon, OH 45036",
+      "phone": "513-460-4881",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/east-main-productions-4925466",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925536",
+      "name": "Eastgate Group",
+      "location": "",
+      "phone": "513-934-0018",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/eastgate-group-4925536",
+      "website": "http://eastgategroup.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925563",
+      "name": "Edward Jones",
+      "location": "",
+      "phone": "513-934-1727",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/edward-jones-4925563",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925342",
+      "name": "Edward Jones Investments",
+      "location": "101 Dave Ave Suite A, Lebanon, OH 45036",
+      "phone": "513-932-2716",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/edward-jones-investments-4925342",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925102",
+      "name": "Embassy of Lebanon",
+      "location": "700 Monroe Rd, Lebanon, OH 45036",
+      "phone": "513-932-0105",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/embassy-of-lebanon-4925102",
+      "website": "http://embassyhealthcare.net/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925441",
+      "name": "Energized Electric LLC",
+      "location": "923 Pond Court, Lebanon, OH 45036",
+      "phone": "513-236-8578",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/energized-electric-llc-4925441",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925181",
+      "name": "Energy Insurance Agency",
+      "location": "",
+      "phone": "859-441-4100",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/energy-insurance-agency-4925181",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925298",
+      "name": "Explore RV Rentals",
+      "location": "",
+      "phone": "513-813-0035",
+      "sections": [
+        "stay"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/explore-rv-rentals-4925298",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925263",
+      "name": "Express Delivery Services (Ship Express, LLC)",
+      "location": "211 Walnut Street, Lebanon, OH 45036",
+      "phone": "513-934-4078",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/express-delivery-services-ship-express-llc-4925263",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925448",
+      "name": "Express Employment Professionals",
+      "location": "",
+      "phone": "513-808-0078",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/express-employment-professionals-4925448",
+      "website": "http://www.expresspros.com/us-ohio-cincinnati-east",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925343",
+      "name": "F.E.S. Fire & Security LLC",
+      "location": "5920 Hamilton Cleves Road, Cleves, OH 45002",
+      "phone": "513-574-4277",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/f-e-s-fire-security-llc-4925343",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925106",
+      "name": "Family Dentistry Inc.",
+      "location": "600 Mound Ct P.O. Box 467, Lebanon, OH 45036",
+      "phone": "513-932-6991",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/family-dentistry-inc-4925106",
+      "website": "https://www.familydentistryincoh.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925149",
+      "name": "FECON Inc.",
+      "location": "3460 Grant Dr, Lebanon, OH 45036",
+      "phone": "513-696-4430",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/fecon-inc-4925149",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925150",
+      "name": "Fifth Third Bank",
+      "location": "122 N Broadway, Lebanon, OH 45036",
+      "phone": "513-932-8852",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/fifth-third-bank-4925150",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925341",
+      "name": "First Financial Bank",
+      "location": "1101 Columbus Avenue, Lebanon, OH 45036",
+      "phone": "513-228-9501",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/first-financial-bank-4925341",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925306",
+      "name": "Fort Ancient State Memorial",
+      "location": "6123 State Route 350, Oregonia, OH 45054",
+      "phone": "513-932-4421",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/fort-ancient-state-memorial-4925306",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925537",
+      "name": "Founders Landing",
+      "location": "",
+      "phone": "513-812-0950",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/founders-landing-4925537",
+      "website": "http://www.founderslandingapartments.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925155",
+      "name": "Four Paws Animal Hospital",
+      "location": "1001 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-934-1520",
+      "sections": [
+        "pets"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/four-paws-animal-hospital-4925155",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925495",
+      "name": "Friendly and Reliable Transport",
+      "location": "1160 Walden Court, Lebanon, OH 45036",
+      "phone": "513-500-2882",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/friendly-and-reliable-transport-4925495",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925526",
+      "name": "Front Line Roofing and Restoration",
+      "location": "",
+      "phone": "937-815-4402",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/front-line-roofing-and-restoration-4925526",
+      "website": "http://www.frontlineroofingohio.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925566",
+      "name": "Funkhaus",
+      "location": "740 Cedar Ridge Dr. Lebanon, OH 45036",
+      "phone": "513-815-4477",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/funkhaus-4925566",
+      "website": "http://funkhaus.music/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925205",
+      "name": "G&J Pepsi-Cola Bottlers, Inc.",
+      "location": "3500 Progress Way, Wilmington, OH 45117",
+      "phone": "937-283-4492",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/g-j-pepsi-cola-bottlers-inc-4925205",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925211",
+      "name": "General Electric Credit Union",
+      "location": "11311 Cornell Park Drive Suite 410, Cincinnati, OH 45242",
+      "phone": "513-577-8830",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/general-electric-credit-union-4925211",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925389",
+      "name": "George Steel Fabricating Inc.",
+      "location": "1207 S US SR 42, Lebanon, OH 45036",
+      "phone": "513-932-2887",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/george-steel-fabricating-inc-4925389",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925229",
+      "name": "Ghent Manufacturing - GMi Company",
+      "location": "2999 Henkle Dr, Lebanon, OH 45036",
+      "phone": "513-932-3445",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/ghent-manufacturing-gmi-company-4925229",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925357",
+      "name": "Golden Lamb",
+      "location": "",
+      "phone": "513-932-5065",
+      "sections": [
+        "food",
+        "stay"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/golden-lamb-4925357",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925161",
+      "name": "Golden Lamb Gift Shop",
+      "location": "27 S Broadway St., Lebanon, OH 45036",
+      "phone": "513-932-4991",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/golden-lamb-gift-shop-4925161",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925511",
+      "name": "Golden Rule Pizza,LLC/ Papa Johns",
+      "location": "",
+      "phone": "513-702-3326",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/golden-rule-pizza-llc-papa-johns-4925511",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925368",
+      "name": "Good Oil Company",
+      "location": "1040 W. Main St., Lebanon, OH 45036",
+      "phone": "513-409-5977",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/good-oil-company-4925368",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925559",
+      "name": "Guided Wellness",
+      "location": "",
+      "phone": "937-863-9434",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/guided-wellness-4925559",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925345",
+      "name": "Harold Jarnicki and Associates",
+      "location": "576 Mound Court Suite B, Lebanon, OH 45036",
+      "phone": "513-932-5792",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/harold-jarnicki-and-associates-4925345",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925249",
+      "name": "Hathaway Hill",
+      "location": "1834 Oregonia Rd., Lebanon, OH 45036",
+      "phone": "513-932-7332",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/hathaway-hill-4925249",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925533",
+      "name": "Hawks Run Market LLC",
+      "location": "",
+      "phone": "513-383-3247",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/hawks-run-market-llc-4925533",
+      "website": "http://hawksrunmarket.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925257",
+      "name": "HealthSource of Ohio Lebanon",
+      "location": "424 Wards Corner Rd Suite 200, Loveland",
+      "phone": "513-696-4495",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/healthsource-of-ohio-lebanon-4925257",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925255",
+      "name": "Heartland Building Group",
+      "location": "726 East Main St. Suite 204, Lebanon, OH 45036",
+      "phone": "513-600-2938",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/heartland-building-group-4925255",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925383",
+      "name": "Heat & Sensor Technologie LLC",
+      "location": "627 Norgal Drive, Lebanon, OH 45036",
+      "phone": "513-228-0481",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/heat-sensor-technologie-llc-4925383",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925354",
+      "name": "Heidelberg Distributing",
+      "location": "6705 Steger Dr., Cincinnati, OH 45237",
+      "phone": "513-939-4928",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/heidelberg-distributing-4925354",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925405",
+      "name": "Henderson Turf",
+      "location": "2969 Beal Road, Franklin, OH 45005",
+      "phone": "937-748-1559",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/henderson-turf-4925405",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925525",
+      "name": "Hetrick Home Inspection",
+      "location": "",
+      "phone": "513-494-6003",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/hetrick-home-inspection-4925525",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925423",
+      "name": "Hidden Valley Orchards",
+      "location": "5474 N. State Rt. 48, Lebanon, OH 45036",
+      "phone": "513-932-1869",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/hidden-valley-orchards-4925423",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925355",
+      "name": "Highest Expectations LLC",
+      "location": "25 W South St, Lebanon, OH 45036",
+      "phone": "513-932-4101",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/highest-expectations-llc-4925355",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925523",
+      "name": "Hill Photo",
+      "location": "",
+      "phone": "812-525-4538",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/hill-photo-4925523",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925168",
+      "name": "Hilltop Obstetrics and Gynecology Inc",
+      "location": "990 Belvedere Dr, Lebanon, OH 45036",
+      "phone": "513-424-1440",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/hilltop-obstetrics-and-gynecology-inc-4925168",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925261",
+      "name": "Hoskins Funeral Homes Inc.",
+      "location": "323 E Mulberry St, Lebanon, OH 45036",
+      "phone": "513-932-7070",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/hoskins-funeral-homes-inc-4925261",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925348",
+      "name": "HTNA",
+      "location": "1500 Kingsview Dr, Lebanon, OH 45036",
+      "phone": "513-932-9319",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/htna-4925348",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925226",
+      "name": "Huntington Bank",
+      "location": "1300 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-228-1223",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/huntington-bank-4925226",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925400",
+      "name": "HVAC Technologies",
+      "location": "",
+      "phone": "513-599-1098",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/hvac-technologies-4925400",
+      "website": "http://hvactechnologies.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925378",
+      "name": "Industrial Vibration Consultants, Inc.",
+      "location": "210 S West St, Lebanon, OH 45036",
+      "phone": "513-932-4678",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/industrial-vibration-consultants-inc-4925378",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925452",
+      "name": "Iron Faith Metalworks",
+      "location": "",
+      "phone": "513-520-7391",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/iron-faith-metalworks-4925452",
+      "website": "http://www.ironfaithmetalworks.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925374",
+      "name": "Irons' Fruit Farm",
+      "location": "1640 Stubbs Mill Rd, Lebanon, OH 45036",
+      "phone": "513-932-2853",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/irons-fruit-farm-4925374",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925479",
+      "name": "J Michael Moran DPM",
+      "location": "210 Mound St., P.O. Box 343, Lebanon, OH 45036",
+      "phone": "513-932-4961",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/j-michael-moran-dpm-4925479",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925264",
+      "name": "Jacob's Towing Inc.",
+      "location": "558 W Main St, Lebanon, OH 45036",
+      "phone": "513-932-5535",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/jacob-s-towing-inc-4925264",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925364",
+      "name": "Jared Lee Studio Inc.",
+      "location": "2942 Hamilton Rd, Lebanon, OH 45036",
+      "phone": "513-932-2154",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/jared-lee-studio-inc-4925364",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925209",
+      "name": "JBM Packaging",
+      "location": "2850 Henkle Dr., Lebanon, OH 45036",
+      "phone": "513-228-3033",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/jbm-packaging-4925209",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925171",
+      "name": "JBS Industries",
+      "location": "2550 Henkle Drive, Lebanon, OH 45036",
+      "phone": "513-228-2800",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/jbs-industries-4925171",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925365",
+      "name": "Jeff Williamson Insurance LLC",
+      "location": "733 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-933-9109",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/jeff-williamson-insurance-llc-4925365",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925417",
+      "name": "Kaufman & Florence",
+      "location": "P. O. Box 280, Lebanon, OH 45036",
+      "phone": "513-932-1515",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/kaufman-florence-4925417",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925227",
+      "name": "Kay's Shoppe",
+      "location": "24 S Broadway St, Lebanon, OH 45036",
+      "phone": "513-932-3832",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/kay-s-shoppe-4925227",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925430",
+      "name": "Keller Williams- Bissman Group- Community Homes Ohio",
+      "location": "706 Deerfield Rd, Lebanon, OH 45036",
+      "phone": "513-800-0675",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/keller-williams-bissman-group-community-homes-ohio-4925430",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925243",
+      "name": "Kemba Credit Union",
+      "location": "",
+      "phone": "513-762-5070",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/kemba-credit-union-4925243",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925164",
+      "name": "Kendrick Moving and Storage",
+      "location": "4317 N SR 48, Lebanon, OH 45036",
+      "phone": "513-933-9051",
+      "sections": [
+        "realestate"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/kendrick-moving-and-storage-4925164",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925267",
+      "name": "Kirby's Auto and Truck Repair",
+      "location": "875 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-934-3999",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/kirby-s-auto-and-truck-repair-4925267",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925169",
+      "name": "Koenig Equipment Inc",
+      "location": "956 West Main Street, Lebanon, OH 45036",
+      "phone": "513-932-3961",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/koenig-equipment-inc-4925169",
+      "website": "http://koenigequipment.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925366",
+      "name": "Krehbiel Law Office",
+      "location": "45 E Mulberry St, Lebanon, OH 45036",
+      "phone": "513-934-3200",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/krehbiel-law-office-4925366",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925422",
+      "name": "KT Holden Construction",
+      "location": "",
+      "phone": "513-968-3028",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/kt-holden-construction-4925422",
+      "website": "http://www.ktholden.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925492",
+      "name": "Labcorp",
+      "location": "1470 N Broadway, Suite 120, Lebanon, OH 45036",
+      "phone": "513-814-5235",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/labcorp-4925492",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925485",
+      "name": "Lavin Law Group LLC",
+      "location": "27 W. Mulberry Street, Lebanon, OH 45036",
+      "phone": "877-822-6424",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lavin-law-group-llc-4925485",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925499",
+      "name": "Law Office of Juliette Gaffney Dame",
+      "location": "",
+      "phone": "513-930-2949",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/law-office-of-juliette-gaffney-dame-4925499",
+      "website": "http://www.jgdlawoffice.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925233",
+      "name": "LCNB National Bank",
+      "location": "2 N Broadway P O Box 59, Lebanon, OH 45036",
+      "phone": "513-932-1414",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lcnb-national-bank-4925233",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925415",
+      "name": "Lebanon Brewing Company",
+      "location": "20 W Silver St, Lebanon, OH 45036",
+      "phone": "513-932-1111",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-brewing-company-4925415",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925552",
+      "name": "Lebanon Chiropractic and Fitness",
+      "location": "726 E Main St, Ste 10, Lebanon, OH 45036",
+      "phone": "513-933-9799",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-chiropractic-and-fitness-4925552",
+      "website": "https://www.lebanonchiropractor.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925301",
+      "name": "Lebanon Complete Dentistry",
+      "location": "17 N. Mechanic St., Lebanon, OH 45036",
+      "phone": "513-932-2851",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-complete-dentistry-4925301",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925245",
+      "name": "Lebanon Electric Supply Inc.",
+      "location": "602 E Main St P O Box 405, Lebanon, OH 45036",
+      "phone": "513-932-4015",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-electric-supply-inc-4925245",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925456",
+      "name": "Lebanon Ford",
+      "location": "770 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-932-1010",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-ford-4925456",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925478",
+      "name": "Lebanon Ohio Youth Soccer Association",
+      "location": "",
+      "phone": "513-227-0453",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-ohio-youth-soccer-association-4925478",
+      "website": "http://links.lebanonohioyouthsoccer.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925470",
+      "name": "Lebanon Pediatric Dentistry",
+      "location": "",
+      "phone": "513-708-0266",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-pediatric-dentistry-4925470",
+      "website": "http://www.lebanonpediatricdentist.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925240",
+      "name": "Lebanon Public Library",
+      "location": "101 S Broadway, Lebanon, OH 45036",
+      "phone": "513-932-2665",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-public-library-4925240",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925259",
+      "name": "Lebanon Small Animal Clinic",
+      "location": "1196 Oregonia Rd, Lebanon, OH 45036",
+      "phone": "513-932-4181",
+      "sections": [
+        "pets"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-small-animal-clinic-4925259",
+      "website": "http://lebanonsac.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925309",
+      "name": "Lebanon Theatre Company Inc",
+      "location": "10 S Mechanic St, Lebanon, OH 45036",
+      "phone": "513-228-0932",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lebanon-theatre-company-inc-4925309",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925539",
+      "name": "Legacy Auto Motor",
+      "location": "",
+      "phone": "513-932-2877",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/legacy-auto-motor-4925539",
+      "website": "https://www.legacy865.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925329",
+      "name": "Let's Glow Crazy.",
+      "location": "",
+      "phone": "513-205-2681",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/let-s-glow-crazy-4925329",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925300",
+      "name": "Lifestyle Housing, Inc.",
+      "location": "",
+      "phone": "513-292-4014",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/lifestyle-housing-inc-4925300",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925457",
+      "name": "Luftman, Heck & Associates LLP",
+      "location": "",
+      "phone": "513-338-1890",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/luftman-heck-associates-llp-4925457",
+      "website": "http://www.cincinnaticriminalattorney.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925556",
+      "name": "MAC Aesthetics & Wellness",
+      "location": "",
+      "phone": "513-970-7112",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/mac-aesthetics-wellness-4925556",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925188",
+      "name": "Mane Inc.",
+      "location": "2501 Henkle Drive, Lebanon, OH 45036",
+      "phone": "513-248-9876",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/mane-inc-4925188",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925165",
+      "name": "Manor House Banquet and Conference Center",
+      "location": "7440 Mason-Montgomery Rd, Mason, OH 45040",
+      "phone": "513-459-0177",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/manor-house-banquet-and-conference-center-4925165",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925218",
+      "name": "Marissa Williams Insurance Agency State Farm",
+      "location": "10 N Sycamore, Lebanon, OH 45036",
+      "phone": "513-228-0241",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/marissa-williams-insurance-agency-state-farm-4925218",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925274",
+      "name": "Marjorie Schaeffer Agency State Farm Insurance",
+      "location": "101 Dave Ave Suite D, Lebanon, OH 45036",
+      "phone": "513-932-2762",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/marjorie-schaeffer-agency-state-farm-insurance-4925274",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925463",
+      "name": "Maronda Homes of Cincinnati, LLC",
+      "location": "",
+      "phone": "513-860-2300",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/maronda-homes-of-cincinnati-llc-4925463",
+      "website": "http://marondahomes.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925403",
+      "name": "McDonald's Restaurant",
+      "location": "8579 Mason Montgomery Rd Bldg 100 Suite 2",
+      "phone": "513-770-4009",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/mcdonald-s-restaurant-4925403",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925447",
+      "name": "Medicare Resource Center",
+      "location": "",
+      "phone": "513-228-1222",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/medicare-resource-center-4925447",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925315",
+      "name": "Mental Health Recovery Board Serving Warren & Clinton Counties",
+      "location": "201 Reading Rd, Mason, OH 45040",
+      "phone": "513-695-1695",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/mental-health-recovery-board-serving-warren-clinton-counties-4925315",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925187",
+      "name": "Mercy Health Kings Hospital",
+      "location": "",
+      "phone": "513-403-9018",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/mercy-health-kings-hospital-4925187",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925373",
+      "name": "Mi Cozumel",
+      "location": "511 N. Broadway St., Lebanon, OH 45036",
+      "phone": "513-228-0109",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/mi-cozumel-4925373",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925202",
+      "name": "Miami Valley Gaming",
+      "location": "6000 State Route 63, Lebanon, OH 45036",
+      "phone": "513-934-7070",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/miami-valley-gaming-4925202",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925284",
+      "name": "Michael Insurance Planning Inc",
+      "location": "526 N Broadway, Lebanon, OH 45036",
+      "phone": "513-932-7111",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/michael-insurance-planning-inc-4925284",
+      "website": "http://www.michaelinsurance.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925404",
+      "name": "Mike Faulkner Comey & Shepherd Realtors",
+      "location": "212 N. Broadway, Lebanon, OH 45036",
+      "phone": "513-313-8613",
+      "sections": [
+        "realestate"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/mike-faulkner-comey-shepherd-realtors-4925404",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925512",
+      "name": "Mimi Lu Homecare",
+      "location": "",
+      "phone": "513-934-2574",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/mimi-lu-homecare-4925512",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925431",
+      "name": "Minuteman Press of Lebanon",
+      "location": "101 Dave Ave, Lebanon, OH 45036",
+      "phone": "513-932-4222",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/minuteman-press-of-lebanon-4925431",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925336",
+      "name": "Moldy Cheese Vintage Marketplace LLC",
+      "location": "",
+      "phone": "513-404-3356",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/moldy-cheese-vintage-marketplace-llc-4925336",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925471",
+      "name": "MSR Transportation LLC",
+      "location": "6884 nickel rd, Lebanon, OH 45036",
+      "phone": "330-843-2840",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/msr-transportation-llc-4925471",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925305",
+      "name": "Mulberry Plaza Eats LLC (Mae Ploy's)",
+      "location": "11 S Broadway St., Lebanon, OH 45036",
+      "phone": "513-409-5600",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/mulberry-plaza-eats-llc-mae-ploy-s-4925305",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925506",
+      "name": "National Sales Director with Mary Kay",
+      "location": "",
+      "phone": "937-286-5983",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/national-sales-director-with-mary-kay-4925506",
+      "website": "http://marykay.com/leahlauchlan",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925524",
+      "name": "NavX Realty",
+      "location": "",
+      "phone": "513-465-1238",
+      "sections": [
+        "realestate"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/navx-realty-4925524",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925407",
+      "name": "NC Works inc",
+      "location": "3500 Commerce Center Rd, Franklin, OH 45005",
+      "phone": "937-514-7781",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/nc-works-inc-4925407",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925555",
+      "name": "New Heights Roofing",
+      "location": "",
+      "phone": "513-540-4331",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/new-heights-roofing-4925555",
+      "website": "http://www.newheightsroof.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925413",
+      "name": "New Housing Ohio, Inc.",
+      "location": "",
+      "phone": "513-554-4567",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/new-housing-ohio-inc-4925413",
+      "website": "http://www.newhousingohio.org/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925412",
+      "name": "Newman Sanitary Gasket Company",
+      "location": "964 West Main Street, P.O. Box 222, Lebanon, OH",
+      "phone": "513-932-7379",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/newman-sanitary-gasket-company-4925412",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925480",
+      "name": "Nineteen Services, Inc.",
+      "location": "127 N. BROADWAY, Lebanon, OH 45036",
+      "phone": "937-336-2491",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/nineteen-services-inc-4925480",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925444",
+      "name": "NutHouse Industries, LLC",
+      "location": "",
+      "phone": "513-899-2342",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/nuthouse-industries-llc-4925444",
+      "website": "http://nuthouseindustries.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925286",
+      "name": "Oeder Property Management",
+      "location": "1369 E US HWY 22, Morrow, OH 45152",
+      "phone": "513-218-2314",
+      "sections": [
+        "realestate"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/oeder-property-management-4925286",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925504",
+      "name": "Oh Suzanna",
+      "location": "16 South Broadway St., Lebanon, OH 45036",
+      "phone": "513-932-8246",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/oh-suzanna-4925504",
+      "website": "http://jamandjellylady.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925356",
+      "name": "Ohio Falun Dafa Association",
+      "location": "424 Lake Shore Drive, L, OH 45036",
+      "phone": "513-593-3456",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/ohio-falun-dafa-association-4925356",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925313",
+      "name": "Ohio Hospice of Butler and Warren Counties",
+      "location": "5940 Long Meadow Dr, Franklin, OH 45005",
+      "phone": "937-781-1319",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/ohio-hospice-of-butler-and-warren-counties-4925313",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925217",
+      "name": "Open Options",
+      "location": "19 North Mechanic St, Lebnaon, OH 45036",
+      "phone": "513-695-1560",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/open-options-4925217",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925283",
+      "name": "Optimized Senior Living",
+      "location": "150 Rough Way, Lebanon, OH 45036",
+      "phone": "513-701-9218",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/optimized-senior-living-4925283",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925219",
+      "name": "Otterbein Senior Lifestyle Community",
+      "location": "580 North SR 741, Lebanon, OH 45036",
+      "phone": "513-932-2020",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/otterbein-senior-lifestyle-community-4925219",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925234",
+      "name": "Our Cottage",
+      "location": "26 S. Broadway St., Lebanon, OH 45036",
+      "phone": "513-934-7023",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/our-cottage-4925234",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925564",
+      "name": "Parallel Bookkeeping",
+      "location": "2730 Manistique Lakes Dr, Lebanon, OH 45036",
+      "phone": "800-872-0133",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/parallel-bookkeeping-4925564",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925433",
+      "name": "Parts Express",
+      "location": "725 Pleasant Valley Drive, Springboro, OH 45066",
+      "phone": "",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/parts-express-4925433",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925558",
+      "name": "Path Behavioral Healthcare",
+      "location": "",
+      "phone": "513-836-8230",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/path-behavioral-healthcare-4925558",
+      "website": "http://pathihc.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925468",
+      "name": "Pendragon Homes",
+      "location": "3396 Harvest ridge, Morrow, OH 45152",
+      "phone": "513-535-8556",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/pendragon-homes-4925468",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925287",
+      "name": "Peoples Bank",
+      "location": "910 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-933-0821",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/peoples-bank-4925287",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925380",
+      "name": "Photo Booth Cincy",
+      "location": "812 Hocking Meadow Circle, Monroe, OH 45050",
+      "phone": "513-402-2386",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/photo-booth-cincy-4925380",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925381",
+      "name": "Picture This",
+      "location": "1001 W Main St, Lebanon, OH 45036",
+      "phone": "513-934-0416",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/picture-this-4925381",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925371",
+      "name": "Pilot Flying J",
+      "location": "3140 State Route 350, Lebanon, OH 45036",
+      "phone": "513-933-0312",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/pilot-flying-j-4925371",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925196",
+      "name": "Plum Natural Soap Company",
+      "location": "20 N. Broadway St., Lebanon, OH 45036",
+      "phone": "513-484-3839",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/plum-natural-soap-company-4925196",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925250",
+      "name": "Porta Kleen",
+      "location": "8525 North Gilmore Road, Fairfield, OH 45014",
+      "phone": "513-330-6713",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/porta-kleen-4925250",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925421",
+      "name": "Quantum Metals, Inc.",
+      "location": "3675 Taft Rd, Lebanon, OH 45036",
+      "phone": "513-573-0144",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/quantum-metals-inc-4925421",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4945285",
+      "name": "Queen City Light Show LLC",
+      "location": "",
+      "phone": "",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/queen-city-light-show-llc-4945285",
+      "website": "http://queencitylightshow.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925535",
+      "name": "Queer Allyship LLC",
+      "location": "",
+      "phone": "571-353-1633",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/queer-allyship-llc-4925535",
+      "website": "http://queerallyship.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925207",
+      "name": "R and W Heating and Cooling",
+      "location": "714 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-932-6912",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/r-and-w-heating-and-cooling-4925207",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925516",
+      "name": "Redwood South Lebanon",
+      "location": "",
+      "phone": "513-917-0922",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/redwood-south-lebanon-4925516",
+      "website": "http://www.byredwood.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925484",
+      "name": "Reliable Tax & Bookkeeping",
+      "location": "",
+      "phone": "513-932-1938",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/reliable-tax-bookkeeping-4925484",
+      "website": "http://reliabletandb.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925498",
+      "name": "Rescue Restoration LLC",
+      "location": "",
+      "phone": "937-759-7100",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/rescue-restoration-llc-4925498",
+      "website": "https://www.rescue-restoration.biz/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925476",
+      "name": "Residential Community Care, LLC RCC",
+      "location": "135 N Broadway Suite B, Lebanon, OH 45036",
+      "phone": "513-228-1489",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/residential-community-care-llc-rcc-4925476",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925401",
+      "name": "RGHI",
+      "location": "",
+      "phone": "513-987-5197",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/rghi-4925401",
+      "website": "http://www.myrghi.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925387",
+      "name": "Rick's Car Care",
+      "location": "103 S Cherry St, Lebanon, OH 45036",
+      "phone": "513-932-1004",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/rick-s-car-care-4925387",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925460",
+      "name": "Ridge Percision",
+      "location": "1888 Kirby Rd, lebanon, OH 45036",
+      "phone": "513-739-1106",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/ridge-percision-4925460",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925482",
+      "name": "Rightway Plumbing",
+      "location": "",
+      "phone": "614-306-0062",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/rightway-plumbing-4925482",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925385",
+      "name": "Rittgers and Rittgers Attorneys at Law",
+      "location": "12 E Warren St, Lebanon, OH 45036",
+      "phone": "513-932-2115",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/rittgers-and-rittgers-attorneys-at-law-4925385",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925550",
+      "name": "Rock and River Systems Engineering, LLC",
+      "location": "",
+      "phone": "937-790-0279",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/rock-and-river-systems-engineering-llc-4925550",
+      "website": "http://rock-and-river.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925462",
+      "name": "Roll On In",
+      "location": "1699 Deerfield Rd, Lebanon, OH 45036",
+      "phone": "513-392-6014",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/roll-on-in-4925462",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925561",
+      "name": "Roof Guard Restoration",
+      "location": "",
+      "phone": "513-973-4113",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/roof-guard-restoration-4925561",
+      "website": "http://www.roofguardrestoration.com/west-chester-township",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925573",
+      "name": "Rooted in Wellness Apothecary LLC | Tasha Marie Essentials",
+      "location": "",
+      "phone": "808-936-4797",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/rooted-in-wellness-apothecary-llc-tasha-marie-essentials-4925573",
+      "website": "http://www.tashamarieessentials.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925544",
+      "name": "Roots, Reverie & Rick",
+      "location": "",
+      "phone": "513-405-6810",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/roots-reverie-rick-4925544",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925163",
+      "name": "Rose & Remington",
+      "location": "35 E Main St., Lebanon, OH 45036",
+      "phone": "513-934-7757",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/rose-remington-4925163",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925213",
+      "name": "ROSS-HX LLC",
+      "location": "2722 Cincinnati-Dayton Rd., Middletown, OH 45044",
+      "phone": "513-217-1565",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/ross-hx-llc-4925213",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925369",
+      "name": "Rural King",
+      "location": "1879 Deerfield Rd, Lebanon, OH 45036",
+      "phone": "513-934-0015",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/rural-king-4925369",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925337",
+      "name": "Ryan S. Swisher D.D.S. and Associates",
+      "location": "736 Columbus Avenue, Lebanon, OH 45036",
+      "phone": "513-932-1370",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/ryan-s-swisher-d-d-s-and-associates-4925337",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925501",
+      "name": "S & S School Bus Seats & Parts LLC",
+      "location": "557 Chillicothe Ave,, lebanon, OH 45036",
+      "phone": "513-934-4591",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/s-s-school-bus-seats-parts-llc-4925501",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925548",
+      "name": "Salon Reverie",
+      "location": "",
+      "phone": "513-344-6479",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/salon-reverie-4925548",
+      "website": "http://mysite.vagaro.com/salonreverie1",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925293",
+      "name": "Schueler Group",
+      "location": "",
+      "phone": "513-932-6010",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/schueler-group-4925293",
+      "website": "http://schuelergroup.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925359",
+      "name": "Scouting America Troop 57",
+      "location": "1778 Cedar Trace Dr, Lebanon, OH 45036",
+      "phone": "740-251-3799",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/scouting-america-troop-57-4925359",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925446",
+      "name": "Script Coffee",
+      "location": "535 N Broadway St, Lebanon, OH 45036",
+      "phone": "513-673-0633",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/script-coffee-4925446",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925454",
+      "name": "Secure EZ Storage LLC",
+      "location": "",
+      "phone": "513-766-9858",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/secure-ez-storage-llc-4925454",
+      "website": "http://www.secureezstorage.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925360",
+      "name": "Security Self Storage (A Brilyn Inc Company)",
+      "location": "5 Glosser Rd, Lebanon, OH 45036",
+      "phone": "513-932-1377",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/security-self-storage-a-brilyn-inc-company-4925360",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925358",
+      "name": "Sedgwick",
+      "location": "P.O. Box 884, Dublin, OH 43017",
+      "phone": "877-365-4345",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/sedgwick-4925358",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925477",
+      "name": "Septek Services",
+      "location": "",
+      "phone": "937-681-9258",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/septek-services-4925477",
+      "website": "http://www.septekservices.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925362",
+      "name": "Shaklee Wellness",
+      "location": "7751 Woodward Claypool Road, Morrow, OH 45152",
+      "phone": "513-899-2548",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/shaklee-wellness-4925362",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925439",
+      "name": "Sharefax Credit Union",
+      "location": "1550 Genntown Dr, Lebanon, OH 45036",
+      "phone": "513-753-2440",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/sharefax-credit-union-4925439",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925541",
+      "name": "Shelter Insurance",
+      "location": "",
+      "phone": "513-816-7773",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/shelter-insurance-4925541",
+      "website": "http://www.shelterinsurance.com/CA/agent/NDAHLER",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925438",
+      "name": "Shine Orthodontics (Agenter)",
+      "location": "670 North Broadway, Lebanon, OH 45036",
+      "phone": "513-409-5052",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/shine-orthodontics-agenter-4925438",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925296",
+      "name": "Sibcy Cline Realtors",
+      "location": "103 Oregonia Rd, Lebanon, OH 45036",
+      "phone": "513-932-6334",
+      "sections": [
+        "realestate"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/sibcy-cline-realtors-4925296",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925568",
+      "name": "Silver Spur Western Store LLC",
+      "location": "",
+      "phone": "513-897-6412",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/silver-spur-western-store-llc-4925568",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925464",
+      "name": "Simpkins Foley Insurance Associates",
+      "location": "",
+      "phone": "937-746-9993",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/simpkins-foley-insurance-associates-4925464",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925231",
+      "name": "SiteWORX (swx)",
+      "location": "3980 Turtlecreek Rd, Lebanon, OH 45036",
+      "phone": "513-229-0295",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/siteworx-swx-4925231",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925291",
+      "name": "Sorum Financial Services, LLC",
+      "location": "2259 N State Route 48, Lebanon, OH 45036",
+      "phone": "513-572-8521",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/sorum-financial-services-llc-4925291",
+      "website": "http://sorumfinancial.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925303",
+      "name": "Soul Sidekick, Inc.",
+      "location": "203 E. Main Street, Lebanon, OH 45036",
+      "phone": "513-228-2586",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/soul-sidekick-inc-4925303",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925285",
+      "name": "SOUTHERN OHIO PIZZA DBA DOMINO'S PIZZA",
+      "location": "",
+      "phone": "937-746-1005",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/southern-ohio-pizza-dba-domino-s-pizza-4925285",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925508",
+      "name": "Sparkle Squad of Loveland-Mason- Lebanon",
+      "location": "",
+      "phone": "513-650-1605",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/sparkle-squad-of-loveland-mason-lebanon-4925508",
+      "website": "http://sparklesquad.com/mason-oh/?",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925547",
+      "name": "Spellbound Gaming and Collectibles LLC.",
+      "location": "726 East Main Steet #20, Lebanon, OH 45036",
+      "phone": "513-787-1711",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/spellbound-gaming-and-collectibles-llc-4925547",
+      "website": "http://spellboundgamingllc.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925450",
+      "name": "Spiveys Premier Painting LLC",
+      "location": "",
+      "phone": "513-932-1931",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/spiveys-premier-painting-llc-4925450",
+      "website": "https://spiveyspremierpainting.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925321",
+      "name": "SRS Manufacturing Corp.",
+      "location": "",
+      "phone": "937-746-3086",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/srs-manufacturing-corp-4925321",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925502",
+      "name": "Staley Transformations",
+      "location": "1620 Oregonia Rd. Suite B Oregonia, OH 45054",
+      "phone": "513-400-4968",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/staley-transformations-4925502",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925402",
+      "name": "State Farm Insurance - Shane Mcmahon",
+      "location": "",
+      "phone": "513-398-2552",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/state-farm-insurance-shane-mcmahon-4925402",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925349",
+      "name": "Steak It Eazy",
+      "location": "17 woodruff lane, amelia, OH 45102",
+      "phone": "937-477-0694",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/steak-it-eazy-4925349",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925333",
+      "name": "Sterling Exteriors",
+      "location": "",
+      "phone": "513-685-8055",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/sterling-exteriors-4925333",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925575",
+      "name": "Sunsets & Beyond Travel Company",
+      "location": "",
+      "phone": "513-594-5209",
+      "sections": [
+        "stay"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/sunsets-beyond-travel-company-4925575",
+      "website": "http://www.sunsetsandbeyondtravel.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925384",
+      "name": "Superior Staffing Solutions",
+      "location": "1029 Country Creek Dr, Lebanon, OH 45036",
+      "phone": "513-404-5771",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/superior-staffing-solutions-4925384",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925410",
+      "name": "Sweet Maize Company LLC . Kettle Corn",
+      "location": "6870 East US HWY 22 and 3, Morrow, OH 45152",
+      "phone": "513-899-2829",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/sweet-maize-company-llc-kettle-corn-4925410",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925276",
+      "name": "Talbert House Prevention Services in Clinton & Warren County",
+      "location": "204 Cook Rd., Lebanon, OH 45036",
+      "phone": "513-214-5423",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/talbert-house-prevention-services-in-clinton-warren-county-4925276",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925294",
+      "name": "Testerman Dental",
+      "location": "767 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-932-4806",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/testerman-dental-4925294",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925542",
+      "name": "Tharros Security Solutions",
+      "location": "",
+      "phone": "513-506-0055",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/tharros-security-solutions-4925542",
+      "website": "http://www.tharros.net/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925530",
+      "name": "The A-Team Asphalt + Concrete",
+      "location": "",
+      "phone": "937-774-0019",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-a-team-asphalt-concrete-4925530",
+      "website": "http://www.theateamworx.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925201",
+      "name": "The Breakfast Club",
+      "location": "102 N Broadway, Lebanon, OH 45036",
+      "phone": "513-932-0210",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-breakfast-club-4925201",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925411",
+      "name": "The BrickHouse on Broadway Personalized Gift Shop",
+      "location": "15 N. Broadway, Lebanon, OH 45036",
+      "phone": "513-515-0833",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-brickhouse-on-broadway-personalized-gift-shop-4925411",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925242",
+      "name": "The Cedar Shack",
+      "location": "",
+      "phone": "513-416-2949",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-cedar-shack-4925242",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925391",
+      "name": "The Cedars at Rivers Bend",
+      "location": "4885 Cross Key Dr, South Lebanon, OH 45065",
+      "phone": "513-494-0351",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-cedars-at-rivers-bend-4925391",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925443",
+      "name": "The Curated with Care Co. Boutique",
+      "location": "",
+      "phone": "513-285-7957",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-curated-with-care-co-boutique-4925443",
+      "website": "http://www.thecuratedwithcareco.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925517",
+      "name": "The Donut Shop",
+      "location": "",
+      "phone": "513-932-0711",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-donut-shop-4925517",
+      "website": "http://thedonut-shop.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925574",
+      "name": "The Lofts at River Creek",
+      "location": "",
+      "phone": "513-204-6999",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-lofts-at-river-creek-4925574",
+      "website": "http://www.rivercreeklofts.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925174",
+      "name": "The Maker's Image",
+      "location": "413 Lawndale Ct, Lebanon, OH 45036",
+      "phone": "513-932-1102",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-maker-s-image-4925174",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925481",
+      "name": "The Ohio Painting Company",
+      "location": "",
+      "phone": "937-409-4443",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-ohio-painting-company-4925481",
+      "website": "http://www.ohiopainting.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925440",
+      "name": "The SM Evans Group LLC",
+      "location": "2161 Loeb Dr, Lebanon, OH 45036",
+      "phone": "937-478-7075",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-sm-evans-group-llc-4925440",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925393",
+      "name": "The UPS Store",
+      "location": "726 E. Main St. STE F, Lebanon, OH 45036",
+      "phone": "513-836-3985",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-ups-store-4925393",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925246",
+      "name": "The Wellness Lounge",
+      "location": "31 E Mulberry St, Lebanon, OH 45036",
+      "phone": "513-919-6239",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/the-wellness-lounge-4925246",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925216",
+      "name": "Tincher's Welding LLC",
+      "location": "PO Box 219, Harveysburg, OH 45032",
+      "phone": "513-897-5928",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/tincher-s-welding-llc-4925216",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925528",
+      "name": "Tonic True Nature",
+      "location": "",
+      "phone": "937-789-7472",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/tonic-true-nature-4925528",
+      "website": "http://tonictruenature.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925529",
+      "name": "Total Body Performance Solutions",
+      "location": "Oregonia, OH 45054",
+      "phone": "513-296-8272",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/total-body-performance-solutions-4925529",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925299",
+      "name": "Touching Hearts at Home",
+      "location": "20 E. Mulberry St., Lebanon, OH 45036",
+      "phone": "513-433-3737",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/touching-hearts-at-home-4925299",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925230",
+      "name": "Towne Pest Control",
+      "location": "",
+      "phone": "513-932-3646",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/towne-pest-control-4925230",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925280",
+      "name": "Tractor Supply",
+      "location": "1235 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-268-8349",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/tractor-supply-4925280",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925200",
+      "name": "Travelin Toms Coffee",
+      "location": "",
+      "phone": "513-250-6926",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/travelin-toms-coffee-4925200",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925308",
+      "name": "TriHealth Bethesda Arrow Springs",
+      "location": "100 Arrow Springs Blvd, Lebanon, OH 45036",
+      "phone": "513-569-6293",
+      "sections": [
+        "health"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/trihealth-bethesda-arrow-springs-4925308",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925195",
+      "name": "TroGo Pretzels, Doughnuts, and Drinks",
+      "location": "292 Kensington Dr, Clarksville, OH 45113",
+      "phone": "937-414-6323",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/trogo-pretzels-doughnuts-and-drinks-4925195",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925532",
+      "name": "Tronis Italian Bistro",
+      "location": "",
+      "phone": "513-409-5340",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/tronis-italian-bistro-4925532",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925290",
+      "name": "Trovato La Gioia",
+      "location": "9 B North Broadway, Lebanon, OH 45036",
+      "phone": "937-367-2943",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/trovato-la-gioia-4925290",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925203",
+      "name": "True Step LLC",
+      "location": "1105 S US RT 42, Lebanon, OH 45036",
+      "phone": "513-933-0933",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/true-step-llc-4925203",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925494",
+      "name": "Turtle Creek Detail (Warrior Wash)",
+      "location": "534 E Main Street, Lebanon, OH 45036",
+      "phone": "513-807-0077",
+      "sections": [
+        "auto"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/turtle-creek-detail-warrior-wash-4925494",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925554",
+      "name": "U Shine Photobooth",
+      "location": "",
+      "phone": "513-224-9277",
+      "sections": [
+        "venues"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/u-shine-photobooth-4925554",
+      "website": "http://www.ushinephotobooth.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925396",
+      "name": "Union Village Development Company",
+      "location": "3855 Lower Market Street, Suite 100D, Lebanon",
+      "phone": "937-545-0287",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/union-village-development-company-4925396",
+      "website": "https://unionvillageohio.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925570",
+      "name": "United Roofing Systems",
+      "location": "",
+      "phone": "513-845-3293",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/united-roofing-systems-4925570",
+      "website": "https://unitedroofingsystems.net/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925496",
+      "name": "US Bank",
+      "location": "620 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-881-1776",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/us-bank-4925496",
+      "website": "https://www.usbank.com/locations/ohio/lebanon",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925262",
+      "name": "Velontra",
+      "location": "2460 Greentree Rd, Hangar 12, Lebanon, OH 45036",
+      "phone": "850-468-0805",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/velontra-4925262",
+      "website": "https://velontra.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925215",
+      "name": "Villaggio’s Italian Eatery",
+      "location": "48E Mulberry St., Lebanon, OH 45036",
+      "phone": "513-932-5355",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/villaggio-s-italian-eatery-4925215",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925414",
+      "name": "Walmart Lebanon",
+      "location": "1530 Walmart Dr, Lebanon, OH 45036",
+      "phone": "513-932-4236",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/walmart-lebanon-4925414",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925375",
+      "name": "Walther Engineering and Manufacturing Company Inc.",
+      "location": "3501 Shotwell Drive, Franklin, OH 45005",
+      "phone": "937-806-8173",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/walther-engineering-and-manufacturing-company-inc-4925375",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925322",
+      "name": "Warren County Agriculture Society",
+      "location": "P. O. Box 58, Lebanon, OH 45036",
+      "phone": "513-932-2636",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/warren-county-agriculture-society-4925322",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925260",
+      "name": "Warren County Convention and Visitors Bureau",
+      "location": "5412 Courseview Dr Ste 220, Mason, OH 45040",
+      "phone": "513-204-1900",
+      "sections": [
+        "stay"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/warren-county-convention-and-visitors-bureau-4925260",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925327",
+      "name": "Warren County Farm Bureau",
+      "location": "P.O. Box 906, Wilmington, OH 45177",
+      "phone": "513-831-5870",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/warren-county-farm-bureau-4925327",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925551",
+      "name": "Washed, Scrubbed, and Polished. A Cleaning Company. LLC",
+      "location": "",
+      "phone": "513-409-1447",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/washed-scrubbed-and-polished-a-cleaning-company-llc-4925551",
+      "website": "http://www.washedscrubbedandpolished.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4924890",
+      "name": "Waverly Advisors",
+      "location": "998 East Ridge Dr Suite J, Lebanon, OH 45036",
+      "phone": "937-446-6111",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/waverly-advisors-4924890",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925318",
+      "name": "WAWA",
+      "location": "",
+      "phone": "513-480-5551",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/wawa-4925318",
+      "website": "http://wawa.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925546",
+      "name": "Waypoint Corporate Strategy",
+      "location": "",
+      "phone": "937-728-7935",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/waypoint-corporate-strategy-4925546",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925562",
+      "name": "We Insure Legacies",
+      "location": "",
+      "phone": "513-970-2450",
+      "sections": [
+        "pro"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/we-insure-legacies-4925562",
+      "website": "http://weinsuregroup.com/agent/we-insure-legacies-agency",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925386",
+      "name": "Welch Packaging formerly Pax Corrugated Products",
+      "location": "1899 Kingsview Dr, Lebanon, OH 45036",
+      "phone": "513-932-9855",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/welch-packaging-formerly-pax-corrugated-products-4925386",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925319",
+      "name": "Whit's Frozen Custard",
+      "location": "6 S Broadway, Lebanon, OH 45036",
+      "phone": "513-228-0999",
+      "sections": [
+        "food"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/whit-s-frozen-custard-4925319",
+      "website": "https://www.whits-lebanon.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925426",
+      "name": "Whole Dog University",
+      "location": "640 N. Broadway St., Lebanon, OH 45036",
+      "phone": "513-267-5390",
+      "sections": [
+        "pets"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/whole-dog-university-4925426",
+      "website": "https://wholedoguniversity.com/",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925527",
+      "name": "Wildwater Custom Cabinetry",
+      "location": "",
+      "phone": "513-500-4359",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/wildwater-custom-cabinetry-4925527",
+      "website": "http://www.wildwatercabinetry.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925225",
+      "name": "Wm. A Natorp Co",
+      "location": "8601 Snider Rd., Mason, OH 45040",
+      "phone": "513-398-4769",
+      "sections": [
+        "farm"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/wm-a-natorp-co-4925225",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925206",
+      "name": "Wood Shed",
+      "location": "107 E. Mulberry St., Lebanon, OH 45036",
+      "phone": "513-409-5901",
+      "sections": [
+        "shop"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/wood-shed-4925206",
+      "website": "",
+      "about": "",
+      "local": true,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925302",
+      "name": "Wray Precision Products",
+      "location": "",
+      "phone": "513-228-5000",
+      "sections": [
+        "other"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/wray-precision-products-4925302",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925442",
+      "name": "XYZ Exteriors",
+      "location": "",
+      "phone": "513-409-3972",
+      "sections": [
+        "home"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/xyz-exteriors-4925442",
+      "website": "http://xyzexteriors.com/",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    },
+    {
+      "id": "chamber-4925288",
+      "name": "YMCA Camp Kern",
+      "location": "5291 SR 350, Oregonia, OH 45054",
+      "phone": "513-932-3756",
+      "sections": [
+        "fun"
+      ],
+      "kinds": [],
+      "source": "https://business.lebanonchamber.org/member-directory/Details/ymca-camp-kern-4925288",
+      "website": "",
+      "about": "",
+      "local": false,
+      "from": "chamber"
+    }
+  ]
 }
