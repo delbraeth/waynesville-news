@@ -76,7 +76,7 @@ up close.
 | # | File | Place | Notes |
 |---|------|-------|-------|
 | 36 | ours-mainstreet-1 | Main Street, downtown Waynesville | Storefront row, wide, cars blurred, no readable plates |
-| 37 | ours-gazebo-1 | The gazebo on Main Street | Plain and decorated for Christmas, if possible |
+| 37 | ours-gazebo-1 | The gazebo on Main Street | **Have it** (decorated for Christmas, Nov. 2026). A plain, year-round shot is still wanted |
 | 38 | ours-caesarcreek-1 | Caesar Creek Lake | Lake and shoreline from a public overlook |
 | 39 | ours-caesarcreek-2 | Caesar Creek trails or beach | Seasonal |
 | 40 | ours-whs-1 | Waynesville High School / WLS campus | Building exterior from the street, no students |
@@ -89,7 +89,7 @@ up close.
 | 47 | flood-clint-fultz-1 | Flooding at county parks | **Have it** (thumbnail; only for stories about that flood) |
 
 ## Received so far
-See `photos/index.json`. Full size: soccer-1, ours-football-night-1 (Friday night under the lights), ours-caesarcreek-1 (covers #38), festival-sauerkraut-1 (cropped so no faces are prominent). Logo: spartans-helmet (SVG + PNG; sports slides only). Thumbnails waiting on full-size originals: football-1, gliders-1, renfest-1, flood-clint-fultz-1, ours-stadium-1 (covers #41), ours-museum-1 (Museum at the Friends Home), airshow-1 (air show). Still to come as files: the bull rider (rodeo-1), Corwin M. Nixon Covered Bridge, the trilobite (Caesar Creek fossils).
+See `photos/index.json`. Full size: soccer-1, ours-football-night-1 (Friday night under the lights), ours-caesarcreek-1 (covers #38), festival-sauerkraut-1 (cropped so no faces are prominent), ours-museum-1 (Museum at the Friends Home, 1280 px) and ours-gazebo-1 (covers #37, Christmas decorations, 1280 px). Logo: spartans-helmet (SVG + PNG; sports slides only). Thumbnails waiting on full-size originals: football-1, gliders-1, renfest-1, flood-clint-fultz-1, ours-stadium-1 (covers #41), airshow-1 (air show). Still to come as files: the bull rider (rodeo-1), Corwin M. Nixon Covered Bridge, the trilobite (Caesar Creek fossils).
 
 ## Skip these on purpose
 - **Obituaries:** never illustrate them.
