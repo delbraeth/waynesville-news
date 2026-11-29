@@ -105,3 +105,28 @@ editor, a different source, or permission).
   schools, the Warren County Post and county sources.
 - **Watch for:** Lebanon, PA/OR/TN and the separate village of South Lebanon
   show up in every search. Filter by "Warren County" or "45036".
+
+## Decision (editor, 2026-11-29): one codebase, many towns
+
+Lebanon will be built on the same codebase as Waynesville, not a copy, so
+more Warren County towns (Franklin next, possibly) can be added the same way.
+Rough plan, nothing started yet:
+
+1. **Per-town settings:** a town file with name, domain, masthead, map
+   center, ZIP codes, school district, city and township sources, email list,
+   podcast, YouTube and Facebook IDs. Everything now hard-coded as
+   "Waynesville", "Wayne Local", "Corwin" or "Wayne Township" (about 86 of 125
+   code files) reads from it instead.
+2. **Shared county layer:** commissioners, roads, prosecutor, permits,
+   elections, the transportation plan and tourism are fetched once and used
+   by every town.
+3. **Town source plugins:** each town lists which fetchers it uses (council
+   minutes, school news, library calendar, township and so on), so a new
+   town is mostly settings plus any new parser its sites need.
+4. **Per-town data and builds:** each town's events, directory, organizations
+   and stories in its own folder; one build per town, each deployed to its
+   own domain (waynesville.news, lebanonoh.news, …).
+5. **Per-town daily routine and workflows:** the same daily pipeline (brief,
+   email, audio, video, feeds) run once per town, with its own schedule.
+6. **Waynesville first, unchanged:** do the conversion with Waynesville as
+   the only town and check that its output is identical. Then add Lebanon.
