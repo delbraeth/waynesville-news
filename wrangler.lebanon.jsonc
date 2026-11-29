@@ -1,0 +1,9 @@
+// Lebanon's site (lebanonoh.news): the same repo built with TOWN=lebanon,
+// deployed as its own Worker. Waynesville's is wrangler.jsonc. See DEPLOY.md §7.
+{
+  "name": "lebanon-news",
+  "compatibility_date": "2026-08-01",
+  "assets": {
+    "directory": "./dist"
+  }
+}

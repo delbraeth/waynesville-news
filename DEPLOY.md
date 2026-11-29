@@ -111,3 +111,29 @@ Two ways to set up the Zap action:
 
 The older `https://waynesville.news/rss.xml` (briefs and stories, no images) stays as the general feed.
 If either feed's URL or item format changes, check the Zap still fires.
+
+## 7. A second town (Lebanon, lebanonoh.news)
+
+Every town is built from this same repo (src/data/towns.json). Each one is its
+own Cloudflare Worker with its own domain; Waynesville's settings above don't
+change.
+
+1. **Workers & Pages → Create → Import a repository →** this repo, branch `main`.
+2. **Project name:** `lebanon-news` (must match `wrangler.lebanon.jsonc`).
+3. **Build command:** `npm run build`
+4. **Deploy command:** `npx wrangler deploy --config wrangler.lebanon.jsonc`
+5. **Non-production branch deploy command:**
+   `npx wrangler versions upload --config wrangler.lebanon.jsonc`
+6. **Settings → Build → Variables:** add `TOWN` = `lebanon` (build variable,
+   not a runtime variable). Without it the build makes Waynesville's site.
+7. **Settings → Domains & Routes → Add → Custom domain:** `lebanonoh.news`
+   (and `www.lebanonoh.news` if wanted). Cloudflare adds the DNS record itself
+   because the domain's DNS is already on Cloudflare.
+
+Until launch, Lebanon's `town.json` has `hidden: true`: robots.txt blocks every
+crawler, every page says noindex, and a "Preview" banner shows. Set it to
+`false` on launch day.
+
+Check after the first deploy: `https://lebanonoh.news/robots.txt` should read
+`Disallow: /`, and the home page should say "Lebanon News" with the Preview
+banner. If it shows Waynesville, the `TOWN` variable is missing.
