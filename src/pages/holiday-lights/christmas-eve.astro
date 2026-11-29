@@ -1,4 +1,5 @@
 ---
+import town, { areaList } from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
 import HolidayHeader from "../../components/HolidayHeader.astro";
 import lights from "../../data/holiday-lights.json";
@@ -12,7 +13,7 @@ const churchMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponen
 ---
 <Base
   title="Christmas Eve Services · Holiday Guide · Waynesville News"
-  description="Christmas Eve church services in Waynesville, Corwin and Wayne Township, Ohio, by time, with links to each church."
+  description={`Christmas Eve church services in ${areaList()}, ${town.state}, by time, with links to each church.`}
   showInfoBar={false}
   noindex={services.length === 0}
   jsonLd={services.length ? itemList(services.map((s) => serviceEvent(s, year))) : undefined}

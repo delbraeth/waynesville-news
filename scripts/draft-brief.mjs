@@ -15,7 +15,7 @@ import { isFridayET, buildWeekendPlanner } from "./lib/weekend-planner.mjs";
 import { isWednesdayET, pickFeature, featureSection } from "./lib/what-we-do.mjs";
 import { isScheduleChange, CLOSING_WINDOW_HOURS } from "./lib/closings.mjs";
 import town from "./lib/town.mjs";
-const SCH = town.schools, ATH = town.schools.athletics;
+const SCH = town.schools, ATH = town.schools.athletics, GOV = town.government;
 const NWS_URL = `https://forecast.weather.gov/MapClick.php?lat=${town.center.lat}&lon=${town.center.lon}`;
 
 const root = new URL("..", import.meta.url);
@@ -190,8 +190,8 @@ const SOURCES = {
   ],
   "Local Government": [
     "Commissioners agendas/minutes — https://commissioners.warrencountyohio.gov/News/AgendaMinutes/Index",
-    "Village of Waynesville — https://www.villageofwaynesville.org/news/ and /meetings/",
-    "Wayne Township (covers Waynesville & Corwin) — https://waynetwpwarrencooh.gov/board-of-trustees/",
+    `${GOV.city.name} — ${GOV.city.newsUrl} and /meetings/`,
+    `${GOV.township.name} (covers ${GOV.township.covers}) — ${GOV.township.url}`,
   ],
   "Around Town": [
     "Chamber — https://www.waynesvilleohio.com/ · Merchants — https://waynesvilleshops.com/",
@@ -201,7 +201,7 @@ const SOURCES = {
     "Caesar Creek State Park — https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/caesar-creek-state-park",
   ],
   "Public Safety": [
-    "Wayne Township Fire Department (Waynesville, Corwin, Wayne Twp., Oregonia) — https://waynetwpwarrencooh.gov/fire-department/ · Facebook: https://www.facebook.com/waynetownshipus",
+    `${GOV.township.fire.name} (${GOV.township.fire.area}) — ${GOV.township.fire.url} · Facebook: ${GOV.township.facebook}`,
     "Sheriff — https://sheriff.warrencountyohio.gov/",
     "Prosecutor press — https://prosecutor.warrencountyohio.gov/Public/Press/Index",
   ],

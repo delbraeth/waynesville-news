@@ -1,4 +1,5 @@
 ---
+import town, { areaList } from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
 import HolidayHeader from "../../components/HolidayHeader.astro";
 import photoData from "../../data/holiday-photos.json";
@@ -27,12 +28,12 @@ const photoMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent
 ---
 <Base
   title="Neighborhood Lights · Holiday Guide · Waynesville News"
-  description="Reader photos of decorated homes and businesses in Waynesville, Corwin and Wayne Township, Ohio, and how to share yours."
+  description={`Reader photos of decorated homes and businesses in ${areaList()}, ${town.state}, and how to share yours.`}
   showInfoBar={false}
 >
   <div class="reading">
     <HolidayHeader title="Neighborhood Lights" current="photos">
-      Decorated homes and businesses around Waynesville, Corwin and Wayne Township, sent in by readers.
+      Decorated homes and businesses around {areaList()}, sent in by readers.
     </HolidayHeader>
 
     <section class="dir-group" id="photos">

@@ -1,4 +1,5 @@
 ---
+import town from "../lib/town.js";
 import { getPublicBriefs } from "../lib/briefs.js";
 import site from "../data/site.json";
 import supporters from "../data/supporters.json";
@@ -25,9 +26,9 @@ const hasOrgs = orgData.items.length > 0;
   <div class="inner">
     <div class="cols">
       <div>
-        <p class="brand">Waynesville News</p>
+        <p class="brand">{town.siteName}</p>
         <p class="muted small">
-          Independent, hyperlocal coverage of Waynesville, Corwin &amp; Warren County —
+          Independent, hyperlocal coverage of {town.footerArea} —
           schools first, plus the events that make this place worth living in.
         </p>
         <p class="small"><strong>Our promise:</strong> every item sourced and linked. <a href="/about/#no-ads">No targeted ads, no algorithm.</a>

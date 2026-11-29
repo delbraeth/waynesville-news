@@ -11,6 +11,7 @@
 // route is only open to partner hosting companies.
 import { getCollection } from "astro:content";
 import audioIndex from "../data/audio-index.json";
+import town, { areaList } from "../lib/town.js";
 import { videoFor, wantsVideo, pastVideoDeadline } from "../lib/video.js";
 
 const esc = (s = "") =>
@@ -60,7 +61,7 @@ export async function GET(context) {
   });
 
   const about =
-    "Waynesville, Ohio's Daily Brief in about three minutes: schools, local government, events and what's happening around town in Waynesville, Corwin and Wayne Township. Every edition, with links to every source, is at waynesville.news.";
+    `${town.name}, ${town.state}'s Daily Brief in about three minutes: schools, local government, events and what's happening around town in ${areaList()}. Every edition, with links to every source, is at ${town.domain}.`;
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="/podcast.xsl"?>

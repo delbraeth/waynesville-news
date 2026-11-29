@@ -1,4 +1,5 @@
 ---
+import town, { areaList } from "../lib/town.js";
 // News tip form. Like /events/submit/, it builds an email in the reader's own
 // mail app (mailto:): no server, no third-party form service, nothing stored.
 import Base from "../layouts/Base.astro";
@@ -6,7 +7,7 @@ import Base from "../layouts/Base.astro";
 const EDITOR = "editor@waynesville.news";
 const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("News tip")}`;
 ---
-<Base title="Send a Tip · Waynesville News" description="Send the Waynesville News a news tip: something happening in Waynesville, Corwin or Wayne Township that people should know about." showInfoBar={false}>
+<Base title={`Send a Tip · ${town.siteName}`} description={`Send the ${town.siteName} a news tip: something happening in ${areaList("or")} that people should know about.`} showInfoBar={false}>
   <div class="reading">
     <p class="kicker">Tips</p>
     <h1>Send a tip</h1>

@@ -1,23 +1,21 @@
 // schema.org structured data (JSON-LD) so search engines can show events and
 // articles as rich results. Built only from fields already published on the
 // page — nothing here adds facts the reader can't see.
-const SITE = "https://waynesville.news";
+import town from "./town.js";
+
+const SITE = town.siteUrl;
 const abs = (u) => (u ? new URL(u, SITE).toString() : undefined);
 
 export const publisher = {
   "@type": "NewsMediaOrganization",
   "@id": `${SITE}/#org`,
-  name: "Waynesville News",
+  name: town.siteName,
   url: `${SITE}/`,
   logo: { "@type": "ImageObject", url: `${SITE}/podcast-cover.jpg`, width: 3000, height: 3000 },
-  description: "Daily local news for Waynesville, Ohio, Corwin and Wayne Township: schools, local government, events, businesses and community.",
-  email: "editor@waynesville.news",
-  areaServed: [
-    { "@type": "City", name: "Waynesville", address: { "@type": "PostalAddress", addressLocality: "Waynesville", addressRegion: "OH", postalCode: "45068", addressCountry: "US" } },
-    { "@type": "AdministrativeArea", name: "Wayne Township, Warren County, Ohio" },
-    { "@type": "City", name: "Corwin, Ohio" },
-  ],
-  sameAs: ["https://www.facebook.com/WaynesvilleNews/"],
+  description: town.publisher.description,
+  email: town.publisher.email,
+  areaServed: town.publisher.areaServed,
+  sameAs: [town.publisher.facebook],
   publishingPrinciples: `${SITE}/about/`,
   correctionsPolicy: `${SITE}/corrections/`,
 };
