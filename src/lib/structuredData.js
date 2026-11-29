@@ -36,7 +36,7 @@ export function newsArticle({ title, dek, date, updated, url, image }) {
     image: [abs(image || "/og.png")],
     inLanguage: "en-US",
     isAccessibleForFree: true,
-    author: { "@type": "Organization", name: "Waynesville News", url: `${SITE}/` },
+    author: { "@type": "Organization", name: town.siteName, url: `${SITE}/` },
     publisher,
   };
 }
@@ -74,7 +74,7 @@ export const website = {
     {
       "@type": "WebSite",
       "@id": `${SITE}/#website`,
-      name: "Waynesville News",
+      name: town.siteName,
       url: `${SITE}/`,
       inLanguage: "en-US",
       publisher: { "@id": `${SITE}/#org` },

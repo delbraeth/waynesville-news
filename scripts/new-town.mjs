@@ -68,12 +68,20 @@ for (const f of files) {
   if (existsSync(out)) { plan.push(`keep    ${entry.data}/${f} (already there)`); continue; }
   const src = JSON.parse(readFileSync(join(ROOT, template.data, f), "utf8"));
   plan.push(`write   ${entry.data}/${f}`);
-  // Readings, not settings: a new town starts with none.
-  if (f === "audio.json") src.enabled = false; // turned on when the town's audio is ready
-  if (f === "weather.json") for (const k of Object.keys(src)) if (k !== "_note" && !Array.isArray(src[k])) src[k] = null;
+  let data;
+  if (f === "copy.json") {
+    // Page wording names the template town's own places even where it doesn't
+    // say the town's name: a new town starts with none and writes its own.
+    data = { _note: src._note };
+  } else {
+    if (f === "audio.json") src.enabled = false; // turned on when the town's audio is ready
+    // Readings, not settings: a new town starts with none.
+    if (f === "weather.json") for (const k of Object.keys(src)) if (k !== "_note" && !Array.isArray(src[k])) src[k] = null;
+    data = empty(src);
+  }
   if (!dry) {
     mkdirSync(join(ROOT, entry.data), { recursive: true });
-    writeFileSync(out, JSON.stringify(empty(src), null, 2) + "\n");
+    writeFileSync(out, JSON.stringify(data, null, 2) + "\n");
   }
 }
 for (const sub of ["briefs", "stories", "audio"]) {

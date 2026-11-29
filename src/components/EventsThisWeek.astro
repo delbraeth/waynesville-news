@@ -1,5 +1,6 @@
 ---
 import SeasonalGuide from "./SeasonalGuide.astro";
+import town from "../lib/town.js";
 import { upcomingEvents } from "../lib/events.js";
 
 interface Props { limit?: number; heading?: boolean; }
@@ -14,7 +15,7 @@ const upcoming = upcomingEvents().filter((e) => !e._feed || feedShown++ < 2).sli
   {heading && (
     <>
       <p class="kicker">Events</p>
-      <h2>This Week Around Waynesville</h2>
+      <h2>This Week Around {town.name}</h2>
       <p class="muted small">
         From the rodeo to the trail — what’s happening in and around town.
       </p>

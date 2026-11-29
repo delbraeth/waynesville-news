@@ -1,5 +1,5 @@
 ---
-import town from "../lib/town.js";
+import town, { copy } from "../lib/town.js";
 // Walking, hiking and running trails near Waynesville. Hand-kept facts in
 // src/data/trails.json (sections of items, each with a source and a verified
 // date, like visit.json); a section may also carry a `trails` table copied
@@ -26,16 +26,15 @@ const facts = (it: Item) => [it.length, it.surface, it.difficulty].filter(Boolea
 ---
 <Base
   title={`Walking, Hiking & Running Trails near ${town.name}, ${town.state} · ${town.siteName}`}
-  description="Trails for walking, hiking and running in and near Waynesville, Ohio: the paved Little Miami Scenic Trail from Corwin, Caesar Creek State Park's hiking trails with lengths and blaze colors, Hisey Park, Bill Yeck Park, Sweet Arrow Reserve, Oak Grove Park and more."
+  description={copy.descriptions?.trails || `Trails for walking, hiking and running in and near ${town.name}, ${town.state}, with lengths and surfaces from each park's own website.`}
   showInfoBar={false}
 >
   <div class="reading">
     <p class="kicker">Get outside</p>
-    <h1>Trails near Waynesville</h1>
-    <p class="dek">
-      Where to walk, hike and run: a flat paved rail-trail next door in Corwin, lake and gorge trails at Caesar Creek,
-      and park trails a short drive away in Centerville, Sugarcreek and Springboro.
-    </p>
+    <h1>Trails near {town.name}</h1>
+    {copy.trails?.dekHtml && <p class="dek">
+      <Fragment set:html={copy.trails.dekHtml} />
+    </p>}
     <p class="small">
       Facts come from each park's own website or trail map and show when we last checked them (updated {fmt(data.updated)}).
       Trails can close for weather, flooding or repairs, so check before you go.
@@ -95,7 +94,7 @@ const facts = (it: Item) => [it.length, it.surface, it.difficulty].filter(Boolea
 
     <p class="small">
       Know a trail we're missing, or see something out of date? <a href="/tips/">Send us a tip</a>. Planning a day in town?
-      See <a href="/visit/">Visiting Waynesville</a>.
+      See <a href="/visit/">Visiting {town.name}</a>.
     </p>
   </div>
 </Base>

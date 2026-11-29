@@ -9,7 +9,7 @@ const dateFmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric"
 ---
 <Base
   title={`Stories · ${town.siteName}`}
-  description="In-depth local stories and explainers from the Waynesville News."
+  description={`In-depth local stories and explainers from the ${town.siteName}.`}
   showInfoBar={false}
 >
   <div class="reading">
@@ -31,7 +31,7 @@ const dateFmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric"
     )}
 
     <p class="callout">
-      Have a story we should be looking into? <a href="mailto:editor@waynesville.news?subject=Story%20tip">Email the editor</a>.
+      Have a story we should be looking into? <a href={`mailto:${town.publisher.email}?subject=Story%20tip`}>Email the editor</a>.
     </p>
   </div>
 </Base>

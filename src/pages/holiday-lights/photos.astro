@@ -1,5 +1,5 @@
 ---
-import town, { areaList } from "../../lib/town.js";
+import town, { areaList, copy } from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
 import HolidayHeader from "../../components/HolidayHeader.astro";
 import photoData from "@data/holiday-photos.json";
@@ -18,12 +18,12 @@ const photoBody = [
   "Home or business:",
   "Business name (businesses only):",
   "Short message to show with your photo (optional, like \"Happy holidays from the Smiths\"):",
-  "Town or neighborhood to show (like Waynesville, Corwin, Lytle, Mount Holly, Wayne Township or your subdivision; no street or address):",
-  "ZIP code (must be 45068):",
+  `Town or neighborhood to show (like ${copy.neighborhoods || town.name} or your subdivision; no street or address):`,
+  `ZIP code (must be ${town.localZips[0]}):`,
   "",
-  "I took these photos of my own home or business, and Waynesville News may publish them: yes",
+  `I took these photos of my own home or business, and ${town.siteName} may publish them: yes`,
 ].join("\n");
-const photoMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent("Holiday photo") + "&body=" + encodeURIComponent(photoBody);
+const photoMail = "mailto:" + town.publisher.email + "?subject=" + encodeURIComponent("Holiday photo") + "&body=" + encodeURIComponent(photoBody);
 
 ---
 <Base
@@ -49,7 +49,7 @@ const photoMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent
                 {ph.kind === "business" && ph.business && (
                   <strong>{dirLink(ph.business) ? <a href={dirLink(ph.business)}>{ph.business}</a> : ph.business}</strong>
                 )}
-                <span class="muted">{ph.place || "Waynesville"}</span>
+                <span class="muted">{ph.place || town.name}</span>
               </p>
             </li>
           ))}
@@ -65,15 +65,14 @@ const photoMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent
           The editor reviews every photo before anything is posted, and not every photo will run.
         </p>
         <ul>
-          <li><strong>Waynesville only.</strong> The home or business must be in ZIP code 45068.</li>
+          <li><strong>{town.name} only.</strong> The home or business must be in ZIP code {town.localZips[0]}.</li>
           <li><strong>Your own place.</strong> Send photos you took of your own home, yard or business.</li>
           <li><strong>Family-friendly.</strong> Nothing you wouldn't show a room full of kids.</li>
           <li><strong>Decorations, not people.</strong> Please leave out faces, especially children's, and readable house numbers and license plates.</li>
         </ul>
         <p class="small">
           Add a short holiday message if you like, such as "Happy holidays from the Smiths." For homes we never post
-          an address, street or house number, just your message and your town or neighborhood (Waynesville, Corwin,
-          Lytle, Mount Holly, Wayne Township or your subdivision). Businesses are named and linked to their listing in our <a href="/directory/">Business Directory</a>. We remove
+          an address, street or house number, just your message and your town or neighborhood ({copy.neighborhoods || town.name} or your subdivision). Businesses are named and linked to their listing in our <a href="/directory/">Business Directory</a>. We remove
           location data from every photo before it goes up, and we take a photo down any time you ask. Sending a photo
           means you're OK with us posting it here.
         </p>

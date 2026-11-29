@@ -8,23 +8,23 @@ const patreonUrl = site.patreon?.url?.trim() || "";
 const tier = site.businessSupport ?? {};
 const tierPrice = tier.price?.trim() || "";
 const tierUrl = tier.url?.trim() || patreonUrl;
-const joinMail = "mailto:editor@waynesville.news?subject=" + encodeURIComponent("Business supporter listing");
+const joinMail = "mailto:" + town.publisher.email + "?subject=" + encodeURIComponent("Business supporter listing");
 const items = (supporters.items ?? []).filter((s) => s && s.name);
 const telHref = (p: string) => "tel:" + p.replace(/[^\d+]/g, "");
 const prettyUrl = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 ---
 <Base
   title={`Supporters · ${town.siteName}`}
-  description="The local businesses that help keep the Waynesville News free and independent."
+  description={`The local businesses that help keep the ${town.siteName} free and independent.`}
   showInfoBar={false}
 >
   <div class="reading">
     <p class="kicker">Local business</p>
     <h1>Supporters</h1>
-    <p class="dek">The local businesses that help keep Waynesville News free and independent.</p>
+    <p class="dek">The local businesses that help keep {town.siteName} free and independent.</p>
 
     <div class="callout">
-      <strong>How this works.</strong> Supporters back independent local news for Waynesville.
+      <strong>How this works.</strong> Supporters back independent local news for {town.name}.
       They have no say in what we cover or how — coverage decisions are the editor's alone,
       and supporting the Brief never buys a story. This is a directory, not an endorsement.
     </div>
@@ -54,7 +54,7 @@ const prettyUrl = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/
     <div class="sp-join" id="business">
       <h3>Become a business supporter{tierPrice && <> — {tierPrice}</>}</h3>
       <p>
-        Help keep independent local news going in Waynesville. Business supporters get:
+        Help keep independent local news going in {town.name}. Business supporters get:
       </p>
       <ul>
         <li>A listing on this page: your business name, what you do, and your phone and website (whichever you'd like listed).</li>
@@ -76,7 +76,7 @@ const prettyUrl = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/
       </p>
       <p class="small">
         Patreon handles billing and emails you a receipt for each payment; you can cancel anytime from your Patreon account.
-        Waynesville News isn't a nonprofit, so support isn't tax-deductible.
+        {town.siteName} isn't a nonprofit, so support isn't tax-deductible.
       </p>
     </div>
 

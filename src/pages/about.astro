@@ -1,14 +1,15 @@
 ---
-import town from "../lib/town.js";
+import town, { copy } from "../lib/town.js";
 import Base from "../layouts/Base.astro";
 ---
-<Base title={`About · ${town.siteName}`} description="Who runs Waynesville News, how the Daily Brief is made, where our facts come from, and how to reach the editor or follow along on Facebook." showInfoBar={false}>
+<Base title={`About · ${town.siteName}`} description={`Who runs ${town.siteName}, how the Daily Brief is made, where our facts come from, and how to reach the editor or follow along on Facebook.`} showInfoBar={false}>
   <div class="reading">
     <p class="kicker">About</p>
-    <h1>Waynesville News</h1>
+    <h1>{town.siteName}</h1>
     <p class="dek">
-      Waynesville, two square miles, surrounded by reality since 1797. Schools first,
-      plus the events that make this place worth living in.
+      {town.tagline ? <>{town.tagline} Schools first,
+      plus the events that make this place worth living in.</> : <>Daily local news for {town.name}. Schools first,
+      plus the events that make this place worth living in.</>}
     </p>
 
     <h2>What makes this different</h2>
@@ -16,45 +17,45 @@ import Base from "../layouts/Base.astro";
       Warren County already has a template news feed. We aim to be better in three specific ways:
     </p>
     <ul>
-      <li><strong>Schools first.</strong> Wayne Local news and Spartans sports lead every brief — that’s what this town actually opens its phone for.</li>
-      <li><strong>A real events engine.</strong> This is a destination — the Waynesville Air Show, Fox Hollow Rodeo, the Ohio Renaissance Festival, Caesar Creek, the Little Miami Trail, Kings Island. We cover it as a curated, always-current calendar, not a scraped list.</li>
+      <Fragment set:html={copy.about?.differentHtml || `<li><strong>Schools first.</strong> ${town.schools.short} news and ${town.schools.mascot} sports lead every brief.</li>
+      <li><strong>A real events engine.</strong> We cover what's happening as a curated, always-current calendar, not a scraped list.</li>`} />
       <li><strong>Trust over volume.</strong> Every item is sourced and linked. We’d rather run five true, useful things than fifty scraped ones.</li>
     </ul>
 
     <h2 id="no-ads">No targeted ads. No algorithm.</h2>
     <p>
       There are no targeted ads here, and nothing on this site decides what you see based on who you are or what you
-      clicked last. Everyone gets the same brief, in the same order, chosen by what matters in Waynesville that day,
+      clicked last. Everyone gets the same brief, in the same order, chosen by what matters in {town.name} that day,
       not by what keeps you scrolling. Local businesses can support the site, but that never buys coverage or placement:
       the <a href="/directory/">directory</a> is free and ordered the same way for everyone.
     </p>
 
     <h2 id="how">How it’s made</h2>
     <p>
-      Each morning, sources across Waynesville, Corwin, and Warren County are gathered automatically
+      <Fragment set:html={copy.about?.sourcesHtml || `Each morning, sources across ${town.name} and Warren County are gathered automatically
       and drafted into the Daily Brief with AI assistance. Editions publish without a line-by-line human
       review, so every item links to its source — check it there, and tell us if we got something
-      wrong. Sources include Wayne Local Schools, the Village of Waynesville, the Warren County
-      Commissioners, local event venues, and the National Weather Service.
+      wrong. Sources include ${town.schools.district}, the ${town.government.city.name}, the Warren County
+      Commissioners, local event venues, and the National Weather Service.`} />
     </p>
 
     <h2>Who’s behind it</h2>
     <p>
-      Waynesville News is edited and published in Waynesville by Patrick Cassidy. Story tips,
-      corrections, and events are always welcome: <strong>editor@waynesville.news</strong>, or use the
+      <Fragment set:html={copy.about?.whoHtml || town.siteName} /> Story tips,
+      corrections, and events are always welcome: <strong>{town.publisher.email}</strong>, or use the
       <a href="/tips/">tip form</a>, the <a href="/corrections/submit/">correction form</a> or
       <a href="/events/submit/">submit an event</a>.
     </p>
-    <p>
+    {town.publisher.facebook && <p>
       Follow along on Facebook:
-      <a href="https://www.facebook.com/WaynesvilleNews/" rel="noopener">facebook.com/WaynesvilleNews</a>.
-    </p>
+      <a href={town.publisher.facebook} rel="noopener">{town.publisher.facebook.replace(/^https:\/\/www\./, "").replace(/\/$/, "")}</a>.
+    </p>}
 
     <h2>Ask the Brief</h2>
     <p>
       Wondering about a road project, a building going up, or something you heard around town?
-      <a href="mailto:editor@waynesville.news?subject=Ask%20the%20Brief">Email the editor</a> at
-      <strong>editor@waynesville.news</strong> with “Ask the Brief” in the subject line. We answer
+      <a href={`mailto:${town.publisher.email}?subject=Ask%20the%20Brief`}>Email the editor</a> at
+      <strong>{town.publisher.email}</strong> with “Ask the Brief” in the subject line. We answer
       reader questions in upcoming editions.
     </p>
 

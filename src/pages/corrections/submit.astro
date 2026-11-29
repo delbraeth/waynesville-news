@@ -4,10 +4,10 @@ import town from "../../lib/town.js";
 // ?page=<path> so the form knows which page the reader was on.
 import Base from "../../layouts/Base.astro";
 
-const EDITOR = "editor@waynesville.news";
+const EDITOR = town.publisher.email;
 const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("Correction")}`;
 ---
-<Base title={`Report a Correction · ${town.siteName}`} description="Tell the Waynesville News about a mistake: a wrong date, name, address, phone number or fact in a brief, story or listing." noindex showInfoBar={false}>
+<Base title={`Report a Correction · ${town.siteName}`} description={`Tell the ${town.siteName} about a mistake: a wrong date, name, address, phone number or fact in a brief, story or listing.`} noindex showInfoBar={false}>
   <div class="reading">
     <p class="kicker">Corrections</p>
     <h1>Report a correction</h1>

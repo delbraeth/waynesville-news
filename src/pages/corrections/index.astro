@@ -8,7 +8,7 @@ type Item = { date: string; page?: string; what: string; wrong: string; right: s
 const items = (data.items as Item[]).slice().sort((a, b) => b.date.localeCompare(a.date));
 const fmt = (iso: string) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 ---
-<Base title={`Corrections · ${town.siteName}`} description="How Waynesville News corrects mistakes, and a public log of every correction to a brief, story, listing or page." showInfoBar={false}>
+<Base title={`Corrections · ${town.siteName}`} description={`How ${town.siteName} corrects mistakes, and a public log of every correction to a brief, story, listing or page.`} showInfoBar={false}>
   <div class="reading">
     <p class="kicker">About</p>
     <h1>Corrections</h1>
@@ -17,7 +17,7 @@ const fmt = (iso: string) => new Date(iso + "T12:00:00").toLocaleDateString("en-
     <section id="policy" class="corr-sec">
       <h2>Our policy</h2>
       <ul class="corr-policy">
-        <li><strong>We fix errors of fact</strong>: a wrong date, time, name, address, phone number, number or claim. Report one with the <a href="/corrections/submit/">correction form</a> or by email to <a href="mailto:editor@waynesville.news?subject=Correction">editor@waynesville.news</a>.</li>
+        <li><strong>We fix errors of fact</strong>: a wrong date, time, name, address, phone number, number or claim. Report one with the <a href="/corrections/submit/">correction form</a> or by email to <a href={`mailto:${town.publisher.email}?subject=Correction`}>{town.publisher.email}</a>.</li>
         <li><strong>We check before we change.</strong> We confirm the fix against the original source or a second one, usually the same day.</li>
         <li><strong>We don't fix things silently.</strong> Every correction that changes meaning is listed below. When it's in a Daily Brief or a story, a correction note is added at the end of that page too.</li>
         <li><strong>Listings change all the time.</strong> Updating a phone number or hours because a business changed them isn't a correction. Fixing something we had wrong is.</li>

@@ -1,20 +1,19 @@
 ---
-import town from "../lib/town.js";
+import town, { copy } from "../lib/town.js";
 import Base from "../layouts/Base.astro";
 import SectionFeed from "../components/SectionFeed.astro";
 import { sectionFeed } from "../lib/sections.js";
 
 const sources = [
   { name: "Warren County Auditor — Property Transfers", href: "https://auditor.warrencountyohio.gov/RealEstate/TransfersAndConveyance/Index", what: "property sales & conveyances" },
-  { name: "Waynesville Area Chamber of Commerce", href: "https://www.waynesvilleohio.com/", what: "new businesses, member news" },
-  { name: "Waynesville Merchants Association", href: "https://waynesvilleshops.com/", what: "downtown shops, the antiques district" },
+  ...(copy.aroundTown ?? []),
 ];
 
 // "Business spotlight" = free, editorial profiles of local businesses (coverage,
 // not sponsorship — paid supporters live on /supporters/ and never mix in here).
 const items = await sectionFeed(["Around town", "Business spotlight"], { limit: 20 });
 ---
-<Base title={`Around Town · ${town.siteName}`} description="Around town in Waynesville, Ohio: downtown shops and merchants, festivals and community news, from every Daily Brief." showInfoBar={false}>
+<Base title={`Around Town · ${town.siteName}`} description={`Around town in ${town.name}, ${town.state}: downtown shops and merchants, festivals and community news, from every Daily Brief.`} showInfoBar={false}>
   <SectionFeed
     title="Around Town"
     kicker="Section"

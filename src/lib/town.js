@@ -5,7 +5,7 @@
 //
 // Paths are resolved from the working directory, which is the repository root
 // for `npm run …`, the Astro build and the GitHub Actions.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
@@ -40,6 +40,10 @@ export const contentFile = (rel) => pathToFileURL(contentFilePath(rel));
 
 const town = JSON.parse(readFileSync(dataPath("town.json"), "utf8"));
 export default town;
+
+// Per-town page wording that names the town's own places (copy.json in the
+// town's data folder; see its _note). Empty for a town that has none yet.
+export const copy = existsSync(dataPath("copy.json")) ? JSON.parse(readFileSync(dataPath("copy.json"), "utf8")) : {};
 
 // "<town> area" test: a venue or address that names one of the town's places
 // or ZIP codes. `extra` adds places that count only in that context.

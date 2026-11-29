@@ -1,5 +1,5 @@
 ---
-import town from "../lib/town.js";
+import town, { copy } from "../lib/town.js";
 // Visiting Waynesville: a day-tripper's guide. Hand-kept facts in
 // src/data/visit.json (same shape as resources.json: sections of items, each
 // with a source and a verified date). The "plan your day" links and the
@@ -26,11 +26,11 @@ const mapHref = (a: string) => "https://www.google.com/maps/search/?api=1&query=
 const count = (id: string) => directory.items.filter((i) => i.local && i.sections.includes(id)).length;
 const plan = [
   { href: "/events/?when=weekend", title: "This weekend", text: "What's on Friday through Sunday, in town and nearby." },
-  { href: "/directory/#food", title: "Where to eat", text: `${count("food")} restaurants, cafes and spots in the Waynesville area.` },
-  { href: "/directory/#shop", title: "Shops & antiques", text: `${count("shop")} shops in the Waynesville area, many on Main Street.` },
+  { href: "/directory/#food", title: "Where to eat", text: `${count("food")} restaurants, cafes and spots in the ${town.name} area.` },
+  { href: "/directory/#shop", title: "Shops & antiques", text: `${count("shop")} ${copy.visit?.shopsTile || `shops in the ${town.name} area.`}` },
   { href: "/directory/#stay", title: "Places to stay", text: "Historic inns, a guest house, campgrounds and nearby hotels." },
   { href: "/visit/#more", title: "Saturday-night rodeo", text: "Fox Hollow Rodeo, every Saturday at 6 p.m., year round." },
-  { href: "/trails/", title: "Trails", text: "Walk, hike or run: the Little Miami Scenic Trail and Caesar Creek's trails." },
+  { href: "/trails/", title: "Trails", text: copy.visit?.trailsTile || "Where to walk, hike or run." },
   { href: "/holiday-lights/", title: "Holiday Lights", text: "Light displays and holiday events, in season." },
 ];
 
@@ -42,16 +42,15 @@ const soon = upcomingEvents()
 ---
 <Base
   title={`Visiting ${town.name}, ${town.state} · ${town.siteName}`}
-  description="Plan a day in Waynesville, Ohio: getting here and parking, Main Street shops and antiques, where to eat, the Little Miami Scenic Trail, Caesar Creek State Park and the festivals worth planning around."
+  description={copy.descriptions?.visit || `Plan a day in ${town.name}, ${town.state}: getting here and parking, shops, where to eat, trails and the festivals worth planning around.`}
   showInfoBar={false}
 >
   <div class="reading">
     <p class="kicker">Visit</p>
-    <h1>Visiting Waynesville</h1>
-    <p class="dek">
-      A historic village between Dayton and Cincinnati: antiques and shops on Main Street, the Little Miami Scenic Trail,
-      Caesar Creek State Park next door, and festivals worth the drive.
-    </p>
+    <h1>Visiting {town.name}</h1>
+    {copy.visit?.dekHtml && <p class="dek">
+      <Fragment set:html={copy.visit.dekHtml} />
+    </p>}
     <p class="small">
       Facts come from each place's own website and show when we last checked them (updated {fmt(data.updated)}).
       Hours change by season, so check before you go.
@@ -119,7 +118,7 @@ const soon = upcomingEvents()
     ))}
 
     <p class="small">
-      Live here? See <a href="/resources/">Living in Waynesville</a>. Get the <a href="/briefs/">Daily Brief</a> for what's
+      Live here? See <a href="/resources/">Living in {town.name}</a>. Get the <a href="/briefs/">Daily Brief</a> for what's
       happening each morning.
     </p>
   </div>
