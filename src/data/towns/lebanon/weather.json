@@ -1,0 +1,12 @@
+{
+  "_note": "Auto-refreshed from the NWS API (api.weather.gov, ILN/Wilmington office).",
+  "location": null,
+  "tempF": null,
+  "condition": null,
+  "periodName": null,
+  "highF": null,
+  "lowF": null,
+  "outlook": [],
+  "alerts": [],
+  "updated": null
+}

@@ -3,16 +3,16 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync } from 'node:fs';
 import rehypeMenu from './src/lib/rehype-menu.mjs';
-import townSettings, { DATA_DIR, COUNTY_DIR } from './src/lib/town.js';
+import townSettings, { DATA_DIR, COUNTY_DIR, dataFile } from './src/lib/town.js';
 
-const readJson = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
+const readJson = (file) => JSON.parse(readFileSync(dataFile(file), 'utf8'));
 
 // Utility pages carry <meta name="robots" content="noindex"> (Base.astro's
 // `noindex` prop); keep them out of the sitemap too.
 const NOINDEX = new Set(['/search/', '/events/submit/', '/corrections/submit/']);
 // The Christmas Eve page is noindexed while no church has this season's services.
-const season = readJson('./src/data/holiday-lights.json').season?.label;
-const hasChristmasEve = (readJson('./src/data/churches.json').items ?? [])
+const season = readJson('holiday-lights.json').season?.label;
+const hasChristmasEve = (readJson('churches.json').items ?? [])
   .some((c) => c.christmasEve?.year === season && (c.christmasEve.services ?? []).length);
 if (!hasChristmasEve) NOINDEX.add('/holiday-lights/christmas-eve/');
 

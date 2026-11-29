@@ -1,0 +1,6 @@
+{
+  "_note": "Volunteer board (/volunteer/). Hand-kept. \"ongoing\": standing ways to help. An entry with \"org\" names a group in organizations.json and shows that group's howToHelp line, linked to its Community listing; an entry without \"org\" carries its own name, what, link, source and verified date. Give each a \"kind\": hands-on, donate, youth or seniors. \"needs\": specific asks ({title, org, what, how, link, added: YYYY-MM-DD, until?: YYYY-MM-DD, source}). An ask shows for 14 days from \"added\", then hides itself (editor, 2026-11-29); give it \"until\" only when the group or the editor states an end date, and it shows through that date instead. Events in events.json tagged \"volunteer\" also appear under Current asks until they end. Public organizational contacts first. An officer may be named as a contact when the group itself publishes the name for that ask (editor's rule, 2026-11-15); never name other volunteers or any child.",
+  "updated": "",
+  "ongoing": [],
+  "needs": []
+}

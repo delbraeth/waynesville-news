@@ -1,0 +1,5 @@
+{
+  "_note": "Walking, hiking and running trails in and near Waynesville, shown on /trails/. Every fact comes from the trail owner's own page or map (listed in `source`) and carries the date it was checked (`verified`). Fields: name, what (for readers), optional length, difficulty, surface, blaze, uses (any of walk, hike, run, bike, horse), address, website, links [{label,url}], source [urls], verified (YYYY-MM-DD). Trails in a section's optional `trails` table use name/length/difficulty/blaze only. Never guess a length, hour or rule; leave it out and point readers to the source. Not yet included because their official pages could not be checked: Fort Ancient Earthworks (Ohio History Connection site refuses automated fetches) and Spring Valley Wildlife Area (ODNR page moved; boardwalk status unconfirmed).",
+  "updated": "",
+  "sections": []
+}

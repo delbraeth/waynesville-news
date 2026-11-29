@@ -1,0 +1,4 @@
+{
+  "_note": "One entry per recorded daily brief, written by the daily-audio workflow. url is the MP3; seconds is approximate; bytes is the file size (needed by the podcast feed). The brief page shows a Listen player and the podcast feed lists an episode when its date is here. Do not edit by hand except to remove a bad recording.",
+  "items": {}
+}

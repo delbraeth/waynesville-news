@@ -1,0 +1,8 @@
+{
+  "_note": "Hand-kept from the Wayne Local School District 2026-27 calendar (board approved 4/2025), read from the PDF on 2026-11-07: https://www.wayne-local.com/media/user/calendars-latest/School%20Calendar%202026-27%20Approved%204-2025.pdf. Covers dates the district hasn't put on its Google Calendar yet; where both list a day, src/lib/schools.js prefers the Google Calendar (src/data/school-calendar.json, refreshed daily). Shaded days in the PDF: yellow = No School - Holiday, blue = No School; Break/Day Off, gray = Conference Exchange Day, orange = Teacher Professional Day. Update each spring from the next year's approved calendar.",
+  "source": "",
+  "schoolYear": "2026-27",
+  "firstDay": "",
+  "lastDay": "",
+  "items": []
+}
