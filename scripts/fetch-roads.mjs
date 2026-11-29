@@ -16,11 +16,12 @@
 // Descriptions are ODOT's own text, reproduced verbatim (trimmed to length).
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import town from "./lib/town.mjs";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 
 const OUT = new URL("../src/data/roads.json", import.meta.url);
 const UA = { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" };
-const CENTER = { lat: 39.5287, lon: -84.0891 }; // Waynesville village center
+const CENTER = town.center; // the town center (src/data/town.json)
 const RADIUS_MI = 8;
 const ENGINEER_URL = "https://engineer.warrencountyohio.gov/Information/NewsReleases/Index";
 const ENGINEER_BASE = "https://engineer.warrencountyohio.gov";

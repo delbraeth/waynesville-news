@@ -1,0 +1,14 @@
+{
+  "_note": "Per-town settings (editor's decision 2026-11-29: one codebase for Waynesville, Lebanon and later towns). Everything that names this town or is specific to it moves here over the coming PRs, so another town is mostly a different copy of this file. Read by the site through src/lib/town.js and by scripts through scripts/lib/town.mjs. localPlaces and localZips decide what counts as \"<town> area\" (directory listings, events); eventsLocalExtra adds places that count only for events. center is the point for the weather forecast, road-work radius and sunrise times.",
+  "id": "waynesville",
+  "name": "Waynesville",
+  "siteName": "Waynesville News",
+  "domain": "waynesville.news",
+  "siteUrl": "https://waynesville.news",
+  "tagline": "Waynesville, two square miles, surrounded by reality since 1797.",
+  "timezone": "America/New_York",
+  "center": { "lat": 39.5287, "lon": -84.0891 },
+  "localPlaces": ["waynesville", "corwin", "harveysburg", "oregonia", "ridgeville", "lytle", "mount holly", "crosswick"],
+  "localZips": ["45068", "45054", "45065"],
+  "eventsLocalExtra": ["caesar creek"]
+}

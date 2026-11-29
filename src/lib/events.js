@@ -4,6 +4,7 @@
 // disappears on its own once the season is over. Tag community trick-or-treats,
 // trunk-or-treats and treat walks open to kids, not haunted attractions.
 import eventsData from "../data/events.json";
+import town, { localRegex } from "./town.js";
 import libraryData from "../data/library-events.json";
 import caesarData from "../data/caesar-creek-events.json";
 
@@ -13,7 +14,7 @@ export const TRICK_OR_TREAT = "trick-or-treat";
 // is local when its venue names a Waynesville-area place (same towns/ZIPs as
 // scripts/fetch-directory.mjs, plus Caesar Creek); set `local: true|false` on
 // an event in events.json to override (e.g. an online survey about Waynesville).
-const LOCAL_RE = /\b(waynesville|corwin|harveysburg|oregonia|ridgeville|lytle|mount holly|crosswick|caesar creek|45068|45054|45065)\b/i;
+const LOCAL_RE = localRegex(town.eventsLocalExtra);
 export const isLocalEvent = (e) => (typeof e.local === "boolean" ? e.local : LOCAL_RE.test(e.venue ?? ""));
 
 // Long-running items that have already started (a donation drive, a month-long
