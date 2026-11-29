@@ -11,7 +11,12 @@ import { slug } from "../lib/slug.js";
 
 type Org = { name: string; what?: string; howToHelp?: string; website?: string; facebook?: string; source?: string[]; verified?: string };
 type Ongoing = { org?: string; kind: string; help?: string; name?: string; what?: string; how?: string; link?: string; source?: string; verified?: string };
-type Need = { title: string; org?: string; what?: string; how?: string; link?: string; until: string; source?: string };
+// A specific ask shows for 14 days from "added" (editor, 2026-11-29), unless
+// it has "until": an end date the group or the editor actually stated.
+type Need = { title: string; org?: string; what?: string; how?: string; link?: string; added: string; until?: string; source?: string };
+const NEED_DAYS = 14;
+const addDays = (iso: string, n: number) => new Date(Date.parse(`${iso}T12:00:00Z`) + n * 86400000).toISOString().slice(0, 10);
+const needEnd = (n: Need) => n.until || addDays(n.added, NEED_DAYS);
 
 const orgs = new Map((orgData.items as Org[]).map((o) => [o.name, o]));
 const today = new Date().toLocaleDateString("en-CA", { timeZone: "America/New_York" });
@@ -35,7 +40,7 @@ const KINDS = [
 ];
 
 // Current asks: dated needs, plus calendar events tagged "volunteer".
-const needs = (data.needs as Need[]).filter((n) => n.until >= today);
+const needs = (data.needs as Need[]).filter((n) => n.added && needEnd(n) >= today);
 const asks = upcomingEvents("volunteer");
 
 const EDITOR = "editor@waynesville.news";
@@ -63,7 +68,7 @@ const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("Volunteer need
               {n.org && <div class="vol-org">{n.org}</div>}
               {n.what && <p class="res-what">{n.what}</p>}
               {n.how && <p class="res-what"><strong>How:</strong> {n.how}</p>}
-              <div class="res-src">Through {fmt(n.until)}</div>
+              <div class="res-src">{n.until ? <>Through {fmt(n.until)}</> : <>Posted {fmt(n.added)}</>}</div>
             </li>
           ))}
           {asks.map((e) => (
@@ -119,7 +124,7 @@ const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("Volunteer need
           <label>When
             <input name="when" placeholder="Date, or ongoing" />
           </label>
-          <label>List it until
+          <label>List it until <span class="hint">(optional; otherwise 14 days)</span>
             <input name="until" type="date" />
           </label>
         </div>
