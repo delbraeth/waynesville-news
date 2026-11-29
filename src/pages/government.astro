@@ -7,7 +7,7 @@ const G = town.government;
 
 const sources = [
   { name: `${G.city.name} — Meetings`, href: G.city.meetingsUrl, what: "council agendas & minutes" },
-  { name: `${G.city.name} — News`, href: G.city.newsUrl, what: "village announcements" },
+  { name: `${G.city.name} — News`, href: G.city.newsUrl, what: `${G.city.kind} announcements` },
   { name: "Warren County Commissioners", href: "https://commissioners.warrencountyohio.gov/News/AgendaMinutes/Index", what: "agendas, minutes, resolutions" },
   { name: "North Warren County Transportation Plan", href: "https://northwarrencountytransportationplan-burgessniple.hub.arcgis.com", what: "I-75 to I-71 connection options, priority intersections, public meetings" },
 ];
@@ -18,7 +18,7 @@ const items = await sectionFeed(["Local government"], { limit: 20 });
   <SectionFeed
     title="Local Government"
     kicker="Section"
-    intro="Village council and county commission, summarized in plain English and linked to the agenda or minutes — a running record from every brief."
+    intro={`${G.city.kind[0].toUpperCase()}${G.city.kind.slice(1)} council and county commission, summarized in plain English and linked to the agenda or minutes — a running record from every brief.`}
     items={items}
     sources={sources}
   />

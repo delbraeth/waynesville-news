@@ -1,9 +1,33 @@
 {
   "_note": "Per-town wording for the site pages: the sentences that name this town's own places (villages, parks, roads, groups), which a setting like the town name can't fill in. Plain text, except keys ending in Html, which are HTML. Rules: facts only, each checked on the place's own website. A new town starts with these empty (scripts/new-town.mjs) and the pages fall back to general wording until they're written. Lebanon (2026-11-29): only facts checked on the organization's own site; the rest falls back to general wording.",
-  "descriptions": {},
-  "home": {},
-  "visit": {},
-  "trails": {},
+  "descriptions": {
+    "trails": "Trails for walking, hiking and running in and near Lebanon, Ohio: the paved Countryside YMCA Bike Trail to the Little Miami Scenic Trail, Miller Ecological Park's 3.15-mile loop, Colonial and Harmon parks, the Premier Health Bike Park, Keever Trails and Armco Park.",
+    "visit": "Plan a day in Lebanon, Ohio: getting here and parking, historic downtown Broadway, the Golden Lamb, the Harmon Museum, LM&M Railroad train rides, the paved trail and festivals like the Horse-Drawn Carriage Parade."
+  },
+  "home": {
+    "visitTile": "Parking, downtown Broadway, the Golden Lamb, Harmon Museum, the LM&M Railroad and the Carriage Parade.",
+    "trailsTile": "Walk, hike or run: the paved trail to the Little Miami, Miller Ecological Park and nearby county parks."
+  },
+  "visit": {
+    "dekHtml": "A historic downtown midway between Cincinnati and Dayton: the Golden Lamb, open since 1803, the Harmon Museum,\n      LM&M Railroad train rides, a paved trail to the Little Miami Scenic Trail and the Horse-Drawn Carriage Parade each December.",
+    "shopsTile": "shops in the Lebanon area, many on Broadway and Mulberry Street.",
+    "trailsTile": "Walk, hike or run: the paved trail to the Little Miami and Miller Ecological Park.",
+    "planTiles": [
+      {
+        "href": "/visit/#history",
+        "title": "History",
+        "text": "The Harmon Museum and the 1795 Beedle Log Cabin."
+      },
+      {
+        "href": "/visit/#railroad",
+        "title": "Train rides",
+        "text": "LM&M Railroad excursions, including the North Pole Express in season."
+      }
+    ]
+  },
+  "trails": {
+    "dekHtml": "Where to walk, hike and run: a paved city trail from downtown to the Little Miami Scenic Trail, wooded and meadow trails\n      in Lebanon's own parks, and Warren County park trails a short drive away."
+  },
   "neighborhoods": "Lebanon, Turtlecreek Township",
   "directoryServes": "Lebanon or Turtlecreek Township",
   "venueExample": "Council Chambers, 50 S. Broadway",
@@ -16,5 +40,6 @@
   ],
   "about": {
     "whoHtml": "Lebanon News is edited and published by Patrick Cassidy, who also publishes Waynesville News."
-  }
+  },
+  "mainStreet": "Broadway"
 }

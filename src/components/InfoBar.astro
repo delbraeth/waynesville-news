@@ -1,5 +1,7 @@
 ---
 import weather from "@data/weather.json";
+import town from "../lib/town.js";
+const CITY_KIND = town.government.city.kind[0].toUpperCase() + town.government.city.kind.slice(1);
 import { nextCommissionersMeeting } from "../lib/nextMeeting.js";
 import { upcomingEvents } from "../lib/events.js";
 
@@ -7,7 +9,7 @@ import { upcomingEvents } from "../lib/events.js";
 // board meeting on the events calendar within three weeks; the County
 // Commissioners only when neither is coming up.
 const LOCAL_BODIES: [RegExp, string][] = [
-  [/village council/i, "Village Council"],
+  [new RegExp(`${town.government.city.kind} council`, "i"), `${CITY_KIND} Council`],
   [/board of education|school board/i, "School Board"],
 ];
 const now = Date.now();

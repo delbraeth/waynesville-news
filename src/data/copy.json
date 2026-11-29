@@ -17,7 +17,19 @@
   "visit": {
     "dekHtml": "A historic village between Dayton and Cincinnati: antiques and shops on Main Street, the Little Miami Scenic Trail,\n      Caesar Creek State Park next door, and festivals worth the drive.",
     "shopsTile": "shops in the Waynesville area, many on Main Street.",
-    "trailsTile": "Walk, hike or run: the Little Miami Scenic Trail and Caesar Creek's trails."
+    "trailsTile": "Walk, hike or run: the Little Miami Scenic Trail and Caesar Creek's trails.",
+    "planTiles": [
+      {
+        "href": "/directory/#stay",
+        "title": "Places to stay",
+        "text": "Historic inns, a guest house, campgrounds and nearby hotels."
+      },
+      {
+        "href": "/visit/#more",
+        "title": "Saturday-night rodeo",
+        "text": "Fox Hollow Rodeo, every Saturday at 6 p.m., year round."
+      }
+    ]
   },
   "trails": {
     "dekHtml": "Where to walk, hike and run: a flat paved rail-trail next door in Corwin, lake and gorge trails at Caesar Creek,\n      and park trails a short drive away in Centerville, Sugarcreek and Springboro."
@@ -41,5 +53,6 @@
     "differentHtml": "<li><strong>Schools first.</strong> Wayne Local news and Spartans sports lead every brief — that’s what this town actually opens its phone for.</li>\n      <li><strong>A real events engine.</strong> This is a destination — the Waynesville Air Show, Fox Hollow Rodeo, the Ohio Renaissance Festival, Caesar Creek, the Little Miami Trail, Kings Island. We cover it as a curated, always-current calendar, not a scraped list.</li>",
     "sourcesHtml": "Each morning, sources across Waynesville, Corwin, and Warren County are gathered automatically\n      and drafted into the Daily Brief with AI assistance. Editions publish without a line-by-line human\n      review, so every item links to its source — check it there, and tell us if we got something\n      wrong. Sources include Wayne Local Schools, the Village of Waynesville, the Warren County\n      Commissioners, local event venues, and the National Weather Service.",
     "whoHtml": "Waynesville News is edited and published in Waynesville by Patrick Cassidy."
-  }
+  },
+  "mainStreet": "Main Street"
 }
