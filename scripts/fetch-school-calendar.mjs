@@ -9,11 +9,12 @@
 // kept. On failure the previous file is kept for a week (stale-cache.mjs).
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const CAL_ID = "c_5600ebade3e1ab81f0080e8d62ac8c72adb0ff2569099cad0bb29aea49c0ffe6@group.calendar.google.com";
 const ICS_URL = `https://calendar.google.com/calendar/ical/${encodeURIComponent(CAL_ID)}/public/basic.ics`;
 const PAGE_URL = "https://www.wayne-local.com/calendars/wayne-local-schools/";
-const OUT = new URL("../src/data/school-calendar.json", import.meta.url);
+const OUT = dataFile("school-calendar.json");
 const UA = { "User-Agent": "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)" };
 
 const write = (items, note) =>

@@ -12,10 +12,11 @@
 import { writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const AGENDAS_URL = "https://waynetwpwarrencooh.gov/board-of-trustees/";
 const CAP = 3;
-const OUT = new URL("../src/data/township-agendas.json", import.meta.url);
+const OUT = dataFile("township-agendas.json");
 
 const write = (data, note) =>
   writeFile(OUT, JSON.stringify({ _note: note, updated: new Date().toISOString(), ...data }, null, 2) + "\n");

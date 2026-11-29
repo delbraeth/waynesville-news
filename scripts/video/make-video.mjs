@@ -18,6 +18,7 @@ import { execFileSync, spawn } from "node:child_process";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import { buildSlides } from "./slides.mjs";
+import { dataFilePath, contentFilePath } from "../lib/town.mjs";
 
 const require = createRequire(import.meta.url);
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -30,10 +31,10 @@ const FPS = Number(process.env.FPS || 30);
 fs.mkdirSync(outDir, { recursive: true });
 const work = fs.mkdtempSync(path.join(outDir, ".work-"));
 
-const index = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/audio-index.json"), "utf8"));
+const index = JSON.parse(fs.readFileSync(dataFilePath("audio-index.json"), "utf8"));
 const rec = index.items?.[date];
 if (!rec?.url) { console.log(`SKIP: no recording listed for ${date}`); process.exit(0); }
-if (!fs.existsSync(path.join(ROOT, `src/content/briefs/${date}.md`))) { console.log(`SKIP: no brief for ${date}`); process.exit(0); }
+if (!fs.existsSync(contentFilePath(`briefs/${date}.md`))) { console.log(`SKIP: no brief for ${date}`); process.exit(0); }
 
 // 1. audio
 const url = rec.url.startsWith("http") ? rec.url : `https://waynesville.news${rec.url}`;

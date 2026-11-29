@@ -8,11 +8,12 @@
 // Dates are compared as Eastern calendar dates, so an event on Sep 20 is
 // "4 days old" all day on Sep 24 and is dropped starting Sep 25.
 import { readFile, writeFile } from "node:fs/promises";
+import { dataFile } from "./lib/town.mjs";
 
 const PAST_GRACE_DAYS = 4;
 
 const root = new URL("..", import.meta.url);
-const path = new URL("src/data/events.json", root);
+const path = dataFile("events.json");
 
 // en-CA formats as YYYY-MM-DD.
 const etDate = (d) => new Intl.DateTimeFormat("en-CA", {

@@ -16,11 +16,11 @@
 // On any failure the existing directory.json is kept untouched.
 import { readFile, writeFile } from "node:fs/promises";
 import { checkUrl } from "./lib/link-check.mjs";
-import { localRegex } from "./lib/town.mjs";
+import { localRegex, dataFile } from "./lib/town.mjs";
 
 const BASE = "https://www.waynesvilleohio.com/directory/";
-const OUT = new URL("../src/data/directory.json", import.meta.url);
-const MANUAL = new URL("../src/data/directory-manual.json", import.meta.url);
+const OUT = dataFile("directory.json");
+const MANUAL = dataFile("directory-manual.json");
 const UA = { "User-Agent": "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)" };
 const DELAY_MS = 1_000; // be polite: one request a second
 const TOTAL_BUDGET_MS = 12 * 60_000;

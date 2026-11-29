@@ -15,11 +15,12 @@
 // counted as "elsewhere in the county", never asserted as on our ballot.
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const BASE = "https://vote.warrencountyohio.gov";
 const ISSUES_URL = `${BASE}/CandIssues/UpcomingIssues/Index`;
 const HOME_URL = `${BASE}/`;
-const OUT = new URL("../src/data/elections.json", import.meta.url);
+const OUT = dataFile("elections.json");
 const UA = { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" };
 
 // Transcribed from the board's Public Election Notice for the November 3, 2026

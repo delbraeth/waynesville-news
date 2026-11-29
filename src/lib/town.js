@@ -7,6 +7,7 @@
 // for `npm run …`, the Astro build and the GitHub Actions.
 import { readFileSync } from "node:fs";
 import { join, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
 
 const ROOT = process.cwd();
 const registry = JSON.parse(readFileSync(join(ROOT, "src/data/towns.json"), "utf8"));
@@ -26,6 +27,16 @@ export const COUNTY_DIR = resolve(ROOT, COUNTY_REL);
 // A data file for this town, or a county-wide one shared by every town.
 export const dataPath = (file) => join(DATA_DIR, file);
 export const countyPath = (file) => join(COUNTY_DIR, file);
+
+// A data file by name: county-wide files (towns.json → countyFiles) live in
+// the county folder, everything else in the town's. As a path or a file: URL.
+export const COUNTY_FILES = new Set(registry.countyFiles ?? []);
+export const dataFilePath = (file) => (COUNTY_FILES.has(file) ? countyPath(file) : dataPath(file));
+export const dataFile = (file) => pathToFileURL(dataFilePath(file));
+
+// The town's content: "briefs/2026-11-28.md", "stories/", "audio/<date>.txt".
+export const contentFilePath = (rel) => join(CONTENT_DIR, rel);
+export const contentFile = (rel) => pathToFileURL(contentFilePath(rel));
 
 const town = JSON.parse(readFileSync(dataPath("town.json"), "utf8"));
 export default town;

@@ -13,10 +13,11 @@
 // meet's own page. Fail-safe: on error the previous file is kept (CEILINGS).
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const BASE = "https://www.swimmeet.com";
 const UA = "WaynesvilleDailyBrief/1.0 (waynesville.news)";
-const OUT = new URL("../src/data/swimming.json", import.meta.url);
+const OUT = dataFile("swimming.json");
 const LOOKBACK_DAYS = 7;
 const LOOKAHEAD_DAYS = 14;
 const IS_WAYNESVILLE = (attrs) => /\bname="Waynesville"/.test(attrs) || (/\bsh="Waynesville"/.test(attrs) && /\bct="Waynesville"/.test(attrs));

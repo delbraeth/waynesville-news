@@ -17,19 +17,20 @@
 //   npm run check:resources -- --days 60
 import { readFile, appendFile } from "node:fs/promises";
 import { checkUrl } from "./lib/link-check.mjs";
+import { dataFile } from "./lib/town.mjs";
 
-const FILE = new URL("../src/data/resources.json", import.meta.url);
+const FILE = dataFile("resources.json");
 const argDays = process.argv.indexOf("--days");
 const STALE_DAYS = argDays > 0 ? Number(process.argv[argDays + 1]) : 90;
 
 const todayET = new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 const ageDays = (iso) => Math.floor((Date.parse(`${todayET}T12:00:00Z`) - Date.parse(`${iso}T12:00:00Z`)) / 86400000);
 
-const CHURCHES = new URL("../src/data/churches.json", import.meta.url);
+const CHURCHES = dataFile("churches.json");
 const data = JSON.parse(await readFile(FILE, "utf8"));
 const churches = JSON.parse(await readFile(CHURCHES, "utf8"));
-const visit = JSON.parse(await readFile(new URL("../src/data/visit.json", import.meta.url), "utf8"));
-const orgs = JSON.parse(await readFile(new URL("../src/data/organizations.json", import.meta.url), "utf8"));
+const visit = JSON.parse(await readFile(dataFile("visit.json"), "utf8"));
+const orgs = JSON.parse(await readFile(dataFile("organizations.json"), "utf8"));
 const entries = [
   ...(data.sections ?? []).flatMap((s) => (s.items ?? []).map((it) => ({ ...it, section: s.title }))),
   // Church directory (/churches/): website plus each source URL.

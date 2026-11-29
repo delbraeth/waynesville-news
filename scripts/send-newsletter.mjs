@@ -12,13 +12,14 @@ import { readFile, writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { briefProblems } from "./lib/brief-gate.mjs";
 import { formatForEmail } from "./lib/email-format.mjs";
+import { dataFile, contentFile } from "./lib/town.mjs";
 
 const root = new URL("..", import.meta.url);
 const SITE = "https://waynesville.news";
 const API = "https://api.buttondown.com/v1/emails";
-const STATE = new URL("src/data/newsletter-sent.json", root);
-const SITE_CONFIG = new URL("src/data/site.json", root);
-const AUDIO_CONFIG = new URL("src/data/audio.json", root);
+const STATE = dataFile("newsletter-sent.json");
+const SITE_CONFIG = dataFile("site.json");
+const AUDIO_CONFIG = dataFile("audio.json");
 
 // "Listen" line for the email. The Send newsletter and Daily audio Actions run
 // side by side, so the email usually goes out before today's MP3 exists. It
@@ -54,7 +55,7 @@ async function main() {
   const iso = new Intl.DateTimeFormat("en-CA", {
     timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit",
   }).format(new Date());
-  const path = new URL(`src/content/briefs/${iso}.md`, root);
+  const path = contentFile(`briefs/${iso}.md`);
   if (!existsSync(path)) { console.log(`newsletter: no brief for ${iso} — nothing to send`); return; }
 
   const raw = await readFile(path, "utf8");

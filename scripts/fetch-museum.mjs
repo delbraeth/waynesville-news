@@ -10,10 +10,11 @@
 // bounded cache like every other source. Sold-out sessions are kept and marked.
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { dataFile } from "./lib/town.mjs";
 
 const SITE = "https://www.friendshomemuseum.org";
 const BOOKINGS_APP = "13d21c63-b5ec-5912-8397-c3a5ddb27a97";
-const OUT = new URL("../src/data/museum-events.json", import.meta.url);
+const OUT = dataFile("museum-events.json");
 const UA = { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" };
 const WINDOW_DAYS = 45;
 
