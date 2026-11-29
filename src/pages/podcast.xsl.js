@@ -1,7 +1,7 @@
 // Browser view of /podcast.xml. Podcast apps ignore this stylesheet and read the
 // raw feed; a person who clicks the feed link in a browser sees a normal page
 // with Apple Podcasts / Spotify buttons and the latest episodes instead of XML.
-import audioCfg from "../data/audio.json";
+import audioCfg from "@data/audio.json";
 import town from "../lib/town.js";
 
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");

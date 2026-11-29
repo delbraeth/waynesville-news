@@ -1,8 +1,8 @@
 // Holiday Lights guide helpers. The guide lives at /holiday-lights/ and is
 // promoted (home page, events page, daily brief) only inside its season window,
 // so it switches itself on in November and off after the holidays.
-import lights from "../data/holiday-lights.json";
-import churches from "../data/churches.json";
+import lights from "@data/holiday-lights.json";
+import churches from "@data/churches.json";
 import { slug } from "./slug.js";
 import { upcomingEvents } from "./events.js";
 

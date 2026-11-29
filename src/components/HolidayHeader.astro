@@ -3,7 +3,7 @@
 // bar, so the guide stays a few short pages instead of one long scroll.
 // The Events tab shows while holiday events are on the calendar; the Christmas
 // Eve tab appears only once a church has this year's services.
-import lights from "../data/holiday-lights.json";
+import lights from "@data/holiday-lights.json";
 import { christmasEveServices, holidayEvents } from "../lib/holiday.js";
 
 interface Props { title: string; current: "lights" | "events" | "photos" | "eve" }

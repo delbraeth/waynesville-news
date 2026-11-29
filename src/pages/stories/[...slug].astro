@@ -17,7 +17,7 @@ const d = entry.data;
 // Breaking and feature stories without their own image share their graphic.
 const shareImage = d.image ?? (d.breaking ? breakingCardPath(entry.id) : d.feature ? featureCardPath(entry.id) : undefined);
 const dateFmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
-import correctionsData from "../../data/corrections.json";
+import correctionsData from "@data/corrections.json";
 const corrections = correctionsData.items.filter((c) => c.page === `/stories/${entry.id}/`);
 ---
 <Base

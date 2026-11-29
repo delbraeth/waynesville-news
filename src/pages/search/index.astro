@@ -1,11 +1,11 @@
 ---
 import town from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
-import directory from "../../data/directory.json";
-import orgData from "../../data/organizations.json";
-import churchData from "../../data/churches.json";
-import resourceData from "../../data/resources.json";
-import visitData from "../../data/visit.json";
+import directory from "@data/directory.json";
+import orgData from "@data/organizations.json";
+import churchData from "@data/churches.json";
+import resourceData from "@data/resources.json";
+import visitData from "@data/visit.json";
 import { slug } from "../../lib/slug.js";
 // Two searches on one page, both built at deploy time with no outside service:
 // 1. Listings: every directory business, community group, church, resource and

@@ -7,9 +7,9 @@
 // closings check), so it always says when it was checked and points to the
 // district for anything posted later. A delay or closing comes only from the
 // district's own post (src/data/closings.json); nothing is inferred.
-import gcal from "../data/school-calendar.json";
-import manual from "../data/school-calendar-manual.json";
-import closings from "../data/closings.json";
+import gcal from "@data/school-calendar.json";
+import manual from "@data/school-calendar-manual.json";
+import closings from "@data/closings.json";
 import town from "./town.js";
 
 const ET = town.timezone;

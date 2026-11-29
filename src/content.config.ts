@@ -1,10 +1,11 @@
 import { defineCollection, z } from "astro:content";
 import { glob } from "astro/loaders";
+import { CONTENT_REL } from "./lib/town.js";
 
 // Each daily brief is a Markdown file in src/content/briefs/.
 // `published: false` = hidden from the site (a draft). Flip it to true to go live.
 const briefs = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/briefs" }),
+  loader: glob({ pattern: "**/*.md", base: `./${CONTENT_REL}/briefs` }),
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),
@@ -18,7 +19,7 @@ const briefs = defineCollection({
 // features, follow-ups that outgrow a brief item. Same publish gate as briefs
 // (scripts/check-briefs.mjs): published: false = hidden draft.
 const stories = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/stories" }),
+  loader: glob({ pattern: "**/*.md", base: `./${CONTENT_REL}/stories` }),
   schema: z.object({
     title: z.string(),
     date: z.coerce.date(),

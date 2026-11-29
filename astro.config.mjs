@@ -3,6 +3,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readFileSync } from 'node:fs';
 import rehypeMenu from './src/lib/rehype-menu.mjs';
+import townSettings, { DATA_DIR, COUNTY_DIR } from './src/lib/town.js';
 
 const readJson = (p) => JSON.parse(readFileSync(new URL(p, import.meta.url), 'utf8'));
 
@@ -21,12 +22,17 @@ if (!hasChristmasEve) NOINDEX.add('/holiday-lights/christmas-eve/');
 const DATED = /\/(?:briefs|stories)\/(\d{4}-\d{2}-\d{2})/;
 
 // Waynesville News — static site, deployed on Cloudflare (Workers static assets).
-const town = readJson('./src/data/town.json');
+const town = townSettings;
 
 export default defineConfig({
   site: town.siteUrl,
   build: {
     format: 'directory', // clean URLs: /schools/ not /schools.html
+  },
+  // @data/<file>.json = the current town's data folder; @county/<file>.json =
+  // the shared county data (src/data/towns.json, src/lib/town.js).
+  vite: {
+    resolve: { alias: { '@data': DATA_DIR, '@county': COUNTY_DIR } },
   },
   // Menu posts (`menu: true` in a story's frontmatter) get a printed-menu layout.
   markdown: {

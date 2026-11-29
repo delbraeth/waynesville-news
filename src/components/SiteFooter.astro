@@ -1,9 +1,9 @@
 ---
 import town from "../lib/town.js";
 import { getPublicBriefs } from "../lib/briefs.js";
-import site from "../data/site.json";
-import supporters from "../data/supporters.json";
-import audioCfg from "../data/audio.json";
+import site from "@data/site.json";
+import supporters from "@data/supporters.json";
+import audioCfg from "@data/audio.json";
 const year = 2026;
 const { isDemoMode } = await getPublicBriefs();
 const nl = site.newsletter;
@@ -17,9 +17,9 @@ const podLinks = [
 ].filter(Boolean) as { href: string; label: string }[];
 // `footer: false` keeps a supporter off the site-wide footer line (still on /supporters/ and badged in the directory).
 const supporterItems = (supporters.items ?? []).filter((s) => s && s.name && s.footer !== false);
-import churchData from "../data/churches.json";
+import churchData from "@data/churches.json";
 const hasChurches = churchData.items.length > 0;
-import orgData from "../data/organizations.json";
+import orgData from "@data/organizations.json";
 const hasOrgs = orgData.items.length > 0;
 ---
 <footer class="site-footer">

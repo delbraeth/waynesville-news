@@ -11,7 +11,7 @@
 // the video never comes, any build after noon Eastern on the edition's date
 // releases it the old way (MP3 in the podcast, graphic on Facebook), so an
 // edition is never lost. Editions before VIDEO_FROM are unchanged.
-import videoIndex from "../data/video-index.json";
+import videoIndex from "@data/video-index.json";
 
 export const VIDEO_FROM = "2026-11-29";
 export const RELEASE_WITHOUT_VIDEO_UTC_HOUR = 17; // noon EST / 1 p.m. EDT

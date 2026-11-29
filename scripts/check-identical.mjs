@@ -4,6 +4,10 @@
 // box's "Checked <time>" stamp (the build's clock) and the Pagefind search
 // index.
 //
+// Compare clean builds (rm -rf .astro node_modules/.astro first): Astro's
+// content cache can change the order of same-date stories between a cached and
+// a clean build. Cloudflare always builds clean.
+//
 //   npm run build && node scripts/check-identical.mjs save /tmp/before.json
 //   (make the change)
 //   npm run build && node scripts/check-identical.mjs compare /tmp/before.json

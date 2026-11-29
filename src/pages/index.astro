@@ -8,13 +8,13 @@ import EventsThisWeek from "../components/EventsThisWeek.astro";
 import BriefCard from "../components/BriefCard.astro";
 import SubscribeBox from "../components/SubscribeBox.astro";
 import SchoolStatus from "../components/SchoolStatus.astro";
-import headlines from "../data/headlines.json";
+import headlines from "@data/headlines.json";
 import { getPublicBriefs } from "../lib/briefs.js";
 import { getPublishedStories, storyHref } from "../lib/stories.js";
-import churchData from "../data/churches.json";
-import audioIndex from "../data/audio-index.json";
-import orgData from "../data/organizations.json";
-import directoryData from "../data/directory.json";
+import churchData from "@data/churches.json";
+import audioIndex from "@data/audio-index.json";
+import orgData from "@data/organizations.json";
+import directoryData from "@data/directory.json";
 import { upcomingEvents } from "../lib/events.js";
 import town from "../lib/town.js";
 

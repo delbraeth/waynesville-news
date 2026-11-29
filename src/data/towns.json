@@ -1,0 +1,8 @@
+{
+  "_note": "Town registry for the one-codebase plan. Each build or script run serves one town, chosen by the TOWN environment variable (default below). data: the folder holding that town's data files, including its town.json settings. content: the folder holding its briefs/, stories/ and audio/. countyData: where the county-wide data lives (commissioners, prosecutor, permits and so on), shared by every town. Waynesville keeps the original src/data and src/content paths so the daily routine, workflows and CLAUDE.md keep working; new towns get src/data/towns/<id>/ and src/content/towns/<id>/.",
+  "default": "waynesville",
+  "countyData": "src/data",
+  "towns": {
+    "waynesville": { "data": "src/data", "content": "src/content" }
+  }
+}
