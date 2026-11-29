@@ -253,7 +253,18 @@ export function withOpening(text, date) {
 }
 const bite = dayBite(date);
 if (bite) console.log(`day bite: ${bite}`);
-let script = cap(withOpening(await buildScript(date), date), cfg.maxChars - reserved);
+// What We Do Wednesday: the feature paragraph ("This week's What We Do
+// Wednesday: ...") gets room reserved like the sponsor tag, so the cap never
+// trims it; it goes back in right before the sign-off.
+const rawParas = withOpening(await buildScript(date), date).split(/\n\s*\n/);
+const wwdAt = rawParas.findIndex((x, i) => i > 0 && /^\s*This week's What We Do Wednesday\b/i.test(x));
+const wwdText = wwdAt > 0 ? rawParas.splice(wwdAt, 1)[0].trim() : "";
+let script = cap(rawParas.join("\n\n"), cfg.maxChars - reserved - (wwdText ? wwdText.length + 2 : 0));
+if (wwdText) {
+  const i = script.lastIndexOf("\n\n");
+  script = script.slice(0, i) + "\n\n" + wwdText + script.slice(i);
+  console.log("what we do wednesday: paragraph kept before the sign-off");
+}
 if (storiesText) {
   const i = script.lastIndexOf("\n\n");
   script = script.slice(0, i) + "\n\n" + storiesText + script.slice(i);
