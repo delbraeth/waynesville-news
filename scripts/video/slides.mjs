@@ -12,6 +12,8 @@
 //   stories  "Also from Waynesville News" — flagged stories
 //   sponsor  "...is supported by..." — supporters.json
 //   house    a house spot from audio.json
+//   wwd      "This week's What We Do Wednesday: ..." — the brief's What We Do
+//            Wednesday section (its bold feature name and sentences)
 //   signoff  last paragraph
 //   generic  anything else: the spoken paragraph's own first sentence
 // Maps: roads slides draw ODOT's work-zone outline; any slide whose text names
@@ -81,6 +83,7 @@ const kindOf = (p, i, n) => {
   if (i === n - 1 && /That's your brief/i.test(p)) return "signoff";
   if (/is supported by/i.test(p)) return "sponsor";
   if (/^Also from Waynesville News/i.test(p)) return "stories";
+  if (/^This week's What We Do Wednesday\b/i.test(first)) return "wwd";
   for (const [re, k] of OPENERS) if (re.test(first)) return k;
   if (WEATHER.test(first)) return "weather";
   if (/\btop story\b/i.test(first)) return "lead";
@@ -188,7 +191,7 @@ export async function buildSlides({ root, date, paras, sents, tilesDir }) {
   const pairs = [];
   paras.forEach((p, pi) => {
     const k = kinds[pi];
-    if (["open", "signoff", "sponsor", "stories", "house"].includes(k)) return;
+    if (["open", "signoff", "sponsor", "stories", "house", "wwd"].includes(k)) return;
     if (OPENERS.some(([re]) => re.test(sentences(p)[0] ?? ""))) return;
     // a paragraph whose opening words say "schools" etc. needs a strong match to become a lead
     const min = k === "lead" ? 3 : k === "weather" ? 4 : 5;
@@ -333,6 +336,15 @@ export async function buildSlides({ root, date, paras, sents, tilesDir }) {
       const aboutR0 = kind === "roads" && n0 && new RegExp(`(State Route|S\\.R\\.|U\\.S\\.|Route)\\s*${n0}\\b[^.]{0,60}(resurfac|turn lane|lane restriction|work zone)|(resurfac|turn lane|lane restriction|work zone)[^.]{0,60}(State Route|S\\.R\\.|U\\.S\\.|Route)\\s*${n0}\\b`, "i").test(p);
       const txt = `${kicker(LABEL[kind], s0)}<div class="h md it" data-r="${s0}">${esc(aboutR0 ? r0.route.replace(/\s+Addtiion/, " Addition") : LABEL[kind])}</div>${rowsHtml(pick(src), s0, m)}`;
       html = split(txt, await mapFor(placesIn(body + " " + p), s0, m, lines));
+    } else if (kind === "wwd") {
+      // The brief's own section: "**Feature name** sentence. Sentence. [link](/path/)"
+      const sec = section(md, "What We Do Wednesday").split("\n").map((l) => l.trim())
+        .filter((l) => l && !/^<!--|TODO/.test(l)).join(" ");
+      const name = /\*\*([^*]+)\*\*/.exec(sec)?.[1]?.trim() ?? "";
+      const body = plain(sec);
+      const url = /waynesville dot news(?: slash ([a-z ]+?))?[.,!]?$/i.exec(p.trim());
+      const link = url ? `waynesville.news${url[1] ? "/" + url[1].trim().replace(/\s+/g, "-") : ""}` : "";
+      html = `${kicker("What We Do Wednesday", s0)}<div class="h md it" data-r="${s0}">${esc(name || "From Waynesville News")}</div>${rowsHtml(pick(body ? sentences(body) : ps.slice(1)), s0, m)}${link ? `<div class="badge it" data-r="${s0 + m - 1}">${esc(link)}</div>` : ""}`;
     } else if (kind === "sponsor") {
       cls = "sponsor";
       const sp = supporters.find((s) => p.includes(s.name));
@@ -405,7 +417,7 @@ export function checkSlides({ segs, paras, leads, weather, words, overlap, sents
   leads.forEach((l, li) => { if (!shown.includes(li) && !segs.some((s) => s.kind === "weather" && s.pi != null && overlap(paras[s.pi], l.title + " " + l.body) >= 4 && WEATHER_LEAD.test(l.title))) out.push(`lead "${l.title}" never gets its slide`); });
   // 3. each story slide shares enough words with what is being said over it
   for (const s of segs) {
-    if (!["lead", "schools", "government", "roads", "around"].includes(s.kind)) continue;
+    if (!["lead", "schools", "government", "roads", "around", "wwd"].includes(s.kind)) continue;
     const onScreen = text(s.html);
     const n = overlap(paras[s.pi], onScreen);
     if (n < 3) out.push(`${s.kind} slide doesn't match its narration (${n} shared words): ${said(s.pi)} over "${onScreen.slice(0, 80)}…"`);

@@ -1,0 +1,161 @@
+{
+  "_note": "What We Do Wednesday (editor, 2026-11-29): every Wednesday the brief spotlights one Waynesville News feature. scripts/draft-brief.mjs picks the in-season feature used least recently (never-used ones first, in list order), adds a `## What We Do Wednesday` section with a TODO and an editor note built from the entry, and logs the pick in `history`. The daily run writes 2–4 sentences for readers: what the feature is, one concrete, current detail taken from the named data (a count, the newest addition, an upcoming date), and the link. Facts only, from the site and its data that morning; no invented numbers. The audio gets one matching paragraph before the sign-off that opens \"This week's What We Do Wednesday:\" and names the spoken link. Fields: id, name (shown as the section's heading), path (the link), spoken (the link read aloud), what (one plain sentence on what it is), detail (where to find today's concrete detail), optional season {from, to} as MM-DD (may wrap the new year), optional on: [\"YYYY-MM-DD\", ...] to pin it to those Wednesdays (it is not picked before its first pinned date). Reorder entries to change the order of first use; add entries any time.",
+  "items": [
+    {
+      "id": "holiday-lights",
+      "name": "The Holiday Lights guide",
+      "path": "/holiday-lights/",
+      "spoken": "waynesville dot news slash holiday lights",
+      "what": "A seasonal guide to Christmas light displays and holiday events in and around Waynesville, with dates, hours and prices, plus reader photos and Christmas Eve services.",
+      "detail": "Count the displays in src/data/holiday-lights.json and name one opening or running this week; mention the reader photos page (/holiday-lights/photos/) and, if any church lists this year's services, the Christmas Eve tab.",
+      "season": {
+        "from": "11-01",
+        "to": "01-06"
+      }
+    },
+    {
+      "id": "events",
+      "name": "The events calendar",
+      "path": "/events/",
+      "spoken": "waynesville dot news slash events",
+      "what": "Every upcoming Waynesville-area event in one place, with add-to-calendar links, plus a form to submit your own.",
+      "detail": "Count the events in the next 30 days in src/data/events.json and name the biggest one coming up; mention the submit form at /events/submit/."
+    },
+    {
+      "id": "newsletter",
+      "name": "The Daily Brief by email",
+      "path": "/",
+      "spoken": "waynesville dot news",
+      "what": "The Daily Brief arrives free in your inbox every morning, the same edition that's on the site.",
+      "detail": "Say how to sign up (the box on the home page) and that it's free; no subscriber numbers."
+    },
+    {
+      "id": "podcast-video",
+      "name": "The Daily Brief as a podcast and video",
+      "path": "/briefs/",
+      "spoken": "waynesville dot news",
+      "what": "Every edition is read aloud as a short podcast, with a video version, on Apple Podcasts and YouTube, and in the Listen player on each brief.",
+      "detail": "Use today's episode length from src/data/audio-index.json; the show links are in src/data/audio.json (podcast)."
+    },
+    {
+      "id": "directory",
+      "name": "The business directory",
+      "path": "/directory/",
+      "spoken": "waynesville dot news slash directory",
+      "what": "A free directory of local businesses, from restaurants and shops to home services, with menus and online-ordering links for many restaurants.",
+      "detail": "Count the Waynesville-area listings in src/data/directory.json and name the restaurants that have a menu or Order online link (the menu field)."
+    },
+    {
+      "id": "school-status",
+      "name": "The school status box",
+      "path": "/schools/",
+      "spoken": "waynesville dot news slash schools",
+      "what": "On winter school mornings the site checks Wayne Local for delays and closings every half hour, and shows them at the top of the home page and the schools page.",
+      "detail": "Say when it checks (school-day mornings, about 5 to 9, November through March) and where it shows.",
+      "season": {
+        "from": "11-15",
+        "to": "03-15"
+      }
+    },
+    {
+      "id": "ask",
+      "name": "Ask the Brief",
+      "path": "/briefs/",
+      "spoken": "editor at waynesville dot news",
+      "what": "Readers can email a question about anything around town, and we answer the best ones in the Brief, never printing a name without asking.",
+      "detail": "Say to email editor@waynesville.news with \"Ask the Brief\" in the subject line."
+    },
+    {
+      "id": "resources",
+      "name": "The resource center",
+      "path": "/resources/",
+      "spoken": "waynesville dot news slash resources",
+      "what": "Hotlines and local help in one place: crisis lines, food, housing, utilities, seniors and more.",
+      "detail": "Count the entries in src/data/resources.json and name one or two categories."
+    },
+    {
+      "id": "community",
+      "name": "The community page",
+      "path": "/community/",
+      "spoken": "waynesville dot news slash community",
+      "what": "Clubs, service groups and nonprofits in and around Waynesville, with how to reach each one.",
+      "detail": "Count the organizations in src/data/organizations.json and name two or three kinds."
+    },
+    {
+      "id": "churches",
+      "name": "The churches page",
+      "path": "/churches/",
+      "spoken": "waynesville dot news slash churches",
+      "what": "Local churches with their worship times, and Christmas Eve services in season.",
+      "detail": "Count the churches in src/data/churches.json; in December, say how many list Christmas Eve services.",
+      "on": [
+        "2026-12-16"
+      ]
+    },
+    {
+      "id": "government",
+      "name": "The government page",
+      "path": "/government/",
+      "spoken": "waynesville dot news slash government",
+      "what": "Upcoming meetings, posted agendas and official notices from the village, the township and the county commissioners.",
+      "detail": "Name the next meeting from src/data/commissioners.json or the township agendas, and the newest notice in src/data/notices.json."
+    },
+    {
+      "id": "trails",
+      "name": "The trails guide",
+      "path": "/trails/",
+      "spoken": "waynesville dot news slash trails",
+      "what": "Trails and outdoor spots around Waynesville, from the Little Miami bike path to Caesar Creek.",
+      "detail": "Name a trail or two from src/data/trails.json."
+    },
+    {
+      "id": "sports",
+      "name": "The sports page",
+      "path": "/sports/",
+      "spoken": "waynesville dot news slash sports",
+      "what": "Spartans scores and schedules across sports, updated every morning.",
+      "detail": "Name this week's next game from src/data/sports.json."
+    },
+    {
+      "id": "volunteer",
+      "name": "The volunteer page",
+      "path": "/volunteer/",
+      "spoken": "waynesville dot news slash volunteer",
+      "what": "Local groups looking for volunteers, and how to get involved.",
+      "detail": "Name one or two opportunities from src/data/volunteer.json."
+    },
+    {
+      "id": "corrections",
+      "name": "Corrections",
+      "path": "/corrections/",
+      "spoken": "waynesville dot news slash corrections",
+      "what": "When we get something wrong, we fix it and say so: every correction is logged, and anyone can report a mistake.",
+      "detail": "Say that each story and brief has a Report a correction link."
+    },
+    {
+      "id": "tips",
+      "name": "Send a tip",
+      "path": "/tips/",
+      "spoken": "waynesville dot news slash tips",
+      "what": "Know something we should look into? Readers can send a tip, and we follow up.",
+      "detail": "Say what makes a good tip (something happening in Waynesville, Corwin or Wayne Township) and that we verify before we publish."
+    },
+    {
+      "id": "supporters",
+      "name": "Our supporters",
+      "path": "/supporters/",
+      "spoken": "waynesville dot news slash supporters",
+      "what": "Local businesses help keep Waynesville News free for everyone, and get a mention in the Brief.",
+      "detail": "Name current supporters from src/data/supporters.json if any; say how a business can join."
+    },
+    {
+      "id": "search",
+      "name": "Search",
+      "path": "/search/",
+      "spoken": "waynesville dot news slash search",
+      "what": "Every brief and story we've published is searchable.",
+      "detail": "Say what you can search for (a road, a business, a meeting) and roughly how many editions there are in src/content/briefs/."
+    }
+  ],
+  "history": []
+}
