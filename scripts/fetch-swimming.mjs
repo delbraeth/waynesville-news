@@ -13,14 +13,16 @@
 // meet's own page. Fail-safe: on error the previous file is kept (CEILINGS).
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
-import { dataFile } from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 
 const BASE = "https://www.swimmeet.com";
-const UA = "WaynesvilleDailyBrief/1.0 (waynesville.news)";
+const UA = `${town.name}DailyBrief/1.0 (${town.domain})`;
 const OUT = dataFile("swimming.json");
 const LOOKBACK_DAYS = 7;
 const LOOKAHEAD_DAYS = 14;
-const IS_WAYNESVILLE = (attrs) => /\bname="Waynesville"/.test(attrs) || (/\bsh="Waynesville"/.test(attrs) && /\bct="Waynesville"/.test(attrs));
+// Our school in swimmeet.com's lists: by name, or by short name and city.
+const Q = town.name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const IS_WAYNESVILLE = (attrs) => new RegExp(`\\bname="${Q}"`).test(attrs) || (new RegExp(`\\bsh="${Q}"`).test(attrs) && new RegExp(`\\bct="${Q}"`).test(attrs));
 
 const get = async (path) => {
   const res = await fetch(BASE + path, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20_000) });
@@ -98,7 +100,7 @@ async function main() {
   upcoming.sort((a, b) => a.dateISO.localeCompare(b.dateISO));
 
   await writeFile(OUT, JSON.stringify({
-    _note: "Waynesville swimming & diving at invitational and championship meets listed on swimmeet.com: results from the past 7 days (team place and points as posted) and meets in the next 14 days with Waynesville entered. Dual meets are not covered.",
+    _note: `${town.name} swimming & diving at invitational and championship meets listed on swimmeet.com: results from the past 7 days (team place and points as posted) and meets in the next 14 days with ${town.name} entered. Dual meets are not covered.`,
     updated: new Date().toISOString(), results, upcoming,
   }, null, 2) + "\n");
   console.log(`swimming.json: ${results.length} result(s), ${upcoming.length} upcoming (of ${meets.length} meets this season)`);
