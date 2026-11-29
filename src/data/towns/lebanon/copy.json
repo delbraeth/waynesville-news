@@ -41,5 +41,6 @@
   "about": {
     "whoHtml": "Lebanon News is edited and published by Patrick Cassidy, who also publishes Waynesville News."
   },
-  "mainStreet": "Broadway"
+  "mainStreet": "Broadway",
+  "directorySources": "local business listings and businesses that ask to be added."
 }

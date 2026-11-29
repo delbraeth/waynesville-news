@@ -16,10 +16,18 @@
 // On any failure the existing directory.json is kept untouched.
 import { readFile, writeFile } from "node:fs/promises";
 import { checkUrl } from "./lib/link-check.mjs";
-import { localRegex, dataFile } from "./lib/town.mjs";
+import { pathToFileURL } from "node:url";
+import town, { localRegex, dataFile } from "./lib/town.mjs";
 
 const BASE = "https://www.waynesvilleohio.com/directory/";
 const OUT = dataFile("directory.json");
+// The town's chamber (town.json "chamber"). Waynesville's directory is read
+// from its chamber's site; a chamber with "pdf": true blocks automated
+// reading, so its listings come from PDFs the editor saves
+// (scripts/import-chamber-pdf.mjs).
+const CHAMBER = town.chamber?.pdf
+  ? { name: town.chamber.name, pdf: true, builtBy: "scripts/import-chamber-pdf.mjs", copied: "name, location, phone, website and chamber page, as published, from the member directory pages the editor saved as PDFs", rerun: "`npm run refresh:directory -- --manual-only`; to refresh the chamber listings, save new PDFs and re-run scripts/import-chamber-pdf.mjs" }
+  : { name: town.chamber?.name ?? "Waynesville Area Chamber of Commerce", builtBy: "scripts/fetch-directory.mjs", copied: "name, location, phone, website, and the Chamber's description, as published", rerun: "`npm run refresh:directory` (or `npm run refresh:directory -- --manual-only` to merge manual edits without re-reading the Chamber site)" };
 const MANUAL = dataFile("directory-manual.json");
 const UA = { "User-Agent": "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)" };
 const DELAY_MS = 1_000; // be polite: one request a second
@@ -369,14 +377,14 @@ async function writeMerged(chamber) {
   await writeFile(
     OUT,
     JSON.stringify({
-      _note: "Local business directory. Built by scripts/fetch-directory.mjs from the Waynesville Area Chamber of Commerce's public member directory (name, location, phone, website, and the Chamber's description, as published) plus hand-added listings in directory-manual.json. Contact names, emails and hours are deliberately not copied from the Chamber; an hours line appears only when the owner supplied it (hours + hoursChecked in directory-manual.json). Do not edit by hand — edit directory-manual.json and re-run `npm run refresh:directory` (or `npm run refresh:directory -- --manual-only` to merge manual edits without re-reading the Chamber site).",
+      _note: `Local business directory. Built by ${CHAMBER.builtBy} from the ${CHAMBER.name}'s public member directory (${CHAMBER.copied}) plus hand-added listings in directory-manual.json. Contact names, emails and hours are deliberately not copied from the Chamber; an hours line appears only when the owner supplied it (hours + hoursChecked in directory-manual.json). Do not edit by hand — edit directory-manual.json and re-run ${CHAMBER.rerun}.`,
       updated: new Date().toISOString(),
       sections: SECTIONS,
       items,
     }, null, 2) + "\n"
   );
   const local = items.filter((i) => i.local).length;
-  console.log(`directory.json: ${items.length} listing(s) (${local} in the Waynesville area; ${manual.length} manual)`);
+  console.log(`directory.json: ${items.length} listing(s) (${local} in the ${town.name} area; ${manual.length} manual)`);
 }
 
 // --manual-only: re-merge directory-manual.json into the existing file,
@@ -388,7 +396,15 @@ async function manualOnly() {
   await writeMerged(chamber);
 }
 
-(process.argv.includes("--manual-only") ? manualOnly() : main()).catch((e) => {
-  console.error(`directory refresh failed, keeping existing directory.json: ${e.message}`);
-  process.exit(0);
-});
+// Run only when called as a script (scripts/import-chamber-pdf.mjs imports
+// SECTIONS from here).
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
+  if (!process.argv.includes("--manual-only") && CHAMBER.pdf) {
+    console.error(`directory: the ${CHAMBER.name}'s site can't be read automatically; rebuild from its PDFs with scripts/import-chamber-pdf.mjs, or use --manual-only`);
+    process.exit(0);
+  }
+  (process.argv.includes("--manual-only") ? manualOnly() : main()).catch((e) => {
+    console.error(`directory refresh failed, keeping existing directory.json: ${e.message}`);
+    process.exit(0);
+  });
+}

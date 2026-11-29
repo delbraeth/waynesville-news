@@ -83,8 +83,8 @@ const hasChurches = churchData.items.length > 0;
     </p>
 
     <div class="callout">
-      <strong>Free to be listed, and not an endorsement.</strong> Listings come from
-      local businesses we've confirmed on their own websites and ones that ask to be added. Nobody pays for placement, and a listing says nothing about
+      <strong>Free to be listed, and not an endorsement.</strong> {copy.directorySources ? <>Listings come from {copy.directorySources}</> : <>Listings come from
+      local businesses we've confirmed on their own websites and ones that ask to be added.</>} Nobody pays for placement, and a listing says nothing about
       quality — always check licensing, insurance and reviews before hiring.
       {supporterCount > 0 && (
         <>Businesses marked <span class="dir-supporter">★ Supporter</span> help fund the Brief; that
