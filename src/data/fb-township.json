@@ -1,20 +1,20 @@
 {
   "_note": "Recent Wayne Township (Warren Co.) Facebook posts via rss.app bridge. Title + link + short excerpt; the township's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-11-28T11:41:40.059Z",
+  "updated": "2026-11-29T11:33:20.197Z",
   "items": [
+    {
+      "title": "1. Call to order: 7:00 pm A. Welcome- Please sign in on our guest sheet for the township’s records B. Roll call C.…",
+      "link": "https://www.facebook.com/waynetownshipus/posts/pfbid0qipMTQgRRgDBUL1x4JHSugf1MyfiQr6ftmRd5cyD6bkpRx9qpyKPH1qT9uTtnFi2l",
+      "date": "Sun, 29 Nov 2026 07:03:23 GMT",
+      "dateLabel": "Sun, Nov 29",
+      "excerpt": "Pledge of Allegiance D. Approval of the minutes of the previous meeting (November 17th, 2026) E. Any additions, removals, or disclosures from the posted agenda 2. Citizen’s Comments: (Statements only, please!) Note: No more than thirty minutes will be allocated at the beginning of the meeting…"
+    },
     {
       "title": "🍂 Thanksgiving Holiday Office Closure Notice 🦃 Wayne Township, Warren County, Ohio, wishes everyone a safe and happy…",
       "link": "https://www.facebook.com/waynetownshipus/posts/pfbid02UmJbtcTrXJVoJkCNcVQtCaYWQgxgyaVyjf51YjkXbfEhXALRZ31WGSjjQfoDZyjml",
       "date": "Mon, 23 Nov 2026 15:03:10 GMT",
       "dateLabel": "Mon, Nov 23",
       "excerpt": "Thanksgiving! In observance of Thanksgiving, all Wayne Township offices will be closed on Thursday, November 26th, and Friday, November 27th, 2026. Regular business operations will resume on Monday, November 30th. As we gather with family and friends, we are grateful for the residents,…"
-    },
-    {
-      "title": "Board of Trustees Meeting 11/17/2026…",
-      "link": "https://www.facebook.com/waynetownshipus/posts/pfbid02vceUN4tF2iSjMCSLA97rp7E63DGWX7axFuknZVqM6BTs4RgHi5dFGwkD1DDDYreWl",
-      "date": "Wed, 18 Nov 2026 14:29:24 GMT",
-      "dateLabel": "Wed, Nov 18",
-      "excerpt": ""
     }
   ]
 }

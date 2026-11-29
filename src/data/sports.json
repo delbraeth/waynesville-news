@@ -1,6 +1,6 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-11-28T11:42:34.319Z",
+  "updated": "2026-11-29T11:34:33.104Z",
   "results": [
     {
       "dateISO": "2026-11-27T19:00:00",
@@ -60,6 +60,17 @@
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/bishop-fenwick-franklin-vs-waynesville/jv/12-4-2026/?c=dc2f1461-4ccc-439e-8bd3-952b7dc7c5cd",
       "canceled": true
+    },
+    {
+      "dateISO": "2026-12-05T12:00:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Middletown Christian",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/middletown-christian-franklin-vs-waynesville/12-5-2026/?c=5a09e624-69a5-448f-8e9f-da822d3ef874"
     }
   ]
 }
