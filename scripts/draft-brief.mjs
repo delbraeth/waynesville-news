@@ -14,6 +14,8 @@ import { dropPastEventPosts } from "./lib/fb-past-events.mjs";
 import { isFridayET, buildWeekendPlanner } from "./lib/weekend-planner.mjs";
 import { isWednesdayET, pickFeature, featureSection } from "./lib/what-we-do.mjs";
 import { isScheduleChange, CLOSING_WINDOW_HOURS } from "./lib/closings.mjs";
+import town from "./lib/town.mjs";
+const NWS_URL = `https://forecast.weather.gov/MapClick.php?lat=${town.center.lat}&lon=${town.center.lon}`;
 
 const root = new URL("..", import.meta.url);
 const readJSON = async (p) => JSON.parse(await readFile(new URL(p, root), "utf8"));
@@ -623,7 +625,7 @@ const weatherBlock = weather && weather.tempF != null
           ).join("\n")}`
         : "",
       alertsLine,
-      `\nSource: [National Weather Service](https://forecast.weather.gov/MapClick.php?lat=39.5287&lon=-84.0891)`,
+      `\nSource: [National Weather Service](${NWS_URL})`,
     ].join("\n")
   : null;
 
@@ -691,7 +693,7 @@ published: false
 -->
 
 ## Weather
-${weatherBlock ?? "TODO — weather unavailable this morning; check https://forecast.weather.gov/MapClick.php?lat=39.5287&lon=-84.0891"}
+${weatherBlock ?? `TODO — weather unavailable this morning; check ${NWS_URL}`}
 
 ## This morning in Waynesville
 ${closingsBlock ? `\n${closingsBlock}\n` : ""}${editorTips.length ? `\n<!-- Editor note (stripped before publication): facts from the editor for this edition. Use them as written, attributed to the named source, and delete this note.\n${editorTips.map((t) => `- [${t.section ?? "Any section"}] ${t.text}${t.source ? ` (link: ${t.source})` : ""}`).join("\n")}\n-->\n` : ""}

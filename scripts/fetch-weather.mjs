@@ -4,9 +4,10 @@
 // it is exercised for real by the scheduled GitHub Action.
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
+import town from "./lib/town.mjs";
 
-const LAT = 39.5287;
-const LON = -84.0891; // Waynesville, OH
+const LAT = town.center.lat;
+const LON = town.center.lon;
 const headers = {
   "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news; editor@waynesville.news)",
   Accept: "application/geo+json",

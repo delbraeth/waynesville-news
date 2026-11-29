@@ -16,6 +16,7 @@
 // On any failure the existing directory.json is kept untouched.
 import { readFile, writeFile } from "node:fs/promises";
 import { checkUrl } from "./lib/link-check.mjs";
+import { localRegex } from "./lib/town.mjs";
 
 const BASE = "https://www.waynesvilleohio.com/directory/";
 const OUT = new URL("../src/data/directory.json", import.meta.url);
@@ -105,7 +106,7 @@ const sectionFor = (slug) => {
 };
 
 // "Waynesville area" = the village and the surrounding townships/ZIPs we cover.
-const LOCAL_RE = /\b(waynesville|corwin|harveysburg|oregonia|ridgeville|lytle|mount holly|crosswick|45068|45054|45065)\b/i;
+const LOCAL_RE = localRegex();
 export const isLocal = (loc = "") => LOCAL_RE.test(loc);
 
 function normalizeUrl(u) {

@@ -6,6 +6,7 @@ import InfoBar from "../components/InfoBar.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import { getPublicBriefs } from "../lib/briefs.js";
 import { ldJson } from "../lib/structuredData.js";
+import town from "../lib/town.js";
 
 const { briefs, isDemoMode } = await getPublicBriefs();
 
@@ -22,7 +23,7 @@ interface Props {
   noindex?: boolean;   // keep utility pages (search, forms) out of search engines; also leave them out of the sitemap in astro.config
 }
 const {
-  title = "Waynesville News",
+  title = town.siteName,
   description = "Hyperlocal daily news for Waynesville, OH, Corwin & Warren County — schools, government, and the events that make this place worth living in.",
   dateLine,
   showInfoBar = true,
@@ -56,12 +57,12 @@ const ogImage = new URL(image || "/og.png", Astro.site);
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex, follow" />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="alternate" type="application/rss+xml" title="Waynesville News" href="/rss.xml" />
-    <link rel="alternate" type="application/rss+xml" title="Waynesville News Daily Brief (podcast)" href="/podcast.xml" />
+    <link rel="alternate" type="application/rss+xml" title={town.siteName} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${town.siteName} Daily Brief (podcast)`} href="/podcast.xml" />
 
     <!-- Open Graph -->
     <meta property="og:type" content={ogType} />
-    <meta property="og:site_name" content="Waynesville News" />
+    <meta property="og:site_name" content={town.siteName} />
     <meta property="og:locale" content="en_US" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />

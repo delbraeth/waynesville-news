@@ -21,8 +21,10 @@ if (!hasChristmasEve) NOINDEX.add('/holiday-lights/christmas-eve/');
 const DATED = /\/(?:briefs|stories)\/(\d{4}-\d{2}-\d{2})/;
 
 // Waynesville News — static site, deployed on Cloudflare (Workers static assets).
+const town = readJson('./src/data/town.json');
+
 export default defineConfig({
-  site: 'https://waynesville.news',
+  site: town.siteUrl,
   build: {
     format: 'directory', // clean URLs: /schools/ not /schools.html
   },
