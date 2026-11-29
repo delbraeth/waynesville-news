@@ -1,4 +1,5 @@
 ---
+import town from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
 import SubscribeBox from "../../components/SubscribeBox.astro";
 import { getCollection, render } from "astro:content";
@@ -20,7 +21,7 @@ import correctionsData from "../../data/corrections.json";
 const corrections = correctionsData.items.filter((c) => c.page === `/stories/${entry.id}/`);
 ---
 <Base
-  title={`${d.title} · Waynesville News`}
+  title={`${d.title} · ${town.siteName}`}
   description={d.dek}
   image={shareImage}
   imageAlt={d.imageAlt}

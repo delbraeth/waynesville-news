@@ -7,6 +7,9 @@
 // Hours to ADD to an Eastern wall-clock hour to get UTC: 4 under EDT, 5 under
 // EST. Derived from the zone itself rather than hardcoded, so the DST
 // transition needs no code change.
+import town from "./town.js";
+const TWP = town.government.township;
+
 function etOffsetHours(year, monthIndex, day) {
   const probe = new Date(Date.UTC(year, monthIndex, day, 17, 0, 0));
   const name = new Intl.DateTimeFormat("en-US", {
@@ -45,11 +48,11 @@ export function nextTownshipMeeting(now = new Date()) {
           weekday: 'short', month: 'short', day: 'numeric', timeZone: 'America/New_York',
         });
         return {
-          body: 'Wayne Township Trustees',
+          body: TWP.trustees,
           when: target.toISOString(),
           whenLabel: `${label} · 7:00 PM`,
-          location: '6050 N. Clarksville Rd., Waynesville',
-          source: 'https://waynetwpwarrencooh.gov/board-of-trustees/',
+          location: TWP.meetingPlace,
+          source: TWP.url,
         };
       }
     }
@@ -58,10 +61,10 @@ export function nextTownshipMeeting(now = new Date()) {
   }
   // Should never happen, but keep a safe fallback rather than throwing.
   return {
-    body: 'Wayne Township Trustees',
+    body: TWP.trustees,
     when: now.toISOString(),
     whenLabel: '1st & 3rd Tue · 7:00 PM',
-    location: '6050 N. Clarksville Rd., Waynesville',
-    source: 'https://waynetwpwarrencooh.gov/board-of-trustees/',
+    location: TWP.meetingPlace,
+    source: TWP.url,
   };
 }

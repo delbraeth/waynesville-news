@@ -2,6 +2,7 @@
 // raw feed; a person who clicks the feed link in a browser sees a normal page
 // with Apple Podcasts / Spotify buttons and the latest episodes instead of XML.
 import audioCfg from "../data/audio.json";
+import town from "../lib/town.js";
 
 const esc = (s = "") => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
 
@@ -50,14 +51,14 @@ export async function GET() {
             <img src="/podcast-cover.jpg" alt=""/>
             <div>
               <h1><xsl:value-of select="title"/></h1>
-              <p class="muted" style="margin:0">From <a href="/">Waynesville News</a> · a new episode every morning</p>
+              <p class="muted" style="margin:0">From <a href="/">${town.siteName}</a> · a new episode every morning</p>
             </div>
           </div>
           <p><xsl:value-of select="description"/></p>
           <div class="btns">
           ${buttons}
           </div>
-          <p class="note">This page is the podcast feed. To follow along in another podcast app, search for “Waynesville News Daily Brief” or paste this address into the app: <code>https://waynesville.news/podcast.xml</code></p>
+          <p class="note">This page is the podcast feed. To follow along in another podcast app, search for “${town.siteName} Daily Brief” or paste this address into the app: <code>${town.siteUrl}/podcast.xml</code></p>
           <h2>Recent episodes</h2>
           <xsl:for-each select="item[position() &lt;= 10]">
             <div class="ep">

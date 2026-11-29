@@ -10,6 +10,8 @@
 // because this module is bundled into dist/ before it runs.
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
+import town from "./town.js";
+const reEsc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 import satori from "satori";
 import { Resvg } from "@resvg/resvg-js";
 
@@ -64,7 +66,7 @@ export function weatherLine(body = "") {
 // The bold lead-in of each numbered item under "## This morning in Waynesville":
 // '1. **Fantasy Festival downtown, 11 a.m. to 8 p.m.** The free...' -> 'Fantasy Festival downtown, 11 a.m. to 8 p.m.'
 export function leadItems(body = "") {
-  const sec = body.split(/^## This morning in Waynesville\s*$/m)[1];
+  const sec = body.split(new RegExp(`^## This morning in ${reEsc(town.name)}\\s*$`, "m"))[1];
   if (!sec) return [];
   const block = sec.split(/^## /m)[0];
   return [...block.matchAll(/^\d+\.\s+\*\*(.+?)\*\*/gm)]
@@ -102,7 +104,7 @@ export function cardTree({ title, dek, date, weather, leads = [] }) {
     h(
       "div",
       { backgroundColor: COLORS.accent, color: "#fff", padding: "22px 60px", justifyContent: "space-between", alignItems: "center" },
-      h("div", { fontSize: 36, fontWeight: 600, letterSpacing: 0.5 }, "Waynesville Daily Brief"),
+      h("div", { fontSize: 36, fontWeight: 600, letterSpacing: 0.5 }, `${town.name} Daily Brief`),
       h("div", { fontSize: 30 }, dateFmt.format(date)),
     ),
     // Body
@@ -134,8 +136,8 @@ export function cardTree({ title, dek, date, weather, leads = [] }) {
       { borderTop: `2px solid ${COLORS.rule}`, margin: "0 60px", padding: "16px 0 24px", justifyContent: "space-between", alignItems: "center", fontSize: 30, color: COLORS.muted },
       weather
         ? h("div", { backgroundColor: COLORS.chip, color: COLORS.ink, borderRadius: 8, padding: "6px 16px" }, weather)
-        : h("div", {}, "Waynesville, Ohio"),
-      h("div", { fontWeight: 600, color: COLORS.accent }, "waynesville.news"),
+        : h("div", {}, `${town.name}, ${town.state}`),
+      h("div", { fontWeight: 600, color: COLORS.accent }, town.domain),
     ),
   );
 }
@@ -212,8 +214,8 @@ function storyCardTree({ title, dek, when, label, band, dot }) {
     h(
       "div",
       { borderTop: `2px solid ${COLORS.rule}`, margin: "0 60px", padding: "16px 0 24px", justifyContent: "space-between", alignItems: "center", fontSize: 30, color: COLORS.muted },
-      h("div", { fontWeight: 600, color: COLORS.ink }, "Waynesville News"),
-      h("div", { fontWeight: 600, color: COLORS.accent }, "waynesville.news"),
+      h("div", { fontWeight: 600, color: COLORS.ink }, town.siteName),
+      h("div", { fontWeight: 600, color: COLORS.accent }, town.domain),
     ),
   );
 }

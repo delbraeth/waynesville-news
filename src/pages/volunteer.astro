@@ -1,4 +1,5 @@
 ---
+import town from "../lib/town.js";
 // Volunteer board: current asks (dated needs from volunteer.json plus events
 // tagged "volunteer"), standing ways to help (volunteer.json "ongoing", most
 // drawn from groups' howToHelp lines in organizations.json), and a form for
@@ -46,7 +47,7 @@ const asks = upcomingEvents("volunteer");
 const EDITOR = "editor@waynesville.news";
 const plainMail = `mailto:${EDITOR}?subject=${encodeURIComponent("Volunteer need")}`;
 ---
-<Base title="Volunteer in Waynesville · Waynesville News" description="Ways to volunteer and help in Waynesville, Ohio: current asks from local groups, the food pantry, youth sports and schools, history and senior programs, and a form to post a volunteer need." showInfoBar={false}>
+<Base title={`Volunteer in ${town.name} · ${town.siteName}`} description="Ways to volunteer and help in Waynesville, Ohio: current asks from local groups, the food pantry, youth sports and schools, history and senior programs, and a form to post a volunteer need." showInfoBar={false}>
   <div class="reading">
     <p class="kicker">Community</p>
     <h1>Volunteer</h1>

@@ -1,4 +1,5 @@
 ---
+import town, { areaList } from "../lib/town.js";
 import Base from "../layouts/Base.astro";
 import SectionFeed from "../components/SectionFeed.astro";
 import { sectionFeed } from "../lib/sections.js";
@@ -11,7 +12,7 @@ const sources = [
 
 const items = await sectionFeed(["Public safety"], { limit: 20 });
 ---
-<Base title="Public Safety · Waynesville News" description="Weather alerts, road work and closures, and public safety news for Waynesville, Corwin and Wayne Township, Ohio." showInfoBar={false}>
+<Base title={`Public Safety · ${town.siteName}`} description={`Weather alerts, road work and closures, and public safety news for ${areaList()}, ${town.state}.`} showInfoBar={false}>
   <SectionFeed
     title="Public Safety"
     kicker="Section"

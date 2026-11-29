@@ -1,4 +1,5 @@
 ---
+import town from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
 import BriefCard from "../../components/BriefCard.astro";
 import { getPublishedStories, storyHref } from "../../lib/stories.js";
@@ -7,7 +8,7 @@ const stories = await getPublishedStories();
 const dateFmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 ---
 <Base
-  title="Stories · Waynesville News"
+  title={`Stories · ${town.siteName}`}
   description="In-depth local stories and explainers from the Waynesville News."
   showInfoBar={false}
 >

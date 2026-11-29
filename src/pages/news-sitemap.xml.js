@@ -2,8 +2,9 @@
 // Google News reads. https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap
 import { getCollection } from "astro:content";
 import { getPublicBriefs } from "../lib/briefs.js";
+import town from "../lib/town.js";
 
-const SITE = "https://waynesville.news";
+const SITE = town.siteUrl;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const day = (d) => d.toISOString().slice(0, 10);
 
@@ -21,7 +22,7 @@ export async function GET() {
 ${items.map((i) => `  <url>
     <loc>${esc(i.url)}</loc>
     <news:news>
-      <news:publication><news:name>Waynesville News</news:name><news:language>en</news:language></news:publication>
+      <news:publication><news:name>${esc(town.siteName)}</news:name><news:language>en</news:language></news:publication>
       <news:publication_date>${day(i.date)}</news:publication_date>
       <news:title>${esc(i.title)}</news:title>
     </news:news>

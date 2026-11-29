@@ -9,15 +9,17 @@ import { upcomingEvents } from "../lib/events.js";
 import sports from "../data/sports.json";
 import { mergeSameSlotGames, gameLabel, needsSlotNote } from "../lib/sports.js";
 import { upcomingSchoolDays, whenLabel, etDate, fmtDay, CALENDAR_PAGE, CALENDAR_PDF, DISTRICT_NEWS } from "../lib/schools.js";
+import town from "../lib/town.js";
+const S = town.schools, A = town.schools.athletics;
 
 const sources = [
-  { name: "Wayne Local — District News", href: DISTRICT_NEWS, what: "closings, delays and announcements (official)" },
-  { name: "Wayne Local — District calendar", href: CALENDAR_PAGE, what: "the district's calendar (official)" },
+  { name: `${S.short} — District News`, href: DISTRICT_NEWS, what: "closings, delays and announcements (official)" },
+  { name: `${S.short} — District calendar`, href: CALENDAR_PAGE, what: "the district's calendar (official)" },
   { name: "2026-27 school calendar (PDF)", href: CALENDAR_PDF, what: "board-approved calendar (official)" },
-  { name: "Wayne Local Board of Education (BoardDocs)", href: "https://go.boarddocs.com/oh/waylo/Board.nsf/Public", what: "board agendas, minutes and meeting records" },
-  { name: "Waynesville Spartans Athletics", href: "https://www.waynesvillesports.com/", what: "team schedules, results, athletic news" },
-  { name: "MaxPreps — Waynesville", href: "https://www.maxpreps.com/oh/waynesville/waynesville-spartans/", what: "scores and schedules, all sports" },
-  { name: "Wayne Local Schools — Facebook", href: "https://www.facebook.com/waynelocalschools", what: "closings, delays, events and announcements" },
+  { name: S.board.name, href: S.board.url, what: "board agendas, minutes and meeting records" },
+  { name: A.name, href: A.website, what: "team schedules, results, athletic news" },
+  { name: A.maxprepsLabel, href: A.maxpreps, what: "scores and schedules, all sports" },
+  { name: `${S.district} — Facebook`, href: S.facebook, what: "closings, delays, events and announcements" },
 ];
 
 // This week: district calendar, Spartans games, and school events on our calendar.
@@ -33,7 +35,7 @@ for (const g of mergeSameSlotGames(sports.upcoming ?? [])) {
   const d = new Date(g.dateISO);
   if (etDate(d) < today || d > weekEnd) continue;
   rows.push({
-    sort: g.dateISO, tag: "Spartans",
+    sort: g.dateISO, tag: S.mascot,
     when: `${fmtDay(g.dateISO.slice(0, 10))} · ${d.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: "UTC" })}`,
     title: gameLabel(g) + (needsSlotNote(g) ? " (same time on MaxPreps; may be a scrimmage)" : ""), href: g.link,
   });
@@ -44,7 +46,7 @@ for (const e of upcomingEvents()) {
   if (e._d > weekEnd || etDate(e._end) < today) continue;
   if (!SCHOOL_RE.test(`${e.title} ${e.venue}`)) continue;
   if (hasBoard && /board of education/i.test(e.title)) continue; // already on the district calendar
-  if (rows.some((r) => r.tag === "Spartans" && r.sort.slice(0, 10) === e.dateISO.slice(0, 10) && /football|soccer|volleyball|basketball/i.test(e.title))) continue;
+  if (rows.some((r) => r.tag === S.mascot && r.sort.slice(0, 10) === e.dateISO.slice(0, 10) && /football|soccer|volleyball|basketball/i.test(e.title))) continue;
   rows.push({ sort: e.dateISO, when: e.dateLabel, title: e.title, href: e.source, tag: "Event" });
 }
 rows.sort((a, b) => a.sort.localeCompare(b.sort));
@@ -59,11 +61,11 @@ const items = (await sectionFeed(["Schools"], { limit: 4 }))
   .filter((it) => it.lead);
 const dfmt = new Intl.DateTimeFormat("en-US", { weekday: "short", month: "long", day: "numeric", timeZone: "UTC" });
 ---
-<Base title="Schools · Waynesville News" description="Wayne Local Schools today: delays and closings, this week's calendar, Spartans games, board meetings and the latest school news in Waynesville, Ohio." showInfoBar={false}>
+<Base title={`Schools · ${town.siteName}`} description={`${S.district} today: delays and closings, this week's calendar, ${S.mascot} games, board meetings and the latest school news in ${town.name}, ${town.state}.`} showInfoBar={false}>
   <div class="reading">
     <p class="kicker">Section</p>
     <h1>Schools</h1>
-    <p class="dek">Wayne Local at a glance: today's status, this week, the latest news and the calendar.</p>
+    <p class="dek">{S.short} at a glance: today's status, this week, the latest news and the calendar.</p>
 
     <SchoolStatus />
 

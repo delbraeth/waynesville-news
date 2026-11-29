@@ -1,4 +1,5 @@
 ---
+import town, { areaList } from "../../lib/town.js";
 import Base from "../../layouts/Base.astro";
 import BriefCard from "../../components/BriefCard.astro";
 import { getPublicBriefs, recentBriefs, ARCHIVE_DAYS } from "../../lib/briefs.js";
@@ -9,7 +10,7 @@ const dateFmt = new Intl.DateTimeFormat("en-US", {
   weekday: "long", month: "long", day: "numeric", year: "numeric",
 });
 ---
-<Base title="Daily Briefs · Waynesville News" description="Every recent Waynesville Daily Brief: the morning's weather, schools, local government, events and public safety for Waynesville, Corwin and Wayne Township, Ohio." showInfoBar={false}>
+<Base title={`Daily Briefs · ${town.siteName}`} description={`Every recent ${town.name} Daily Brief: the morning's weather, schools, local government, events and public safety for ${areaList()}, ${town.state}.`} showInfoBar={false}>
   <div class="reading">
     <p class="kicker">Archive</p>
     <h1>Daily Briefs</h1>

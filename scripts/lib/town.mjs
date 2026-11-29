@@ -11,3 +11,9 @@ export function localRegex(extra = []) {
   const words = [...town.localPlaces, ...extra, ...town.localZips];
   return new RegExp(`\\b(${words.join("|")})\\b`, "i");
 }
+
+// The covered places as prose: "Waynesville, Corwin and Wayne Township".
+export function areaList(conj = "and") {
+  const a = town.area;
+  return a.length < 3 ? a.join(` ${conj} `) : `${a.slice(0, -1).join(", ")} ${conj} ${a[a.length - 1]}`;
+}

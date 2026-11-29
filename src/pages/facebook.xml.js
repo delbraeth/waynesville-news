@@ -16,6 +16,7 @@ import { renderBriefCard, cardPath, renderBreakingCard, breakingCardPath, breaki
 import { getPublishedStories } from "../lib/stories.js";
 import audioIndex from "../data/audio-index.json";
 import { videoFor, wantsVideo, videoReady } from "../lib/video.js";
+import town from "../lib/town.js";
 
 // Zapier posts an item once, the first time it sees it, so an edition is held
 // out of this feed until its audio is recorded (daily-audio.yml pushes
@@ -134,10 +135,10 @@ ${media}
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Waynesville News — Daily Brief (for Facebook)</title>
+    <title>${town.siteName} — Daily Brief (for Facebook)</title>
     <link>${site}/</link>
     <atom:link href="${site}/facebook.xml" rel="self" type="application/rss+xml" />
-    <description>The Waynesville Daily Brief, one item per edition, with a header graphic for each day, plus breaking news and feature stories.</description>
+    <description>The ${town.name} Daily Brief, one item per edition, with a header graphic for each day, plus breaking news and feature stories.</description>
     <language>en-us</language>
 ${items.join("\n")}
   </channel>

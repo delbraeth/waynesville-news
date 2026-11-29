@@ -3,6 +3,7 @@
 // the site builds, so it says when it was checked and that it isn't the
 // district's official notice.
 import { schoolStatus, DISTRICT_NEWS } from "../lib/schools.js";
+import town from "../lib/town.js";
 
 interface Props { compact?: boolean }
 const { compact = false } = Astro.props;
@@ -10,7 +11,7 @@ const s = schoolStatus();
 const tone = ["closed", "remote"].includes(s.state) ? "alert" : ["delay", "early"].includes(s.state) ? "warn" : s.state === "open" ? "ok" : "off";
 ---
 <div class={`school-status ss-${tone}${compact ? " ss-compact" : ""}`} role="status">
-  <span class="ss-label">Wayne Local · {s.dayLabel}</span>
+  <span class="ss-label">{town.schools.short} · {s.dayLabel}</span>
   <strong class="ss-state">{s.label}</strong>
   {s.detail && <span class="ss-detail">{s.link ? <a href={s.link} target="_blank" rel="noopener">{s.detail}</a> : s.detail}</span>}
   <span class="ss-note">

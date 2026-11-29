@@ -1,4 +1,5 @@
 ---
+import town from "../../../lib/town.js";
 import Base from "../../../layouts/Base.astro";
 import { getPublicBriefs } from "../../../lib/briefs.js";
 
@@ -16,7 +17,7 @@ for (const b of briefs) {
 }
 ---
 <Base
-  title="Brief Archive · Waynesville News"
+  title={`Brief Archive · ${town.siteName}`}
   description="Every edition of the Daily Brief, by month."
   showInfoBar={false}
 >

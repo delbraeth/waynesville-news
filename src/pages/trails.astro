@@ -1,4 +1,5 @@
 ---
+import town from "../lib/town.js";
 // Walking, hiking and running trails near Waynesville. Hand-kept facts in
 // src/data/trails.json (sections of items, each with a source and a verified
 // date, like visit.json); a section may also carry a `trails` table copied
@@ -24,7 +25,7 @@ const mapHref = (a: string) => "https://www.google.com/maps/search/?api=1&query=
 const facts = (it: Item) => [it.length, it.surface, it.difficulty].filter(Boolean).join(" · ");
 ---
 <Base
-  title="Walking, Hiking & Running Trails near Waynesville, Ohio · Waynesville News"
+  title={`Walking, Hiking & Running Trails near ${town.name}, ${town.state} · ${town.siteName}`}
   description="Trails for walking, hiking and running in and near Waynesville, Ohio: the paved Little Miami Scenic Trail from Corwin, Caesar Creek State Park's hiking trails with lengths and blaze colors, Hisey Park, Bill Yeck Park, Sweet Arrow Reserve, Oak Grove Park and more."
   showInfoBar={false}
 >

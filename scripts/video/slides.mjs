@@ -22,6 +22,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import { buildMap, workZoneLines, drivingRoute } from "./maps.mjs";
+import town from "../lib/town.mjs";
+const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const read = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
 const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -70,7 +72,7 @@ function leads(md) {
 }
 
 const STOP = new Set(["about","after","again","their","there","these","those","which","while","where","would","could","should","waynesville","today","tonight","morning","friday","monday","tuesday","wednesday","thursday","saturday","sunday","through","until","before","other","first","second","third","around","every","since","under"]);
-const SPORTS = /\b(football|soccer|volleyball|basketball|wrestling|swim|cheer|Spartans|playoff|semifinal|state title|varsity)\b/i;
+const SPORTS = new RegExp(`\\b(football|soccer|volleyball|basketball|wrestling|swim|cheer|${reEsc(town.schools.mascot)}|playoff|semifinal|state title|varsity)\\b`, "i");
 // A paragraph that opens with one of these is that section, never a lead.
 const OPENERS = [[/^(And |Also,? )?(in schools|at school)/i, "schools"], [/^(And |Also,? )?(in local government|at the (county|village|township))/i, "government"], [/^(And |Also,? )?on the roads/i, "roads"], [/^(And |Also,? )?(around town|around the area|looking ahead|nearby)/i, "around"]];
 // Forecast language in a paragraph's first sentence ("a high near 50", "the weather").
@@ -87,7 +89,7 @@ const kindOf = (p, i, n) => {
   for (const [re, k] of OPENERS) if (re.test(first)) return k;
   if (WEATHER.test(first)) return "weather";
   if (/\btop story\b/i.test(first)) return "lead";
-  if (/^In schools|^At school|Wayne Local/i.test(first)) return "schools";
+  if (new RegExp(`^In schools|^At school|${reEsc(town.schools.short)}`, "i").test(first)) return "schools";
   if (/local government|commissioners|trustees|village council/i.test(first)) return "government";
   if (/^On the roads/i.test(first)) return "roads";
   if (/downtown|around town|this weekend|looking ahead/i.test(first)) return "around";

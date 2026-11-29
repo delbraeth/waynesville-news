@@ -8,7 +8,9 @@
 // - Multi-day event, or a start at midnight / 11:59 PM (all-day or a
 //   deadline) → all-day event across its dates; the dateLabel (which carries
 //   the daily hours) goes in the description.
-const SITE = "https://waynesville.news";
+import town from "./town.js";
+
+const SITE = town.siteUrl;
 
 const slugifyFull = (s) =>
   String(s).toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
@@ -63,7 +65,7 @@ export function eventTiming(e) {
 }
 
 const describe = (e) =>
-  [e.dateLabel, e.note, e.source ? `Details: ${e.source.startsWith("/") ? SITE + e.source : e.source}` : "", `From the Waynesville News events calendar: ${SITE}/events/`]
+  [e.dateLabel, e.note, e.source ? `Details: ${e.source.startsWith("/") ? SITE + e.source : e.source}` : "", `From the ${town.siteName} events calendar: ${SITE}/events/`]
     .filter(Boolean).join("\n\n");
 
 // RFC 5545 text escaping and 75-octet line folding.
@@ -86,11 +88,11 @@ export function icsFor(e, now = new Date()) {
   const lines = [
     "BEGIN:VCALENDAR",
     "VERSION:2.0",
-    "PRODID:-//Waynesville News//Events//EN",
+    `PRODID:-//${town.siteName}//Events//EN`,
     "CALSCALE:GREGORIAN",
     "METHOD:PUBLISH",
     "BEGIN:VEVENT",
-    `UID:${eventSlug(e)}@waynesville.news`,
+    `UID:${eventSlug(e)}@${town.domain}`,
     `DTSTAMP:${utcStamp(now)}`,
     ...(t.allDay
       ? [`DTSTART;VALUE=DATE:${t.startDate}`, `DTEND;VALUE=DATE:${t.endDate}`]

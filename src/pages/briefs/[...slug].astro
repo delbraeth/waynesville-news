@@ -1,4 +1,5 @@
 ---
+import town from "../../lib/town.js";
 import { getPublicBriefs } from "../../lib/briefs.js";
 import Base from "../../layouts/Base.astro";
 import { render } from "astro:content";
@@ -36,11 +37,11 @@ import correctionsData from "../../data/corrections.json";
 const corrections = correctionsData.items.filter((c) => c.page === `/briefs/${entry.id}/`);
 ---
 <Base
-  title={`${entry.data.title} · Waynesville News`}
+  title={`${entry.data.title} · ${town.siteName}`}
   description={entry.data.dek}
   ogType="article"
   image={cardPath(entry.id)}
-  imageAlt={`Waynesville News Daily Brief, ${dateFmt.format(entry.data.date)}: ${entry.data.title}`}
+  imageAlt={`${town.siteName} Daily Brief, ${dateFmt.format(entry.data.date)}: ${entry.data.title}`}
   published={entry.data.date}
   dateLine={dateFmt.format(entry.data.date)}
   showInfoBar={false}

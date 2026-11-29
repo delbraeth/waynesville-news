@@ -1,4 +1,5 @@
 ---
+import town from "../lib/town.js";
 import { getPublicBriefs } from "../lib/briefs.js";
 import site from "../data/site.json";
 import supporters from "../data/supporters.json";
@@ -25,9 +26,9 @@ const hasOrgs = orgData.items.length > 0;
   <div class="inner">
     <div class="cols">
       <div>
-        <p class="brand">Waynesville News</p>
+        <p class="brand">{town.siteName}</p>
         <p class="muted small">
-          Independent, hyperlocal coverage of Waynesville, Corwin &amp; Warren County —
+          Independent, hyperlocal coverage of {town.footerArea} —
           schools first, plus the events that make this place worth living in.
         </p>
         <p class="small"><strong>Our promise:</strong> every item sourced and linked. <a href="/about/#no-ads">No targeted ads, no algorithm.</a>
@@ -49,8 +50,8 @@ const hasOrgs = orgData.items.length > 0;
           <li><a href="/around-town/">Around Town</a></li>
           <li><a href="/public-safety/">Public Safety</a></li>
           <li><a href="/directory/">Business Directory</a></li>
-          <li><a href="/visit/">Visiting Waynesville</a></li>
-          <li><a href="/resources/">Living in Waynesville</a></li>
+          <li><a href="/visit/">Visiting {town.name}</a></li>
+          <li><a href="/resources/">Living in {town.name}</a></li>
           <li><a href="/trails/">Walking &amp; Hiking Trails</a></li>
           {hasChurches && <li><a href="/churches/">Churches</a></li>}
           {hasOrgs && <li><a href="/community/">Community Organizations</a></li>}
@@ -89,7 +90,7 @@ const hasOrgs = orgData.items.length > 0;
           <p class="small"><strong>Keep it free:</strong> <a href={patreonUrl} target="_blank" rel="noopener">support the Brief on Patreon</a>.</p>
         )}
         <p class="small"><strong>Listen:</strong> the Daily Brief podcast on{podLinks.map((l) => <> <a href={l.href} target="_blank" rel="noopener">{l.label}</a> ·</>)} <a href="/podcast.xml">RSS feed</a></p>
-        <p class="small"><a href="/about/">About &amp; contact</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:editor@waynesville.news?subject=Ask%20the%20Brief">Ask the Brief</a> · editor@waynesville.news</p>
+        <p class="small"><a href="/about/">About &amp; contact</a> · <a href="/privacy/">Privacy</a> · <a href={`mailto:${town.publisher.email}?subject=Ask%20the%20Brief`}>Ask the Brief</a> · {town.publisher.email}</p>
       </div>
     </div>
     {supporterItems.length > 0 && (
@@ -105,7 +106,7 @@ const hasOrgs = orgData.items.length > 0;
       </p>
     )}
     <p class="fine">
-      © {year} Waynesville News · waynesville.news{isDemoMode ? " · Built as a demo — not yet publishing real news." : ""}
+      © {year} {town.siteName} · {town.domain}{isDemoMode ? " · Built as a demo — not yet publishing real news." : ""}
     </p>
   </div>
 </footer>

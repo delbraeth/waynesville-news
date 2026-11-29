@@ -1,4 +1,5 @@
 ---
+import town from "../lib/town.js";
 // Visiting Waynesville: a day-tripper's guide. Hand-kept facts in
 // src/data/visit.json (same shape as resources.json: sections of items, each
 // with a source and a verified date). The "plan your day" links and the
@@ -40,7 +41,7 @@ const soon = upcomingEvents()
   .slice(0, 6);
 ---
 <Base
-  title="Visiting Waynesville, Ohio · Waynesville News"
+  title={`Visiting ${town.name}, ${town.state} · ${town.siteName}`}
   description="Plan a day in Waynesville, Ohio: getting here and parking, Main Street shops and antiques, where to eat, the Little Miami Scenic Trail, Caesar Creek State Park and the festivals worth planning around."
   showInfoBar={false}
 >

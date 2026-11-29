@@ -11,6 +11,7 @@
 // route is only open to partner hosting companies.
 import { getCollection } from "astro:content";
 import audioIndex from "../data/audio-index.json";
+import town, { areaList } from "../lib/town.js";
 import { videoFor, wantsVideo, pastVideoDeadline } from "../lib/video.js";
 
 const esc = (s = "") =>
@@ -60,28 +61,28 @@ export async function GET(context) {
   });
 
   const about =
-    "Waynesville, Ohio's Daily Brief in about three minutes: schools, local government, events and what's happening around town in Waynesville, Corwin and Wayne Township. Every edition, with links to every source, is at waynesville.news.";
+    `${town.name}, ${town.state}'s Daily Brief in about three minutes: schools, local government, events and what's happening around town in ${areaList()}. Every edition, with links to every source, is at ${town.domain}.`;
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet type="text/xsl" href="/podcast.xsl"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Waynesville News Daily Brief</title>
+    <title>${esc(town.siteName)} Daily Brief</title>
     <link>${site}/</link>
     <atom:link href="${site}/podcast.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
-    <copyright>© ${new Date().getFullYear()} Waynesville News</copyright>
+    <copyright>© ${new Date().getFullYear()} ${esc(town.siteName)}</copyright>
     <description>${esc(about)}</description>
     <itunes:summary>${esc(about)}</itunes:summary>
-    <itunes:author>Waynesville News</itunes:author>
+    <itunes:author>${esc(town.siteName)}</itunes:author>
     <itunes:owner>
-      <itunes:name>Waynesville News</itunes:name>
-      <itunes:email>editor@waynesville.news</itunes:email>
+      <itunes:name>${esc(town.siteName)}</itunes:name>
+      <itunes:email>${esc(town.publisher.email)}</itunes:email>
     </itunes:owner>
     <itunes:image href="${site}/podcast-cover.jpg"/>
     <image>
       <url>${site}/podcast-cover.jpg</url>
-      <title>Waynesville News Daily Brief</title>
+      <title>${esc(town.siteName)} Daily Brief</title>
       <link>${site}/</link>
     </image>
     <itunes:category text="News">
