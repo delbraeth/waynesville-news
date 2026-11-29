@@ -105,7 +105,7 @@ Dec. 21–Jan. 5.
   - Add What We Do Wednesday and the seasonal features.
 
 ## Decisions needed from the editor (by Dec. 2)
-1. **Masthead name:** "Lebanon News"? "Lebanon Ohio News"?
+1. **Masthead name:** ~~"Lebanon News"? "Lebanon Ohio News"?~~ Decided Nov. 29: **Lebanon News**.
 2. **Launch scope:** confirm that audio and video can slip a week if they
    aren't ready.
 3. **Lebanon's daily run time:** for example 6:45 a.m.

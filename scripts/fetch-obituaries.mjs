@@ -1,15 +1,20 @@
-// Pull recent obituaries from Stubbs-Conner Funeral Home (Waynesville's local
-// funeral home). Page 1 is sorted most-recent-first, so no pagination is
+// Pull recent obituaries from the town's funeral home (Waynesville:
+// Stubbs-Conner) and Legacy.com notices for its hometowns (town.json
+// feeds.obituaries). Page 1 is sorted most-recent-first, so no pagination is
 // needed — anything outside the lookback window is simply filtered out.
 // Names, dates, and the short opening line are reproduced verbatim from the
 // listing; each links straight to the full tribute page. Nothing invented.
 import { writeFile, readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
-import { dataFile } from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 
-const INDEX_URL = "https://www.stubbsconner.com/obituaries/";
-const BASE = "https://www.stubbsconner.com";
+// The town's own funeral home list (town.json feeds.obituaries.funeralHome,
+// Stubbs-Conner's page format), or null when the town has none we read.
+const HOME = town.feeds.obituaries.funeralHome;
+const INDEX_URL = HOME?.index ?? null;
+const BASE = INDEX_URL ? new URL(INDEX_URL).origin : "";
+const UA = `${town.name}DailyBrief/1.0 (${town.domain})`;
 const LOOKBACK_DAYS = 7;
 const OUT = dataFile("obituaries.json");
 
@@ -29,14 +34,14 @@ const nameKey = (n) => {
   return w.length ? `${w[0]} ${w[w.length - 1]}` : "";
 };
 
-const TOWNS = ["Waynesville", "Corwin", "Harveysburg", "Oregonia"];
+const TOWNS = town.feeds.obituaries.towns;
 const NEWS_Q = `(${TOWNS.map((t) => `"${t}, OH"`).join(" OR ")}) obituary when:10d`;
 // "Jane Doe Obituary (2026) - Waynesville, OH - Some Funeral Home - Legacy | Obituary"
 const LEGACY_RE = new RegExp(`^(.+?) Obituary \\(\\d{4}\\) - (${TOWNS.join("|")}), OH - (.+?) - Legacy`);
 
 async function otherHomes(cutoff) {
   const url = `https://news.google.com/rss/search?q=${encodeURIComponent(NEWS_Q)}&hl=en-US&gl=US&ceid=US:en`;
-  const res = await fetch(url, { headers: { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" }, signal: AbortSignal.timeout(20_000) });
+  const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`Google News HTTP ${res.status}`);
   const xml = await res.text();
   const out = [];
@@ -61,8 +66,10 @@ async function otherHomes(cutoff) {
   return out;
 }
 
-async function main() {
-  const res = await fetch(INDEX_URL, { headers: { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" }, signal: AbortSignal.timeout(20_000) });
+// Lists the town's funeral home's recent obituaries (none if it has no list).
+async function funeralHome(cutoff) {
+  if (!INDEX_URL) return [];
+  const res = await fetch(INDEX_URL, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const html = await res.text();
 
@@ -72,13 +79,6 @@ async function main() {
   const nameRe = /<a href="(\/obituaries\/[^"]+)" class="inherit">([^<]+)<\/a>/;
   const datesRe = /class="tribute__dates[^"]*">([^<]+)<\/p>/;
 
-  const cutoff = new Date();
-  cutoff.setDate(cutoff.getDate() - LOOKBACK_DAYS);
-  // Entries carry a date but no time, so they parse to local midnight. Without
-  // this the cutoff keeps the current time of day and anything dated exactly
-  // LOOKBACK_DAYS ago is dropped — a silently one-day-short window.
-  cutoff.setHours(0, 0, 0, 0);
-
   // A 200 whose body no longer matches (redesign, Cloudflare interstitial,
   // WAF stub) used to write items:[] as a confident success — "no deaths this
   // week" — bypassing the staleness ceiling entirely. Zero RAW blocks means
@@ -86,7 +86,7 @@ async function main() {
   const rawBlocks = [...html.matchAll(blockRe)];
   if (rawBlocks.length === 0) throw new Error("obituary listing markup not found — parse failed, not an empty week");
 
-  const items = rawBlocks
+  return rawBlocks
     .map((m) => {
       const block = m[0];
       const nameMatch = nameRe.exec(block);
@@ -104,6 +104,17 @@ async function main() {
     .filter((i) => i.died >= cutoff)
     .sort((a, b) => b.died - a.died)
     .map(({ died, ...rest }) => rest);
+}
+
+async function main() {
+  const cutoff = new Date();
+  cutoff.setDate(cutoff.getDate() - LOOKBACK_DAYS);
+  // Entries carry a date but no time, so they parse to local midnight. Without
+  // this the cutoff keeps the current time of day and anything dated exactly
+  // LOOKBACK_DAYS ago is dropped — a silently one-day-short window.
+  cutoff.setHours(0, 0, 0, 0);
+
+  const items = await funeralHome(cutoff);
 
   // Other funeral homes (added 2026-11-12): notices that Legacy.com files
   // under Waynesville, Corwin, Harveysburg or Oregonia, found through Google
@@ -119,7 +130,10 @@ async function main() {
     console.error("obituaries: other funeral homes skipped:", e.message);
   }
 
-  await write(items, "Obituaries for the past 7 days: Stubbs-Conner Funeral Home (Waynesville) by date of death, plus Legacy.com notices from other funeral homes that list Waynesville, Corwin, Harveysburg or Oregonia as the hometown (by date posted). Names reproduced verbatim; each links to the full notice.");
+  const hometowns = TOWNS.length > 1 ? `${TOWNS.slice(0, -1).join(", ")} or ${TOWNS.at(-1)}` : TOWNS[0];
+  await write(items, HOME
+    ? `Obituaries for the past 7 days: ${HOME.name} (${town.name}) by date of death, plus Legacy.com notices from other funeral homes that list ${hometowns} as the hometown (by date posted). Names reproduced verbatim; each links to the full notice.`
+    : `Obituaries for the past 7 days: Legacy.com notices from funeral homes that list ${hometowns} as the hometown (by date posted). Names reproduced verbatim; each links to the full notice.`);
   console.log(`obituaries.json: ${items.length} item(s) in the past ${LOOKBACK_DAYS} days`);
 }
 
