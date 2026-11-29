@@ -1,6 +1,302 @@
 {
   "_note": "Community organizations (/community/): nonprofits, civic and service clubs, youth sports, school-connected groups (boosters, PTOs), scouts and 4-H, and history, arts and library groups. Hand-kept. Facts only from the group's own website or its parent organization's official page, each with a verified date. Public organizational contacts only (website, general email or phone): never name officers, coaches, volunteers or any child. Churches are in churches.json; businesses in the directory. Entries with an empty `verified` date are shown as not yet confirmed; `toConfirm` (not shown on the site) lists what the editor still needs to check. Checked monthly by scripts/check-resources.mjs.",
-  "updated": "",
-  "categories": [],
-  "items": []
+  "updated": "2026-11-29",
+  "categories": [
+    {
+      "id": "youth-sports",
+      "title": "Youth sports"
+    },
+    {
+      "id": "school",
+      "title": "School groups & boosters"
+    },
+    {
+      "id": "scouts",
+      "title": "Scouts & 4-H"
+    },
+    {
+      "id": "civic",
+      "title": "Civic & service clubs"
+    },
+    {
+      "id": "help",
+      "title": "Community help"
+    },
+    {
+      "id": "history-arts",
+      "title": "History, arts & library"
+    },
+    {
+      "id": "business",
+      "title": "Business associations & festivals"
+    },
+    {
+      "id": "hobby",
+      "title": "Hobby & science clubs"
+    }
+  ],
+  "items": [
+    {
+      "name": "Lebanon Warrior Youth Football League",
+      "category": "youth-sports",
+      "what": "Youth football and cheer for Lebanon, including a competition cheer program; hosts the VanDeGrift Classic.",
+      "meets": "Registration, programs and the coaching application are on the league website. The league is cashless in 2026.",
+      "contact": "PO Box 1114, Lebanon, OH 45036",
+      "website": "https://www.lwyfl.org/",
+      "howToHelp": "Financial sponsorships (request form on the website) and coaching (application on the website).",
+      "source": [
+        "https://www.lwyfl.org/",
+        "https://www.lwyfl.org/Default.aspx?tabid=1029333"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Lebanon Youth Baseball",
+      "category": "youth-sports",
+      "what": "Governing body of Lebanon recreational baseball (Tee Ball through 18U) and the LYB Select WARRIORS program (ages 8 to 16), for children of all abilities from Lebanon and surrounding Warren County communities. For 2027, players 9 and older play in the District 34 Knothole program.",
+      "meets": "Spring season. Registration for the 2027 spring season closes March 1, 2027. Financial assistance is available (apply through the website).",
+      "phone": "513-678-0424",
+      "contact": "PO Box 1436, Lebanon, OH 45036",
+      "website": "https://www.lebanonbaseball.org/",
+      "facebook": "https://www.facebook.com/OhioLYB",
+      "howToHelp": "Volunteer as a coach, scorekeeper or league volunteer through the website's Volunteer Opportunities page. The phone line is also the rainout line.",
+      "source": [
+        "https://www.lebanonbaseball.org/",
+        "https://www.lebanonbaseball.org/Default.aspx?tabid=1888183",
+        "https://www.lebanonbaseball.org/Default.aspx?tabid=1888179",
+        "https://www.lebanonbaseball.org/Default.aspx?tabid=1888184"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Lebanon Ohio Youth Soccer Association",
+      "category": "youth-sports",
+      "what": "Youth soccer in Lebanon, with spring and fall seasons and personal development training.",
+      "meets": "Spring and fall seasons; registration and payment are on the association's PlayMetrics site, linked from its website.",
+      "website": "https://links.lebanonohioyouthsoccer.com/",
+      "howToHelp": "Become a certified referee (details on the website).",
+      "source": [
+        "https://links.lebanonohioyouthsoccer.com/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Countryside YMCA",
+      "category": "youth-sports",
+      "what": "YMCA on a 126-acre property in Lebanon, open since 1978: youth sports and recreational leagues (baseball, basketball, flag football, soccer), climbing, swim, tumbling and more, plus the Stolle Center for adults 50+ and summer day camp. Financial assistance is available.",
+      "meets": "Monthly youth sports classes meet one or two days a week; register online or at the front desk.",
+      "phone": "513-932-1424",
+      "email": "membership@ymcastaff.org",
+      "contact": "1699 Deerfield Rd., Lebanon",
+      "website": "https://countrysideymca.org/",
+      "source": [
+        "https://countrysideymca.org/",
+        "https://countrysideymca.org/lebanon/",
+        "https://countrysideymca.org/sports/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Lebanon Athletic Boosters",
+      "category": "school",
+      "what": "Tax-exempt nonprofit of parent volunteers supporting all Lebanon High School and Junior High athletic programs: uniforms, training equipment, facility and field improvements, and 10 scholarships a year for graduating seniors. Raises money through memberships, concession stands and a spirit shop.",
+      "meets": "Second Monday of every month at 7 p.m. at the high school; all members are welcome.",
+      "website": "https://www.lebanonathleticboosters.com/",
+      "howToHelp": "Become a member (no volunteer requirement) or a corporate sponsor; committees and community events welcome volunteers.",
+      "source": [
+        "https://www.lebanonathleticboosters.com/",
+        "https://www.lebanonathleticboosters.com/about",
+        "https://www.lebanonschools.org/lebanon-high-school/booster-groups/lhs-booster-groups/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Lebanon Choral Parents Organization",
+      "category": "school",
+      "what": "Booster organization for all choral programs in Lebanon City Schools.",
+      "source": [
+        "https://www.lebanonschools.org/lebanon-high-school/booster-groups/lhs-booster-groups/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Friends of Academics",
+      "category": "school",
+      "what": "Academic booster group at Lebanon High School since 1983: scholarships for graduating seniors, and academic letters, pins and certificates for eligible students.",
+      "email": "friendsofacademics@lebanonschools.org",
+      "source": [
+        "https://www.lebanonschools.org/lebanon-high-school/booster-groups/lhs-booster-groups/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "LHS After Prom Committee",
+      "category": "school",
+      "what": "Parent volunteers who put on a safe, supervised, drug- and alcohol-free event for Lebanon High School students after prom.",
+      "email": "AfterPromLHS@gmail.com",
+      "howToHelp": "Email the committee to find out how to get involved.",
+      "source": [
+        "https://www.lebanonschools.org/lebanon-high-school/booster-groups/lhs-booster-groups/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "LHS AFJROTC Boosters",
+      "category": "school",
+      "what": "Parents, guardians and friends supporting the Lebanon High School Air Force Junior ROTC cadet corps.",
+      "facebook": "https://www.facebook.com/groups/LHSAFJROTC/",
+      "source": [
+        "https://www.lebanonschools.org/lebanon-high-school/booster-groups/lhs-booster-groups/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Warren County 4-H (OSU Extension)",
+      "category": "scouts",
+      "what": "4-H clubs, projects, camps and county fair competition for Warren County youth. Children can be project members at age 8 and in 3rd grade; Cloverbuds (age 5 and in kindergarten) do non-competitive group activities. Accommodations are available for youth with disabilities.",
+      "meets": "To enroll, contact the Extension office. Office hours Monday–Friday, 8 a.m.–4:30 p.m.",
+      "phone": "513-695-1311",
+      "contact": "OSU Extension Warren County, 320 E. Silver St., Suite 021 (lower level), Lebanon",
+      "website": "https://warren.osu.edu/program-areas/4-h-youth-development",
+      "howToHelp": "Become a 4-H volunteer; adult volunteers go through a selection process.",
+      "source": [
+        "https://warren.osu.edu/program-areas/4-h-youth-development"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Rotary Club of Lebanon",
+      "category": "civic",
+      "what": "Rotary service club (District 6670). Hosts the Lebanon Country Music Festival and free summer Concerts in the Park, and offers Service Above Self scholarships for Lebanon High School and Warren County Career Center seniors, Rotary Youth Leadership Awards, youth exchange and the 4-Way Test speech contest. Also maintains historical markers around downtown.",
+      "meets": "Most Thursdays at noon at the Golden Lamb in downtown Lebanon.",
+      "contact": "PO Box 392, Lebanon, OH 45036; contact form on the club website",
+      "website": "https://lebanonohiorotary.com/",
+      "howToHelp": "Attend a meeting to learn about the club; a membership application is on the website.",
+      "source": [
+        "https://lebanonohiorotary.com/join-rotary/",
+        "https://lebanonohiorotary.com/local-service-intiatives/",
+        "https://lebanonohiorotary.com/contact-us/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Lebanon Elks Lodge No. 422",
+      "category": "civic",
+      "what": "Benevolent and Protective Order of Elks lodge, founded in 1898, with a members' club room and a second-floor banquet hall that the public can rent. Membership is open to U.S. citizens over 21 who believe in God, sponsored by a lodge member.",
+      "meets": "Lodge board meetings the 1st Thursday and lodge meetings and initiations the 3rd Thursday of each month, both at 7 p.m.",
+      "phone": "513-932-1951",
+      "contact": "29 E. Mulberry St., Lebanon (lodge phone answered after 5 p.m., Wednesday through Saturday)",
+      "website": "http://www.lebanonelks422.com/",
+      "source": [
+        "http://www.lebanonelks422.com/",
+        "http://www.lebanonelks422.com/contact.html",
+        "http://www.lebanonelks422.com/membership.html"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "MLK Community Coalition of Lebanon",
+      "category": "civic",
+      "what": "Coalition of organizations and individuals serving Warren County, engaging people in respectful dialogue and peaceful action toward justice, equity and inclusion. Holds Lebanon's annual Martin Luther King Jr. Day event (the 41st was in January 2026), plus a scholarship, a book club and service activities.",
+      "website": "https://www.mlklebanon.org/",
+      "howToHelp": "Donations through the coalition's website.",
+      "source": [
+        "https://www.mlklebanon.org/",
+        "http://bethellebanon.org/community-engagement/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Pleasant Square Community Center",
+      "category": "civic",
+      "what": "Volunteer-run nonprofit working to build and operate an 11,000-square-foot community center, open seven days a week, in the Pleasant Square neighborhood downtown, at 311 N. Cherry St., with a commercial kitchen, junior gym, interfaith chapel and classrooms. Bethel Chapel A.M.E. Church is the lead agency. Not yet open.",
+      "phone": "513-932-7919",
+      "email": "pscc311nc@gmail.com",
+      "contact": "PO Box 155, Lebanon, OH 45036",
+      "website": "https://pscc311nc.org/",
+      "howToHelp": "Donations through the Warren County Foundation (link on the center's website).",
+      "source": [
+        "https://pscc311nc.org/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Lebanon Food Pantry",
+      "category": "help",
+      "what": "Emergency food for Warren County residents: once a month, a three-day supply of food and necessities for your household, plus free personal care, housekeeping, pet and baby items, and the Free Clothing Ministry. Households at or below 200% of the federal poverty level are eligible; no ID is needed. Founded in 1985 and run by a partnership of 12 local church groups.",
+      "meets": "190 New St. Open Monday 9 a.m.–noon (first Monday also 6–8 p.m., except September), Wednesday 9 a.m.–noon and 6–8 p.m., Friday 9 a.m.–noon. Closed Tuesday and Thursday.",
+      "phone": "513-932-3617",
+      "contact": "PO Box 534, Lebanon, OH 45036",
+      "website": "https://www.lebanonfoodpantry.org/",
+      "howToHelp": "Volunteer to sort food, stock shelves, help in the clothing ministry or the free convenience shop, or pick up donations (form on the website); food and financial donations are welcome.",
+      "source": [
+        "https://www.lebanonfoodpantry.org/",
+        "https://www.lebanonfoodpantry.org/get-help/",
+        "https://www.lebanonfoodpantry.org/get-involved/",
+        "https://www.lebanonfoodpantry.org/about-us/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Family Promise of Warren County",
+      "category": "help",
+      "what": "Helps Warren County families experiencing homelessness: family shelter with case management, the Homeless Crisis Response Program, and referrals for anyone facing homelessness in the county. Not an emergency shelter (no drop-in); a case manager first determines eligibility. Formerly the Interfaith Hospitality Network of Warren County (since 1998).",
+      "phone": "513-934-5250",
+      "contact": "600 Cincinnati Ave., Lebanon",
+      "website": "https://www.familypromisewarren.org/",
+      "howToHelp": "Volunteer with meals, overnight hosting through a host congregation, or workdays (construction, cleaning, holiday gift preparation). Community service hours, including for National Honor Society and graduating seniors, can be completed here; call the office.",
+      "source": [
+        "https://www.familypromisewarren.org/",
+        "https://www.familypromisewarren.org/family-shelter-warren-county",
+        "https://www.familypromisewarren.org/housing-for-families",
+        "https://www.familypromisewarren.org/volunteer-opportunities"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "SAFE on Main",
+      "category": "help",
+      "what": "Help for people experiencing abuse in Warren County: confidential support, legal advocacy and safe resources, 24 hours a day, every day of the year. In an emergency, call 911.",
+      "meets": "24/7 hotline: 888-860-4084. Office: Monday–Friday, 8 a.m.–4 p.m.",
+      "phone": "513-695-1185",
+      "contact": "420 E. Main St., Lebanon",
+      "website": "https://www.safeonmain.org/",
+      "source": [
+        "https://www.safeonmain.org/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Warren County Historical Society / Harmon Museum",
+      "category": "history-arts",
+      "what": "The county historical society, which owns and operates three historic properties downtown: Harmon Museum in 1913 Harmon Hall (four floors of Southwest Ohio history, American folk art, Ohio artists, Shaker artifacts and a full-scale 1800s town square), the 1795 Beedle Log Cabin next door, and the Armstrong Conference Center in the old post office. Also keeps a research library and the Western Star newspaper archive. Events include classes, Lunch & Learn talks and the Lebanon Festival of the Arts.",
+      "meets": "105 S. Broadway. Open Tuesday–Saturday, 10 a.m.–4 p.m. year-round; closed Sundays, Mondays and some holidays. Admission $10 adults, $8 seniors (65+), $6 children (up to 17); under 5 and active military free. Research library by appointment Tuesdays and Thursdays, 10 a.m.–4 p.m.",
+      "phone": "513-932-1817",
+      "website": "https://www.wchsmuseum.org/",
+      "howToHelp": "Volunteer with collections, research, living history events, tours or docent training; volunteers who commit 12 hours of service through the end of the year receive a free membership. Memberships and donations also help.",
+      "source": [
+        "https://www.wchsmuseum.org/contact.html",
+        "https://www.wchsmuseum.org/faq.html",
+        "https://www.wchsmuseum.org/ourproperties.html",
+        "https://www.wchsmuseum.org/volunteer.html"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Lebanon Area Chamber of Commerce",
+      "category": "business",
+      "what": "Promotes local business and the Lebanon economy through membership, networking and community events, including the Lebanon Horse-Drawn Carriage Parade and Christmas Festival, Lebanon Oktoberfest, the Chocolate Walk, Girls Night Out, the Country Music Festival and 3rd Fridays on Mulberry Street.",
+      "meets": "The 37th Horse-Drawn Carriage Parade is Saturday, Dec. 5, 2026, with parades at 1 and 7 p.m. and a Christmas festival and market 10 a.m.–8 p.m. Free parking and shuttle from Citygate Church, 1004 Columbus Ave.",
+      "phone": "513-932-1100",
+      "email": "info@lebanonchamber.org",
+      "contact": "27 N. Mechanic St., Lebanon (PO Box 213)",
+      "website": "https://www.lebanonchamber.org/",
+      "facebook": "https://www.facebook.com/lebanonchamber",
+      "source": [
+        "https://www.lebanonchamber.org/about-us/",
+        "https://www.lebanonchamber.org/carriage-parade-visitors/"
+      ],
+      "verified": "2026-11-29"
+    }
+  ]
 }

@@ -1,5 +1,344 @@
 {
   "_note": "Church directory (/churches/). Hand-kept. Every fact comes from the church's own website (or its denomination's official locator page) and carries a verified date; service times exactly as published. Clergy and church staff may be named in their church roles, in an optional `staff` list (e.g. \"Rev. Jane Doe\"; add the role when there's more than one person, e.g. \"Rev. Jane Doe, pastor\"), from the church's own publications or its denomination's locator. Never name members or volunteers. Ministries listed only when the church publishes them as open to the community. Checked monthly for dead links and entries older than 90 days by scripts/check-resources.mjs. Entries with an empty `verified` date are not yet confirmed: the page labels them so. `toConfirm` (not shown on the site) lists what the editor still needs to check; fill in the fields, set `verified` to the date checked, add the source (or \"Confirmed by the editor\" plus how), and delete `toConfirm`. Christmas Eve services go in an optional `christmasEve` on the church: {\"year\": \"2026\", \"services\": [{\"start\": \"17:00\", \"what\": \"Family candlelight service\"}], \"source\": \"<church page URL>\", \"checked\": \"YYYY-MM-DD\"}. `start` is 24-hour time; `what` exactly as the church describes it. Only times the church itself posted (or the editor sent). `year` must match the Holiday Lights season label, so last year's times never show; they appear on /holiday-lights/christmas-eve/ and on the church's entry here.",
-  "updated": "",
-  "items": []
+  "updated": "2026-11-29",
+  "items": [
+    {
+      "name": "Bethany United Church of Christ",
+      "tradition": "United Church of Christ",
+      "address": "1026 S. State Route 123, Lebanon",
+      "town": "Lebanon",
+      "phone": "",
+      "website": "https://www.bethanyucc1821.com",
+      "services": "Sundays at 10 a.m., in person and online. Schedule changes are posted on the church's Facebook page.",
+      "ministries": [
+        "Long-standing partner of the Lebanon Food Pantry and Family Promise of Warren County.",
+        "Creation Care Team: a Sunday-morning \"compost taxi\" for people who would like to compost but don't have the space, and a pollinator garden beside the church's Rock Schoolhouse."
+      ],
+      "source": [
+        "https://www.bethanyucc1821.com/",
+        "https://www.bethanyucc1821.com/outreach",
+        "https://www.bethanyucc1821.com/creation-care"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/BethanyUnitedChurchOfChrist"
+    },
+    {
+      "name": "Bethel Chapel A.M.E. Church",
+      "tradition": "African Methodist Episcopal",
+      "address": "Meets in the Lebanon Theatre Co., 10 S. Mechanic St., Lebanon",
+      "town": "Lebanon",
+      "phone": "513-932-7919",
+      "website": "http://bethellebanon.org",
+      "services": "Sunday morning worship at 11:30 a.m.",
+      "ministries": [
+        "Lead agency for the Martin Luther King, Jr. Community Coalition of Lebanon and for the Pleasant Square Community Center, a community center being planned for the Pleasant Square neighborhood."
+      ],
+      "source": [
+        "http://bethellebanon.org/",
+        "http://bethellebanon.org/community-engagement/",
+        "http://bethellebanon.org/stay-connected/"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/BethelLebanonOhio/"
+    },
+    {
+      "name": "Citygate Church (Lebanon)",
+      "tradition": "",
+      "address": "1004 Columbus Ave., Lebanon",
+      "town": "Lebanon",
+      "phone": "513-315-2418",
+      "website": "https://citygate.tv/lebanon/",
+      "services": "Sundays at 9:30 a.m., also on Church Online.",
+      "ministries": [
+        "Citygate Market, the church's food pantry, is open every Sunday after each service.",
+        "Citygate Cares: in a crisis or time of need, such as illness, a financial crisis or a death in the family, call the office 24 hours a day at 513-315-2418 and a care pastor will follow up."
+      ],
+      "source": [
+        "https://citygate.tv/lebanon/",
+        "https://citygate.tv/outreach/",
+        "https://citygate.tv/mycare/",
+        "https://citygate.tv/contact/"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/mycitygate/"
+    },
+    {
+      "name": "Countryside Church of the Nazarene",
+      "tradition": "Church of the Nazarene",
+      "address": "1436 Deerfield Rd., Lebanon",
+      "town": "Lebanon",
+      "phone": "513-932-7363",
+      "website": "https://www.ccnaz.org",
+      "services": "Sundays at 9:30 and 11 a.m. (both services are the same), also streamed online. Children's church for birth through 5th grade at both services.",
+      "ministries": [
+        "Student ministries for grades 6–12: Sunday nights 5–7 p.m. during the school year, with dinner, games, worship and small groups.",
+        "Bridge Builders (50+): breakfast every Thursday at 8:30 a.m. at the Cherry Street Cafe, 126 S. Cherry St., Lebanon. Anyone is welcome.",
+        "Wednesday night groups at 7 p.m.: a women's Bible study and men's Bible study and fellowship groups.",
+        "Lebanon Christian School, a ministry of the church since 1973.",
+        "Volunteers with Family Promise of Warren County, which helps families experiencing homelessness."
+      ],
+      "source": [
+        "https://www.ccnaz.org/",
+        "https://www.ccnaz.org/visit",
+        "https://www.ccnaz.org/ministries",
+        "https://www.ccnaz.org/cnazevents"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/ccnazoh/"
+    },
+    {
+      "name": "Fellowship Baptist Church",
+      "tradition": "Baptist",
+      "address": "1634 Shattuck St., Lebanon",
+      "town": "Lebanon",
+      "website": "https://www.fbclebanonoh.com",
+      "services": "Sundays: Sunday school 10 a.m., service 11 a.m., evening service 6 p.m. Wednesday evening service 7 p.m. Services are livestreamed on YouTube.",
+      "ministries": [],
+      "source": [
+        "https://www.fbclebanonoh.com/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Harbor Christian Fellowship",
+      "tradition": "",
+      "address": "920 Harbor Dr., Lebanon",
+      "town": "Lebanon",
+      "phone": "",
+      "website": "https://harborchristianfellowship.com",
+      "services": "Sundays at 1 p.m. and Wednesdays at 7 p.m.",
+      "ministries": [
+        "Kid Nation: Bible lessons and activities for children every Sunday during the main service."
+      ],
+      "source": [
+        "https://harborchristianfellowship.com/",
+        "https://harborchristianfellowship.com/kid-nation/"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/HarborChristianFellowship"
+    },
+    {
+      "name": "Lebanon Baptist Temple",
+      "tradition": "Baptist",
+      "address": "130 W. Silver St., Lebanon",
+      "town": "Lebanon",
+      "phone": "513-932-7751",
+      "website": "https://www.thelebanonbaptisttemple.com",
+      "services": "Sundays: Sunday school 10 a.m., morning service 11 a.m., evening service 6 p.m. Wednesday night service 7 p.m.",
+      "ministries": [
+        "Saturday Bible study at 10 a.m., followed by outreach at 11 a.m."
+      ],
+      "source": [
+        "https://www.thelebanonbaptisttemple.com/",
+        "https://www.thelebanonbaptisttemple.com/events",
+        "https://www.thelebanonbaptisttemple.com/contact"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Lebanon Community Methodist Church",
+      "tradition": "Global Methodist Church",
+      "address": "122 E. Silver St., Lebanon (office: 200 E. Silver St.)",
+      "town": "Lebanon",
+      "phone": "513-932-4834",
+      "website": "https://www.lebcmc.org",
+      "services": "Sundays: worship at 8:30 and 11 a.m.; small groups for all ages at 9:45 a.m. Wednesdays: study of Revelation at 7 p.m. Services can also be watched online.",
+      "ministries": [
+        "Volunteers at the Lebanon Food Pantry and Free Clothing Store, 190 New St.",
+        "Hosts \"Free Shoes\" with the Free Clothing Store, open Wednesdays 9 a.m.–noon and 6–8 p.m.; enter the building from Silver Street. Donations of gently used shoes are welcome.",
+        "A drop-off location for Joshua's Place food drives.",
+        "Prepares and serves meals three times a year for families staying at the Ronald McDonald House in Cincinnati."
+      ],
+      "source": [
+        "https://www.lebcmc.org/",
+        "https://www.lebcmc.org/communityvolunteeropportunities",
+        "https://www.lebcmc.org/whatwebelieve"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Lebanon Presbyterian Church",
+      "tradition": "Evangelical Presbyterian Church (EPC)",
+      "address": "123 N. East St., Lebanon",
+      "town": "Lebanon",
+      "phone": "513-932-2751",
+      "website": "https://www.lebanonpresbyterian.org",
+      "services": "Sundays at 8:30 a.m. (traditional) and 11 a.m. (modern); both are livestreamed on YouTube. Children's church at 11 a.m. only.",
+      "ministries": [
+        "A free meal every Monday night at the Soul Food Café (Fellowship Hall, on the church's lower level).",
+        "A founding partner of the Lebanon Food Pantry; hosts families through Family Promise of Warren County.",
+        "Wednesday Nights Together, in fall and winter sessions: dinner at 5:30 p.m., free children's programs for age 4 through 6th grade, the Encounter youth group for grades 7–12, and adult classes.",
+        "LPC Preschool and Daycare: 513-932-0369."
+      ],
+      "source": [
+        "https://www.lebanonpresbyterian.org/",
+        "https://www.lebanonpresbyterian.org/worship",
+        "https://www.lebanonpresbyterian.org/missions",
+        "https://www.lebanonpresbyterian.org/wnt",
+        "https://www.lebanonpresbyterian.org/preschool-daycare"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/lpclebanonoh"
+    },
+    {
+      "name": "LIFEHOUSE Church",
+      "tradition": "",
+      "address": "2234 Utica Rd., Lebanon",
+      "town": "Lebanon",
+      "phone": "",
+      "website": "https://lifehousechurchoh.com",
+      "services": "Sundays at 9 and 10:30 a.m. Both services include the worship gathering, LIFEKids classes and a nursery. Also livestreamed.",
+      "ministries": [],
+      "source": [
+        "https://lifehousechurchoh.com/",
+        "https://lifehousechurchoh.com/sunday-morning"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/LIFEHOUSEOH"
+    },
+    {
+      "name": "Liberty Heights Church (Lebanon Campus)",
+      "tradition": "",
+      "address": "161 Miller Rd., Lebanon",
+      "town": "Lebanon",
+      "phone": "513-932-5642",
+      "website": "https://libertyheights.org",
+      "services": "Sundays at 10:30 a.m. Services last about an hour; children's programs during the service.",
+      "ministries": [
+        "The Heights, an after-school program for Lebanon Junior High students.",
+        "Workshops and family movie nights for the community."
+      ],
+      "source": [
+        "https://libertyheights.org/",
+        "https://libertyheights.org/plan-your-visit",
+        "https://libertyheights.org/missions"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/libertyheightschurch"
+    },
+    {
+      "name": "New Freedom Church",
+      "tradition": "",
+      "address": "840 Miller Rd., Lebanon",
+      "town": "Lebanon",
+      "phone": "",
+      "website": "https://www.newfc.org",
+      "services": "Sundays at 10:30 a.m. Past messages are on YouTube.",
+      "ministries": [],
+      "source": [
+        "https://www.newfc.org/"
+      ],
+      "verified": "2026-11-29"
+    },
+    {
+      "name": "Resurrection Lutheran Church",
+      "tradition": "Evangelical Lutheran Church in America (ELCA)",
+      "address": "1270 N. Broadway, Lebanon",
+      "town": "Lebanon",
+      "phone": "513-932-1551",
+      "website": "https://www.rlc-lebanon.org",
+      "services": "Sundays: traditional worship 9 a.m., Sunday school for all ages 10 a.m., contemporary worship 11 a.m. Services stream on Facebook Live and YouTube.",
+      "ministries": [],
+      "source": [
+        "https://www.rlc-lebanon.org/"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/ResurrectionLuthern",
+      "christmasEve": {
+        "year": "2026",
+        "services": [
+          {
+            "start": "18:30",
+            "what": "Christmas Eve Concert and Candlelight Service"
+          }
+        ],
+        "source": "https://www.rlc-lebanon.org/",
+        "checked": "2026-11-29"
+      }
+    },
+    {
+      "name": "Solid Rock Church",
+      "tradition": "",
+      "address": "903 Union Rd., Lebanon",
+      "town": "Lebanon",
+      "phone": "513-423-7040",
+      "website": "https://www.solidrockchurch.org",
+      "services": "Sunday service at 11 a.m. Services also stream live online.",
+      "ministries": [],
+      "source": [
+        "https://www.solidrockchurch.org/",
+        "https://www.solidrockchurch.org/contact-us"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/SolidRockChurchOhio"
+    },
+    {
+      "name": "St. Patrick's Episcopal Church",
+      "tradition": "Episcopal",
+      "address": "232 E. Main St., Lebanon",
+      "town": "Lebanon",
+      "phone": "513-932-7691",
+      "website": "https://www.st-patricks-lebanon.org",
+      "services": "Sundays at 9:30 a.m., followed by coffee hour. Wednesday Morning Prayer at 11 a.m. Clover Patch family service the 3rd Sunday of each month at 5 p.m., followed by a light, kid-friendly dinner. Parking and the accessible entrance are in the back; enter the lot from East Street.",
+      "ministries": [
+        "Good Shepherd: free Montessori-style programs open to children in the community, including ADVENT-ure Saturday for ages 3–10 (Saturday, Dec. 12, 2026, 10 a.m.–1 p.m.; sign up on the church website) and a Godly Play summer camp each June.",
+        "Carriage Parade open house on Dec. 5, 2026: hot chocolate, cookies, popcorn, restrooms and a place to warm up for parade-goers. Parking-lot spots ($25) benefit a children's home in Guatemala.",
+        "Volunteers at the Lebanon Food Pantry and clothing closet the first Monday of each month, and holds a Christmas food drive for the pantry.",
+        "Hosts families and provides meals through Family Promise of Warren County.",
+        "Bible study Fridays at 9:30 a.m.; Lectio Divina (contemplative Scripture reading) Tuesdays at 4 p.m."
+      ],
+      "source": [
+        "https://www.st-patricks-lebanon.org/",
+        "https://www.st-patricks-lebanon.org/ministries",
+        "https://www.st-patricks-lebanon.org/goodshepherdprograms",
+        "https://www.st-patricks-lebanon.org/events",
+        "https://www.st-patricks-lebanon.org/midweek"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/stpatrickslebanonoh"
+    },
+    {
+      "name": "Summit United Methodist Church",
+      "tradition": "United Methodist · West Ohio Conference",
+      "address": "Warren County Fairgrounds, Welcome Hall, 665 N. Broadway, Lebanon",
+      "town": "Lebanon",
+      "phone": "937-269-3029",
+      "website": "https://www.summitunitedmethodistchurch.org",
+      "services": "Sundays at 10 a.m., year-round, also streamed live. A few Sundays each year the congregation serves in the community instead of meeting for worship, so check the church's events first. There is no nursery yet; young children are welcome in the service.",
+      "ministries": [],
+      "source": [
+        "https://www.summitunitedmethodistchurch.org/",
+        "https://www.westohioumc.org/find-church?county=83"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/profile.php?id=61551546345155"
+    },
+    {
+      "name": "Urbancrest Church",
+      "tradition": "",
+      "address": "2634 Drake Rd., Lebanon",
+      "town": "Lebanon",
+      "website": "https://urbancrest.church",
+      "services": "Sundays at 9:30 and 11 a.m. (about 75 minutes each). Nursery through kindergarten at both services; children's church and Sunday school for grades 1–6.",
+      "ministries": [
+        "AWANA Club for children age 4 (potty-trained) through 6th grade, Wednesdays at 6:15 p.m.",
+        "Student ministry for middle and high school students, Sundays at 9:30 a.m. and Wednesdays at 6:30 p.m.",
+        "Stephen Ministry: confidential, one-to-one Christian care for people going through difficult times. Call the church office at 513-932-4405.",
+        "Baskets of Hope: monthly and seasonal food baskets for families in need.",
+        "Laundry Ministry: pays for, washes, dries and folds laundry for people in need every third Wednesday.",
+        "Helps stock and distribute food at the Lebanon Food Pantry on the 3rd and 5th Wednesdays of each month.",
+        "Car Cruise-In: a free, drop-in gathering open to all, with no sign-up or fee (dates on the church's events page).",
+        "Chainsaw Team: helps with storm damage and dead trees, as part of Ohio Disaster Relief."
+      ],
+      "source": [
+        "https://urbancrest.church/",
+        "https://urbancrest.church/plan-a-visit",
+        "https://urbancrest.church/get-involved/kids",
+        "https://urbancrest.church/get-involved/missions",
+        "https://urbancrest.church/get-involved/stephen-ministry"
+      ],
+      "verified": "2026-11-29",
+      "facebook": "https://www.facebook.com/urbancrestchurch"
+    }
+  ]
 }
