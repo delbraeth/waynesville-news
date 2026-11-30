@@ -34,7 +34,7 @@ export function isFridayET(now) {
  * @param {string} o.iso  Friday's date, YYYY-MM-DD (ET)
  * @param {(label: string, url?: string) => string} o.link
  */
-export function buildWeekendPlanner({ iso, link, events = [], caesar = [], library = [], shops = [], museum = [], sports = [], weather = null }) {
+export function buildWeekendPlanner({ iso, link, events = [], caesar = [], library = [], shops = [], museum = [], sports = [], weather = null, libraryName = "Mary L. Cook Public Library" }) {
   const days = [iso, addDays(iso, 1), addDays(iso, 2)];
   const [fri, , sun] = days;
   const byDay = Object.fromEntries(days.map((d) => [d, []]));
@@ -96,7 +96,7 @@ export function buildWeekendPlanner({ iso, link, events = [], caesar = [], libra
   feed(sports.filter((g) => g.level === "Varsity" && g.dateISO), (g) => fromNaive(g.dateISO), (g) => g.opponent,
     (g, p) => `${clock(p.time)} — ${g.canceled ? "Canceled: " : ""}${town.schools.mascot} ${g.sport.toLowerCase()}${g.scrimmage ? " scrimmage" : ""} ${g.isHome === false ? "at" : "vs."} ${g.opponent}${g.isHome === true ? " (home)" : ""} — ${link("details", g.link)}`);
   feed(caesar, (e) => fromInstant(e.dateISO), (e) => e.title, (e) => withTime(e.dateLabel, `${link(e.title, e.link)} (Caesar Creek State Park)`));
-  feed(library, (e) => fromNaive(e.dateISO), (e) => e.title, (e) => withTime(e.dateLabel, `${link(e.title, e.link)} (Mary L. Cook Public Library)`));
+  feed(library, (e) => fromNaive(e.dateISO), (e) => e.title, (e) => withTime(e.dateLabel, `${link(e.title, e.link)} (${libraryName})`));
   feed(shops, (e) => fromNaive(e.dateISO), (e) => e.title, (e) => withTime(e.dateLabel, `${link(e.title, e.link)} (downtown merchants)`));
   feed(museum, (e) => fromInstant(e.startISO), (e) => e.title, (e) =>
     withTime(e.dateLabel, `${link(e.title, e.link)} (Museum at the Friends Home)${e.soldOut ? " — sold out" : ""}`));

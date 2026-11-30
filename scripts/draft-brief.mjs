@@ -14,8 +14,10 @@ import { dropPastEventPosts } from "./lib/fb-past-events.mjs";
 import { isFridayET, buildWeekendPlanner } from "./lib/weekend-planner.mjs";
 import { isWednesdayET, pickFeature, featureSection } from "./lib/what-we-do.mjs";
 import { isScheduleChange, CLOSING_WINDOW_HOURS } from "./lib/closings.mjs";
-import town, { dataFile, contentFile } from "./lib/town.mjs";
+import town, { dataFile, contentFile, CONTENT_REL } from "./lib/town.mjs";
 const SCH = town.schools, ATH = town.schools.athletics, GOV = town.government;
+// Town-specific wording and source lists (town.json → draft).
+const D = town.draft ?? {};
 const NWS_URL = `https://forecast.weather.gov/MapClick.php?lat=${town.center.lat}&lon=${town.center.lon}`;
 
 const root = new URL("..", import.meta.url);
@@ -37,7 +39,7 @@ const iso = new Intl.DateTimeFormat("en-CA", {
 // silent overwrite of real content with a blank TODO scaffold.
 const targetPath = contentFile(`briefs/${iso}.md`);
 if (existsSync(targetPath)) {
-  console.log(`src/content/briefs/${iso}.md already exists — not overwriting. Skipping draft generation.`);
+  console.log(`${CONTENT_REL}/briefs/${iso}.md already exists — not overwriting. Skipping draft generation.`);
   process.exit(0);
 }
 
@@ -101,6 +103,10 @@ let closings = [];
 try { closings = (await readJSON("src/data/closings.json")).items ?? []; } catch { /* optional */ }
 let fbWcpd = [];
 try { fbWcpd = dropPastEventPosts((await readJSON("src/data/fb-wcpd.json")).items ?? []); } catch { /* optional */ }
+let fbCity = [];
+try { fbCity = dropPastEventPosts((await readJSON("src/data/fb-city.json")).items ?? []); } catch { /* optional; towns with a city feed */ }
+let athleticsNews = [];
+try { athleticsNews = dropPastEventPosts((await readJSON("src/data/athletics-news.json")).items ?? []); } catch { /* optional; towns with an athletics website feed */ }
 let fbWcpdFriends = [];
 try { fbWcpdFriends = dropPastEventPosts((await readJSON("src/data/fb-wcpd-friends.json")).items ?? []); } catch { /* optional */ }
 // Editor tips: facts the editor supplied between runs (editor-tips.json),
@@ -183,34 +189,25 @@ const latestCommissioners = [
 
 const SOURCES = {
   Schools: [
-    `${SCH.short} BoardDocs — ${SCH.board.url}`,
+    D.boardSource ?? `${SCH.board.name} — ${SCH.board.url}`,
     `District news — ${SCH.newsUrl}`,
     `${SCH.mascot} / MaxPreps — ${ATH.maxpreps}`,
-    "Mary L. Cook Library — https://www.mlcook.lib.oh.us/",
+    ...(D.librarySource ? [D.librarySource] : []),
     `${SCH.district} Facebook — ${SCH.facebook}`,
   ],
   "Local Government": [
     "Commissioners agendas/minutes — https://commissioners.warrencountyohio.gov/News/AgendaMinutes/Index",
-    `${GOV.city.name} — ${GOV.city.newsUrl} and /meetings/`,
+    D.citySource ?? `${GOV.city.name} — ${GOV.city.newsUrl}`,
     `${GOV.township.name} (covers ${GOV.township.covers}) — ${GOV.township.url}`,
   ],
-  "Around Town": [
-    "Chamber — https://www.waynesvilleohio.com/ · Merchants — https://waynesvilleshops.com/",
-  ],
-  "Caesar Creek": [
-    "ODNR events calendar — https://ohiodnr.gov/go-and-do/plan-a-visit/events-calendar/events-calendar?keyword=Caesar%20Creek",
-    "Caesar Creek State Park — https://ohiodnr.gov/go-and-do/plan-a-visit/find-a-property/caesar-creek-state-park",
-  ],
+  "Around Town": D.aroundTownSources ?? [],
+  "Caesar Creek": D.caesarCreekSources ?? [],
   "Public Safety": [
     `${GOV.township.fire.name} (${GOV.township.fire.area}) — ${GOV.township.fire.url} · Facebook: ${GOV.township.facebook}`,
     "Sheriff — https://sheriff.warrencountyohio.gov/",
     "Prosecutor press — https://prosecutor.warrencountyohio.gov/Public/Press/Index",
   ],
-  Headlines: [
-    "Warren County Post (Patch) — https://warrencountypost.com/g/waynesville-oh",
-    "Dayton Daily News — https://www.daytondailynews.com/community/warren-county/",
-    "WCPO Waynesville — https://www.wcpo.com/news/local-news/warren-county/waynesville",
-  ],
+  Headlines: D.headlineSources ?? [],
 };
 
 // Several data files are hand- or OCR-written and are not schema-validated.
@@ -239,11 +236,11 @@ try {
     .filter((e) => (e.tags ?? []).includes("holiday") && e.dateISO)
     .filter((e) => new Date(e.endISO ?? e.dateISO) >= todayStart).length;
   if (inSeason && displays + holidayEvents > 0) {
-    holidayLine = `\n**Holiday Lights Guide:** Christmas light displays and holiday events in and around Waynesville — [see the guide](/holiday-lights/).\n`;
+    holidayLine = `\n**Holiday Lights Guide:** Christmas light displays and holiday events in and around ${town.name} — [see the guide](/holiday-lights/).\n`;
   }
 } catch { /* guide data missing: no pointer */ }
 const seasonalLine = (trickOrTreatCount
-  ? `\n**Trick-or-Treat Guide:** ${trickOrTreatCount} trick-or-treat ${trickOrTreatCount === 1 ? "event" : "events"} in and around Waynesville, night by night — [see the guide](/trick-or-treat/).\n`
+  ? `\n**Trick-or-Treat Guide:** ${trickOrTreatCount} trick-or-treat ${trickOrTreatCount === 1 ? "event" : "events"} in and around ${town.name}, night by night — [see the guide](/trick-or-treat/).\n`
   : "") + holidayLine;
 
 // NWS active alerts, fetched by refresh:weather. null = the alerts check itself
@@ -278,7 +275,7 @@ const roadsOhgo = roads.filter((r) => r.source === "ohgo");
 const roadsCounty = roads.filter((r) => r.source === "engineer");
 const roadsBlock = roads.length
   ? [
-      roadsOhgo.length ? `**Road work near Waynesville** (ODOT, within about 8 miles):\n` +
+      roadsOhgo.length ? `**Road work near ${town.name}** (ODOT, within about 8 miles):\n` +
         roadsOhgo.map((r) => `- **${r.route}** — ${r.status === "Closed" ? "closed" : "lane restrictions"}${r.endISO ? ` through ${fmtShort(r.endISO)}` : ""}. ${clip(r.description, 22)}`).join("\n") : "",
       roadsCounty.length ? `**County road closures** (Warren County Engineer, countywide):\n` +
         roadsCounty.slice(0, 3).map((r) => `- ${r.startISO > iso ? "Starting" : "Began"} ${fmtShort(r.startISO)}: ${link(r.title, r.link)}${r.endISO ? ` (through ${fmtShort(r.endISO)})` : r.startISO > iso ? "" : " (see release for duration)"}`).join("\n") : "",
@@ -320,7 +317,7 @@ const museumBlock = museumSoon.length
 const PERMITS_SHOW_DAYS = 7;
 const permitsBlock = (() => {
   const items = permits?.items ?? [];
-  if (!items.length || !permits.firstSeen) return null;
+  if (!D.permits || !items.length || !permits.firstSeen) return null;
   const age = (Date.parse(`${iso}T12:00:00Z`) - Date.parse(`${permits.firstSeen}T12:00:00Z`)) / 86400000;
   if (age < 0 || age >= PERMITS_SHOW_DAYS) return null;
   const dollars = (n) => `$${Math.round(n).toLocaleString("en-US")}`;
@@ -355,7 +352,7 @@ const fmtGameDate = (iso) =>
 
 const sportsResultsBlock = sports.results.length
   ? sports.results.map((g) =>
-      `- **${g.sport} (${g.level})** — Waynesville ${g.wayneScore}, ${g.opponent} ${g.opponentScore}${g.sport === "Volleyball" ? " (sets)" : ""}${g.isHome === true ? " (Home)" : g.isHome === false ? " (Away)" : ""} — ${link("box score", g.link)}`
+      `- **${g.sport} (${g.level})** — ${town.name} ${g.wayneScore}, ${g.opponent} ${g.opponentScore}${g.sport === "Volleyball" ? " (sets)" : ""}${g.isHome === true ? " (Home)" : g.isHome === false ? " (Away)" : ""} — ${link("box score", g.link)}`
     ).join("\n")
   : null;
 // sports.json can be served from cache on the staleness path, so re-filter by
@@ -381,13 +378,17 @@ const swimUpcoming = (swimming.upcoming ?? []).filter((m) => m.endISO >= nowFake
   `- **Swimming & Diving** — ${m.meet}, ${m.city}, ${swimDate(m.dateISO)}${m.endISO !== m.dateISO ? `–${swimDate(m.endISO).replace(/^\w+, /, "")}` : ""} — ${link("meet page", m.link)}`);
 const allResults = [sportsResultsBlock, ...swimResults].filter(Boolean).join("\n") || null;
 const allUpcoming = [sportsUpcomingBlock, ...swimUpcoming].filter(Boolean).join("\n") || null;
-const sportsBlock = (allResults || allUpcoming || fbAthletics.length)
+const sportsBlock = (allResults || allUpcoming || fbAthletics.length || athleticsNews.length)
   ? [
       allResults ? `**Results**\n${allResults}` : null,
       allUpcoming ? `**Upcoming**\n${allUpcoming}` : null,
       fbAthletics.length
         ? `**From ${ATH.shortName} on Facebook**\n` +
           fbAthletics.slice(0, 2).map((p) => `- **${p.dateLabel}** — ${clip(noUrls(`${p.title} ${p.excerpt}`), 30)} (${link("post", p.link)})`).join("\n")
+        : null,
+      athleticsNews.length
+        ? `**From the ${ATH.shortName} website**\n` +
+          athleticsNews.slice(0, 2).map((p) => `- **${p.dateLabel}** — ${clip(noUrls(`${p.title} ${p.excerpt}`), 30)} (${link("story", p.link)})`).join("\n")
         : null,
     ].filter(Boolean).join("\n\n")
   : null;
@@ -402,7 +403,7 @@ const signupByLink = new Map(libraryCalendar.filter((c) => c.signup?.required).m
 const signupNote = (sg) => sg ? ` (registration required${sg.inPerson ? ", in person" : ""}${sg.cost ? `, ${sg.cost}` : ""})` : "";
 const libraryBlock = libraryUpcoming.length
   ? libraryUpcoming.slice(0, 5).map((e) => `- **${e.dateLabel}** — ${link(e.title, e.link)}${signupNote(signupByLink.get(e.link))}`).join("\n") +
-    (libraryUpcoming.length > 5 ? `\n- ${link(`${libraryUpcoming.length - 5} more programs on the library calendar`, "https://marylcook-main-oh.whofi.com/calendar/full")}` : "")
+    (libraryUpcoming.length > 5 ? `\n- ${link(`${libraryUpcoming.length - 5} more programs on the library calendar`, D.libraryCalendarUrl)}` : "")
   : null;
 
 // Sign-up reminders: library and Caesar Creek programs that need registration
@@ -457,8 +458,14 @@ const fbWcpdBlock = fbWcpd.length
 // Wayne Township's page carries fire department posts (burn rules, safety,
 // events) along with roads, zoning and trustees, so it sits in Local government.
 const fbTownshipBlock = fbTownship.length
-  ? "**From Wayne Township on Facebook**\n" +
+  ? `**From ${GOV.township.name} on Facebook**\n` +
     fbTownship.slice(0, 2).map((p) => `- **${p.dateLabel}** — ${clip(noUrls(`${p.title} ${p.excerpt}`), 30)} (${link("post", p.link)})`).join("\n")
+  : null;
+
+// The city government's own page (Lebanon): city news, closings and events.
+const fbCityBlock = fbCity.length
+  ? `**From ${GOV.city.name} on Facebook**\n` +
+    fbCity.slice(0, 2).map((p) => `- **${p.dateLabel}** — ${clip(noUrls(`${p.title} ${p.excerpt}`), 30)} (${link("post", p.link)})`).join("\n")
   : null;
 
 // Delays and closings go first, above everything else. From the district news
@@ -544,7 +551,7 @@ const electionBlock = (() => {
       ? ` The last day to request an absentee ballot is ${fmt(el.absenteeRequestDeadline)}.` : "";
     lines.push(head + reg + ev + abs + ` ${link("Full schedule", el.noticeUrl)}.`);
   }
-  const ours = (elections.issues ?? []).filter((i) => i.onWaynesvilleBallot);
+  const ours = (elections.issues ?? []).filter((i) => D.ballotField && i[D.ballotField]);
   const others = (elections.issues ?? []).length - ours.length;
   if (ours.length) {
     // Titles are the board's file labels; the leading number is its file order,
@@ -636,7 +643,7 @@ const weekendBlock = isFridayET(now)
   ? buildWeekendPlanner({
       iso, link,
       events: events.items, caesar: caesarCreekEvents, library: libraryUpcoming, shops: shopsEvents,
-      museum: museumEvents, sports: sports.upcoming, weather,
+      museum: museumEvents, sports: sports.upcoming, weather, libraryName: D.libraryName,
     })
   : null;
 
@@ -645,13 +652,13 @@ const weekendBlock = isFridayET(now)
 // is written so the rotation moves on.
 const whatWeDo = isWednesdayET(now) ? await readJSON("src/data/what-we-do.json").catch(() => null) : null;
 const wwdPick = whatWeDo ? pickFeature(whatWeDo, iso) : null;
-const wwdBlock = wwdPick ? featureSection(wwdPick) : null;
+const wwdBlock = wwdPick ? featureSection(wwdPick, town.siteUrl) : null;
 
 // Standing reader call-out at the foot of every brief. Questions go to the
 // editor's inbox; answers run in later editions once the editor has checked them.
 const ASK_SUBJECT = "Ask the Brief";
 const askBlock = `Wondering about a road project, a new building or something you heard? ` +
-  `[Email the editor](mailto:editor@waynesville.news?subject=${encodeURIComponent(ASK_SUBJECT)}) with "${ASK_SUBJECT}" in the subject line. ` +
+  `[Email the editor](mailto:${town.publisher.email}?subject=${encodeURIComponent(ASK_SUBJECT)}) with "${ASK_SUBJECT}" in the subject line. ` +
   `We answer the best ones in the Brief, and we never print your name without asking.`;
 
 const candidateBlock = suggested.length
@@ -697,7 +704,7 @@ published: false
 ## Weather
 ${weatherBlock ?? `TODO — weather unavailable this morning; check ${NWS_URL}`}
 
-## This morning in Waynesville
+## This morning in ${town.name}
 ${closingsBlock ? `\n${closingsBlock}\n` : ""}${editorTips.length ? `\n<!-- Editor note (stripped before publication): facts from the editor for this edition. Use them as written, attributed to the named source, and delete this note.\n${editorTips.map((t) => `- [${t.section ?? "Any section"}] ${t.text}${t.source ? ` (link: ${t.source})` : ""}`).join("\n")}\n-->\n` : ""}
 1. TODO — lead item (schools first). *(link the source)*
 2. TODO — second item. *(link the source)*
@@ -706,26 +713,26 @@ ${weekendBlock ? `\n## Weekend planner\n${weekendBlock}\n` : ""}
 ## Schools
 TODO — ${SCH.short} board, ${SCH.mascot}, closings, library programs. Check:
 ${listSrc("Schools")}
-${recapFeedNote ? `\n${recapFeedNote}\n` : ""}${boardRecapSchoolsBlock ? `\n${boardRecapSchoolsBlock}\n` : ""}${fbBlock ? `\n${fbBlock}\n` : ""}${libraryBlock ? `\n**Library programs** (Mary L. Cook Public Library)\n${libraryBlock}\n` : ""}${signupBlock ? `\n**Sign up soon** (registration needed; full list on /events/)\n${signupBlock}\n` : ""}
+${recapFeedNote ? `\n${recapFeedNote}\n` : ""}${boardRecapSchoolsBlock ? `\n${boardRecapSchoolsBlock}\n` : ""}${fbBlock ? `\n${fbBlock}\n` : ""}${libraryBlock ? `\n**Library programs** (${D.libraryName})\n${libraryBlock}\n` : ""}${signupBlock ? `\n**Sign up soon** (registration needed; full list on /events/)\n${signupBlock}\n` : ""}
 ${sportsBlock ? `\n## This week in sports\n${sportsBlock}\n` : ""}
 ## Local government
 Next up: **${meeting.body}**, ${meeting.whenLabel} — ${nextAgendaLinks}.${latestCommissioners ? `\nLatest posted by the commissioners: ${latestCommissioners}.` : ""}
 Also next up: **${townshipMeeting.body}**, ${townshipMeeting.whenLabel}, ${townshipMeeting.location}${latestAgenda ? ` — ${link(`latest posted agenda: ${latestAgenda.title}, ${latestAgenda.dateLabel}`, latestAgenda.link)}` : ` — [agendas](${townshipMeeting.source})`}.
-TODO — village council & county items, each linked to the agenda/minutes. Check:
+TODO — ${GOV.city.kind} council & county items, each linked to the agenda/minutes. Check:
 ${listSrc("Local Government")}
-${noticesBlock ? `\n${noticesBlock}\n` : ""}${fbTownshipBlock ? `\n${fbTownshipBlock}\n` : ""}${nwctpBlock ? `\n${nwctpBlock}\n` : ""}${electionBlock ? `\n${electionBlock}\n` : ""}${villageMinutesBlock ? `\n${villageMinutesBlock}\n` : ""}${boardRecapBlock ? `\n${boardRecapBlock}\n` : ""}
+${noticesBlock ? `\n${noticesBlock}\n` : ""}${fbCityBlock ? `\n${fbCityBlock}\n` : ""}${fbTownshipBlock ? `\n${fbTownshipBlock}\n` : ""}${nwctpBlock ? `\n${nwctpBlock}\n` : ""}${electionBlock ? `\n${electionBlock}\n` : ""}${villageMinutesBlock ? `\n${villageMinutesBlock}\n` : ""}${boardRecapBlock ? `\n${boardRecapBlock}\n` : ""}
 
 ## Around town
-TODO — new businesses, the antiques district. Check:
+TODO — ${D.aroundTownPrompt ?? "new businesses, the antiques district"}. Check:
 ${listSrc("Around Town")}
 <!-- Editor note (stripped before publication): occasionally write a free \`## Business spotlight\` section — a short editorial profile of a local business. It's coverage, not sponsorship: never tied to the paid Supporters list, and labeled as a spotlight. -->
-${museumBlock ? `\n${museumBlock}\n` : ""}${permitsBlock ? `\n${permitsBlock}\n` : ""}${shopsBlock ? `\n**Merchant Association events** (waynesvilleshops.com)\n${shopsBlock}\n` : ""}${fbWcpdBlock ? `\n${fbWcpdBlock}\n` : ""}
+${museumBlock ? `\n${museumBlock}\n` : ""}${permitsBlock ? `\n${permitsBlock}\n` : ""}${shopsBlock ? `\n**${D.shopsLabel}\n${shopsBlock}\n` : ""}${fbWcpdBlock ? `\n${fbWcpdBlock}\n` : ""}
 
 ${caesarBlock || fbCaesarBlock ? `\n## Caesar Creek State Park\n${caesarBlock ? `Naturalist programs at the park, about five miles east of the village, over the next ${CAESAR_WINDOW_DAYS} days. Check each program's page for meeting points and any changes. ` : ""}Check:\n${listSrc("Caesar Creek")}\n${caesarBlock ? `\n${caesarBlock}\n` : ""}${fbCaesarBlock ? `\n${fbCaesarBlock}\n` : ""}` : ""}
 ## Public safety
 ${safetyBlock}
 ${listSrc("Public Safety")}
-${sheriffPosts.length ? `\n<!-- Editor note (stripped before publication): recent Warren County Sheriff's Office posts on X (@WCSO_Ohio). Background only; nothing here is published unless you write it. Mention a post only if it affects Waynesville, Wayne Township, Corwin, Caesar Creek or nearby roads, or is a countywide public-safety notice readers can act on (road hazards, scams, missing persons, drug take-back days, safety events). Attribute to the Sheriff's Office and link the post. Never name a suspect or arrested person, never describe a crime beyond what the Sheriff states, and skip promotions, ceremonies and retweets. Delete this note when done.\n${sheriffPosts.slice(0, 6).map((p) => `- ${p.dateLabel}: ${noUrls(`${p.title} ${p.excerpt ?? ""}`).replace(/-->/g, "—>").slice(0, 400)} (link: ${p.link})`).join("\n")}\n-->\n` : ""}
+${sheriffPosts.length ? `\n<!-- Editor note (stripped before publication): recent Warren County Sheriff's Office posts on X (@WCSO_Ohio). Background only; nothing here is published unless you write it. Mention a post only if it affects ${D.sheriffArea}, or is a countywide public-safety notice readers can act on (road hazards, scams, missing persons, drug take-back days, safety events). Attribute to the Sheriff's Office and link the post. Never name a suspect or arrested person, never describe a crime beyond what the Sheriff states, and skip promotions, ceremonies and retweets. Delete this note when done.\n${sheriffPosts.slice(0, 6).map((p) => `- ${p.dateLabel}: ${noUrls(`${p.title} ${p.excerpt ?? ""}`).replace(/-->/g, "—>").slice(0, 400)} (link: ${p.link})`).join("\n")}\n-->\n` : ""}
 ${roadsBlock ? `\n${roadsBlock}\n` : ""}
 ${wwdBlock ? `## What We Do Wednesday\n${wwdBlock}\n\n` : ""}## This week's events
 ${eventsBlock}
@@ -745,6 +752,6 @@ if (wwdPick && !(whatWeDo.history ?? []).some((h) => h.date === iso)) {
   await writeFile(dataFile("what-we-do.json"), JSON.stringify(whatWeDo, null, 2) + "\n");
   console.log(`What We Do Wednesday: ${wwdPick.name}`);
 }
-console.log(`Unpublished brief written: src/content/briefs/${iso}.md  (${soon.length} events, ${caesarSoon.length} Caesar Creek, next meeting ${meeting.whenLabel})`);
+console.log(`Unpublished brief written: ${CONTENT_REL}/briefs/${iso}.md  (${soon.length} events, ${caesarSoon.length} Caesar Creek, next meeting ${meeting.whenLabel})`);
 const scaffoldWords = draft.split(/^---$/m).slice(2).join("---").replace(/<!--[\s\S]*?-->/g, "").replace(/\(https?:\/\/[^)]*\)/g, "").split(/\s+/).filter(Boolean).length;
 console.log(`Draft length before writing: ~${scaffoldWords} words of the 1,500-word budget (leaves ~${Math.max(0, 1500 - scaffoldWords)} for the written items).`);
