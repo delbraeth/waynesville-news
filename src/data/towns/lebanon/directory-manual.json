@@ -2,5 +2,316 @@
   "_note": "Hand-added directory listings for businesses that are not Chamber members (or to override a Chamber listing with the same name). Facts only, as the business publishes them; no private individuals' names. Fields: name (required), sections (array of section ids from directory.json, e.g. [\"home\"]), kinds (e.g. [\"Plumbing\"]), location, phone, website, email, social (facebook, instagram, tiktok, airbnb), about, source (where you verified it). After editing, run `npm run refresh:directory -- --manual-only`. To remove a listing for good (closed, moved, or asked to be removed), add it to \"exclude\" as {\"name\": \"...\", \"reason\": \"...\", \"date\": \"YYYY-MM-DD\"}; this also blocks it from the Chamber data. To move a listing to different sections without retyping it (e.g. a Chamber listing filed under the wrong category), add it to \"recategorize\" as {\"name\": \"...\", \"sections\": [\"...\"], \"reason\": \"...\"}. A recategorize entry can instead (or also) fix a Chamber listing's tags with \"kinds\": [\"...\"] or its description with \"about\": \"...\", its phone with \"phone\": \"...\", or pin its subgroup with \"group\": \"<label>\" (or {\"<section id>\": \"<label>\"}) from src/lib/directoryGroups.js. Hours: only when the owner supplies them. Add \"hours\": \"Tue–Sat 10–5; Sun 12–4\" (one plain-text line) and \"hoursChecked\": \"YYYY-MM-DD\" (the date the owner gave or confirmed it) to a manual listing or a recategorize entry; without hoursChecked the hours are left off. Never copy hours from listing sites. Menus: add \"menu\" (our own story with the menu typed out, e.g. \"/stories/2026-11-28-sun-sprouts-winter-menu/\", or an https page) and optionally \"menuLabel\" (link text, default \"Menu\") to a manual listing or a recategorize entry; it shows as a link next to the phone number.",
   "exclude": [],
   "recategorize": [],
-  "items": []
+  "items": [
+    {
+      "name": "The Village Parlor",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Ice cream",
+        "American"
+      ],
+      "location": "22 S. Broadway St., Lebanon, OH 45036",
+      "phone": "513-932-6918",
+      "website": "https://villageparlor.com",
+      "about": "Ice cream shop and small restaurant in downtown Lebanon, open since 1969.",
+      "source": "https://villageparlor.com"
+    },
+    {
+      "name": "Greenhouse Cafe + Bar",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "American",
+        "Bar"
+      ],
+      "location": "105 E. Mulberry St., Lebanon, OH 45036",
+      "phone": "513-934-7248",
+      "website": "https://greenhousecafeohio.com",
+      "about": "Farm-to-table restaurant and bar focused on fresh, local food and drink.",
+      "source": "https://greenhousecafeohio.com"
+    },
+    {
+      "name": "Houston Inn",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Steakhouse",
+        "Bar"
+      ],
+      "location": "4026 US-42, Lebanon, OH 45036",
+      "phone": "513-701-9026",
+      "website": "https://houstoninn.com",
+      "about": "Restaurant on US-42, first opened in 1953, serving hand-cut steaks, chops and seafood, with a full bar.",
+      "source": "https://houstoninn.com"
+    },
+    {
+      "name": "Hidden Valley Orchards",
+      "sections": [
+        "food",
+        "farm"
+      ],
+      "kinds": [
+        "Bakery",
+        "Farm market"
+      ],
+      "location": "5474 North State Route 48, Lebanon, OH 45036",
+      "phone": "513-932-2869",
+      "website": "https://hiddenvalleyorchards.com",
+      "about": "Family-run apple orchard and farm, in business since 1956, with a bakery, food and drink, and seasonal events.",
+      "source": "https://hiddenvalleyorchards.com"
+    },
+    {
+      "name": "Anna's Gourmet Popcorn",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Popcorn",
+        "Snacks"
+      ],
+      "location": "2 S Broadway St, Lebanon, OH 45036",
+      "website": "https://annasgourmetpopcorn.com",
+      "about": "Popcorn shop selling small-batch, hand-tossed popcorn in more than 20 flavors.",
+      "source": "https://annasgourmetpopcorn.com"
+    },
+    {
+      "name": "Kelly's Meats & Deli",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Deli",
+        "Butcher"
+      ],
+      "location": "1001 W Main St, Lebanon, OH 45036",
+      "phone": "513-932-6565",
+      "about": "Meat market and deli on West Main Street.",
+      "source": "https://www.ohioslargestplayground.com/directory/kellys-meats-deli/ (Warren County Convention & Visitors Bureau listing); added at the editor's request, 2026-11-30"
+    },
+    {
+      "name": "Marco's Pizza",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Pizza"
+      ],
+      "location": "1248 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-409-5522",
+      "website": "https://www.marcos.com/our-locations/restaurants/oh/lebanon/marcos-pizza-columbus-ave-lebanon-1/",
+      "about": "Columbus Avenue location of the Marco's Pizza chain.",
+      "source": "https://www.marcos.com/our-locations/restaurants/oh/lebanon/marcos-pizza-columbus-ave-lebanon-1/"
+    },
+    {
+      "name": "LaRosa's Pizzeria",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Pizza",
+        "Italian"
+      ],
+      "location": "1871 Deerfield Rd, Lebanon, OH 45036",
+      "phone": "513-347-1111",
+      "website": "https://www.larosas.com/locations/lebanon",
+      "about": "Lebanon location of the Cincinnati-area LaRosa's pizzeria chain; the phone is the chain's order line.",
+      "source": "https://www.larosas.com/locations/lebanon"
+    },
+    {
+      "name": "Skyline Chili",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Chili",
+        "Fast food"
+      ],
+      "location": "718 East Main Street, Lebanon, OH 45036",
+      "phone": "513-932-4334",
+      "website": "https://locations.skylinechili.com/skyline-chili-b9ff1a04667c",
+      "about": "Lebanon location of the Cincinnati-style chili chain.",
+      "source": "https://locations.skylinechili.com/skyline-chili-b9ff1a04667c"
+    },
+    {
+      "name": "Gold Star Chili",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Chili",
+        "Fast food"
+      ],
+      "location": "10 Dave Ave., Lebanon, OH 45036",
+      "phone": "513-708-5284",
+      "website": "https://locations.goldstarchili.com/oh-lebanon-10-dave-ave-c1de6db4e361",
+      "about": "Lebanon location of the Cincinnati-style chili chain.",
+      "source": "https://locations.goldstarchili.com/oh-lebanon-10-dave-ave-c1de6db4e361"
+    },
+    {
+      "name": "Chipotle Mexican Grill",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Mexican",
+        "Fast food"
+      ],
+      "location": "1205 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-812-5005",
+      "website": "https://locations.chipotle.com/oh/lebanon/1205-columbus-ave",
+      "about": "Columbus Avenue location of the Chipotle Mexican Grill chain.",
+      "source": "https://locations.chipotle.com/oh/lebanon/1205-columbus-ave"
+    },
+    {
+      "name": "Jet's Pizza",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Pizza"
+      ],
+      "location": "1525 Genntown Dr, Suite C-6, Lebanon, OH 45036",
+      "phone": "513-812-0828",
+      "website": "https://www.jetspizza.com/stores/ohio/lebanon/1525-genntown-dr-suite-c-6/",
+      "about": "Lebanon location of the Jet's Pizza chain.",
+      "source": "https://www.jetspizza.com/stores/ohio/lebanon/1525-genntown-dr-suite-c-6/"
+    },
+    {
+      "name": "Penn Station East Coast Subs",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Sandwiches",
+        "Fast food"
+      ],
+      "location": "997 Belvedere Drive, Lebanon, OH 45036",
+      "phone": "513-932-1454",
+      "website": "https://penn-station.com/locations/lebanon-061",
+      "about": "Lebanon location of the Penn Station sub sandwich chain.",
+      "source": "https://penn-station.com/locations/lebanon-061"
+    },
+    {
+      "name": "Bob Evans",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "American",
+        "Diner"
+      ],
+      "location": "99 Stubbs Mill Rd, Lebanon, OH 45036",
+      "phone": "513-934-5601",
+      "website": "https://www.bobevans.com/locations/lebanon",
+      "about": "Lebanon location of the Bob Evans family restaurant chain.",
+      "source": "https://www.bobevans.com/locations/lebanon"
+    },
+    {
+      "name": "Buffalo Wild Wings",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Wings",
+        "Bar"
+      ],
+      "location": "1248 Columbus Avenue, Lebanon, OH 45036",
+      "phone": "513-228-2120",
+      "website": "https://www.buffalowildwings.com/locations/us/oh/lebanon/1248-columbus-avenue/sports-bar-120/",
+      "about": "Columbus Avenue location of the Buffalo Wild Wings sports bar chain.",
+      "source": "https://www.buffalowildwings.com/locations/us/oh/lebanon/1248-columbus-avenue/sports-bar-120/"
+    },
+    {
+      "name": "Dunkin'",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Coffee",
+        "Donuts"
+      ],
+      "location": "603 East Main Street, Lebanon, OH 45036",
+      "phone": "513-938-0030",
+      "website": "https://www.dunkindonuts.com/locations/us/oh/lebanon/603-east-main-street/store-364752/",
+      "about": "East Main Street location of the Dunkin' coffee and donut chain.",
+      "source": "https://www.dunkindonuts.com/locations/us/oh/lebanon/603-east-main-street/store-364752/"
+    },
+    {
+      "name": "Wendy's (East Main Street)",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Fast food"
+      ],
+      "location": "544 East Main Street, Lebanon, OH 45036",
+      "phone": "513-932-9260",
+      "website": "https://locations.wendys.com/united-states/oh/lebanon/544-east-main-street",
+      "about": "East Main Street location of the Wendy's hamburger chain.",
+      "source": "https://locations.wendys.com/united-states/oh/lebanon/544-east-main-street"
+    },
+    {
+      "name": "Wendy's (State Route 350)",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Fast food"
+      ],
+      "location": "3140 OH-350, Lebanon, OH 45036",
+      "phone": "513-933-0315",
+      "website": "https://locations.wendys.com/united-states/oh/lebanon",
+      "about": "State Route 350 location of the Wendy's hamburger chain.",
+      "source": "https://locations.wendys.com/united-states/oh/lebanon"
+    },
+    {
+      "name": "Taco Bell",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Mexican",
+        "Fast food"
+      ],
+      "location": "715 E Main St, Lebanon, OH 45036",
+      "phone": "513-932-8181",
+      "website": "https://locations.tacobell.com/oh/lebanon/715-e-main-st.html",
+      "about": "East Main Street location of the Taco Bell chain.",
+      "source": "https://locations.tacobell.com/oh/lebanon/715-e-main-st.html"
+    },
+    {
+      "name": "KFC",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Chicken",
+        "Fast food"
+      ],
+      "location": "550 East Main, Lebanon, OH 45036",
+      "phone": "513-932-1888",
+      "website": "https://locations.kfc.com/oh/lebanon/550-east-main",
+      "about": "East Main Street location of the KFC fried chicken chain.",
+      "source": "https://locations.kfc.com/oh/lebanon/550-east-main"
+    },
+    {
+      "name": "Subway (Colony Square)",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Sandwiches",
+        "Fast food"
+      ],
+      "location": "726 E Main St, Suite B, Lebanon, OH 45036",
+      "phone": "513-932-6533",
+      "website": "https://restaurants.subway.com/united-states/oh/lebanon/726-e-main-st",
+      "about": "Colony Square Shopping Center location of the Subway sandwich chain.",
+      "source": "https://restaurants.subway.com/united-states/oh/lebanon/726-e-main-st"
+    }
+  ]
 }
