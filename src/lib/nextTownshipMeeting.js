@@ -10,10 +10,10 @@
 // Hours to ADD to an Eastern wall-clock hour to get UTC: 4 under EDT, 5 under
 // EST. Derived from the zone itself rather than hardcoded, so the DST
 // transition needs no code change.
+// The same calculation serves a city council with a fixed schedule
+// (government.city.schedule; Lebanon City Council): nextCityMeeting().
 import town from "./town.js";
 const TWP = town.government.township;
-const SCHED = TWP.schedule;
-const RULES = SCHED.rules ?? [SCHED];
 const TZ = town.timezone;
 
 function etOffsetHours(year, monthIndex, day) {
@@ -29,7 +29,7 @@ function etOffsetHours(year, monthIndex, day) {
 
 // Meetings in a month, in order: e.g. weeks [1, 3] of weekday 2 = the 1st
 // and 3rd Tuesdays; week -1 = the last one.
-function meetingDays(year, monthIndex) {
+function meetingDays(RULES, year, monthIndex) {
   const dow = new Date(Date.UTC(year, monthIndex, 1)).getUTCDay();
   const length = new Date(Date.UTC(year, monthIndex + 1, 0)).getUTCDate();
   return RULES.flatMap((rule) => {
@@ -40,11 +40,25 @@ function meetingDays(year, monthIndex) {
 }
 
 export function nextTownshipMeeting(now = new Date()) {
+  return nextScheduled({ body: TWP.trustees, sched: TWP.schedule, location: TWP.meetingPlace, source: TWP.url }, now);
+}
+
+// Next regular city council meeting, or null when the town.json city entry
+// has no schedule (Waynesville's village council isn't on a fixed rule here).
+export function nextCityMeeting(now = new Date()) {
+  const CITY = town.government.city;
+  if (!CITY?.schedule) return null;
+  return nextScheduled({ body: CITY.council, sched: CITY.schedule, location: CITY.meetingPlace, source: CITY.councilUrl ?? CITY.meetingsUrl }, now);
+}
+
+function nextScheduled({ body, sched, location, source }, now) {
+  const SCHED = sched;
+  const RULES = SCHED.rules ?? [SCHED];
   let year = now.getUTCFullYear();
   let month = now.getUTCMonth();
 
   for (let i = 0; i < 3; i++) { // this month, then up to 2 more if needed
-    const days = meetingDays(year, month);
+    const days = meetingDays(RULES, year, month);
     for (const { day, rule } of days) {
       // 7:00 PM Eastern. The old hardcoded 23:00 UTC is 7 PM only under EDT;
       // under EST (from Nov 1 2026) 7 PM ET is 00:00 UTC the NEXT day, so a
@@ -59,11 +73,11 @@ export function nextTownshipMeeting(now = new Date()) {
           weekday: 'short', month: 'short', day: 'numeric', timeZone: TZ,
         });
         return {
-          body: TWP.trustees,
+          body,
           when: target.toISOString(),
           whenLabel: `${label} · ${rule.timeLabel}`,
-          location: TWP.meetingPlace,
-          source: TWP.url,
+          location,
+          source,
         };
       }
     }
@@ -72,10 +86,10 @@ export function nextTownshipMeeting(now = new Date()) {
   }
   // Should never happen, but keep a safe fallback rather than throwing.
   return {
-    body: TWP.trustees,
+    body,
     when: now.toISOString(),
     whenLabel: SCHED.label,
-    location: TWP.meetingPlace,
-    source: TWP.url,
+    location,
+    source,
   };
 }

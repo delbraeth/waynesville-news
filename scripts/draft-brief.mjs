@@ -9,7 +9,7 @@
 import { writeFile, readFile } from "node:fs/promises";
 import { existsSync, readFileSync } from "node:fs";
 import { nextCommissionersMeeting } from "../src/lib/nextMeeting.js";
-import { nextTownshipMeeting } from "../src/lib/nextTownshipMeeting.js";
+import { nextTownshipMeeting, nextCityMeeting } from "../src/lib/nextTownshipMeeting.js";
 import { dropPastEventPosts } from "./lib/fb-past-events.mjs";
 import { isFridayET, buildWeekendPlanner } from "./lib/weekend-planner.mjs";
 import { isWednesdayET, pickFeature, featureSection } from "./lib/what-we-do.mjs";
@@ -103,6 +103,8 @@ let closings = [];
 try { closings = (await readJSON("src/data/closings.json")).items ?? []; } catch { /* optional */ }
 let fbWcpd = [];
 try { fbWcpd = dropPastEventPosts((await readJSON("src/data/fb-wcpd.json")).items ?? []); } catch { /* optional */ }
+let cityMeetings = [];
+try { cityMeetings = (await readJSON("src/data/city-meetings.json")).items ?? []; } catch { /* optional; towns with a council agenda page */ }
 let fbCity = [];
 try { fbCity = dropPastEventPosts((await readJSON("src/data/fb-city.json")).items ?? []); } catch { /* optional; towns with a city feed */ }
 let athleticsNews = [];
@@ -160,6 +162,21 @@ const soon = [
 
 const meeting = nextCommissionersMeeting(now);
 const townshipMeeting = nextTownshipMeeting(now);
+const cityMeeting = nextCityMeeting(now);
+// City council (Lebanon): the latest posted agenda/packet and the latest
+// minutes, from city-meetings.json. Links are already encoded, so no link().
+const cityDocLine = (() => {
+  if (!cityMeetings.length) return null;
+  const day = (m) => m.dateLabel.replace(/, \d{4}$/, "");
+  const latest = cityMeetings[0];
+  const parts = latest.docs.filter((d) => !/minutes/i.test(d.label)).map((d) => `[${d.label.toLowerCase()}, ${day(latest)}](${d.link})`);
+  const withMinutes = cityMeetings.find((m) => m.docs.some((d) => /minutes/i.test(d.label)));
+  if (withMinutes) parts.push(...withMinutes.docs.filter((d) => /minutes/i.test(d.label)).map((d) => `[minutes, ${day(withMinutes)}](${d.link})`));
+  return parts.length ? `Latest posted by ${GOV.city.council}: ${parts.join(" · ")}.` : null;
+})();
+const cityMeetingLine = cityMeeting
+  ? `Also next up: **${cityMeeting.body}**, ${cityMeeting.whenLabel}, ${cityMeeting.location} — [agendas](${GOV.city.meetingsUrl}).${cityDocLine ? `\n${cityDocLine}` : ""}\n`
+  : (cityDocLine ? `${cityDocLine}\n` : "");
 const latestAgenda = townshipAgendas[0];
 
 // Commissioners: link the next meeting's agenda directly once the county has
@@ -718,7 +735,7 @@ ${sportsBlock ? `\n## This week in sports\n${sportsBlock}\n` : ""}
 ## Local government
 Next up: **${meeting.body}**, ${meeting.whenLabel} — ${nextAgendaLinks}.${latestCommissioners ? `\nLatest posted by the commissioners: ${latestCommissioners}.` : ""}
 Also next up: **${townshipMeeting.body}**, ${townshipMeeting.whenLabel}, ${townshipMeeting.location}${latestAgenda ? ` — ${link(`latest posted agenda: ${latestAgenda.title}, ${latestAgenda.dateLabel}`, latestAgenda.link)}` : ` — [agendas](${townshipMeeting.source})`}.
-TODO — ${GOV.city.kind} council & county items, each linked to the agenda/minutes. Check:
+${cityMeetingLine}TODO — ${GOV.city.kind} council & county items, each linked to the agenda/minutes. Check:
 ${listSrc("Local Government")}
 ${noticesBlock ? `\n${noticesBlock}\n` : ""}${fbCityBlock ? `\n${fbCityBlock}\n` : ""}${fbTownshipBlock ? `\n${fbTownshipBlock}\n` : ""}${nwctpBlock ? `\n${nwctpBlock}\n` : ""}${electionBlock ? `\n${electionBlock}\n` : ""}${villageMinutesBlock ? `\n${villageMinutesBlock}\n` : ""}${boardRecapBlock ? `\n${boardRecapBlock}\n` : ""}
 
