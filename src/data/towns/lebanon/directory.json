@@ -1,6 +1,6 @@
 {
   "_note": "Local business directory. Built by scripts/import-chamber-pdf.mjs from the Lebanon Area Chamber of Commerce's public member directory (name, location, phone, website and chamber page, as published, from the member directory pages the editor saved as PDFs) plus hand-added listings in directory-manual.json. Contact names, emails and hours are deliberately not copied from the Chamber; an hours line appears only when the owner supplied it (hours + hoursChecked in directory-manual.json). Do not edit by hand — edit directory-manual.json and re-run `npm run refresh:directory -- --manual-only`; to refresh the chamber listings, save new PDFs and re-run scripts/import-chamber-pdf.mjs.",
-  "updated": "2026-11-30T18:54:11.834Z",
+  "updated": "2026-11-30T19:16:57.842Z",
   "sections": [
     {
       "id": "food",
@@ -1052,6 +1052,23 @@
       "from": "chamber"
     },
     {
+      "id": "manual-comfortsolutionsheatingandcooling",
+      "name": "Comfort Solutions Heating & Cooling",
+      "location": "118 W Main St Suite B, Lebanon, OH 45036",
+      "phone": "513-932-7200",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "HVAC"
+      ],
+      "source": "https://comfort-solutions.net/contact-us/",
+      "website": "https://comfort-solutions.net/",
+      "about": "Heating, air conditioning and duct cleaning company founded in Lebanon in 1979.",
+      "local": true,
+      "from": "manual"
+    },
+    {
       "id": "chamber-4925295",
       "name": "Companion",
       "location": "",
@@ -1110,6 +1127,23 @@
       "about": "",
       "local": true,
       "from": "chamber"
+    },
+    {
+      "id": "manual-contractlumber",
+      "name": "Contract Lumber",
+      "location": "3800 SR 741, Lebanon, OH 45036",
+      "phone": "513-398-3390",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Lumber"
+      ],
+      "source": "https://www.contractlumber.com/locations",
+      "website": "https://www.contractlumber.com/",
+      "about": "Building materials supplier whose Cincinnati-area branch is in Lebanon.",
+      "local": true,
+      "from": "manual"
     },
     {
       "id": "chamber-4925292",
@@ -1192,7 +1226,8 @@
       "location": "818 S. US Rt 42, Lebanon, OH 45036",
       "phone": "513-932-8155",
       "sections": [
-        "farm"
+        "farm",
+        "home"
       ],
       "kinds": [],
       "source": "https://business.lebanonchamber.org/member-directory/Details/creech-s-garden-center-4924966",
@@ -1929,6 +1964,23 @@
       "about": "",
       "local": false,
       "from": "chamber"
+    },
+    {
+      "id": "manual-garagedoorexpertsofcincinnati",
+      "name": "Garage Door Experts of Cincinnati",
+      "location": "1054 Monroe Rd, Lebanon, OH 45036",
+      "phone": "513-278-3550",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Garage doors"
+      ],
+      "source": "https://www.cincinnatigaragedoors.com/",
+      "website": "https://www.cincinnatigaragedoors.com/",
+      "about": "Garage door repair and installation company serving Lebanon and southwest Ohio.",
+      "local": true,
+      "from": "manual"
     },
     {
       "id": "chamber-4925211",
@@ -2684,7 +2736,8 @@
       "location": "956 West Main Street, Lebanon, OH 45036",
       "phone": "513-932-3961",
       "sections": [
-        "farm"
+        "farm",
+        "home"
       ],
       "kinds": [],
       "source": "https://business.lebanonchamber.org/member-directory/Details/koenig-equipment-inc-4925169",
@@ -3012,6 +3065,24 @@
       "from": "chamber"
     },
     {
+      "id": "manual-lynxrenovations",
+      "name": "Lynx Renovations",
+      "location": "114 S Cherry St, Lebanon, OH 45036",
+      "phone": "513-228-0371",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Remodeling",
+        "Gutters"
+      ],
+      "source": "https://www.lynxrenovations.com/",
+      "website": "https://www.lynxrenovations.com/",
+      "about": "Home renovation company offering gutters, siding, windows, doors and bathroom remodeling.",
+      "local": true,
+      "from": "manual"
+    },
+    {
       "id": "chamber-4925556",
       "name": "MAC Aesthetics & Wellness",
       "location": "",
@@ -3119,6 +3190,23 @@
       "from": "chamber"
     },
     {
+      "id": "manual-mastercraftrestorations",
+      "name": "Mastercraft Restorations",
+      "location": "Lebanon, OH 45036",
+      "phone": "513-446-8017",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Roofing"
+      ],
+      "source": "https://www.mastercraftrestorations.com/",
+      "website": "https://www.mastercraftrestorations.com/",
+      "about": "Lebanon-based roofing company offering residential and commercial roofing and window replacement.",
+      "local": true,
+      "from": "manual"
+    },
+    {
       "id": "chamber-4925403",
       "name": "McDonald's Restaurant",
       "location": "8579 Mason Montgomery Rd Bldg 100 Suite 2",
@@ -3147,6 +3235,24 @@
       "about": "",
       "local": false,
       "from": "chamber"
+    },
+    {
+      "id": "manual-melenalandscaping",
+      "name": "Melena Landscaping",
+      "location": "Lebanon, OH 45036",
+      "phone": "513-509-3741",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Landscaping",
+        "Lawn care"
+      ],
+      "source": "https://www.melenalandscaping.com/",
+      "website": "https://www.melenalandscaping.com/",
+      "about": "Lebanon-based residential and commercial landscaping, hardscaping and lawn care company.",
+      "local": true,
+      "from": "manual"
     },
     {
       "id": "chamber-4925315",
@@ -3207,6 +3313,24 @@
       "about": "",
       "local": true,
       "from": "chamber"
+    },
+    {
+      "id": "manual-miamiwoodworking",
+      "name": "Miami Woodworking",
+      "location": "3800 Taft Dr, Lebanon, OH 45036",
+      "phone": "513-398-8194",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Cabinetry",
+        "Remodeling"
+      ],
+      "source": "https://www.miamiwoodworking.com/",
+      "website": "https://www.miamiwoodworking.com/",
+      "about": "Woodworking shop in Lebanon designing and building custom cabinetry.",
+      "local": true,
+      "from": "manual"
     },
     {
       "id": "chamber-4925284",
@@ -3282,6 +3406,23 @@
       "about": "",
       "local": false,
       "from": "chamber"
+    },
+    {
+      "id": "manual-mrelectricofwarrencounty",
+      "name": "Mr. Electric of Warren County",
+      "location": "1054 Monroe Rd #201, Lebanon, OH 45036",
+      "phone": "513-282-3586",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Electrical"
+      ],
+      "source": "https://mrelectric.com/warren-county/lebanon",
+      "website": "https://mrelectric.com/warren-county/lebanon",
+      "about": "Franchise electrician offering residential and commercial electrical service from a Lebanon office.",
+      "local": true,
+      "from": "manual"
     },
     {
       "id": "chamber-4925471",
@@ -3542,6 +3683,40 @@
       "from": "chamber"
     },
     {
+      "id": "manual-originroofingandexteriors",
+      "name": "Origin Roofing and Exteriors",
+      "location": "112 S Cherry St, Lebanon, OH 45036",
+      "phone": "513-549-2123",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Roofing"
+      ],
+      "source": "https://originexteriors.com/",
+      "website": "https://originexteriors.com/",
+      "about": "Lebanon roofing contractor handling residential and commercial roofing, siding and gutters.",
+      "local": true,
+      "from": "manual"
+    },
+    {
+      "id": "manual-orkinlebanon",
+      "name": "Orkin Lebanon",
+      "location": "603 Norgal Dr Ste A, Lebanon, OH 45036",
+      "phone": "513-409-7210",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Pest control"
+      ],
+      "source": "https://www.orkin.com/locations/branch-583",
+      "website": "https://www.orkin.com/locations/branch-583",
+      "about": "Lebanon branch of the national pest control company, serving homes and businesses.",
+      "local": true,
+      "from": "manual"
+    },
+    {
       "id": "chamber-4925219",
       "name": "Otterbein Senior Lifestyle Community",
       "location": "580 North SR 741, Lebanon, OH 45036",
@@ -3665,6 +3840,23 @@
       "from": "chamber"
     },
     {
+      "id": "manual-peteplumber",
+      "name": "Pete the Plumber",
+      "location": "760 Columbus Avenue Unit B, Lebanon, OH 45036",
+      "phone": "513-214-0547",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Plumbing"
+      ],
+      "source": "https://www.petetheplumberohio.com/",
+      "website": "https://www.petetheplumberohio.com/",
+      "about": "Residential and commercial plumbing company serving Warren County and surrounding areas.",
+      "local": true,
+      "from": "manual"
+    },
+    {
       "id": "chamber-4925380",
       "name": "Photo Booth Cincy",
       "location": "812 Hocking Meadow Circle, Monroe, OH 45050",
@@ -3738,6 +3930,23 @@
       "about": "",
       "local": false,
       "from": "chamber"
+    },
+    {
+      "id": "manual-qualitycontinuousgutters",
+      "name": "Quality Continuous Gutters",
+      "location": "Lebanon, OH 45036",
+      "phone": "513-543-7893",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Gutters"
+      ],
+      "source": "https://qualitycontinuousgutters.com/",
+      "website": "https://qualitycontinuousgutters.com/",
+      "about": "Gutter installation, repair, leaf guards and soffit work for Lebanon and Warren County since 1994.",
+      "local": true,
+      "from": "manual"
     },
     {
       "id": "chamber-4925421",
@@ -4250,6 +4459,24 @@
       "from": "chamber"
     },
     {
+      "id": "manual-sherwinwilliamspaintstorelebanon",
+      "name": "Sherwin-Williams Paint Store (Lebanon)",
+      "location": "916 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-932-2875",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Paint",
+        "Hardware"
+      ],
+      "source": "https://www.sherwin-williams.com/store-locator/paint-store/lebanon/oh/701019",
+      "website": "https://www.sherwin-williams.com/store-locator/paint-store/lebanon/oh/701019",
+      "about": "Paint store selling paints, stains and painting supplies.",
+      "local": true,
+      "from": "manual"
+    },
+    {
       "id": "chamber-4925438",
       "name": "Shine Orthodontics (Agenter)",
       "location": "670 North Broadway, Lebanon, OH 45036",
@@ -4739,6 +4966,23 @@
       "from": "chamber"
     },
     {
+      "id": "manual-homedepotlebanon",
+      "name": "The Home Depot (Lebanon)",
+      "location": "1889 Deerfield Rd, Lebanon, OH 45036",
+      "phone": "513-228-0170",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Hardware"
+      ],
+      "source": "https://www.homedepot.com/l/Lebanon/OH/Lebanon/45036/3868",
+      "website": "https://www.homedepot.com/l/Lebanon/OH/Lebanon/45036/3868",
+      "about": "Home improvement store selling hardware, lumber, building materials and appliances.",
+      "local": true,
+      "from": "manual"
+    },
+    {
       "id": "chamber-4925574",
       "name": "The Lofts at River Creek",
       "location": "",
@@ -4799,6 +5043,23 @@
       "from": "chamber"
     },
     {
+      "id": "manual-stomoffpaintingcompany",
+      "name": "The Stomoff Painting Company",
+      "location": "Lebanon, OH 45036",
+      "phone": "937-672-8910",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Painting"
+      ],
+      "source": "https://stomoffpainting.com/",
+      "website": "https://stomoffpainting.com/",
+      "about": "Painting contractor based in Lebanon, serving Lebanon, Dayton and Cincinnati.",
+      "local": true,
+      "from": "manual"
+    },
+    {
       "id": "chamber-4925393",
       "name": "The UPS Store",
       "location": "726 E. Main St. STE F, Lebanon, OH 45036",
@@ -4845,6 +5106,24 @@
       "about": "",
       "local": true,
       "from": "chamber"
+    },
+    {
+      "id": "manual-thrushandson",
+      "name": "Thrush & Son",
+      "location": "733 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-970-7663",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Roofing",
+        "Remodeling"
+      ],
+      "source": "https://www.thrushandson.com/",
+      "website": "https://www.thrushandson.com/",
+      "about": "Roofing, siding and window contractor with a Lebanon location.",
+      "local": true,
+      "from": "manual"
     },
     {
       "id": "chamber-4925216",
