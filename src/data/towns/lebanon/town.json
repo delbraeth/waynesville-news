@@ -85,7 +85,7 @@
       "meetingPlace": "670 N. State Route 123, Lebanon",
       "url": "https://turtlecreektwpwcoh.gov/board-of-trustees/",
       "covers": "Lebanon area",
-      "facebook": "",
+      "facebook": "https://www.facebook.com/profile.php?id=61572449355518",
       "fire": {
         "name": "Turtlecreek Township Fire Department",
         "area": "Turtlecreek Township",
@@ -166,6 +166,7 @@
     "x-sheriff": "https://rss.app/feeds/FI52HFVA1u71V7kB.xml",
     "fb-wcpd": "https://rss.app/feeds/yOjfVwcTtGVSkhVW.xml",
     "fb-wcpd-friends": "https://rss.app/feeds/cTEtys64i58eRDTL.xml",
-    "fb-city": "https://rss.app/feeds/N6VBdZfgxPEP5L8U.xml"
+    "fb-city": "https://rss.app/feeds/N6VBdZfgxPEP5L8U.xml",
+    "fb-township": "https://rss.app/feeds/vzFEhWdOXMAN5d6P.xml"
   }
 }
