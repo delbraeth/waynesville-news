@@ -1,6 +1,6 @@
 {
   "_note": "Local business directory. Built by scripts/import-chamber-pdf.mjs from the Lebanon Area Chamber of Commerce's public member directory (name, location, phone, website and chamber page, as published, from the member directory pages the editor saved as PDFs) plus hand-added listings in directory-manual.json. Contact names, emails and hours are deliberately not copied from the Chamber; an hours line appears only when the owner supplied it (hours + hoursChecked in directory-manual.json). Do not edit by hand — edit directory-manual.json and re-run `npm run refresh:directory -- --manual-only`; to refresh the chamber listings, save new PDFs and re-run scripts/import-chamber-pdf.mjs.",
-  "updated": "2026-11-30T19:16:57.842Z",
+  "updated": "2026-11-30T23:12:39.885Z",
   "sections": [
     {
       "id": "food",
@@ -3285,19 +3285,21 @@
       "from": "chamber"
     },
     {
-      "id": "chamber-4925373",
+      "id": "manual-micozumel",
       "name": "Mi Cozumel",
-      "location": "511 N. Broadway St., Lebanon, OH 45036",
+      "location": "407 N. Broadway St., Lebanon, OH 45036",
       "phone": "513-228-0109",
       "sections": [
         "food"
       ],
-      "kinds": [],
-      "source": "https://business.lebanonchamber.org/member-directory/Details/mi-cozumel-4925373",
+      "kinds": [
+        "Mexican"
+      ],
+      "source": "Address confirmed by the editor, 2026-11-30 (the chamber listing had the former 511 N. Broadway address); phone from the chamber listing",
       "website": "",
-      "about": "",
+      "about": "Mexican restaurant on North Broadway.",
       "local": true,
-      "from": "chamber"
+      "from": "manual"
     },
     {
       "id": "chamber-4925202",
