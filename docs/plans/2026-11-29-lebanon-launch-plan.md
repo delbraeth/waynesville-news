@@ -1,8 +1,24 @@
 # Lebanon launch plan: lebanonoh.news, Jan. 1, 2027
 
-Written Nov. 29, 2026. Builds on the source list
+Written Nov. 29, 2026; updated Nov. 30 with the editor's decisions (see
+"Decisions made Nov. 30" below). Builds on the source list
 (`2026-11-29-lebanon-source-list.md`) and the editor's decision to run every
 town from one codebase. Five weeks, with Christmas in week 4.
+
+## Decisions made Nov. 30 (editor)
+- **Masthead:** "Lebanon News".
+- **Audio and video go live at launch,** Jan. 1, not a week later.
+- **Waynesville announces Lebanon at go-live,** in the Brief and on Facebook.
+- **Three new rss.app feeds for Lebanon:** the library, the chamber and the
+  fire division. Police and the Harmon Museum are added later, as needed.
+- **Newsletter:** instead of the +$29/month add-on, Lebanon gets its own
+  free Buttondown account, which the editor sets up. Buttondown's free plan
+  covers the first 100 subscribers and includes the API that the send
+  workflow uses. Waynesville already runs on a free account (23 subscribers
+  as of Nov. 30), so the add-on wasn't worth it.
+- **The Lebanon dry run runs as STEP 9 of the "Daily Briefs" task,** not as
+  a routine at its own time.
+- **Still to build for Lebanon:** the audio, video and newsletter workflows.
 
 ## Launch scope
 
@@ -12,8 +28,8 @@ town from one codebase. Five weeks, with Christmas in week 4.
   Waynesville's.
 - Email to subscribers.
 - Facebook posts (Zapier).
-- Audio episode and video, if they pass their checks in the dry runs
-  (otherwise they follow in the first week).
+- Audio episode and video (decided Nov. 30: at launch, not a week later).
+  They have to pass their checks in the dry runs.
 
 **Right after launch (January):**
 - Apple Podcasts listing (Apple needs live episodes to review).
@@ -37,10 +53,10 @@ Dec. 21–Jan. 5.
   - After each PR, build Waynesville and compare: pages, feeds, email and
     audio script must match.
 - **Editor:**
-  - Register lebanonoh.news. Pick the masthead name.
-  - Set up the accounts: Facebook page, YouTube channel, a Buttondown list
-    or second newsletter, the Lebanon news inbox, and a Cloudflare site for
-    the domain.
+  - Register lebanonoh.news. (Masthead decided Nov. 30: "Lebanon News".)
+  - Set up the accounts: Facebook page, YouTube channel, a free Buttondown
+    account for Lebanon (add its API key as a repository secret), the
+    Lebanon news inbox, and a Cloudflare site for the domain.
   - Email the district: where are current board agendas posted?
   - Email the chamber: can we have a member-directory export?
 - **Milestone (Dec. 6):** Waynesville runs from the settings file, output
@@ -71,9 +87,11 @@ Dec. 21–Jan. 5.
   - Turtlecreek Township: calendar feed, minutes, notices.
   - Warren County Post Lebanon stories.
   - Facebook bridge feeds for the district, city, athletics and Turtlecreek.
+  - rss.app feeds (decided Nov. 30): library, chamber and fire division.
+    Police and the Harmon Museum come later, as needed.
 - **Daily pipeline per town:** draft, checks, build, publish branch, email.
-  Lebanon's routine is scheduled at its own time, 15–30 minutes after
-  Waynesville's.
+  Lebanon's dry run runs as STEP 9 of the "Daily Briefs" task, after
+  Waynesville's edition is done (decided Nov. 30), not at its own time.
 - **Milestone (Dec. 20):** a full Lebanon brief drafts automatically, not
   yet published.
 
@@ -81,6 +99,9 @@ Dec. 21–Jan. 5.
 - **Build:**
   - Lebanon audio: voice, opener lines, house spots.
   - Video: places map, home pin, photos.
+  - GitHub Actions workflows for Lebanon: daily audio, daily video and the
+    newsletter send. None exist yet (as of Nov. 30); today's are
+    Waynesville-only.
   - Podcast feed, Facebook feed, video feed.
   - Storage folders by town.
 - **Dry runs:** the routine drafts a real Lebanon brief every morning. The
@@ -101,28 +122,35 @@ Dec. 21–Jan. 5.
   - Email sign-up open.
   - Facebook Zap on.
 - **Jan. 2–9:**
-  - Submit the podcast to Apple. Set up the YouTube Zap.
+  - Submit the podcast to Apple. Set up the YouTube Zap. Note (Nov. 30):
+    YouTube's podcast-feed import posts audio over a still image, even when
+    the feed carries the MP4, so real video on YouTube needs a direct
+    upload (the Zap on /video.xml, or an upload step in the workflow).
   - Add What We Do Wednesday and the seasonal features.
 
 ## Decisions needed from the editor (by Dec. 2)
-1. **Masthead name:** "Lebanon News"? "Lebanon Ohio News"?
-2. **Launch scope:** confirm that audio and video can slip a week if they
-   aren't ready.
-3. **Lebanon's daily run time:** for example 6:45 a.m.
-4. **Cross-promotion:** does the Waynesville Brief announce Lebanon on
-   Jan. 1?
-5. **Newsletter:** a second Buttondown newsletter, or one account with two
-   lists. Check Buttondown's plan limits.
+1. ~~**Masthead name.**~~ Decided Nov. 30: "Lebanon News".
+2. ~~**Launch scope:** confirm that audio and video can slip a week if they
+   aren't ready.~~ Decided Nov. 30: audio and video go live at launch.
+3. ~~**Lebanon's daily run time.**~~ Decided Nov. 30: the dry run is STEP 9
+   of the "Daily Briefs" task, so there's no separate run time.
+4. ~~**Cross-promotion.**~~ Decided Nov. 30: Waynesville announces Lebanon
+   at go-live.
+5. ~~**Newsletter.**~~ Decided Nov. 30: a separate free Buttondown account
+   for Lebanon ($0). The Lebanon send workflow reads that account's own API
+   key from its own repository secret, so the two towns' lists never mix.
 6. **Budget:**
    - Domain.
-   - Possibly a higher Buttondown tier.
-   - More Facebook bridge feeds (check the rss.app plan).
+   - Buttondown: $0 (a free account for Lebanon, up to 100 subscribers).
+   - rss.app: three new feeds (library, chamber, fire division); police and
+     the Harmon Museum later.
    - ElevenLabs: two towns use about a third of the current plan, so no
      change needed.
 
 ## Risks and how we handle them
 | Risk | Plan |
 |---|---|
+| Audio or video not ready for Jan. 1 (now a launch item) | Have the Lebanon audio, video and newsletter workflows built before the week-4 dry runs start, so every dry run tests them; as in Waynesville, a day that fails its check holds that day's audio or video, not the brief or the email |
 | Holidays eat a week | Week 4 is dry runs only; nothing new built after Dec. 20 except fixes |
 | The conversion breaks Waynesville | Small PRs, each one checked for identical output; no merges the evening before a run |
 | Chamber blocks automated reading | Directory built by hand; chamber events checked by hand like Waynesville's |
