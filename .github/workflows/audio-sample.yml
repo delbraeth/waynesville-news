@@ -14,6 +14,11 @@ on:
         description: "Brief date (YYYY-MM-DD). Leave blank for the latest published brief."
         required: false
         default: ""
+      town:
+        description: "Town (lebanon reads src/data/towns/lebanon/audio.json and its voice)"
+        type: choice
+        options: ["waynesville", "lebanon"]
+        default: "waynesville"
       model:
         description: "ElevenLabs model to try (blank = the one in src/data/audio.json)"
         required: false
@@ -47,6 +52,7 @@ jobs:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           DATE: ${{ inputs.date }}
           ELEVENLABS_MODEL: ${{ inputs.model }}
+          TOWN: ${{ inputs.town }}
         run: |
           mkdir -p out
           if [ -n "$DATE" ]; then
