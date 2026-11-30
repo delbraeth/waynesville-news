@@ -395,6 +395,16 @@
       "tags": [
         "holiday"
       ]
+    },
+    {
+      "title": "Night of Poe",
+      "dateISO": "2027-01-23T15:00:00-05:00",
+      "endISO": "2027-01-23T20:00:00-05:00",
+      "dateLabel": "Sat, Jan 23 · 3:00–8:00 PM",
+      "venue": "Main Street, downtown Waynesville",
+      "category": "Festival",
+      "source": "https://www.facebook.com/events/2224876454738169",
+      "note": "Downtown Waynesville’s annual evening celebrating Edgar Allan Poe, hosted by Green Feather Apothecary, Lewis Community Mercantile and other local businesses. Plans include trivia, cosplay and a scavenger hunt, with more details to come; check the event page for updates."
     }
   ]
 }
