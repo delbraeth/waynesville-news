@@ -1,5 +1,5 @@
 // Daily info bite for the audio brief: one or two short sentences read right
-// after "Good morning, Waynesville! It's <day>." See src/data/day-bites.json
+// after "Good morning, <town>! It's <day>." See src/data/day-bites.json
 // for the fixed-date lines and the order things are picked in.
 //
 //   node scripts/day-bite.mjs [YYYY-MM-DD] [days]   print the bites for a range
@@ -93,7 +93,7 @@ function ruleHolidays(y) {
     [iso(addDays(dstStart, -1)), "Don't forget: clocks spring forward an hour tonight. You'll lose an hour of sleep, but gain some evening daylight."],
     [iso(dstStart), "Clocks sprang forward overnight, so if the oven clock looks wrong, that's why."],
     [iso(addDays(easter(y), -2)), "Today is Good Friday."],
-    [iso(easter(y)), "Happy Easter, Waynesville!"],
+    [iso(easter(y)), `Happy Easter, ${town.name}!`],
     [iso(nthWeekday(y, 5, 0, 2)), "Happy Mother's Day to all the moms out there!"],
     [iso(nthWeekday(y, 5, 1, -1)), "Today is Memorial Day, honoring the men and women who died serving our country."],
     [iso(nthWeekday(y, 6, 5, 1)), "It's National Donut Day. You have our permission."],
@@ -105,9 +105,9 @@ function ruleHolidays(y) {
     [iso(dstEnd), "Clocks fell back overnight, so you may have gotten an extra hour of sleep."],
     [iso(electionDay), "It's Election Day in Ohio. Polls are open from 6:30 a.m. to 7:30 p.m."],
     [iso(addDays(tg, -1)), "Safe travels to everyone heading somewhere for Thanksgiving tomorrow."],
-    [iso(tg), "Happy Thanksgiving, Waynesville! We're thankful for every one of you."],
+    [iso(tg), `Happy Thanksgiving, ${town.name}! We're thankful for every one of you.`],
     [iso(addDays(tg, 1)), "It's Black Friday. If you're shopping, think local first."],
-    [iso(addDays(tg, 2)), "It's Small Business Saturday, a great day to shop Waynesville's stores."],
+    [iso(addDays(tg, 2)), `It's Small Business Saturday, a great day to shop ${town.name}'s stores.`],
     [iso(addDays(tg, 5)), "It's Giving Tuesday, a day to support the local causes you care about."],
     ...seasonLines(y),
   ]);

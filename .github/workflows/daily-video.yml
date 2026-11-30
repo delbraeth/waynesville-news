@@ -35,7 +35,9 @@ concurrency:
 
 jobs:
   render:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    # Video is Waynesville-only for now: skip when the audio run that triggered
+    # this was another town's (its run name ends "(lebanon)", etc.).
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && !contains(github.event.workflow_run.display_title, '(lebanon)'))
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:

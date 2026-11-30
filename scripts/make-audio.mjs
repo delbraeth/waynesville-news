@@ -5,7 +5,7 @@
 //
 // The script is either src/content/audio/<date>.txt (written by the daily run,
 // when present) or, failing that, built from the brief: a greeting, the
-// weather line, and the "This morning in Waynesville" lead items, stripped of
+// weather line, and the "This morning in <town>" lead items, stripped of
 // links and markdown and written out for the ear. Either way it is hard-capped
 // at maxChars (src/data/audio.json) at a sentence boundary so a long day can't
 // overrun the monthly credit plan.
@@ -16,10 +16,18 @@
 import { readFile, writeFile, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { dayBite } from "./day-bite.mjs";
-import { dataFile, contentFile } from "./lib/town.mjs";
+import town, { dataFile, contentFile } from "./lib/town.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const cfg = JSON.parse(await readFile(dataFile("audio.json"), "utf8"));
+// The town's names as the narrator says them (town.json and audio.json):
+// TOWN_NAME in the greeting and lead heading, SITE_NAME for "Also from ...",
+// and SITE_SPOKEN, the web address written for the ear ("waynesville dot
+// news"; Lebanon's "lebanon o h dot news"), from audio.json spokenSite.
+const TOWN_NAME = town.name;
+const SITE_NAME = town.siteName;
+const SITE_SPOKEN = cfg.spokenSite || String(town.domain || "").replace(/\./g, " dot ");
+const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const args = process.argv.slice(2);
 const arg = (k) => { const i = args.indexOf(k); return i >= 0 ? args[i + 1] : undefined; };
 
@@ -64,7 +72,7 @@ async function buildScript(date) {
 
   const md = await readFile(contentFile(`briefs/${date}.md`), "utf8");
   const day = new Date(`${date}T12:00:00Z`).toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", timeZone: "UTC" });
-  const parts = [`Good morning, Waynesville! It's ${day}.`];
+  const parts = [`Good morning, ${TOWN_NAME}! It's ${day}.`];
 
   const today = /\*\*Today:\*\*\s*([^\n]+)/.exec(section(md, "Weather"))?.[1];
   if (today) {
@@ -72,7 +80,7 @@ async function buildScript(date) {
     parts.push(m ? `Today's forecast: ${m[2].trim().toLowerCase().replace(/^chance /, "a chance of ")}, with a high of ${m[3]} and a low tonight of ${m[4]}.` : forTheEar(`The weather: ${today}.`));
   }
 
-  const leads = section(md, "This morning in Waynesville")
+  const leads = section(md, `This morning in ${TOWN_NAME}`)
     .split(/\n(?=\d+\.\s)/).map((l) => l.replace(/^\d+\.\s*/, "").trim()).filter(Boolean);
   for (const l of leads) parts.push(forTheEar(l));
 
@@ -86,7 +94,7 @@ async function buildScript(date) {
   const town = narrative("Around town");
   if (town) parts.push("Around town: " + forTheEar(town));
 
-  parts.push("That's your brief. Read the full edition, with links to every source, at waynesville dot news.");
+  parts.push(`That's your brief. Read the full edition, with links to every source, at ${SITE_SPOKEN}.`);
   return parts.join("\n\n");
 }
 
@@ -144,7 +152,7 @@ export async function flaggedStories(date, index) {
 const audioIndex = JSON.parse(await readFile(dataFile("audio-index.json"), "utf8"));
 const stories = await flaggedStories(date, audioIndex);
 const storiesText = stories.length
-  ? (stories.length === 1 ? "Also from Waynesville News: " : "Also from Waynesville News today. ") + stories.map((s) => s.text).join(" ") + " The full stor" + (stories.length === 1 ? "y is" : "ies are") + " at waynesville dot news."
+  ? (stories.length === 1 ? `Also from ${SITE_NAME}: ` : `Also from ${SITE_NAME} today. `) + stories.map((s) => s.text).join(" ") + " The full stor" + (stories.length === 1 ? "y is" : "ies are") + ` at ${SITE_SPOKEN}.`
   : "";
 // Voice rotation: audio.json "voices" is a list of { id, name?, voiceSettings? }
 // taken in turn one per day, counted from "voiceRotationStart" (that date gets
@@ -234,7 +242,7 @@ const sponsor = pickSponsor(supporters, date);
 const houseSpot = sponsor ? null : pickHouseSpot(cfg.houseSpots, date);
 if (houseSpot) console.log(`house spot: ${houseSpot.id}`);
 const sponsorText = sponsor
-  ? forTheEar(`Today's Daily Brief is supported by ${sponsor.name}, ${sponsor.audio.line.replace(/\.?\s*$/, ".")} Learn more at waynesville dot news slash supporters.`)
+  ? forTheEar(`Today's Daily Brief is supported by ${sponsor.name}, ${sponsor.audio.line.replace(/\.?\s*$/, ".")} Learn more at ${SITE_SPOKEN} slash supporters.`)
   : forTheEar(houseSpot?.text || cfg.housePromo || "");
 const reserved = (sponsorText ? sponsorText.length + 2 : 0) + (storiesText ? storiesText.length + 2 : 0);
 if (reserved > cfg.maxChars - 600) console.log(`warning: flagged stories and sponsor take ${reserved} of ${cfg.maxChars} characters`);
@@ -247,9 +255,9 @@ export function withOpening(text, date) {
   const bite = dayBite(date);
   // "It's Friday, November 13. It's World Kindness Day." reads better as one sentence.
   const opening = /^It's /.test(bite)
-    ? `Good morning, Waynesville! It's ${day}, and it's ${bite.slice(5)}`
-    : `Good morning, Waynesville! It's ${day}.${bite ? ` ${bite}` : ""}`;
-  const greeting = /^\s*Good morning,? Waynesville[.!]?\s*(?:It'?s [^.\n]*?(?:,\s*and this is the Daily Brief from Waynesville News)?\.)?/i;
+    ? `Good morning, ${TOWN_NAME}! It's ${day}, and it's ${bite.slice(5)}`
+    : `Good morning, ${TOWN_NAME}! It's ${day}.${bite ? ` ${bite}` : ""}`;
+  const greeting = new RegExp(`^\\s*Good morning,? ${reEsc(TOWN_NAME)}[.!]?\\s*(?:It'?s [^.\\n]*?(?:,\\s*and this is the Daily Brief from ${reEsc(SITE_NAME)})?\\.)?`, "i");
   return greeting.test(text) ? text.replace(greeting, opening) : `${opening}\n\n${text.trim()}`;
 }
 const bite = dayBite(date);

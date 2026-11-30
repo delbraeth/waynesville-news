@@ -1,4 +1,7 @@
 name: Daily audio brief
+# The town is in the run name, so workflows that follow this one (Daily video
+# brief) can tell a Waynesville recording from another town's.
+run-name: Daily audio brief (${{ inputs.town || 'waynesville' }})
 
 # Records today's Daily Brief with the ElevenLabs "Waynesville News" voice
 # after the edition is promoted to main, then publishes the MP3 and lists it in
@@ -11,6 +14,12 @@ name: Daily audio brief
 #
 # Storage: if the R2_* secrets are set, the MP3 goes to Cloudflare R2;
 # otherwise it is committed to public/audio/ (about 1.4 MB a day).
+#
+# Towns: the automatic run (after the daily promotion) records Waynesville.
+# Run it by hand with town = lebanon to record a Lebanon brief; Lebanon's MP3s
+# go under lebanon/audio/ in R2 (Waynesville's stay under audio/) and are
+# listed in src/data/towns/lebanon/audio-index.json. Lebanon gets its own
+# automatic trigger when its daily publishing goes live.
 #
 # Requires ELEVENLABS_API_KEY. Optional: R2_ACCOUNT_ID, R2_ACCESS_KEY_ID,
 # R2_SECRET_ACCESS_KEY, R2_BUCKET, R2_PUBLIC_URL (e.g. https://audio.waynesville.news).
@@ -28,6 +37,11 @@ on:
         description: "Re-record even if this date already has audio"
         type: boolean
         default: false
+      town:
+        description: "Town to record"
+        type: choice
+        options: ["waynesville", "lebanon"]
+        default: "waynesville"
 
 permissions:
   contents: write
@@ -35,6 +49,10 @@ permissions:
 concurrency:
   group: daily-audio
   cancel-in-progress: false
+
+env:
+  # The automatic trigger has no inputs, so it records Waynesville.
+  TOWN: ${{ inputs.town || 'waynesville' }}
 
 jobs:
   record:
@@ -93,17 +111,19 @@ jobs:
         run: |
           set -euo pipefail
           SRC="$RUNNER_TEMP/audio/$DATE.mp3"
+          # Waynesville keeps the original audio/ folder; other towns get their own.
+          if [ "$TOWN" = "waynesville" ]; then KEY="audio/$DATE.mp3"; else KEY="$TOWN/audio/$DATE.mp3"; fi
           if [ -n "$R2_ACCOUNT_ID" ] && [ -n "$AWS_ACCESS_KEY_ID" ] && [ -n "$R2_BUCKET" ] && [ -n "$R2_PUBLIC_URL" ]; then
-            aws s3 cp "$SRC" "s3://$R2_BUCKET/audio/$DATE.mp3" \
+            aws s3 cp "$SRC" "s3://$R2_BUCKET/$KEY" \
               --endpoint-url "https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com" \
               --content-type audio/mpeg --region auto
             # ?v= changes on every recording, so a re-record isn't masked by a
             # copy the browser or podcast app already saved under the old URL.
-            URL="${R2_PUBLIC_URL%/}/audio/$DATE.mp3?v=$(date -u +%Y%m%d%H%M%S)"
+            URL="${R2_PUBLIC_URL%/}/$KEY?v=$(date -u +%Y%m%d%H%M%S)"
             ADD=""
           else
-            URL="/audio/$DATE.mp3?v=$(date -u +%Y%m%d%H%M%S)"
-            ADD="public/audio/$DATE.mp3"
+            URL="/$KEY?v=$(date -u +%Y%m%d%H%M%S)"
+            ADD="public/$KEY"
           fi
           echo "URL=$URL" >> "$GITHUB_ENV"
           echo "ADD=$ADD" >> "$GITHUB_ENV"
@@ -127,16 +147,21 @@ jobs:
             if ! git merge-base --is-ancestor origin/main HEAD; then
               git merge --no-edit -m "Merge main into claude/daily" origin/main
             fi
-            if [ -n "$ADD" ]; then mkdir -p public/audio && cp "$RUNNER_TEMP/audio/$DATE.mp3" "$ADD"; fi
+            if [ -n "$ADD" ]; then mkdir -p "$(dirname "$ADD")" && cp "$RUNNER_TEMP/audio/$DATE.mp3" "$ADD"; fi
+            # The town's own audio index (src/data/ for Waynesville,
+            # src/data/towns/<town>/ for the others).
+            if [ "$TOWN" = "waynesville" ]; then IDX="src/data/audio-index.json"; else IDX="src/data/towns/$TOWN/audio-index.json"; fi
+            export IDX
             node -e '
-              const fs = require("fs"); const p = "src/data/audio-index.json";
+              const fs = require("fs"); const p = process.env.IDX;
               const ix = JSON.parse(fs.readFileSync(p, "utf8"));
               const m = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + "/audio/" + process.env.DATE + ".json", "utf8"));
               ix.items = ix.items || {};
               ix.items[process.env.DATE] = { url: process.env.URL, seconds: m.seconds, bytes: m.bytes, chars: m.chars, model: m.model, ...(m.voice ? { voice: m.voice } : {}), ...(m.sponsor ? { sponsor: m.sponsor } : {}), ...(m.stories ? { stories: m.stories } : {}), recorded: new Date().toISOString() };
               fs.writeFileSync(p, JSON.stringify(ix, null, 2) + "\n");'
-            git add src/data/audio-index.json ${ADD:+"$ADD"}
-            git diff --cached --quiet || git commit -m "audio: record $DATE brief"
+            git add "$IDX" ${ADD:+"$ADD"}
+            if [ "$TOWN" = "waynesville" ]; then MSG="audio: record $DATE brief"; else MSG="audio ($TOWN): record $DATE brief"; fi
+            git diff --cached --quiet || git commit -m "$MSG"
             if git push origin HEAD:claude/daily; then ok=1; break; fi
             echo "push attempt $attempt failed, retrying..." && sleep 5
           done
