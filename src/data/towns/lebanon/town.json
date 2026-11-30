@@ -45,7 +45,8 @@
       "website": "https://www.lebanonathletics.org/",
       "facebook": "https://facebook.com/322529928372971",
       "maxpreps": "https://www.maxpreps.com/oh/lebanon/lebanon-warriors/",
-      "maxprepsLabel": "MaxPreps — Lebanon"
+      "maxprepsLabel": "MaxPreps — Lebanon",
+      "feed": "https://lebanonwarriors.com/api/sport-events"
     },
     "calendarId": "lebanonschools.org_6tcfucbnn3ckmerekd2nringss@group.calendar.google.com"
   },
