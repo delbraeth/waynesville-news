@@ -14,8 +14,8 @@ town from one codebase. Five weeks, with Christmas in week 4.
 - **Newsletter:** instead of the +$29/month add-on, Lebanon gets its own
   free Buttondown account, which the editor sets up. Buttondown's free plan
   covers the first 100 subscribers and includes the API that the send
-  workflow uses. (Waynesville's list is 23 subscribers, so the add-on wasn't
-  worth it.)
+  workflow uses. Waynesville already runs on a free account (23 subscribers
+  as of Nov. 30), so the add-on wasn't worth it.
 - **The Lebanon dry run runs as STEP 9 of the "Daily Briefs" task,** not as
   a routine at its own time.
 - **Still to build for Lebanon:** the audio, video and newsletter workflows.
