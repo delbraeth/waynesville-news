@@ -94,6 +94,16 @@ const FEEDS = [
     what: `recent ${TOWNSHIP} posts`,
     note: `Recent ${TOWNSHIP} (Warren Co.) Facebook posts via rss.app bridge. Title + link + short excerpt; the township's own words. Fail-safe: kept from last run if the bridge is down.`,
   },
+  {
+    // The city government's own page (Lebanon, added 2026-11-30, per the
+    // editor): city news, closings, events, and most police news, since the
+    // police department's own release page is stale.
+    label: "fb-city", // facebook.com/LebanonOH
+    url: FEED_URLS["fb-city"],
+    out: dataFile("fb-city.json"),
+    what: `recent ${town.government.city?.name ?? "city"} posts`,
+    note: `Recent ${town.government.city?.name ?? "city government"} Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.`,
+  },
 ];
 const LOOKBACK_DAYS = 10;
 const LIMIT = 8;
