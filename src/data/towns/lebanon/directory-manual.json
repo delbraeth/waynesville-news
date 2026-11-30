@@ -644,6 +644,19 @@
       "website": "https://www.contractlumber.com",
       "about": "Building materials supplier whose Cincinnati-area branch is in Lebanon.",
       "source": "https://www.contractlumber.com/locations"
+    },
+    {
+      "name": "Mi Cozumel",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Mexican"
+      ],
+      "location": "407 N. Broadway St., Lebanon, OH 45036",
+      "phone": "513-228-0109",
+      "about": "Mexican restaurant on North Broadway.",
+      "source": "Address confirmed by the editor, 2026-11-30 (the chamber listing had the former 511 N. Broadway address); phone from the chamber listing"
     }
   ]
 }
