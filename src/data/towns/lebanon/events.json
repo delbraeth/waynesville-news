@@ -629,6 +629,20 @@
       "category": "Library",
       "source": "https://lebanonpl.libnet.info/event/18009475",
       "note": "A relaxed drop-in morning for children ages 0–5 and their caregivers, with toys, building materials, sensory activities, puzzles and imaginative play stations, plus complimentary coffee for grown-ups. Come and go as you like; children must come with an adult."
+    },
+    {
+      "title": "The Game’s Afoot; or Holmes for the Holidays (Lebanon Theatre Company)",
+      "dateISO": "2026-12-11T19:30:00-05:00",
+      "endISO": "2026-12-20T14:00:00-05:00",
+      "dateLabel": "Dec 11–13 and 18–20 · Fri & Sat 7:30 PM, Sun 2 PM",
+      "venue": "Mechanic Street Playhouse, 10 S. Mechanic St., Lebanon",
+      "category": "Family",
+      "source": "https://lebanontheatrecompany.thundertix.com/events/254342",
+      "cost": "$22 general admission",
+      "note": "Lebanon Theatre Company stages a holiday comedy: in December 1936, Broadway star William Gillette, famous for playing Sherlock Holmes, invites his fellow cast members to his Connecticut castle for Christmas Eve. Several performances are sold out; check the ticket page for seats.",
+      "tags": [
+        "holiday"
+      ]
     }
   ]
 }
