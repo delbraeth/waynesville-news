@@ -312,6 +312,92 @@
       "website": "https://restaurants.subway.com/united-states/oh/lebanon/726-e-main-st",
       "about": "Colony Square Shopping Center location of the Subway sandwich chain.",
       "source": "https://restaurants.subway.com/united-states/oh/lebanon/726-e-main-st"
+    },
+    {
+      "name": "Toki Japanese Steakhouse",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Japanese",
+        "Sushi",
+        "Hibachi"
+      ],
+      "location": "726 E Main Street, Lebanon, OH 45036",
+      "phone": "513-409-5571",
+      "about": "Japanese restaurant serving sushi and hibachi on East Main Street.",
+      "source": "https://www.ohioslargestplayground.com/directory/toki-japanese-steakhouse/ (Warren County Convention & Visitors Bureau listing); suggested by the editor, 2026-11-30"
+    },
+    {
+      "name": "El Picante",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Mexican"
+      ],
+      "location": "1525 Genntown Dr., Lebanon, OH 45036",
+      "phone": "513-228-0694",
+      "about": "Mexican restaurant on Genntown Drive.",
+      "source": "https://www.ohioslargestplayground.com/directory/el-picante-lebanon/ (Warren County Convention & Visitors Bureau listing)"
+    },
+    {
+      "name": "Hot Head Burritos",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Mexican",
+        "Burritos"
+      ],
+      "location": "729 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-228-1888",
+      "website": "https://hotheadburritos.com/locations/lebanon",
+      "about": "Columbus Avenue location of the Dayton-based Hot Head Burritos chain.",
+      "source": "https://hotheadburritos.com/locations/lebanon"
+    },
+    {
+      "name": "Nikki's Tavern",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "American",
+        "Bar"
+      ],
+      "location": "1231 Columbus Avenue, Lebanon, OH 45036",
+      "phone": "513-934-7538",
+      "about": "Family-friendly restaurant and bar on Columbus Avenue serving American food.",
+      "source": "https://www.ohioslargestplayground.com/directory/nikkis-tavern/ (Warren County Convention & Visitors Bureau listing); current name confirmed by the editor, 2026-11-30 (formerly Avenue Sports & Spirits)"
+    },
+    {
+      "name": "Donatos Pizza",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Pizza",
+        "Subs"
+      ],
+      "location": "1201 Columbus Ave., Lebanon, OH 45036",
+      "phone": "513-934-3228",
+      "website": "https://www.donatos.com",
+      "about": "Columbus Avenue location of the Donatos pizza chain, serving pizza, subs and salads.",
+      "source": "https://www.ohioslargestplayground.com/directory/donatos-pizzeria-lebanon/ (Warren County Convention & Visitors Bureau listing)"
+    },
+    {
+      "name": "Joe's Pizza Napoli",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Pizza",
+        "Italian"
+      ],
+      "location": "511 N. Broadway St., Lebanon, OH 45036",
+      "website": "https://www.joespizzanapoli.com",
+      "about": "Wood-fired Neapolitan-style pizzeria on North Broadway, a second location of the Milford restaurant.",
+      "source": "Open on North Broadway, confirmed by the editor, 2026-11-30; street number per local news of the opening; https://www.joespizzanapoli.com/ (the Milford restaurant's site)"
     }
   ]
 }
