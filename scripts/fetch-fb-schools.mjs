@@ -109,6 +109,19 @@ const FEEDS = [
     what: `recent ${town.government.city?.name ?? "city"} posts`,
     note: `Recent ${town.government.city?.name ?? "city government"} Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.`,
   },
+  {
+    // The school athletics website's news (Lebanon, added 2026-11-30, per the
+    // editor): lebanonwarriors.com through rss.app, since the site blocks our
+    // reader. It is the website, not Facebook, so it gets its own file.
+    // Season team pages ("2026-27 7th Grade Girls Basketball (Maroon)") are
+    // dropped: they're rosters, not news.
+    label: "web-athletics",
+    url: FEED_URLS["web-athletics"],
+    out: dataFile("athletics-news.json"),
+    what: `recent ${ATHLETICS} website stories`,
+    drop: /^\d{4}-\d{2}\s/,
+    note: `Recent ${ATHLETICS} website stories via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.`,
+  },
 ];
 const LOOKBACK_DAYS = 10;
 const LIMIT = 8;
@@ -172,6 +185,7 @@ async function refresh(feed) {
     return { title, link: pick("link"), date: pick("pubDate"), excerpt };
   })
     .filter((i) => i.title && i.link)
+    .filter((i) => !feed.drop || !feed.drop.test(i.title))
     // Photo-only posts arrive titled "<Page name> Posted" with no text.
     .filter((i) => i.excerpt || !/\bPosted$/.test(i.title))
     .filter((i) => {
