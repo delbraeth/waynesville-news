@@ -1,6 +1,85 @@
 {
-  "_note": "Wayne Local Schools district calendar (public Google Calendar embedded at https://www.wayne-local.com/calendars/wayne-local-schools/). District's own titles. Built by scripts/fetch-school-calendar.mjs; dates the district hasn't entered yet come from src/data/school-calendar-manual.json.",
-  "updated": "",
-  "source": "",
-  "items": []
+  "_note": "Lebanon City Schools district calendar (public Google Calendar embedded at https://www.lebanonschools.org/district-calendars/). District's own titles. Built by scripts/fetch-school-calendar.mjs; dates the district hasn't entered yet come from school-calendar-manual.json in the town's data folder.",
+  "updated": "2026-11-30T01:54:28.761Z",
+  "source": "https://www.lebanonschools.org/district-calendars/",
+  "items": [
+    {
+      "title": "Board of Education Meeting",
+      "dateISO": "2026-11-18T18:00:00.000Z",
+      "endISO": "2026-11-18T20:00:00.000Z",
+      "allDay": false,
+      "kind": "board"
+    },
+    {
+      "title": "No School - Thanksgiving Break",
+      "date": "2026-11-23",
+      "endDate": "2026-11-27",
+      "allDay": true,
+      "kind": "no-school"
+    },
+    {
+      "title": "End of Second Quarter",
+      "date": "2026-12-18",
+      "allDay": true,
+      "kind": "event"
+    },
+    {
+      "title": "No School - Winter Break",
+      "date": "2026-12-21",
+      "endDate": "2027-01-01",
+      "allDay": true,
+      "kind": "no-school"
+    },
+    {
+      "title": "Board of Education Meeting",
+      "dateISO": "2026-12-21T18:00:00.000Z",
+      "endISO": "2026-12-21T20:00:00.000Z",
+      "allDay": false,
+      "kind": "board"
+    },
+    {
+      "title": "First Day Back for Students from Winter Break",
+      "date": "2027-01-05",
+      "allDay": true,
+      "kind": "event"
+    },
+    {
+      "title": "Board of Education Meeting",
+      "dateISO": "2027-01-11T18:00:00.000Z",
+      "endISO": "2027-01-11T20:00:00.000Z",
+      "allDay": false,
+      "kind": "board"
+    },
+    {
+      "title": "No School - Staff Professional Day",
+      "date": "2027-02-12",
+      "allDay": true,
+      "kind": "no-school"
+    },
+    {
+      "title": "No School - President's Day",
+      "date": "2027-02-15",
+      "allDay": true,
+      "kind": "no-school"
+    },
+    {
+      "title": "Board of Education Meeting",
+      "dateISO": "2027-02-16T17:45:00.000Z",
+      "endISO": "2027-02-16T19:45:00.000Z",
+      "allDay": false,
+      "kind": "board"
+    },
+    {
+      "title": "End of Third Quarter",
+      "date": "2027-03-11",
+      "allDay": true,
+      "kind": "event"
+    },
+    {
+      "title": "No School - Staff Work Day",
+      "date": "2027-03-12",
+      "allDay": true,
+      "kind": "no-school"
+    }
+  ]
 }

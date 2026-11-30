@@ -1,5 +1,5 @@
 {
-  "_note": "Per-town settings (editor's decision 2026-11-29: one codebase for Waynesville, Lebanon and later towns). Everything that names this town or is specific to it moves here over the coming PRs, so another town is mostly a different copy of this file. Read by the site through src/lib/town.js and by scripts through scripts/lib/town.mjs. localPlaces and localZips decide what counts as \"<town> area\" (directory listings, events); eventsLocalExtra adds places that count only for events. center is the point for the weather forecast, road-work radius and sunrise times. schools: the public school district and its teams, used for the Schools and Sports pages, the school status box and their source links. area: the places the site covers, joined as \"A, B and C\" in descriptions (areaList in the loaders). siteDescription and footerArea: the default page description and the footer line. publisher: what search engines are told about the newsroom (structured data). government: the city or village and the township, with their meeting and news links. government.township.schedule: when the trustees meet (weeks of the month, weekday 0=Sun…6=Sat, hour in local 24-hour time). sources: the daily refresh list for this town, run in order by `npm run refresh:all`; \"county\" ones are the same for every Warren County town, \"town\" ones are this town's own sources. hidden: true keeps the whole site out of search engines (robots.txt disallows everything and every page says noindex) until launch. Lebanon (editor, 2026-11-29): launch Jan. 1, 2027; masthead name, newsletter, Facebook page and inbox are still the editor's to set up, so siteName is a working name, publisher.email is the planned address (it must exist before launch) and the other fields are empty. government.city.kind: \"village\" or \"city\", for wording like \"village council\". chamber: the town's chamber of commerce, whose member directory feeds the business directory; pdf: true when its site blocks automated reading and the listings come from saved PDFs (scripts/import-chamber-pdf.mjs).",
+  "_note": "Per-town settings (editor's decision 2026-11-29: one codebase for Waynesville, Lebanon and later towns). Everything that names this town or is specific to it moves here over the coming PRs, so another town is mostly a different copy of this file. Read by the site through src/lib/town.js and by scripts through scripts/lib/town.mjs. localPlaces and localZips decide what counts as \"<town> area\" (directory listings, events); eventsLocalExtra adds places that count only for events. center is the point for the weather forecast, road-work radius and sunrise times. schools: the public school district and its teams, used for the Schools and Sports pages, the school status box and their source links. area: the places the site covers, joined as \"A, B and C\" in descriptions (areaList in the loaders). siteDescription and footerArea: the default page description and the footer line. publisher: what search engines are told about the newsroom (structured data). government: the city or village and the township, with their meeting and news links. government.township.schedule: when the trustees meet (weeks of the month, weekday 0=Sun…6=Sat, hour in local 24-hour time). sources: the daily refresh list for this town, run in order by `npm run refresh:all`; \"county\" ones are the same for every Warren County town, \"town\" ones are this town's own sources. hidden: true keeps the whole site out of search engines (robots.txt disallows everything and every page says noindex) until launch. Lebanon (editor, 2026-11-29): launch Jan. 1, 2027; masthead name, newsletter, Facebook page and inbox are still the editor's to set up, so siteName is a working name, publisher.email is the planned address (it must exist before launch) and the other fields are empty. government.city.kind: \"village\" or \"city\", for wording like \"village council\". chamber: the town's chamber of commerce, whose member directory feeds the business directory; pdf: true when its site blocks automated reading and the listings come from saved PDFs (scripts/import-chamber-pdf.mjs). news: the daily news searches (scripts/fetch-headlines.mjs, fetch-obituaries.mjs): headlinesQuery is the Google News search; obituaryTowns are the hometowns Legacy.com notices must name; tributeArchive: true also reads Tribute Archive notices (where several Lebanon funeral homes post); funeralHome (optional) is a local home whose own obituary list is read first; blockedSources and excludeTitles drop listings and same-name places (e.g. New Lebanon). schools.calendarId: the district’s public Google Calendar (fetch-school-calendar.mjs). schools.athletics.feed (optional): the school athletics site’s JSON schedule feed, used for scrimmage and canceled labels and start times (fetch-sports.mjs); MaxPreps pages come from schools.athletics.maxpreps.",
   "id": "lebanon",
   "name": "Lebanon",
   "state": "Ohio",
@@ -32,7 +32,7 @@
     "district": "Lebanon City Schools",
     "short": "Lebanon City Schools",
     "newsUrl": "https://www.lebanonschools.org/district-news/",
-    "calendarUrl": "",
+    "calendarUrl": "https://www.lebanonschools.org/district-calendars/",
     "board": {
       "name": "Lebanon City Schools Board of Education",
       "url": "https://www.lebanonschools.org/board-of-education/"
@@ -46,7 +46,8 @@
       "facebook": "https://facebook.com/322529928372971",
       "maxpreps": "https://www.maxpreps.com/oh/lebanon/lebanon-warriors/",
       "maxprepsLabel": "MaxPreps — Lebanon"
-    }
+    },
+    "calendarId": "lebanonschools.org_6tcfucbnn3ckmerekd2nringss@group.calendar.google.com"
   },
   "publisher": {
     "description": "Daily local news for Lebanon, Ohio and Turtlecreek Township: schools, local government, events, businesses and community.",
@@ -128,7 +129,35 @@
       "nwctp"
     ],
     "town": [
-      "weather"
+      "weather",
+      "headlines",
+      "obituaries",
+      "sports",
+      "school-calendar"
     ]
+  },
+  "news": {
+    "headlinesQuery": "\"Lebanon\" (\"Warren County\" OR \"Lebanon, Ohio\" OR \"Lebanon, OH\")",
+    "obituaryTowns": [
+      "Lebanon"
+    ],
+    "blockedSources": [
+      "realtor.com",
+      "zillow",
+      "redfin",
+      "homes.com",
+      "tribute archive"
+    ],
+    "excludeTitles": [
+      "New Lebanon",
+      "Lebanon, PA",
+      "Lebanon, TN",
+      "Lebanon, OR",
+      "Lebanon, MO",
+      "Lebanon, IN",
+      "Lebanon, NH",
+      "Lebanon, KY"
+    ],
+    "tributeArchive": true
   }
 }
