@@ -24,13 +24,26 @@ const write = (items, note) =>
 
 const unescape = (s = "") => s.replace(/\\n/gi, " ").replace(/\\([,;\\])/g, "$1").replace(/\s+/g, " ").trim();
 
-// "20261123" → "2026-11-23"; "20261109T230000Z" → ISO instant.
+// "20261123" → "2026-11-23"; "20261109T230000Z" → ISO instant. A time with
+// no Z ("DTSTART;TZID=America/New_York:20261221T180000", Lebanon's calendar)
+// is wall-clock time in the town's zone; it used to be read in the machine's
+// own zone, which put a 6 PM board meeting at 1 PM on a UTC runner.
+const zoneOffsetMinutes = (utcMs, tz) => {
+  const name = new Intl.DateTimeFormat("en-US", { timeZone: tz, timeZoneName: "longOffset" })
+    .formatToParts(new Date(utcMs)).find((p) => p.type === "timeZoneName")?.value ?? "GMT";
+  const m = /GMT([+-])(\d{2}):(\d{2})/.exec(name);
+  return m ? (m[1] === "-" ? -1 : 1) * (Number(m[2]) * 60 + Number(m[3])) : 0;
+};
 function parseDate(v) {
   if (/^\d{8}$/.test(v)) return { date: `${v.slice(0, 4)}-${v.slice(4, 6)}-${v.slice(6, 8)}`, allDay: true };
   const m = /^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})(Z?)$/.exec(v);
   if (!m) return null;
-  const iso = `${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}${m[7] ? "Z" : ""}`;
-  return { iso: new Date(iso).toISOString(), allDay: false };
+  const wall = Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]);
+  if (m[7]) return { iso: new Date(wall).toISOString(), allDay: false };
+  // Wall clock in the town's zone: subtract that zone's offset at that moment.
+  const tz = town.timezone ?? "America/New_York";
+  const guess = wall - zoneOffsetMinutes(wall, tz) * 60_000;
+  return { iso: new Date(wall - zoneOffsetMinutes(guess, tz) * 60_000).toISOString(), allDay: false };
 }
 
 // What kind of day it is, from the district's title.

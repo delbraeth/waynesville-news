@@ -179,7 +179,7 @@ async function main() {
         engineer: engineer.status === "fulfilled" ? ENGINEER_URL : "FAILED",
       },
     },
-    `State-route work within ${RADIUS_MI} miles of Waynesville (ODOT OHGO; Restricted/Closed only, ODOT's own descriptions) plus Warren County Engineer closure releases starting within ${ENGINEER_PAST_DAYS} days back / ${ENGINEER_AHEAD_DAYS} ahead (countywide; title, start date, and the end date the release states; ended closures dropped).`,
+    `State-route work within ${RADIUS_MI} miles of ${town.name} (ODOT OHGO; Restricted/Closed only, ODOT's own descriptions) plus Warren County Engineer closure releases starting within ${ENGINEER_PAST_DAYS} days back / ${ENGINEER_AHEAD_DAYS} ahead (countywide; title, start date, and the end date the release states; ended closures dropped).`,
   );
   const o = ohgo.value?.length ?? "failed", g = engineer.value?.length ?? "failed";
   console.log(`roads.json: ${o} state-route item(s) within ${RADIUS_MI} mi, ${g} county closure release(s)`);

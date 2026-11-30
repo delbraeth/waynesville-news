@@ -67,7 +67,7 @@ async function main() {
 
   const data = {
     _note: "Auto-refreshed from the NWS API (api.weather.gov, ILN/Wilmington office).",
-    location: "Waynesville, OH",
+    location: `${town.name}, OH`,
     tempF: now.temperature,
     condition: now.shortForecast,
     // periods[0] is "Today" on a morning run but "Tonight" on an evening one,
@@ -103,7 +103,7 @@ main().catch(async (e) => {
     label: "weather",
     writeEmpty: async (note) => {
       await writeFile(OUT, JSON.stringify({
-        _note: note, location: "Waynesville, OH",
+        _note: note, location: `${town.name}, OH`,
         tempF: null, condition: null, periodName: null, highF: null, lowF: null,
         outlook: [], alerts: null, updated: new Date().toISOString(),
       }, null, 2) + "\n");
