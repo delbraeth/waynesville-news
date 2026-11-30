@@ -1,21 +1,23 @@
-// Official notices from the Village of Waynesville and Wayne Township:
-// water main breaks, flushing, public hearings, road closures, hiring.
+// Official notices from the town's city or village and its township: water
+// main breaks, flushing, public hearings, road closures, hiring. The sources
+// are per town (town.json → notices: [{ key, kind, issuer, url, site }]):
 //
-// - Village: https://www.villageofwaynesville.org/news/ (proprietary CMS, no
-//   RSS — the listing HTML is parsed; newest first).
-// - Township: WordPress REST API on waynetwpwarrencooh.gov.
+// - kind "villageCms": the Village of Waynesville's news page
+//   (proprietary CMS, no RSS — the listing HTML is parsed; newest first).
+// - kind "revize": a Revize city news list (City of Lebanon, newslist.php).
+// - kind "wordpress": a township's WordPress REST API (Wayne Township,
+//   Turtlecreek Township).
 //
 // Both post only a few times a month, so the window is generous. Titles and
 // synopses are the issuing government's own words, reproduced verbatim
 // (entities decoded, tags stripped, trimmed to length) — never paraphrased.
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
-import { dataFile } from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 
 const OUT = dataFile("notices.json");
-const UA = { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" };
-const VILLAGE_URL = "https://www.villageofwaynesville.org/news/";
-const TOWNSHIP_URL = "https://waynetwpwarrencooh.gov/wp-json/wp/v2/posts?per_page=10&_fields=id,date,link,title,excerpt";
+const UA = { "User-Agent": `${town.name}DailyBrief/1.0 (${town.domain})` };
+const SOURCES = town.notices ?? [];
 const LOOKBACK_DAYS = 14;
 
 const decode = (s) =>
@@ -43,8 +45,8 @@ async function getText(url) {
 
 const MONTHS = { JAN: 1, FEB: 2, MAR: 3, APR: 4, MAY: 5, JUN: 6, JUL: 7, AUG: 8, SEP: 9, OCT: 10, NOV: 11, DEC: 12 };
 
-async function fetchVillage() {
-  const html = await getText(VILLAGE_URL);
+async function villageCms(src) {
+  const html = await getText(src.url);
   const re = /class="anchBlogTitle" href="([^"]+)">([^<]+)<\/a>[\s\S]*?divBlogDateDetail-date">([^<]+)<[\s\S]*?blog-synopsis[^>]*>([\s\S]*?)<\/div>/g;
   const rows = [...html.matchAll(re)];
   // The page always lists past posts; zero rows means the markup changed.
@@ -53,18 +55,34 @@ async function fetchVillage() {
     .map(([, href, title, dateText, synopsis]) => {
       const m = dateText.trim().toUpperCase().match(/^([A-Z]{3})[A-Z]*\.?\s+(\d{1,2}),\s*(\d{4})$/);
       const dateISO = m && MONTHS[m[1]] ? `${m[3]}-${String(MONTHS[m[1]]).padStart(2, "0")}-${m[2].padStart(2, "0")}` : null;
-      return { source: "village", issuer: "Village of Waynesville", title: decode(title), dateISO, summary: clip(decode(synopsis)), link: cleanLink(href) };
+      return { source: src.key, issuer: src.issuer, title: decode(title), dateISO, summary: clip(decode(synopsis)), link: cleanLink(href) };
     })
     .filter((i) => i.dateISO && i.dateISO >= cutoff);
 }
 
-async function fetchTownship() {
-  const posts = JSON.parse(await getText(TOWNSHIP_URL));
+// Revize city sites (lebanonohio.gov): each item is a <div class="news">
+// with an h3 title, a "Mon D, YYYY" date, an optional caption and a link.
+async function revize(src) {
+  const html = await getText(src.url);
+  const re = /<h3 class="news-title">([\s\S]*?)<\/h3>\s*<div class="news-date">([^<]*)<\/div>\s*<span class="news-list-item-caption">([\s\S]*?)<\/span>[\s\S]*?<a href="([^"]+)"/g;
+  const rows = [...html.matchAll(re)];
+  if (rows.length === 0) throw new Error(`${src.issuer} news markup not found — parse failed, not a quiet month`);
+  return rows
+    .map(([, title, dateText, caption, href]) => {
+      const m = dateText.trim().toUpperCase().match(/^([A-Z]{3})[A-Z]*\.?\s+(\d{1,2}),\s*(\d{4})$/);
+      const dateISO = m && MONTHS[m[1]] ? `${m[3]}-${String(MONTHS[m[1]]).padStart(2, "0")}-${m[2].padStart(2, "0")}` : null;
+      return { source: src.key, issuer: src.issuer, title: decode(title), dateISO, summary: clip(decode(caption)), link: cleanLink(new URL(href, src.url).toString()) };
+    })
+    .filter((i) => i.dateISO && i.dateISO >= cutoff);
+}
+
+async function wordpress(src) {
+  const posts = JSON.parse(await getText(src.url));
   if (!Array.isArray(posts)) throw new Error("township posts response was not a list");
   return posts
     .map((p) => ({
-      source: "township",
-      issuer: "Wayne Township",
+      source: src.key,
+      issuer: src.issuer,
       title: decode(p.title?.rendered),
       dateISO: String(p.date ?? "").slice(0, 10),
       summary: clip(decode(p.excerpt?.rendered)),
@@ -76,18 +94,21 @@ async function fetchTownship() {
 const write = (data, note) =>
   writeFile(OUT, JSON.stringify({ _note: note, updated: new Date().toISOString(), ...data }, null, 2) + "\n");
 
-async function main() {
-  const [village, township] = await Promise.allSettled([fetchVillage(), fetchTownship()]);
-  if (village.status === "rejected") console.error("notices: village failed:", village.reason.message);
-  if (township.status === "rejected") console.error("notices: township failed:", township.reason.message);
-  if (village.status === "rejected" && township.status === "rejected") throw new Error("both notice sources failed");
+const READERS = { villageCms, revize, wordpress };
 
-  const items = [...(village.value ?? []), ...(township.value ?? [])].sort((a, b) => b.dateISO.localeCompare(a.dateISO));
+async function main() {
+  if (!SOURCES.length) throw new Error(`no notices sources in ${town.name}'s town.json`);
+  const results = await Promise.allSettled(SOURCES.map((src) => READERS[src.kind](src)));
+  results.forEach((r, i) => { if (r.status === "rejected") console.error(`notices: ${SOURCES[i].key} failed:`, r.reason.message); });
+  if (results.every((r) => r.status === "rejected")) throw new Error("every notice source failed");
+
+  const items = results.flatMap((r) => r.value ?? []).sort((a, b) => b.dateISO.localeCompare(a.dateISO));
+  const issuers = SOURCES.map((s) => s.issuer);
   await write(
-    { items, sources: { village: village.status === "fulfilled" ? VILLAGE_URL : "FAILED", township: township.status === "fulfilled" ? "https://waynetwpwarrencooh.gov/" : "FAILED" } },
-    `Village of Waynesville and Wayne Township notices posted in the past ${LOOKBACK_DAYS} days. Titles and synopses verbatim from each government's own site.`,
+    { items, sources: Object.fromEntries(SOURCES.map((s, i) => [s.key, results[i].status === "fulfilled" ? (s.site ?? s.url) : "FAILED"])) },
+    `${issuers.slice(0, -1).join(", ")}${issuers.length > 1 ? " and " : ""}${issuers.at(-1)} notices posted in the past ${LOOKBACK_DAYS} days. Titles and synopses verbatim from each government's own site.`,
   );
-  console.log(`notices.json: ${village.value?.length ?? "failed"} village, ${township.value?.length ?? "failed"} township notice(s) in the past ${LOOKBACK_DAYS} days`);
+  console.log(`notices.json: ${SOURCES.map((s, i) => `${results[i].value?.length ?? "failed"} ${s.key}`).join(", ")} notice(s) in the past ${LOOKBACK_DAYS} days`);
 }
 
 main().catch(async (e) => {

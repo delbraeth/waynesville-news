@@ -1,9 +1,18 @@
 {
-  "_note": "Village of Waynesville and Wayne Township notices posted in the past 14 days. Titles and synopses verbatim from each government's own site.",
-  "updated": "",
-  "items": [],
+  "_note": "City of Lebanon and Turtlecreek Township notices posted in the past 14 days. Titles and synopses verbatim from each government's own site.",
+  "updated": "2026-11-30T03:23:28.354Z",
+  "items": [
+    {
+      "source": "township",
+      "issuer": "Turtlecreek Township",
+      "title": "Township Residents Community Meeting 11/24/2026 7PM",
+      "dateISO": "2026-11-20",
+      "summary": "Turtlecreek Township Trustees will be attending the community meeting held by township residents on Tuesday, November 24, 2026 at 7:00 P.M. The meeting will be held at the township administration building For discussion regarding the Northern Warren County Transportation Plan",
+      "link": "https://turtlecreektwpwcoh.gov/township-residents-community-meeting-11-24-2026-7pm/"
+    }
+  ],
   "sources": {
-    "village": "",
-    "township": ""
+    "city": "https://www.lebanonohio.gov/newslist.php",
+    "township": "https://turtlecreektwpwcoh.gov/"
   }
 }

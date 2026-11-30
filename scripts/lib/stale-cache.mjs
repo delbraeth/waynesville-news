@@ -38,6 +38,7 @@ export const CEILINGS = {
   "fb-township": 3,     // recent Wayne Township posts (incl. fire/EMS)
   "fb-city": 3,         // recent city government posts (Lebanon)
   "web-athletics": 3,   // recent athletics website stories (Lebanon)
+  "city-meetings": 21,  // city council agendas and minutes (historical; Lebanon)
   closings: 1,          // a delay notice is only true for one morning
   "library-events": 7,  // dated, forward-looking
   "shops-events": 7,    // dated, forward-looking
