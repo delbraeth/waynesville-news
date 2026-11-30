@@ -643,6 +643,50 @@
       "tags": [
         "holiday"
       ]
+    },
+    {
+      "title": "Dial M for Murder (Lebanon Theatre Company)",
+      "dateISO": "2027-03-12T19:30:00-05:00",
+      "endISO": "2027-03-21T14:00:00-04:00",
+      "dateLabel": "Mar 12–21",
+      "venue": "Mechanic Street Playhouse, 10 S. Mechanic St., Lebanon",
+      "category": "Family",
+      "source": "https://www.ltcplays.com/2027-preview.html",
+      "cost": "$22 a person; season tickets $80",
+      "note": "Lebanon Theatre Company stages Dial M for Murder. Performances are typically Fridays and Saturdays at 7:30 p.m. and Sundays at 2 p.m.; check the theater’s ticket page for the exact schedule. The company notes its season is subject to change."
+    },
+    {
+      "title": "Lebanon Theatre Company Summer Musical",
+      "dateISO": "2027-07-16T19:30:00-04:00",
+      "endISO": "2027-07-25T14:00:00-04:00",
+      "dateLabel": "Jul 16–25",
+      "venue": "Mechanic Street Playhouse, 10 S. Mechanic St., Lebanon",
+      "category": "Family",
+      "source": "https://www.ltcplays.com/2027-preview.html",
+      "cost": "$22 a person; season tickets $80",
+      "note": "Lebanon Theatre Company’s 2027 summer musical; the company plans to announce the show on May 3. Performances are typically Fridays and Saturdays at 7:30 p.m. and Sundays at 2 p.m.; check the theater’s ticket page for the exact schedule. The company notes its season is subject to change."
+    },
+    {
+      "title": "Murdered to Death (Lebanon Theatre Company)",
+      "dateISO": "2027-09-17T19:30:00-04:00",
+      "endISO": "2027-09-26T14:00:00-04:00",
+      "dateLabel": "Sep 17–26",
+      "venue": "Mechanic Street Playhouse, 10 S. Mechanic St., Lebanon",
+      "category": "Family",
+      "source": "https://www.ltcplays.com/2027-preview.html",
+      "cost": "$22 a person; season tickets $80",
+      "note": "Lebanon Theatre Company stages Murdered to Death. Performances are typically Fridays and Saturdays at 7:30 p.m. and Sundays at 2 p.m.; check the theater’s ticket page for the exact schedule. The company notes its season is subject to change."
+    },
+    {
+      "title": "Peter Pan Goes Wrong (Lebanon Theatre Company)",
+      "dateISO": "2027-11-12T19:30:00-05:00",
+      "endISO": "2027-11-21T14:00:00-05:00",
+      "dateLabel": "Nov 12–14 and 19–21",
+      "venue": "Mechanic Street Playhouse, 10 S. Mechanic St., Lebanon",
+      "category": "Family",
+      "source": "https://www.ltcplays.com/2027-preview.html",
+      "cost": "$22 a person; season tickets $80",
+      "note": "Lebanon Theatre Company stages Peter Pan Goes Wrong. Performances are typically Fridays and Saturdays at 7:30 p.m. and Sundays at 2 p.m.; check the theater’s ticket page for the exact schedule. The company notes its season is subject to change."
     }
   ]
 }
