@@ -6,6 +6,7 @@ Written Nov. 29, 2026; updated Nov. 30 with the editor's decisions (see
 town from one codebase. Five weeks, with Christmas in week 4.
 
 ## Decisions made Nov. 30 (editor)
+- **Masthead:** "Lebanon News".
 - **Audio and video go live at launch,** Jan. 1, not a week later.
 - **Waynesville announces Lebanon at go-live,** in the Brief and on Facebook.
 - **Three new rss.app feeds for Lebanon:** the library, the chamber and the
@@ -49,7 +50,7 @@ Dec. 21–Jan. 5.
   - After each PR, build Waynesville and compare: pages, feeds, email and
     audio script must match.
 - **Editor:**
-  - Register lebanonoh.news. Pick the masthead name.
+  - Register lebanonoh.news. (Masthead decided Nov. 30: "Lebanon News".)
   - Set up the accounts: Facebook page, YouTube channel, a Buttondown list
     or second newsletter, the Lebanon news inbox, and a Cloudflare site for
     the domain.
@@ -125,7 +126,7 @@ Dec. 21–Jan. 5.
   - Add What We Do Wednesday and the seasonal features.
 
 ## Decisions needed from the editor (by Dec. 2)
-1. **Masthead name:** "Lebanon News"? "Lebanon Ohio News"?
+1. ~~**Masthead name.**~~ Decided Nov. 30: "Lebanon News".
 2. ~~**Launch scope:** confirm that audio and video can slip a week if they
    aren't ready.~~ Decided Nov. 30: audio and video go live at launch.
 3. ~~**Lebanon's daily run time.**~~ Decided Nov. 30: the dry run is STEP 9
