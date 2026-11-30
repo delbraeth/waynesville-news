@@ -16,7 +16,14 @@ import { writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
 import { dedupePosts } from "./lib/fb-dedupe.mjs";
-import { dataFile } from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
+
+// Each town lists the feeds it has (town.json → facebookFeeds: label → rss.app
+// URL); a feed below that the town doesn't list is skipped.
+const FEED_URLS = town.facebookFeeds ?? {};
+const SCHOOLS = town.schools.district;
+const ATHLETICS = town.schools.athletics.name;
+const TOWNSHIP = town.government.township.name;
 
 // Public RSS-bridge feeds. Not secrets — unauthenticated feed URLs. To change
 // a source, regenerate its feed and swap the URL. `label` is also the
@@ -24,14 +31,14 @@ import { dataFile } from "./lib/town.mjs";
 const FEEDS = [
   {
     label: "fb-schools", // facebook.com/waynelocalschools
-    url: "https://rss.app/feeds/eZlZu4grcHXQYIpD.xml",
+    url: FEED_URLS["fb-schools"],
     out: dataFile("fb-schools.json"),
     what: "recent district posts",
-    note: "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
+    note: `Recent ${SCHOOLS} Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.`,
   },
   {
     label: "fb-caesar-creek", // facebook.com/CaesarCreekStatePark
-    url: "https://rss.app/feeds/dT9ew5lQ8k75PcvI.xml",
+    url: FEED_URLS["fb-caesar-creek"],
     out: dataFile("fb-caesar-creek.json"),
     what: "recent Caesar Creek State Park posts",
     note: "Recent Caesar Creek State Park Facebook posts via rss.app bridge. Title + link + short excerpt; the park's own words. Fail-safe: kept from last run if the bridge is down.",
@@ -42,7 +49,7 @@ const FEEDS = [
     // draft hands these to the writer in a stripped editor note; they are
     // never auto-listed, because posts can name people who were arrested.
     label: "x-sheriff", // x.com/WCSO_Ohio
-    url: "https://rss.app/feeds/FI52HFVA1u71V7kB.xml",
+    url: FEED_URLS["x-sheriff"],
     out: dataFile("sheriff.json"),
     what: "recent Warren County Sheriff posts",
     note: "Recent Warren County Sheriff's Office posts on X (@WCSO_Ohio) via rss.app bridge. Background for the writer only; never auto-listed in the brief. Fail-safe: kept from last run if the bridge is down.",
@@ -52,17 +59,17 @@ const FEEDS = [
     // schedules for every sport, including swimming dual meets that no
     // other source covers.
     label: "fb-athletics", // facebook.com/waynesvilleAth
-    url: "https://rss.app/feeds/BewlRMoO6R0bSmMm.xml",
+    url: FEED_URLS["fb-athletics"],
     out: dataFile("fb-athletics.json"),
-    what: "recent Waynesville Spartans Athletics posts",
-    note: "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
+    what: `recent ${ATHLETICS} posts`,
+    note: `Recent ${ATHLETICS} Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.`,
   },
   {
     // The Park District's own Facebook page (added 2026-11-12, per the
     // editor). Its events page still sits behind a bot challenge; this feed
     // is the official stand-in and takes priority over the Friends group.
     label: "fb-wcpd", // facebook.com/WarrenCountyParkDistrict
-    url: "https://rss.app/feeds/yOjfVwcTtGVSkhVW.xml",
+    url: FEED_URLS["fb-wcpd"],
     out: dataFile("fb-wcpd.json"),
     what: "recent Warren County Park District posts",
     note: "Recent Warren County Park District Facebook posts via rss.app bridge. Title + link + short excerpt; the Park District's own words. Fail-safe: kept from last run if the bridge is down.",
@@ -72,7 +79,7 @@ const FEEDS = [
     // Cloudflare bot challenge, so its volunteer Friends group's page is the
     // reachable stand-in. It is NOT the Park District itself — attribute it so.
     label: "fb-wcpd-friends", // facebook.com/FriendsWCPD
-    url: "https://rss.app/feeds/cTEtys64i58eRDTL.xml",
+    url: FEED_URLS["fb-wcpd-friends"],
     out: dataFile("fb-wcpd-friends.json"),
     what: "recent Friends of Warren County Park District posts",
     note: "Recent Friends of Warren County Park District Facebook posts via rss.app bridge. Title + link + short excerpt; the group's own words. Fail-safe: kept from last run if the bridge is down.",
@@ -82,10 +89,10 @@ const FEEDS = [
     // rules, safety notices, events) along with roads, zoning and trustees —
     // the fire department has no feed of its own.
     label: "fb-township", // facebook.com/waynetownshipus
-    url: "https://rss.app/feeds/7WeXbMIpfivHy05e.xml",
+    url: FEED_URLS["fb-township"],
     out: dataFile("fb-township.json"),
-    what: "recent Wayne Township posts",
-    note: "Recent Wayne Township (Warren Co.) Facebook posts via rss.app bridge. Title + link + short excerpt; the township's own words. Fail-safe: kept from last run if the bridge is down.",
+    what: `recent ${TOWNSHIP} posts`,
+    note: `Recent ${TOWNSHIP} (Warren Co.) Facebook posts via rss.app bridge. Title + link + short excerpt; the township's own words. Fail-safe: kept from last run if the bridge is down.`,
   },
 ];
 const LOOKBACK_DAYS = 10;
@@ -112,7 +119,7 @@ const write = (feed, items, note = feed.note) =>
   }, null, 2) + "\n");
 
 async function refresh(feed) {
-  const res = await fetch(feed.url, { headers: { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" }, signal: AbortSignal.timeout(20_000) });
+  const res = await fetch(feed.url, { headers: { "User-Agent": `${town.name}DailyBrief/1.0 (${town.domain})` }, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const xml = await res.text();
 
@@ -182,7 +189,7 @@ async function refresh(feed) {
   console.log(`${feed.label}.json: ${items.length} ${feed.what}`);
 }
 
-for (const feed of FEEDS) {
+for (const feed of FEEDS.filter((f) => f.url)) {
   try {
     await refresh(feed);
   } catch (e) {
