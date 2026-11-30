@@ -25,6 +25,11 @@ const SCHOOLS = town.schools.district;
 const ATHLETICS = town.schools.athletics.name;
 const TOWNSHIP = town.government.township.name;
 
+// Students named in a school district's own posts (editor, 2026-11-30): the
+// district chose to name them, so the quoted post excerpts may carry those
+// names. This covers the district's words quoted verbatim in these lists
+// only; prose we write ourselves still names no private individuals or
+// children (CLAUDE.md).
 // Public RSS-bridge feeds. Not secrets — unauthenticated feed URLs. To change
 // a source, regenerate its feed and swap the URL. `label` is also the
 // stale-cache ceiling key (scripts/lib/stale-cache.mjs).
