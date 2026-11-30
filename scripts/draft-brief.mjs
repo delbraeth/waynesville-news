@@ -109,6 +109,10 @@ let fbCity = [];
 try { fbCity = dropPastEventPosts((await readJSON("src/data/fb-city.json")).items ?? []); } catch { /* optional; towns with a city feed */ }
 let athleticsNews = [];
 try { athleticsNews = dropPastEventPosts((await readJSON("src/data/athletics-news.json")).items ?? []); } catch { /* optional; towns with an athletics website feed */ }
+let fbLibrary = [];
+try { fbLibrary = dropPastEventPosts((await readJSON("src/data/fb-library.json")).items ?? []); } catch { /* optional; towns with a library feed */ }
+let fbChamber = [];
+try { fbChamber = dropPastEventPosts((await readJSON("src/data/fb-chamber.json")).items ?? []); } catch { /* optional; towns with a chamber feed */ }
 let fbWcpdFriends = [];
 try { fbWcpdFriends = dropPastEventPosts((await readJSON("src/data/fb-wcpd-friends.json")).items ?? []); } catch { /* optional */ }
 // Editor tips: facts the editor supplied between runs (editor-tips.json),
@@ -484,6 +488,14 @@ const fbCityBlock = fbCity.length
   ? `**From ${GOV.city.name} on Facebook**\n` +
     fbCity.slice(0, 2).map((p) => `- **${p.dateLabel}** — ${clip(noUrls(`${p.title} ${p.excerpt}`), 30)} (${link("post", p.link)})`).join("\n")
   : null;
+const fbLibraryBlock = fbLibrary.length
+  ? `**From ${D.libraryName} on Facebook**\n` +
+    fbLibrary.slice(0, 2).map((p) => `- **${p.dateLabel}** — ${clip(noUrls(`${p.title} ${p.excerpt}`), 30)} (${link("post", p.link)})`).join("\n")
+  : null;
+const fbChamberBlock = fbChamber.length
+  ? `**From the ${town.chamber?.name ?? "chamber of commerce"} on Facebook**\n` +
+    fbChamber.slice(0, 2).map((p) => `- **${p.dateLabel}** — ${clip(noUrls(`${p.title} ${p.excerpt}`), 30)} (${link("post", p.link)})`).join("\n")
+  : null;
 
 // Delays and closings go first, above everything else. From the district news
 // page (closings.json) and the district's Facebook posts, last 36 hours only.
@@ -730,7 +742,7 @@ ${weekendBlock ? `\n## Weekend planner\n${weekendBlock}\n` : ""}
 ## Schools
 TODO — ${SCH.short} board, ${SCH.mascot}, closings, library programs. Check:
 ${listSrc("Schools")}
-${recapFeedNote ? `\n${recapFeedNote}\n` : ""}${boardRecapSchoolsBlock ? `\n${boardRecapSchoolsBlock}\n` : ""}${fbBlock ? `\n${fbBlock}\n` : ""}${libraryBlock ? `\n**Library programs** (${D.libraryName})\n${libraryBlock}\n` : ""}${signupBlock ? `\n**Sign up soon** (registration needed; full list on /events/)\n${signupBlock}\n` : ""}
+${recapFeedNote ? `\n${recapFeedNote}\n` : ""}${boardRecapSchoolsBlock ? `\n${boardRecapSchoolsBlock}\n` : ""}${fbBlock ? `\n${fbBlock}\n` : ""}${libraryBlock ? `\n**Library programs** (${D.libraryName})\n${libraryBlock}\n` : ""}${fbLibraryBlock ? `\n${fbLibraryBlock}\n` : ""}${signupBlock ? `\n**Sign up soon** (registration needed; full list on /events/)\n${signupBlock}\n` : ""}
 ${sportsBlock ? `\n## This week in sports\n${sportsBlock}\n` : ""}
 ## Local government
 Next up: **${meeting.body}**, ${meeting.whenLabel} — ${nextAgendaLinks}.${latestCommissioners ? `\nLatest posted by the commissioners: ${latestCommissioners}.` : ""}
@@ -743,7 +755,7 @@ ${noticesBlock ? `\n${noticesBlock}\n` : ""}${fbCityBlock ? `\n${fbCityBlock}\n`
 TODO — ${D.aroundTownPrompt ?? "new businesses, the antiques district"}. Check:
 ${listSrc("Around Town")}
 <!-- Editor note (stripped before publication): occasionally write a free \`## Business spotlight\` section — a short editorial profile of a local business. It's coverage, not sponsorship: never tied to the paid Supporters list, and labeled as a spotlight. -->
-${museumBlock ? `\n${museumBlock}\n` : ""}${permitsBlock ? `\n${permitsBlock}\n` : ""}${shopsBlock ? `\n**${D.shopsLabel}\n${shopsBlock}\n` : ""}${fbWcpdBlock ? `\n${fbWcpdBlock}\n` : ""}
+${museumBlock ? `\n${museumBlock}\n` : ""}${permitsBlock ? `\n${permitsBlock}\n` : ""}${shopsBlock ? `\n**${D.shopsLabel}\n${shopsBlock}\n` : ""}${fbChamberBlock ? `\n${fbChamberBlock}\n` : ""}${fbWcpdBlock ? `\n${fbWcpdBlock}\n` : ""}
 
 ${caesarBlock || fbCaesarBlock ? `\n## Caesar Creek State Park\n${caesarBlock ? `Naturalist programs at the park, about five miles east of the village, over the next ${CAESAR_WINDOW_DAYS} days. Check each program's page for meeting points and any changes. ` : ""}Check:\n${listSrc("Caesar Creek")}\n${caesarBlock ? `\n${caesarBlock}\n` : ""}${fbCaesarBlock ? `\n${fbCaesarBlock}\n` : ""}` : ""}
 ## Public safety

@@ -37,6 +37,8 @@ export const CEILINGS = {
   "fb-wcpd-friends": 3, // recent Friends of WCPD posts
   "fb-township": 3,     // recent Wayne Township posts (incl. fire/EMS)
   "fb-city": 3,         // recent city government posts (Lebanon)
+  "fb-library": 3,      // recent public library posts (Lebanon)
+  "fb-chamber": 3,      // recent chamber of commerce posts (Lebanon)
   "web-athletics": 3,   // recent athletics website stories (Lebanon)
   "city-meetings": 21,  // city council agendas and minutes (historical; Lebanon)
   closings: 1,          // a delay notice is only true for one morning

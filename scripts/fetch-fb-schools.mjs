@@ -110,6 +110,26 @@ const FEEDS = [
     note: `Recent ${town.government.city?.name ?? "city government"} Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.`,
   },
   {
+    // The town's public library page (Lebanon, added 2026-11-30, per the
+    // editor): library news, closings and programs, alongside the library's
+    // own program calendar.
+    label: "fb-library", // facebook.com/LebanonPublicLibrary
+    url: FEED_URLS["fb-library"],
+    out: dataFile("fb-library.json"),
+    what: `recent ${town.draft?.libraryName ?? "library"} posts`,
+    note: `Recent ${town.draft?.libraryName ?? "public library"} Facebook posts via rss.app bridge. Title + link + short excerpt; the library's own words. Fail-safe: kept from last run if the bridge is down.`,
+  },
+  {
+    // The town's chamber of commerce page (Lebanon, added 2026-11-30, per the
+    // editor): chamber and member-business events, openings and ribbon
+    // cuttings. Around town material.
+    label: "fb-chamber", // facebook.com/lebanonchamber
+    url: FEED_URLS["fb-chamber"],
+    out: dataFile("fb-chamber.json"),
+    what: `recent ${town.chamber?.name ?? "chamber"} posts`,
+    note: `Recent ${town.chamber?.name ?? "chamber of commerce"} Facebook posts via rss.app bridge. Title + link + short excerpt; the chamber's own words. Fail-safe: kept from last run if the bridge is down.`,
+  },
+  {
     // The school athletics website's news (Lebanon, added 2026-11-30, per the
     // editor): lebanonwarriors.com through rss.app, since the site blocks our
     // reader. It is the website, not Facebook, so it gets its own file.

@@ -1,14 +1,15 @@
-# Lebanon Daily Brief — dry-run routine (7:00 a.m. ET)
+# Lebanon Daily Brief — dry run (STEP 9 of the "Daily Briefs" task)
 
-Paste everything below the line into a new scheduled Claude routine on this
-repository, set to run **daily at 7:00 a.m. America/New_York** (editor's
-decision, 2026-11-30). It runs as a dry run until the soft launch (Dec. 28,
-2026 in the launch plan): it drafts and checks a real Lebanon brief every
-morning, keeps it unpublished, and pushes it to its own branch for the editor
-to read. Nothing goes live and nothing is emailed or posted. For the soft
-launch, the publish, email and Facebook steps get added to a new version of
-this prompt.
+**The separate 7:00 a.m. Lebanon routine is turned off** (editor,
+2026-11-30). The Lebanon dry run now runs as STEP 9 of the "Daily Briefs"
+task, after Waynesville's edition is done. The prompt below is the reference
+for what that step does. Don't schedule it as its own routine again.
 
+It runs as a dry run until the soft launch (Dec. 28, 2026 in the launch
+plan): it drafts and checks a real Lebanon brief every morning, keeps it
+unpublished, and pushes it to its own branch for the editor to read. Nothing
+goes live and nothing is emailed or posted. For the soft launch, the publish,
+email and Facebook steps get added to a new version of this prompt.
 ---
 
 Lebanon Daily Brief — automated daily DRY RUN (nothing public)
