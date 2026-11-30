@@ -11,8 +11,9 @@ town from one codebase. Five weeks, with Christmas in week 4.
 - **Waynesville announces Lebanon at go-live,** in the Brief and on Facebook.
 - **Three new rss.app feeds for Lebanon:** the library, the chamber and the
   fire division. Police and the Harmon Museum are added later, as needed.
-- **Newsletter:** the recommendation is a second Buttondown newsletter
-  (+$29/month add-on). Waiting on the editor's OK.
+- **Newsletter:** the recommendation was a second Buttondown newsletter
+  (+$29/month add-on). The editor may drop email for Lebanon instead,
+  because the Waynesville newsletter isn't widely adopted. Undecided.
 - **The Lebanon dry run runs as STEP 9 of the "Daily Briefs" task,** not as
   a routine at its own time.
 - **Still to build for Lebanon:** the audio, video and newsletter workflows.
@@ -133,11 +134,15 @@ Dec. 21–Jan. 5.
    of the "Daily Briefs" task, so there's no separate run time.
 4. ~~**Cross-promotion.**~~ Decided Nov. 30: Waynesville announces Lebanon
    at go-live.
-5. **Newsletter:** recommended: a second Buttondown newsletter (+$29/month
-   add-on). Waiting on the editor's OK.
+5. **Newsletter:** a second Buttondown newsletter (+$29/month add-on), or
+   no email for Lebanon at launch. The editor is leaning toward dropping it
+   (Nov. 30: not widely adopted). If dropped, take email out of the day-one
+   scope, the newsletter workflow out of week 4, and the test email and
+   soft-launch list out of weeks 4–5.
 6. **Budget:**
    - Domain.
-   - Buttondown: +$29/month for the second newsletter, if approved.
+   - Buttondown: +$29/month for the second newsletter, only if Lebanon
+     gets email.
    - rss.app: three new feeds (library, chamber, fire division); police and
      the Harmon Museum later.
    - ElevenLabs: two towns use about a third of the current plan, so no
