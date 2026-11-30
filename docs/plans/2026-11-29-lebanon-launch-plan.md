@@ -11,9 +11,11 @@ town from one codebase. Five weeks, with Christmas in week 4.
 - **Waynesville announces Lebanon at go-live,** in the Brief and on Facebook.
 - **Three new rss.app feeds for Lebanon:** the library, the chamber and the
   fire division. Police and the Harmon Museum are added later, as needed.
-- **Newsletter:** the recommendation was a second Buttondown newsletter
-  (+$29/month add-on). The editor may drop email for Lebanon instead,
-  because the Waynesville newsletter isn't widely adopted. Undecided.
+- **Newsletter:** instead of the +$29/month add-on, Lebanon gets its own
+  free Buttondown account, which the editor sets up. Buttondown's free plan
+  covers the first 100 subscribers and includes the API that the send
+  workflow uses. (Waynesville's list is 23 subscribers, so the add-on wasn't
+  worth it.)
 - **The Lebanon dry run runs as STEP 9 of the "Daily Briefs" task,** not as
   a routine at its own time.
 - **Still to build for Lebanon:** the audio, video and newsletter workflows.
@@ -52,9 +54,9 @@ Dec. 21–Jan. 5.
     audio script must match.
 - **Editor:**
   - Register lebanonoh.news. (Masthead decided Nov. 30: "Lebanon News".)
-  - Set up the accounts: Facebook page, YouTube channel, a Buttondown list
-    or second newsletter, the Lebanon news inbox, and a Cloudflare site for
-    the domain.
+  - Set up the accounts: Facebook page, YouTube channel, a free Buttondown
+    account for Lebanon (add its API key as a repository secret), the
+    Lebanon news inbox, and a Cloudflare site for the domain.
   - Email the district: where are current board agendas posted?
   - Email the chamber: can we have a member-directory export?
 - **Milestone (Dec. 6):** Waynesville runs from the settings file, output
@@ -134,15 +136,12 @@ Dec. 21–Jan. 5.
    of the "Daily Briefs" task, so there's no separate run time.
 4. ~~**Cross-promotion.**~~ Decided Nov. 30: Waynesville announces Lebanon
    at go-live.
-5. **Newsletter:** a second Buttondown newsletter (+$29/month add-on), or
-   no email for Lebanon at launch. The editor is leaning toward dropping it
-   (Nov. 30: not widely adopted). If dropped, take email out of the day-one
-   scope, the newsletter workflow out of week 4, and the test email and
-   soft-launch list out of weeks 4–5.
+5. ~~**Newsletter.**~~ Decided Nov. 30: a separate free Buttondown account
+   for Lebanon ($0). The Lebanon send workflow reads that account's own API
+   key from its own repository secret, so the two towns' lists never mix.
 6. **Budget:**
    - Domain.
-   - Buttondown: +$29/month for the second newsletter, only if Lebanon
-     gets email.
+   - Buttondown: $0 (a free account for Lebanon, up to 100 subscribers).
    - rss.app: three new feeds (library, chamber, fire division); police and
      the Harmon Museum later.
    - ElevenLabs: two towns use about a third of the current plan, so no
