@@ -134,6 +134,24 @@ Until launch, Lebanon's `town.json` has `hidden: true`: robots.txt blocks every
 crawler, every page says noindex, and a "Preview" banner shows. Set it to
 `false` on launch day.
 
+The Lebanon Worker's Build settings may show a banner saying to set
+`"name": "lebanon-news"` in `wrangler.jsonc`. Ignore it and dismiss it: the
+banner only reads the default `wrangler.jsonc` (Waynesville's) and doesn't see
+`--config wrangler.lebanon.jsonc`. Close without merging any pull request
+Cloudflare opens to make that change, because it would point Waynesville's
+deploys at the Lebanon Worker.
+
+**Builds for Preview branches is off for the Lebanon Worker** (since
+2026-11-30). With it on, every PR branch failed at the upload step with "The
+name in your wrangler.jsonc file (lebanon-news) must match the name of your
+Worker", even though the build itself passed and `main` deployed fine.
+Wrangler raises that error when the Worker named in the config has a different
+internal tag than the one Cloudflare's build system expects, so the cause is on
+Cloudflare's side; turning the setting off and on didn't fix it. Lebanon still
+deploys from `main`. To try previews again, disconnect and reconnect the
+repository on the Lebanon Worker; if it still fails, send Cloudflare support a
+failed build ID.
+
 Check after the first deploy: `https://lebanonoh.news/robots.txt` should read
 `Disallow: /`, and the home page should say "Lebanon News" with the Preview
 banner. If it shows Waynesville, the `TOWN` variable is missing.
