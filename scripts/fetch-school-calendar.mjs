@@ -1,6 +1,8 @@
-// Wayne Local Schools district calendar, from the public Google Calendar the
-// district embeds on https://www.wayne-local.com/calendars/wayne-local-schools/
-// (its public iCal feed). Writes src/data/school-calendar.json; the Schools
+// The school district's calendar, from the public Google Calendar the
+// district embeds on its calendar page (town.json → schools.calendarId and
+// schools.calendarUrl; for Wayne Local,
+// https://www.wayne-local.com/calendars/wayne-local-schools/), read through
+// its public iCal feed. Writes src/data/school-calendar.json; the Schools
 // page, the school status badge and src/lib/schools.js read it, together with
 // the hand-kept src/data/school-calendar-manual.json (from the board-approved
 // PDF calendar, for dates the district hasn't put on the Google Calendar yet).
@@ -9,13 +11,13 @@
 // kept. On failure the previous file is kept for a week (stale-cache.mjs).
 import { writeFile } from "node:fs/promises";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
-import { dataFile } from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 
-const CAL_ID = "c_5600ebade3e1ab81f0080e8d62ac8c72adb0ff2569099cad0bb29aea49c0ffe6@group.calendar.google.com";
+const CAL_ID = town.schools.calendarId;
 const ICS_URL = `https://calendar.google.com/calendar/ical/${encodeURIComponent(CAL_ID)}/public/basic.ics`;
-const PAGE_URL = "https://www.wayne-local.com/calendars/wayne-local-schools/";
+const PAGE_URL = town.schools.calendarUrl;
 const OUT = dataFile("school-calendar.json");
-const UA = { "User-Agent": "Mozilla/5.0 (WaynesvilleDailyBrief/1.0; waynesville.news)" };
+const UA = { "User-Agent": `Mozilla/5.0 (${town.name}DailyBrief/1.0; ${town.domain})` };
 
 const write = (items, note) =>
   writeFile(OUT, JSON.stringify({ _note: note, updated: new Date().toISOString(), source: PAGE_URL, items }, null, 2) + "\n");
@@ -33,6 +35,9 @@ function parseDate(v) {
 
 // What kind of day it is, from the district's title.
 export function kindOf(title) {
+  // "First Day Back for Students from Winter Break" is a school day, even
+  // though it names a break (Lebanon City Schools' wording).
+  if (/\bfirst day\b|\bback to school\b|\breturn\b|\bresume/i.test(title) && !/\bno school\b/i.test(title)) return "event";
   if (/\bno school\b|\bbreak\b|\bholiday\b|day off|conference exchange/i.test(title)) return "no-school";
   if (/early release|early dismissal/i.test(title)) return "early-release";
   if (/board/i.test(title) && /meeting|retreat|hearing|session/i.test(title)) return "board";
@@ -40,6 +45,7 @@ export function kindOf(title) {
 }
 
 async function main() {
+  if (!CAL_ID) throw new Error(`no schools.calendarId in ${town.name}'s town.json`);
   const res = await fetch(ICS_URL, { headers: UA, signal: AbortSignal.timeout(30_000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const text = (await res.text()).replace(/\r?\n[ \t]/g, ""); // unfold lines
@@ -71,7 +77,7 @@ async function main() {
     items.push({ ...item, kind: kindOf(title), ...(location ? { location } : {}) });
   }
   items.sort((a, b) => (a.date ?? a.dateISO).localeCompare(b.date ?? b.dateISO));
-  await write(items, `Wayne Local Schools district calendar (public Google Calendar embedded at ${PAGE_URL}). District's own titles. Built by scripts/fetch-school-calendar.mjs; dates the district hasn't entered yet come from src/data/school-calendar-manual.json.`);
+  await write(items, `${town.schools.district} district calendar (public Google Calendar embedded at ${PAGE_URL}). District's own titles. Built by scripts/fetch-school-calendar.mjs; dates the district hasn't entered yet come from school-calendar-manual.json in the town's data folder.`);
   console.log(`school-calendar.json: ${items.length} event(s), ${items.filter((i) => i.kind === "no-school").length} no-school`);
 }
 

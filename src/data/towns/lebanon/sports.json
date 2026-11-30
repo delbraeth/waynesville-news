@@ -1,6 +1,85 @@
 {
-  "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "",
-  "results": [],
-  "upcoming": []
+  "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from MaxPreps (no school athletics feed for this town).",
+  "updated": "2026-11-30T01:53:43.671Z",
+  "results": [
+    {
+      "dateISO": "2026-11-25T19:00:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Lakota East",
+      "wayneScore": 36,
+      "opponentScore": 56,
+      "result": "L",
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lakota-east-liberty-township-vs-lebanon/11-25-2026/?c=fdc14617-8cc9-4c7f-b878-ff41be5d3ccb"
+    }
+  ],
+  "upcoming": [
+    {
+      "dateISO": "2026-12-02T17:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Carroll",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/carroll-dayton-vs-lebanon/jv/12-2-2026/?c=55da6f89-511e-4a7a-a80d-cc7793e98e08"
+    },
+    {
+      "dateISO": "2026-12-02T18:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Carroll",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/carroll-dayton-vs-lebanon/12-2-2026/?c=a876a056-fd36-4432-a89d-d6b183579010"
+    },
+    {
+      "dateISO": "2026-12-04T18:15:00",
+      "sport": "Boys Basketball",
+      "level": "JV",
+      "opponent": "Springboro",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-springboro/jv/12-4-2026/?c=1c3b6a05-790c-4d07-9290-1aa554d34325"
+    },
+    {
+      "dateISO": "2026-12-04T19:30:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Springboro",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-springboro/12-4-2026/?c=d00ca59c-9ba6-49fd-8342-714dac5994e4"
+    },
+    {
+      "dateISO": "2026-12-05T10:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Springboro",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-springboro/jv/12-5-2026/?c=7eda0477-0394-4021-95f9-1682ff6c836c"
+    },
+    {
+      "dateISO": "2026-12-05T11:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Springboro",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-springboro/12-5-2026/?c=86ab689c-6300-4239-8012-07685a457e1d"
+    }
+  ]
 }

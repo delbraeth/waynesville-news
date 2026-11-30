@@ -12,9 +12,10 @@
 import { writeFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { keepOrExpire } from "./lib/stale-cache.mjs";
-import { dataFile } from "./lib/town.mjs";
+import town, { dataFile } from "./lib/town.mjs";
 
-const QUERY = '("Waynesville" OR "Warren County") Ohio';
+// The search and filters are per town (town.json → news).
+const QUERY = town.news.headlinesQuery;
 const FEED = `https://news.google.com/rss/search?q=${encodeURIComponent(QUERY)}&hl=en-US&gl=US&ceid=US:en`;
 const LIMIT = 8;
 // Sources that only ever publish listings, not journalism. NFHS Network pages
@@ -30,7 +31,12 @@ const BLOCKED_SOURCES = new Set([
   // Legacy.com white-labels every local obituary out through unrelated
   // out-of-state mastheads; obituaries have their own sourced section.
   "post and courier", "lawrence journal-world",
+  // The town's own additions (e.g. real-estate listing sites).
+  ...(town.news.blockedSources ?? []).map((x) => x.toLowerCase()),
 ]);
+// Same-name places elsewhere ("New Lebanon", "Lebanon, PA"): a title naming
+// one is about that place, not ours.
+const EXCLUDE_TITLES = (town.news.excludeTitles ?? []).map((x) => x.toLowerCase());
 const LOOKBACK_DAYS = 7; // Google News ranks by relevance, not recency — a
 // query can surface months-old articles (an obituary notice, a stale event
 // writeup) mixed in with today's news. Filter to the same window used
@@ -146,7 +152,7 @@ async function enrichWithExcerpts(items) {
 }
 
 async function main() {
-  const res = await fetch(FEED, { headers: { "User-Agent": "WaynesvilleDailyBrief/1.0 (waynesville.news)" }, signal: AbortSignal.timeout(20_000) });
+  const res = await fetch(FEED, { headers: { "User-Agent": `${town.name}DailyBrief/1.0 (${town.domain})` }, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const xml = await res.text();
 
@@ -168,6 +174,7 @@ async function main() {
       return !isNaN(t) && t >= cutoff; // drop undated or stale-dated items rather than risk showing them
     })
     .filter((i) => !BLOCKED_SOURCES.has((i.source || "").trim().toLowerCase()))
+    .filter((i) => !EXCLUDE_TITLES.some((x) => i.title.toLowerCase().includes(x)))
     .filter((i) => {
       // Funeral-home obituary pages get re-crawled by Google long after the
       // person's actual obituary year, which gives old content a fresh-looking
