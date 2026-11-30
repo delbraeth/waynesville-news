@@ -1,5 +1,265 @@
 {
-  "_note": "Daily info bite for the audio brief: one short, fun line read right after \"Good morning, Waynesville! It's <day>.\" Picked by scripts/day-bite.mjs in this order: (1) holidays computed by rule (Thanksgiving, Easter, Mother's Day, Memorial Day, Labor Day, clock changes, and the first day of each season at the exact equinox or solstice time, coded in day-bite.mjs); (2) a fixed-date entry below, by MM-DD; (3) a countdown (Christmas from the day after Thanksgiving, Thanksgiving in the week before); (4) on Mondays, today's sunrise, sunset and hours of daylight in Waynesville; (5) on other days, a line from \"pool\" below, rotating one per day so no line repeats until the pool has gone round. A pool entry is a sentence, or {\"text\": ..., \"months\": [1-12]} to use it only in those months. Pool lines must be true and evergreen, never date-specific; don't start them with \"It's\". A countdown is added after (1) or (2) when one is running. Each fixed entry is a sentence written for the ear; keep it under about 120 characters, light and true. Add entries freely; a date can hold a list, and the line is then picked by year so it changes year to year.",
-  "fixed": {},
-  "pool": []
+  "_note": "Daily info bite for the audio brief: one short, fun line read right after \"Good morning, Lebanon! It's <day>.\" Picked by scripts/day-bite.mjs in this order: (1) holidays computed by rule (Thanksgiving, Easter, Mother's Day, Memorial Day, Labor Day, clock changes, and the first day of each season at the exact equinox or solstice time, coded in day-bite.mjs); (2) a fixed-date entry below, by MM-DD; (3) a countdown (Christmas from the day after Thanksgiving, Thanksgiving in the week before); (4) on Mondays, today's sunrise, sunset and hours of daylight in Lebanon; (5) on other days, a line from \"pool\" below, rotating one per day so no line repeats until the pool has gone round. A pool entry is a sentence, or {\"text\": ..., \"months\": [1-12]} to use it only in those months. Pool lines must be true and evergreen, never date-specific; don't start them with \"It's\". A countdown is added after (1) or (2) when one is running. Each fixed entry is a sentence written for the ear; keep it under about 120 characters, light and true. Add entries freely; a date can hold a list, and the line is then picked by year so it changes year to year. Lebanon (2026-11-30): pool entries carry a \"source\" (the page each fact was checked on); Lebanon-specific fixed dates list theirs in _fixedSources. The other fixed dates are the general and Ohio lines shared with Waynesville.",
+  "fixed": {
+    "01-01": "Happy New Year! Here's to a good year in Lebanon.",
+    "01-04": "It's National Trivia Day. Stump someone with a little local history today.",
+    "01-09": "On this day in 1810, Lebanon was incorporated as a town.",
+    "01-12": "On this day in 1978, the Golden Lamb was added to the National Register of Historic Places.",
+    "01-19": "It's National Popcorn Day. Movie night, anyone?",
+    "01-21": "It's Squirrel Appreciation Day, so give a nod to the busiest neighbors on your block.",
+    "01-23": "It's National Pie Day. No judgment if that means pie for breakfast.",
+    "01-24": "It's National Compliment Day. Go ahead and make someone's morning.",
+    "02-02": "It's Groundhog Day. Whatever the groundhog says, spring officially arrives in about six and a half weeks.",
+    "02-09": "It's National Pizza Day, a fine excuse to order from one of our local spots tonight.",
+    "02-11": "Inventor Thomas Edison was born on this day in 1847, in Milan, Ohio.",
+    "02-14": "Happy Valentine's Day!",
+    "02-20": "On this day in 1962, Ohio's John Glenn became the first American to orbit the Earth.",
+    "02-27": "It's International Polar Bear Day. Stay warm out there.",
+    "02-29": "It's Leap Day, the bonus day that comes around only once every four years.",
+    "03-01": "Happy birthday, Ohio! Our state joined the union on this day in 1803, the seventeenth state.",
+    "03-03": "It's World Wildlife Day, a fine excuse to get outside and look for some.",
+    "03-14": "It's Pi Day. Celebrate with a slice of pie, three point one four of them if you're ambitious.",
+    "03-17": "Happy St. Patrick's Day! Wear a little green today.",
+    "03-24": "Warren County was created by an act of the Ohio General Assembly on this day in 1803.",
+    "04-01": "It's April Fools' Day, so read everything twice today. Except this brief. This brief is real.",
+    "04-03": "Designer Russel Wright was born in Lebanon on this day in 1904.",
+    "04-11": "It's National Pet Day. Give the dog, the cat or the goldfish a little extra attention.",
+    "04-12": "It's National Grilled Cheese Day. Lunch is decided.",
+    "04-22": "It's Earth Day, a good day for a walk outside.",
+    "04-26": "It's National Pretzel Day. Soft or crunchy, your call.",
+    "04-29": "Kings Island first opened its gates to the public on this day in 1972.",
+    "05-04": "It's Star Wars Day. May the Fourth be with you.",
+    "05-14": "On this day in 1940, the Warren County Historical Society held the meeting that marked its beginning.",
+    "06-04": "It's National Cheese Day. Say cheese.",
+    "06-14": "It's Flag Day. Look for the stars and stripes around town.",
+    "06-19": "Today is Juneteenth, the federal holiday marking the end of slavery in the United States.",
+    "06-27": "Poet Paul Laurence Dunbar was born on this day in 1872, in Dayton.",
+    "07-04": "Happy Independence Day! Have a safe and happy Fourth.",
+    "07-17": "It's World Emoji Day. Thumbs up.",
+    "07-20": "On this day in 1969, Ohio's own Neil Armstrong became the first person to walk on the moon.",
+    "07-29": "Thomas Corwin, the Wagon Boy, was born on this day in 1794. He grew up in Lebanon and became Ohio's governor.",
+    "07-30": "It's the International Day of Friendship. Call an old friend today.",
+    "08-03": "The Treaty of Greenville was signed on this day in 1795, ceding most of present-day Ohio to the United States.",
+    "08-10": "It's National S'mores Day. Fire pit, anyone?",
+    "08-19": "It's National Aviation Day, set on the birthday of Dayton's Orville Wright, born in 1871.",
+    "08-26": "It's National Dog Day. Give your pup an extra treat today.",
+    "09-06": "It's National Read a Book Day. The Lebanon Public Library can help with that.",
+    "09-11": "Today is Patriot Day, a day to remember the lives lost on September 11, 2001.",
+    "09-17": "It's Constitution Day, marking the signing of the U.S. Constitution in 1787.",
+    "09-19": "It's Talk Like a Pirate Day. Ahoy, Lebanon!",
+    "09-21": "It's the International Day of Peace.",
+    "09-26": "On this day in 1850, the first annual Warren County Fair opened, on a farm just east of Lebanon.",
+    "09-29": "It's National Coffee Day. Treat yourself to a cup from a local shop.",
+    "10-04": "It's National Taco Day. Plan accordingly.",
+    "10-21": "On this day in 1945, the Glendower mansion was formally given to the State of Ohio to serve as a county history museum.",
+    "10-29": "It's National Cat Day. The cat already knew.",
+    "10-31": "Happy Halloween! Drive slowly tonight and watch for trick-or-treaters.",
+    "11-03": "It's National Sandwich Day. Build a good one.",
+    "11-11": "Today is Veterans Day. Thank you to every veteran in our community for your service.",
+    "11-13": "It's World Kindness Day. Hold a door, pay a compliment, check on a neighbor.",
+    "11-14": "On this day in 1975, Charles Kuralt featured the Golden Lamb on the CBS Evening News.",
+    "11-15": "It's America Recycles Day. Rinse that jar.",
+    "11-21": "It's World Hello Day. Say hello to someone new today.",
+    "12-04": "It's National Cookie Day. You know what to do.",
+    "12-05": "It's International Volunteer Day. Our Community page lists local groups that could use a hand.",
+    "12-07": "Today is National Pearl Harbor Remembrance Day, honoring those lost on December 7, 1941.",
+    "12-17": "On this day in 1903, Dayton's Wright brothers made the first powered airplane flight.",
+    "12-23": "On this day in 1803, the court granted Jonas Seaman his four-dollar tavern license, the start of the Golden Lamb.",
+    "12-24": "It's Christmas Eve. Wherever you're celebrating tonight, merry Christmas from all of us.",
+    "12-25": "Merry Christmas, Lebanon!",
+    "12-31": "It's New Year's Eve. Have a safe and happy night, and see you next year."
+  },
+  "pool": [
+    {
+      "text": "Hollywood came to town in 1994, when the movie Milk Money was filmed in Lebanon.",
+      "source": "https://www.ohioslargestplayground.com/blog/a-tour-through-time-in-historic-downtown-lebanon/"
+    },
+    {
+      "text": "The Golden Lamb says twelve presidents have visited, including Ulysses S. Grant, William McKinley and Ronald Reagan.",
+      "source": "https://www.goldenlamb.com/about-us/our-story/"
+    },
+    {
+      "text": "Lebanon's old post office on Broadway was built in 1936 as a Works Progress Administration project.",
+      "source": "https://www.wchsmuseum.org/ourproperties.html"
+    },
+    {
+      "text": "The Golden Lamb got its name from the sign out front, a golden lamb, because many early travelers could not read.",
+      "source": "https://www.goldenlamb.com/about-us/our-story/"
+    },
+    {
+      "text": "Union Village, the Shaker community near Lebanon, began in 1805 as the first and largest Shaker community west of the Alleghenies.",
+      "source": "https://remarkableohio.org/marker/2-83-union-village-1805-1912/"
+    },
+    {
+      "text": "Settlers named Lebanon for its cedar-covered hills, like the cedars of Lebanon. That's how it became the Cedar City.",
+      "source": "https://www.lebanonohio.gov/government/about_lebanon.php"
+    },
+    {
+      "text": "The first passenger train reached Lebanon in 1881, on the Cincinnati, Lebanon and Northern line.",
+      "source": "https://lebanonrr.com/history/"
+    },
+    {
+      "text": "By stagecoach, the trip from Lebanon to Cincinnati once took about eight hours and cost a dollar twenty-five.",
+      "source": "https://lebanonrr.com/history/"
+    },
+    {
+      "text": "Thomas Corwin moved to Lebanon with his parents as a small boy, in 1798, and grew up to be Ohio's governor.",
+      "source": "https://en.wikipedia.org/wiki/Thomas_Corwin"
+    },
+    {
+      "text": "Glendower, the Greek Revival mansion in Lebanon, was named by its builder for the Welsh prince and hero Owen Glendower.",
+      "source": "https://www.wchsmuseum.org/glendowerexhibit.html"
+    },
+    {
+      "text": "Lebanon was laid out in September of 1802, with just two houses standing on the new town plat.",
+      "source": "https://warren.ohgenweb.org/Beers/IV/tct/0449.html"
+    },
+    {
+      "text": "The Golden Lamb calls itself Ohio's longest continually operating business, serving guests since 1803.",
+      "source": "https://www.goldenlamb.com/about-us/our-story/"
+    },
+    {
+      "text": "Lebanon's old town seal showed a single cedar tree in the center, ringed by the words The Corporation of Lebanon, Ohio.",
+      "source": "https://warren.ohgenweb.org/Beers/IV/tct/0449.html"
+    },
+    {
+      "text": "The Warren County Historical Society got its start in 1940, at meetings held at the Golden Lamb.",
+      "source": "https://www.wchsmuseum.org/ourstory.html"
+    },
+    {
+      "text": "Nearly four thousand Shakers lived at Union Village over the years, on forty-five hundred acres with over a hundred buildings.",
+      "source": "https://remarkableohio.org/marker/2-83-union-village-1805-1912/"
+    },
+    {
+      "text": "The first official carriage parade, in 1989, had fifteen or twenty horse-drawn units and a crowd of maybe fifteen thousand.",
+      "source": "https://www.horseillustrated.com/lebanon-horse-drawn-carriage-parade-christmas-festival/"
+    },
+    {
+      "text": "The railroad to Lebanon was first built as a narrow gauge line, then widened to standard gauge in 1894.",
+      "source": "https://lebanonrr.com/history/"
+    },
+    {
+      "text": "Thomas Corwin was nicknamed the Wagon Boy for his service in the War of 1812.",
+      "source": "https://remarkableohio.org/marker/3-83-thomas-corwin-1794-1865/"
+    },
+    {
+      "text": "Lebanon-born designer Russel Wright created American Modern dinnerware, made for two decades starting in 1939.",
+      "source": "https://en.wikipedia.org/wiki/Russel_Wright"
+    },
+    {
+      "text": "Lebanon's Carnegie library was built with funds from Andrew Carnegie in 1908, right across the street from the Golden Lamb.",
+      "source": "https://www.ohioslargestplayground.com/blog/a-tour-through-time-in-historic-downtown-lebanon/"
+    },
+    {
+      "text": "The very first house in Lebanon was a hewed log home that Ichabod Corwin built in the spring of 1800.",
+      "source": "https://warren.ohgenweb.org/Beers/IV/tct/0449.html"
+    },
+    {
+      "text": "The Harmon Foundation, started by Lebanon's William Elmer Harmon, held yearly exhibitions of African American artists.",
+      "source": "https://www.wchsmuseum.org/mrharmon.html"
+    },
+    {
+      "text": "Four landowners laid out Lebanon: Ichabod Corwin, Silas Hurin, Ephraim Hathaway and Samuel Manning.",
+      "source": "https://warren.ohgenweb.org/Beers/IV/tct/0449.html"
+    },
+    {
+      "text": "Lebanon's downtown buildings span Federal, Greek Revival, Gothic, Victorian and Craftsman styles.",
+      "source": "https://www.ohioslargestplayground.com/blog/a-tour-through-time-in-historic-downtown-lebanon/"
+    },
+    {
+      "text": "In 1803, Jonas Seaman paid four dollars for a license to run a house of public entertainment, the start of the Golden Lamb.",
+      "source": "https://www.goldenlamb.com/about-us/our-story/"
+    },
+    {
+      "text": "Lebanon's carriage parade began with a trial run in 1988 with maybe eight horses. The first official parade followed in 1989.",
+      "source": "https://www.horseillustrated.com/lebanon-horse-drawn-carriage-parade-christmas-festival/"
+    },
+    {
+      "text": "Thomas Corwin's home on West Main Street was built in 1818 and is a fine example of Federal-style architecture.",
+      "source": "https://remarkableohio.org/marker/3-83-thomas-corwin-1794-1865/"
+    },
+    {
+      "text": "The Countryside YMCA began as an eight-lane outdoor pool. Neil Armstrong was among the local leaders who helped start it.",
+      "source": "https://countrysideymca.org/history/"
+    },
+    {
+      "text": "Some Union Village buildings still stand, including the 1810 Trustees' Office, known today as Marble Hall.",
+      "source": "https://remarkableohio.org/marker/2-83-union-village-1805-1912/"
+    },
+    {
+      "text": "The Countryside YMCA opened in 1978, after its founders toured twenty-seven YMCAs for ideas.",
+      "source": "https://countrysideymca.org/history/"
+    },
+    {
+      "text": "Charles Dickens stopped at the Golden Lamb in 1842, asked for a brandy, and was told it was a temperance house. No liquor!",
+      "source": "https://www.wchsmuseum.org/blog/celebrating-the-golden-lambs"
+    },
+    {
+      "text": "Supreme Court Justice John McLean founded the Western Star newspaper and served on the high court until 1861.",
+      "source": "https://remarkableohio.org/marker/1-83-justice-john-mclean-1785-1861/"
+    },
+    {
+      "text": "In 1940, the Daughters of the American Revolution marked the Golden Lamb as the oldest hotel in Ohio.",
+      "source": "https://www.ohioslargestplayground.com/blog/a-tour-through-time-in-historic-downtown-lebanon/"
+    },
+    {
+      "text": "Harmon Hall on Broadway was built in 1913 by William Elmer Harmon and given to the city. Today it's Harmon Museum.",
+      "source": "https://www.wchsmuseum.org/ourproperties.html"
+    },
+    {
+      "text": "The Lebanon Theatre Company's very first show, in 1995, was Camelot, with a cast of more than sixty.",
+      "source": "https://www.ltcplays.com/milestones.html"
+    },
+    {
+      "text": "The Black Horse Tavern, a log tavern on Broadway, also served as Warren County's very first courthouse.",
+      "source": "https://www.wchsmuseum.org/blog/celebrating-the-golden-lambs"
+    },
+    {
+      "text": "The Golden Lamb's first log tavern was replaced in 1815 by a two-story brick building, now behind its famous porch.",
+      "source": "https://www.wchsmuseum.org/blog/celebrating-the-golden-lambs"
+    },
+    {
+      "text": "Before becoming a museum, Harmon Hall served as Lebanon's YMCA, starting in 1946.",
+      "source": "https://www.wchsmuseum.org/ourproperties.html"
+    },
+    {
+      "text": "Henry Clay often stopped at the Golden Lamb on his trips between Kentucky and Washington.",
+      "source": "https://www.wchsmuseum.org/blog/celebrating-the-golden-lambs"
+    },
+    {
+      "text": "Lebanon's Thomas Corwin served as governor, senator, treasury secretary, and Abraham Lincoln's minister to Mexico.",
+      "source": "https://remarkableohio.org/marker/3-83-thomas-corwin-1794-1865/"
+    },
+    {
+      "text": "Broadway was surveyed six poles wide, about a hundred feet, while Lebanon's other early streets were just four poles wide.",
+      "source": "https://warren.ohgenweb.org/Beers/IV/tct/0449.html"
+    },
+    {
+      "text": "The Union Village Shakers sold herbal medicines, garden seeds and brooms, and raised hogs, cattle and sheep.",
+      "source": "https://remarkableohio.org/marker/2-83-union-village-1805-1912/"
+    },
+    {
+      "text": "The first annual Warren County Fair was held in 1850, on a farm just east of Lebanon.",
+      "source": "https://warren.ohgenweb.org/Places/fair.html"
+    },
+    {
+      "text": "Mark Twain, Harriet Beecher Stowe and Neil Armstrong all count among the Golden Lamb's famous guests.",
+      "source": "https://www.goldenlamb.com/about-us/our-story/"
+    },
+    {
+      "text": "The Beedle log cabin, now beside Harmon Museum, was the site of the first Shaker meeting west of the Allegheny Mountains.",
+      "source": "https://www.wchsmuseum.org/ourproperties.html"
+    }
+  ],
+  "_fixedSources": {
+    "01-09": "https://warren.ohgenweb.org/Beers/IV/tct/0449.html",
+    "12-23": "https://www.wchsmuseum.org/blog/celebrating-the-golden-lambs",
+    "07-29": "https://en.wikipedia.org/wiki/Thomas_Corwin",
+    "01-12": "https://en.wikipedia.org/wiki/Golden_Lamb_Inn",
+    "11-14": "https://www.wchsmuseum.org/blog/celebrating-the-golden-lambs",
+    "04-03": "https://en.wikipedia.org/wiki/Russel_Wright",
+    "09-26": "https://warren.ohgenweb.org/Places/fair.html",
+    "05-14": "https://www.wchsmuseum.org/ourstory.html",
+    "10-21": "https://www.wchsmuseum.org/ourstory.html"
+  }
 }
