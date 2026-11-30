@@ -1,4 +1,4 @@
-# Editor to-do list (started 2026-11-06, updated 2026-11-07)
+# Editor to-do list (started 2026-11-06, updated 2026-11-30)
 
 Open items first; what's done is logged at the bottom. Check items off as they're done.
 
@@ -63,7 +63,7 @@ Added with official sources: Designs Now (designsnow.biz, editor's link), Carrol
 - On hold (no action): human review before publishing; directory photos
 
 ## 4. Next builds
-- [ ] Nothing queued; pick from the reviewer list or suggest one
+- [ ] **Stage shows nearby (waynesville.news)** (editor, 2026-11-30): Waynesville has no community theater, so list nearby community-theater runs. Plan: a "Stage shows nearby" block on /events/ (maybe a short /theatre/ page) with dates, venue, price and ticket link; tag theater events and pull Lebanon Theatre Company's shows from `src/data/towns/lebanon/events.json`, so each show is entered once; keep them out of the brief's regional-event cap and mention a show only when it plays that weekend. Code/layout change, so it needs a PR for the editor. Theaters to include (editor, 2026-11-30): Lebanon Theatre Company, plus community theaters in Springboro, Wilmington and Xenia and a youth theater in Centerville. Identify each one and confirm its season on the theater's own website before listing
 
 ## Done
 **PR #115 (merged 2026-11-06):** reviewer fixes, the Visiting Waynesville page, "No targeted ads. No algorithm."
