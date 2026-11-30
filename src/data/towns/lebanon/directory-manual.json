@@ -1,7 +1,24 @@
 {
   "_note": "Hand-added directory listings for businesses that are not Chamber members (or to override a Chamber listing with the same name). Facts only, as the business publishes them; no private individuals' names. Fields: name (required), sections (array of section ids from directory.json, e.g. [\"home\"]), kinds (e.g. [\"Plumbing\"]), location, phone, website, email, social (facebook, instagram, tiktok, airbnb), about, source (where you verified it). After editing, run `npm run refresh:directory -- --manual-only`. To remove a listing for good (closed, moved, or asked to be removed), add it to \"exclude\" as {\"name\": \"...\", \"reason\": \"...\", \"date\": \"YYYY-MM-DD\"}; this also blocks it from the Chamber data. To move a listing to different sections without retyping it (e.g. a Chamber listing filed under the wrong category), add it to \"recategorize\" as {\"name\": \"...\", \"sections\": [\"...\"], \"reason\": \"...\"}. A recategorize entry can instead (or also) fix a Chamber listing's tags with \"kinds\": [\"...\"] or its description with \"about\": \"...\", its phone with \"phone\": \"...\", or pin its subgroup with \"group\": \"<label>\" (or {\"<section id>\": \"<label>\"}) from src/lib/directoryGroups.js. Hours: only when the owner supplies them. Add \"hours\": \"Tue–Sat 10–5; Sun 12–4\" (one plain-text line) and \"hoursChecked\": \"YYYY-MM-DD\" (the date the owner gave or confirmed it) to a manual listing or a recategorize entry; without hoursChecked the hours are left off. Never copy hours from listing sites. Menus: add \"menu\" (our own story with the menu typed out, e.g. \"/stories/2026-11-28-sun-sprouts-winter-menu/\", or an https page) and optionally \"menuLabel\" (link text, default \"Menu\") to a manual listing or a recategorize entry; it shows as a link next to the phone number.",
   "exclude": [],
-  "recategorize": [],
+  "recategorize": [
+    {
+      "name": "Creech's Garden Center",
+      "sections": [
+        "farm",
+        "home"
+      ],
+      "reason": "Also a home and lawn service listing (2026-11-30 directory pass)"
+    },
+    {
+      "name": "Koenig Equipment Inc",
+      "sections": [
+        "farm",
+        "home"
+      ],
+      "reason": "Also a home and lawn service listing (2026-11-30 directory pass)"
+    }
+  ],
   "items": [
     {
       "name": "The Village Parlor",
@@ -398,6 +415,235 @@
       "website": "https://www.joespizzanapoli.com",
       "about": "Wood-fired Neapolitan-style pizzeria on North Broadway, a second location of the Milford restaurant.",
       "source": "Open on North Broadway, confirmed by the editor, 2026-11-30; street number per local news of the opening; https://www.joespizzanapoli.com/ (the Milford restaurant's site)"
+    },
+    {
+      "name": "Pete the Plumber",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Plumbing"
+      ],
+      "location": "760 Columbus Avenue Unit B, Lebanon, OH 45036",
+      "phone": "513-214-0547",
+      "website": "https://www.petetheplumberohio.com",
+      "about": "Residential and commercial plumbing company serving Warren County and surrounding areas.",
+      "source": "https://www.petetheplumberohio.com/"
+    },
+    {
+      "name": "Comfort Solutions Heating & Cooling",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "HVAC"
+      ],
+      "location": "118 W Main St Suite B, Lebanon, OH 45036",
+      "phone": "513-932-7200",
+      "website": "https://comfort-solutions.net",
+      "about": "Heating, air conditioning and duct cleaning company founded in Lebanon in 1979.",
+      "source": "https://comfort-solutions.net/contact-us/"
+    },
+    {
+      "name": "Mr. Electric of Warren County",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Electrical"
+      ],
+      "location": "1054 Monroe Rd #201, Lebanon, OH 45036",
+      "phone": "513-282-3586",
+      "website": "https://mrelectric.com/warren-county/lebanon",
+      "about": "Franchise electrician offering residential and commercial electrical service from a Lebanon office.",
+      "source": "https://mrelectric.com/warren-county/lebanon"
+    },
+    {
+      "name": "Garage Door Experts of Cincinnati",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Garage doors"
+      ],
+      "location": "1054 Monroe Rd, Lebanon, OH 45036",
+      "phone": "513-278-3550",
+      "website": "https://www.cincinnatigaragedoors.com",
+      "about": "Garage door repair and installation company serving Lebanon and southwest Ohio.",
+      "source": "https://www.cincinnatigaragedoors.com/"
+    },
+    {
+      "name": "Lynx Renovations",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Remodeling",
+        "Gutters"
+      ],
+      "location": "114 S Cherry St, Lebanon, OH 45036",
+      "phone": "513-228-0371",
+      "website": "https://www.lynxrenovations.com",
+      "about": "Home renovation company offering gutters, siding, windows, doors and bathroom remodeling.",
+      "source": "https://www.lynxrenovations.com/"
+    },
+    {
+      "name": "Origin Roofing and Exteriors",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Roofing"
+      ],
+      "location": "112 S Cherry St, Lebanon, OH 45036",
+      "phone": "513-549-2123",
+      "website": "https://originexteriors.com",
+      "about": "Lebanon roofing contractor handling residential and commercial roofing, siding and gutters.",
+      "source": "https://originexteriors.com/"
+    },
+    {
+      "name": "Mastercraft Restorations",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Roofing"
+      ],
+      "location": "Lebanon, OH 45036",
+      "phone": "513-446-8017",
+      "website": "https://www.mastercraftrestorations.com",
+      "about": "Lebanon-based roofing company offering residential and commercial roofing and window replacement.",
+      "source": "https://www.mastercraftrestorations.com/"
+    },
+    {
+      "name": "Thrush & Son",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Roofing",
+        "Remodeling"
+      ],
+      "location": "733 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-970-7663",
+      "website": "https://www.thrushandson.com",
+      "about": "Roofing, siding and window contractor with a Lebanon location.",
+      "source": "https://www.thrushandson.com/"
+    },
+    {
+      "name": "The Stomoff Painting Company",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Painting"
+      ],
+      "location": "Lebanon, OH 45036",
+      "phone": "937-672-8910",
+      "website": "https://stomoffpainting.com",
+      "about": "Painting contractor based in Lebanon, serving Lebanon, Dayton and Cincinnati.",
+      "source": "https://stomoffpainting.com/"
+    },
+    {
+      "name": "Quality Continuous Gutters",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Gutters"
+      ],
+      "location": "Lebanon, OH 45036",
+      "phone": "513-543-7893",
+      "website": "https://qualitycontinuousgutters.com",
+      "about": "Gutter installation, repair, leaf guards and soffit work for Lebanon and Warren County since 1994.",
+      "source": "https://qualitycontinuousgutters.com/"
+    },
+    {
+      "name": "Melena Landscaping",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Landscaping",
+        "Lawn care"
+      ],
+      "location": "Lebanon, OH 45036",
+      "phone": "513-509-3741",
+      "website": "https://www.melenalandscaping.com",
+      "about": "Lebanon-based residential and commercial landscaping, hardscaping and lawn care company.",
+      "source": "https://www.melenalandscaping.com/"
+    },
+    {
+      "name": "Miami Woodworking",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Cabinetry",
+        "Remodeling"
+      ],
+      "location": "3800 Taft Dr, Lebanon, OH 45036",
+      "phone": "513-398-8194",
+      "website": "https://www.miamiwoodworking.com",
+      "about": "Woodworking shop in Lebanon designing and building custom cabinetry.",
+      "source": "https://www.miamiwoodworking.com/"
+    },
+    {
+      "name": "Orkin Lebanon",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Pest control"
+      ],
+      "location": "603 Norgal Dr Ste A, Lebanon, OH 45036",
+      "phone": "513-409-7210",
+      "website": "https://www.orkin.com/locations/branch-583",
+      "about": "Lebanon branch of the national pest control company, serving homes and businesses.",
+      "source": "https://www.orkin.com/locations/branch-583"
+    },
+    {
+      "name": "The Home Depot (Lebanon)",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Hardware"
+      ],
+      "location": "1889 Deerfield Rd, Lebanon, OH 45036",
+      "phone": "513-228-0170",
+      "website": "https://www.homedepot.com/l/Lebanon/OH/Lebanon/45036/3868",
+      "about": "Home improvement store selling hardware, lumber, building materials and appliances.",
+      "source": "https://www.homedepot.com/l/Lebanon/OH/Lebanon/45036/3868"
+    },
+    {
+      "name": "Sherwin-Williams Paint Store (Lebanon)",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Paint",
+        "Hardware"
+      ],
+      "location": "916 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-932-2875",
+      "website": "https://www.sherwin-williams.com/store-locator/paint-store/lebanon/oh/701019",
+      "about": "Paint store selling paints, stains and painting supplies.",
+      "source": "https://www.sherwin-williams.com/store-locator/paint-store/lebanon/oh/701019"
+    },
+    {
+      "name": "Contract Lumber",
+      "sections": [
+        "home"
+      ],
+      "kinds": [
+        "Lumber"
+      ],
+      "location": "3800 SR 741, Lebanon, OH 45036",
+      "phone": "513-398-3390",
+      "website": "https://www.contractlumber.com",
+      "about": "Building materials supplier whose Cincinnati-area branch is in Lebanon.",
+      "source": "https://www.contractlumber.com/locations"
     }
   ]
 }
