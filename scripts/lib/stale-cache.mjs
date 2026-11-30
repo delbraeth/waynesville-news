@@ -36,6 +36,8 @@ export const CEILINGS = {
   "fb-wcpd": 3,         // recent Warren County Park District posts
   "fb-wcpd-friends": 3, // recent Friends of WCPD posts
   "fb-township": 3,     // recent Wayne Township posts (incl. fire/EMS)
+  "fb-city": 3,         // recent city government posts (Lebanon)
+  "web-athletics": 3,   // recent athletics website stories (Lebanon)
   closings: 1,          // a delay notice is only true for one morning
   "library-events": 7,  // dated, forward-looking
   "shops-events": 7,    // dated, forward-looking
