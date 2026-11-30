@@ -1,6 +1,6 @@
 {
   "_note": "Holiday Lights guide (/holiday-lights/). Hand-maintained: each display verified on its own official page; record the URL in `source`. Never guess dates: if the organizer hasn't posted this year's dates, set dates2026Confirmed false, leave startDate/endDate empty and describe the usual pattern in `when`. Private home displays only when the display has its own public page and invites visitors; never name homeowners. tier: local (Waynesville/Corwin/Harveysburg/Oregonia/Caesar Creek), county (Warren County and adjacent towns), drive (worth a drive, ~1 hour). The guide is promoted on the home and events pages between season.showFrom and season.showUntil.",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "season": {
     "label": "2026",
     "showFrom": "2026-11-01",
@@ -31,7 +31,7 @@
       "startDate": "2026-11-20",
       "endDate": "2026-12-23",
       "dates2026Confirmed": true,
-      "when": "Sun–Thu 5–9 pm, Fri–Sat 5–10 pm; closed Thanksgiving Day",
+      "when": "Sun–Thu 5–9 pm, Fri–Sat 5–10 pm; closed Thanksgiving Day, Christmas Eve and Christmas Day",
       "price": "Per carload: online $27–37 depending on date and day (buy by 5 pm the day before); $39 at the gate. Train or wagon rides $4.50 a person, 3 and under free",
       "about": "Light displays, seven heated shops, a nativity, model trains, and train or wagon rides to Santa's House, just south of Waynesville on Waynesville Road.",
       "website": "https://www.thechristmasranch.com/",

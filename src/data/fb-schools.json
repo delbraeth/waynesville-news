@@ -1,7 +1,21 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-11-29T11:33:19.689Z",
+  "updated": "2026-11-30T11:36:56.490Z",
   "items": [
+    {
+      "title": "🎨Waynesville MS and HS student artists are set to showcase their talents and creativity! On Thursday, December 10, from…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0Qw4nqHbTSbNtfTVWnMza3qgcUyymuB3NZbvouUPR6rRbeoW5DwcHuGLKEupymcBKl",
+      "date": "Sun, 29 Nov 2026 23:18:04 GMT",
+      "dateLabel": "Sun, Nov 29",
+      "excerpt": "4–7 p.m., WMS and WHS will host their annual Winter Art Exhibition at the WLS Performing Arts Center. This one-night event is FREE and open to the public! Our students in grades 6-12 have spent the semester developing their artistic skills and creating some incredible pieces. Join us in…"
+    },
+    {
+      "title": "Wayne Local Schools invites parents, staff, and community members to join us for an important conversation about the…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02PCUwoQarynsbs38q1a8EFF7bQq15VPAKZGRpSXEgmQLvh5VZRx84GA3PPyx6fi9il",
+      "date": "Sun, 29 Nov 2026 20:31:22 GMT",
+      "dateLabel": "Sun, Nov 29",
+      "excerpt": "district's financial future. The district will host a Community Levy Listening Session on Monday, December 7, from 6:00 p.m. to 7:30 p.m. in the Performing Arts Center Lobby. The purpose of the session is to share information about the district's financial outlook and gather community input on…"
+    },
     {
       "title": "#SPARTANPRIDE🟠⚫️ Waynesville fell to Ironton 35-10 in a Division V state semifinal on Friday night. Congratulations to...",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid036zwqCARP73Nx8ZtC5rFSHvoqKP28U3PeKHCBsRxiCD28aPGsrN69NxRnudzcetswl",
@@ -43,20 +57,6 @@
       "date": "Wed, 25 Nov 2026 19:31:14 GMT",
       "dateLabel": "Wed, Nov 25",
       "excerpt": "🎄Our campus is holiday-ready! Thank you Waynesville Leo Club members! Busy week for the Waynesville Leos! 🦁 On Thursday, we spent time with our senior friends painting rocks to add to the rock snake we started together two years ago. I love that we’re still adding to it! On November 21 and 22,…"
-    },
-    {
-      "title": "Here's what you need to know about Friday Night's State Semi-Final game!IMPORTANT Information for Friday Night's State S...",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02jXwz3aF8Vj8G1WQFBfg3azuHiApsm1xiKqfSkRfiSzfQBzUgeidngcDrKMkq6cSzl",
-      "date": "Tue, 24 Nov 2026 17:36:32 GMT",
-      "dateLabel": "Tue, Nov 24",
-      "excerpt": "Here's what you need to know about Friday Night's State Semi-Final game! IMPORTANT Information for Friday Night's State Semi-Final Football game at Teays Valley HS. PLEASE READ and be prepared if attending. #SPARTANPRIDE"
-    },
-    {
-      "title": "Waynesville Student Council is once again partnering with American Legion Post 615 for our annual Spartan Holiday Food…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02vnb5giYJS2xtDiK1PE7BYdEeAaDuhK1oXZbL7xfhNAmxQ36Z3FhEwRKUmxZoBb1il",
-      "date": "Tue, 24 Nov 2026 15:21:07 GMT",
-      "dateLabel": "Tue, Nov 24",
-      "excerpt": "Drive, running Monday, November 30, through Friday, December 11! Students will learn more when they return from break on November 30. Students will be encouraged to bring in non-perishable food items and participate in a classroom competition. All donations will go directly to American Legion…"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "_note": "Wayne Local Schools district calendar (public Google Calendar embedded at https://www.wayne-local.com/calendars/wayne-local-schools/). District's own titles. Built by scripts/fetch-school-calendar.mjs; dates the district hasn't entered yet come from src/data/school-calendar-manual.json.",
-  "updated": "2026-11-29T11:34:45.243Z",
+  "_note": "Wayne Local Schools district calendar (public Google Calendar embedded at https://www.wayne-local.com/calendars/wayne-local-schools/). District's own titles. Built by scripts/fetch-school-calendar.mjs; dates the district hasn't entered yet come from school-calendar-manual.json in the town's data folder.",
+  "updated": "2026-11-30T11:37:47.847Z",
   "source": "https://www.wayne-local.com/calendars/wayne-local-schools/",
   "items": [
     {
@@ -24,6 +24,14 @@
       "kind": "no-school"
     },
     {
+      "title": "WLS Community Levy Listening Session",
+      "dateISO": "2026-12-07T23:00:00.000Z",
+      "endISO": "2026-12-08T00:30:00.000Z",
+      "allDay": false,
+      "kind": "event",
+      "location": "659 Dayton Rd, Waynesville, OH 45068, USA"
+    },
+    {
       "title": "Board of Education Meeting",
       "dateISO": "2026-12-14T23:00:00.000Z",
       "endISO": "2026-12-15T00:00:00.000Z",
@@ -31,9 +39,33 @@
       "kind": "board"
     },
     {
+      "title": "2nd Quarter Ends",
+      "date": "2026-12-18",
+      "allDay": true,
+      "kind": "event"
+    },
+    {
+      "title": "2-Hour Early Release",
+      "date": "2026-12-18",
+      "allDay": true,
+      "kind": "early-release"
+    },
+    {
       "title": "No School - Winter Break",
       "date": "2026-12-21",
       "endDate": "2027-01-01",
+      "allDay": true,
+      "kind": "no-school"
+    },
+    {
+      "title": "Teacher Professional Day - No School for Students",
+      "date": "2027-01-04",
+      "allDay": true,
+      "kind": "no-school"
+    },
+    {
+      "title": "No School - Holiday",
+      "date": "2027-01-18",
       "allDay": true,
       "kind": "no-school"
     }
