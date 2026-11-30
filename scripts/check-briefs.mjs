@@ -7,10 +7,13 @@
 import { readFile, readdir } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import { briefProblems } from "./lib/brief-gate.mjs";
+import { pathToFileURL } from "node:url";
+import { CONTENT_DIR } from "./lib/town.mjs";
 
 const problems = [];
 for (const sub of ["briefs", "stories"]) {
-  const dir = new URL(`../src/content/${sub}/`, import.meta.url);
+  // The current town's content folder (TOWN=<id>).
+  const dir = pathToFileURL(`${CONTENT_DIR}/${sub}/`);
   if (!existsSync(dir)) continue;
   for (const file of (await readdir(dir)).filter((f) => f.endsWith(".md"))) {
     const text = await readFile(new URL(file, dir), "utf8");

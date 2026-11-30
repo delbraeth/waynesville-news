@@ -9,11 +9,20 @@
 // Always exits 0 — a dead source must never block publishing the brief.
 import { readFile } from "node:fs/promises";
 import { readdir } from "node:fs/promises";
+import { pathToFileURL } from "node:url";
 import { CEILINGS } from "./lib/stale-cache.mjs";
+import town, { DATA_DIR, COUNTY_DIR, COUNTY_FILES } from "./lib/town.mjs";
 
-const DATA = new URL("../src/data/", import.meta.url);
-
-const files = (await readdir(DATA)).filter((f) => f.endsWith(".json")).sort();
+// The current town's data folder (TOWN=<id>), plus the county-wide files,
+// which live in the county folder for every town.
+const DATA = pathToFileURL(DATA_DIR + "/");
+const COUNTY = pathToFileURL(COUNTY_DIR + "/");
+const own = (await readdir(DATA)).filter((f) => f.endsWith(".json") && !COUNTY_FILES.has(f));
+const files = [...new Set([...own, ...COUNTY_FILES])].sort();
+const dirOf = (f) => (COUNTY_FILES.has(f) ? COUNTY : DATA);
+// The town's daily refresh list (town.json → sources), for telling an unused
+// file from a broken source.
+const TOWN_SOURCES = new Set([...(town.sources?.county ?? []), ...(town.sources?.town ?? [])]);
 const rows = [];
 
 for (const f of files) {
@@ -21,7 +30,7 @@ for (const f of files) {
   const ceiling = CEILINGS[label];
   let d;
   try {
-    d = JSON.parse(await readFile(new URL(f, DATA), "utf8"));
+    d = JSON.parse(await readFile(new URL(f, dirOf(f)), "utf8"));
   } catch {
     rows.push({ label, age: null, ceiling, state: "UNREADABLE", count: "-" });
     continue;
@@ -33,7 +42,10 @@ for (const f of files) {
   // lastGoodUpdated survives the expiry rewrite; `updated` does not.
   const u = d?.lastGoodUpdated ? new Date(d.lastGoodUpdated) : d?.updated ? new Date(d.updated) : null;
   if (!u || isNaN(u)) {
-    rows.push({ label, age: null, ceiling, state: ceiling ? "NO TIMESTAMP" : "static", count });
+    // An empty, never-refreshed file for a source this town doesn't run (a
+    // Waynesville-only source in Lebanon's folder) is unused, not an outage.
+    const unused = ceiling && (count === 0 || count === "-") && !TOWN_SOURCES.has(label);
+    rows.push({ label, age: null, ceiling, state: unused ? "not used" : ceiling ? "NO TIMESTAMP" : "static", count });
     continue;
   }
   const age = (Date.now() - u.getTime()) / 86400000;
