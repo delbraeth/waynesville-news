@@ -415,6 +415,36 @@
       "category": "Schools",
       "source": "/images/events/2026-12-07-spartanettes-flagline.webp",
       "note": "The Waynesville Middle School Color Guard starts a new Spartanettes flagline, open to students in grades 6–8: color guard dance, spinning and tossing flags, and competitions. The first practice is followed by a parent meeting; practices after that are Mondays and Thursdays. Questions go to the color guard at the email address on the flyer (tap Details)."
+    },
+    {
+      "title": "Deer gun season at Caesar Creek State Park",
+      "dateISO": "2026-11-30T00:00:00-05:00",
+      "endISO": "2026-12-06T23:59:00-05:00",
+      "dateLabel": "Mon, Nov 30 – Sun, Dec 6",
+      "venue": "Caesar Creek State Park, Waynesville",
+      "category": "Outdoors",
+      "source": "https://www.facebook.com/CaesarCreekStatePark/posts/pfbid0biJ1PZTCMmykERocXwRcSdurHCoUEvPzbDRvKH4MupEiMhE5CqVCEhGVynAbR4EYl",
+      "note": "Ohio’s regular deer gun hunting week. Hunter orange is required for all hunters and strongly recommended for anyone hiking or outdoors in the park. Before heading out, check the park’s hunting map for designated hunting areas, wear bright colors and stay on marked trails."
+    },
+    {
+      "title": "Bonus deer gun weekend at Caesar Creek State Park",
+      "dateISO": "2026-12-19T00:00:00-05:00",
+      "endISO": "2026-12-20T23:59:00-05:00",
+      "dateLabel": "Sat–Sun, Dec 19–20",
+      "venue": "Caesar Creek State Park, Waynesville",
+      "category": "Outdoors",
+      "source": "https://www.facebook.com/CaesarCreekStatePark/posts/pfbid0biJ1PZTCMmykERocXwRcSdurHCoUEvPzbDRvKH4MupEiMhE5CqVCEhGVynAbR4EYl",
+      "note": "Ohio’s bonus deer gun weekend. Hunter orange is required for all hunters and strongly recommended for anyone hiking or outdoors in the park. Before heading out, check the park’s hunting map for designated hunting areas, wear bright colors and stay on marked trails."
+    },
+    {
+      "title": "Deer muzzleloader season at Caesar Creek State Park",
+      "dateISO": "2027-01-02T00:00:00-05:00",
+      "endISO": "2027-01-05T23:59:00-05:00",
+      "dateLabel": "Sat, Jan 2 – Tue, Jan 5",
+      "venue": "Caesar Creek State Park, Waynesville",
+      "category": "Outdoors",
+      "source": "https://www.facebook.com/CaesarCreekStatePark/posts/pfbid0biJ1PZTCMmykERocXwRcSdurHCoUEvPzbDRvKH4MupEiMhE5CqVCEhGVynAbR4EYl",
+      "note": "Ohio’s deer muzzleloader season. Hunter orange is required for all hunters and strongly recommended for anyone hiking or outdoors in the park. Before heading out, check the park’s hunting map for designated hunting areas, wear bright colors and stay on marked trails."
     }
   ]
 }
