@@ -8,8 +8,9 @@ name: Daily video brief
 #
 # After storing it, the run lists the video in src/data/video-index.json and
 # pushes claude/daily and main (same pattern as the daily audio), which rebuilds
-# the site so /podcast.xml (Apple Podcasts), /facebook.xml (Zapier → Facebook)
-# and /video.xml (Zapier → YouTube) carry it, from the Nov. 29, 2026 edition on
+# the site so /podcast.xml (Apple Podcasts, and YouTube, which imports the
+# podcast feed), /facebook.xml (Zapier → Facebook) and /video.xml (a spare
+# video feed; nothing reads it) carry it, from the Nov. 29, 2026 edition on
 # (src/lib/video.js). Fail-safe: the brief, the email and the audio never wait
 # on it; a day with no recording is a quiet skip, and if no video is listed by
 # noon Eastern the feeds fall back to the MP3 and the graphic. See

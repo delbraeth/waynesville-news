@@ -66,11 +66,12 @@ description = the item's Description. An edition waits for its video (listed in
 none comes by noon Eastern it posts with the graphic as before. Breaking and feature items still use
 graphics. The logic is in `src/lib/video.js`.
 
-**YouTube.** `https://waynesville.news/video.xml` (built by `src/pages/video.xml.js`) carries one
-item per edition with a video, newest first: a YouTube-ready `<title>` (100 characters at most), a
-plain-text `<description>`, the MP4 in `<enclosure>` and the thumbnail. A second Zap (trigger: RSS
-by Zapier → New item in feed; action: YouTube → Upload Video, video = the enclosure URL, title and
-description from the item) uploads each new edition once.
+**YouTube.** YouTube gets the Daily Brief from `/podcast.xml` through YouTube's podcast RSS
+import, not from Zapier. Note (2026-11-30): that import posts audio over a still image (the
+episode's artwork), even though the feed carries the MP4, so the video itself doesn't reach
+YouTube this way. `https://waynesville.news/video.xml` (built by `src/pages/video.xml.js`) is a spare
+feed, one item per edition with a video, made for a Zapier → YouTube upload that isn't in use;
+nothing reads it.
 
 **Apple Podcasts.** `/podcast.xml` episodes from Nov. 29, 2026 on carry the MP4 (`video/mp4`)
 instead of the MP3, with the MP3 kept as a `podcast:alternateEnclosure`. Earlier episodes keep their

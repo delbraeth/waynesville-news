@@ -1,4 +1,6 @@
-// Video feed for the Zapier → YouTube Zap (see DEPLOY.md §6): one item per
+// Spare video feed (see DEPLOY.md §6). Nothing reads it: YouTube gets the
+// Daily Brief from /podcast.xml through its podcast RSS import (editor). It was
+// built for a Zapier → YouTube upload, which isn't in use. One item per
 // Daily Brief edition that has a video in src/data/video-index.json (from
 // VIDEO_FROM, Nov. 29, 2026, on), newest first. Zapier uploads each new item
 // once, the first time it sees it (guid = the brief URL), so an item only

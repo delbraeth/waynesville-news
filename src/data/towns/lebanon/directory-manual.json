@@ -657,6 +657,21 @@
       "phone": "513-228-0109",
       "about": "Mexican restaurant on North Broadway.",
       "source": "Address confirmed by the editor, 2026-11-30 (the chamber listing had the former 511 N. Broadway address); phone from the chamber listing"
+    },
+    {
+      "name": "Little Caesars",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Pizza",
+        "Fast food"
+      ],
+      "location": "731 Columbus Ave, Lebanon, OH 45036",
+      "website": "https://littlecaesars.com/en-us/store/9508",
+      "about": "Columbus Avenue location of the Little Caesars pizza chain.",
+      "source": "Address, phone and store page sent by the editor, 2026-12-01; https://littlecaesars.com/en-us/store/9508 (the chain's store page)",
+      "phone": "513-228-5111"
     }
   ]
 }

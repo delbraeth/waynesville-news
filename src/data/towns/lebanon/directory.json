@@ -1,6 +1,6 @@
 {
   "_note": "Local business directory. Built by scripts/import-chamber-pdf.mjs from the Lebanon Area Chamber of Commerce's public member directory (name, location, phone, website and chamber page, as published, from the member directory pages the editor saved as PDFs) plus hand-added listings in directory-manual.json. Contact names, emails and hours are deliberately not copied from the Chamber; an hours line appears only when the owner supplied it (hours + hoursChecked in directory-manual.json). Do not edit by hand — edit directory-manual.json and re-run `npm run refresh:directory -- --manual-only`; to refresh the chamber listings, save new PDFs and re-run scripts/import-chamber-pdf.mjs.",
-  "updated": "2026-11-30T23:12:39.885Z",
+  "updated": "2026-12-01T10:53:02.849Z",
   "sections": [
     {
       "id": "food",
@@ -3048,6 +3048,24 @@
       "about": "",
       "local": false,
       "from": "chamber"
+    },
+    {
+      "id": "manual-littlecaesars",
+      "name": "Little Caesars",
+      "location": "731 Columbus Ave, Lebanon, OH 45036",
+      "phone": "513-228-5111",
+      "sections": [
+        "food"
+      ],
+      "kinds": [
+        "Pizza",
+        "Fast food"
+      ],
+      "source": "Address, phone and store page sent by the editor, 2026-12-01; https://littlecaesars.com/en-us/store/9508 (the chain's store page)",
+      "website": "https://littlecaesars.com/en-us/store/9508",
+      "about": "Columbus Avenue location of the Little Caesars pizza chain.",
+      "local": true,
+      "from": "manual"
     },
     {
       "id": "chamber-4925457",
