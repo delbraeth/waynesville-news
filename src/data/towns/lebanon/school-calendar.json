@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon City Schools district calendar (public Google Calendar embedded at https://www.lebanonschools.org/district-calendars/). District's own titles. Built by scripts/fetch-school-calendar.mjs; dates the district hasn't entered yet come from school-calendar-manual.json in the town's data folder.",
-  "updated": "2026-11-30T07:30:46.103Z",
+  "updated": "2026-12-01T11:45:07.206Z",
   "source": "https://www.lebanonschools.org/district-calendars/",
   "items": [
     {

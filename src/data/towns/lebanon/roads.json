@@ -1,9 +1,24 @@
 {
-  "_note": "State-route work within 8 miles of Waynesville (ODOT OHGO; Restricted/Closed only, ODOT's own descriptions) plus Warren County Engineer closure releases starting within 21 days back / 14 ahead (countywide; title, start date, and the end date the release states; ended closures dropped).",
-  "updated": "",
-  "items": [],
+  "_note": "State-route work within 8 miles of Lebanon (ODOT OHGO; Restricted/Closed only, ODOT's own descriptions) plus Warren County Engineer closure releases starting within 21 days back / 14 ahead (countywide; title, start date, and the end date the release states; ended closures dropped).",
+  "updated": "2026-12-01T11:44:36.531Z",
+  "items": [
+    {
+      "source": "engineer",
+      "title": "McIntyre Rd Closed",
+      "startISO": "2026-11-30",
+      "link": "https://engineer.warrencountyohio.gov/doc/Information/NewsReleases/2026/20261130_McIntyre_Rd_Closed.pdf",
+      "endISO": "2026-12-04"
+    },
+    {
+      "source": "engineer",
+      "title": "2 Week Closure of Red Lion 5 Points Rd",
+      "startISO": "2026-11-30",
+      "link": "https://engineer.warrencountyohio.gov/doc/Information/NewsReleases/2026/20261130_2_Week_Closure_of_Red_Lion_5_Points_Rd.pdf",
+      "endISO": "2026-12-13"
+    }
+  ],
   "sources": {
-    "ohgo": "",
-    "engineer": ""
+    "ohgo": "api.ohgo.com (keyless)",
+    "engineer": "https://engineer.warrencountyohio.gov/Information/NewsReleases/Index"
   }
 }
