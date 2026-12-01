@@ -667,10 +667,11 @@
         "Pizza",
         "Fast food"
       ],
-      "location": "Columbus Ave., Lebanon, OH 45036",
-      "website": "https://littlecaesars.com",
+      "location": "731 Columbus Ave, Lebanon, OH 45036",
+      "website": "https://littlecaesars.com/en-us/store/9508",
       "about": "Columbus Avenue location of the Little Caesars pizza chain.",
-      "source": "On Columbus Avenue, confirmed by the editor, 2026-12-01 (the chain's store page couldn't be read here, so no street number or phone is listed)"
+      "source": "Address, phone and store page sent by the editor, 2026-12-01; https://littlecaesars.com/en-us/store/9508 (the chain's store page)",
+      "phone": "513-228-5111"
     }
   ]
 }
