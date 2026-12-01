@@ -434,6 +434,20 @@
       "category": "Outdoors",
       "source": "https://www.facebook.com/CaesarCreekStatePark/posts/pfbid0biJ1PZTCMmykERocXwRcSdurHCoUEvPzbDRvKH4MupEiMhE5CqVCEhGVynAbR4EYl",
       "note": "Ohio’s deer muzzleloader season. Hunter orange is required for all hunters and strongly recommended for anyone hiking or outdoors in the park. Before heading out, check the park’s hunting map for designated hunting areas, wear bright colors and stay on marked trails."
+    },
+    {
+      "title": "Waynesville Baseball & Softball: Spring 2027 registration",
+      "dateISO": "2026-12-01T00:00:00-05:00",
+      "endISO": "2027-02-05T23:59:00-05:00",
+      "dateLabel": "Dec 1 – Jan 29 (late registration Jan 30 – Feb 5)",
+      "venue": "Online (Waynesville Baseball Softball Association)",
+      "category": "Sports",
+      "source": "/images/events/2026-12-01-wbsa-spring-2027-registration.webp",
+      "note": "Registration is open for the Waynesville Baseball Softball Association's spring 2027 baseball and softball season, for ages 4 to 16. Regular registration runs through Jan. 29; late registration, Jan. 30 to Feb. 5, adds a $50 late fee. Sign up online; tap Details for the flyer.",
+      "registrationUrl": "https://wbsa.sites.playmetrics.com/competitive-programs-2-0",
+      "signup": {
+        "required": true
+      }
     }
   ]
 }
