@@ -1,17 +1,7 @@
 {
   "_note": "State-route work within 8 miles of Waynesville (ODOT OHGO; Restricted/Closed only, ODOT's own descriptions) plus Warren County Engineer closure releases starting within 21 days back / 14 ahead (countywide; title, start date, and the end date the release states; ended closures dropped).",
-  "updated": "2026-11-30T11:37:59.452Z",
+  "updated": "2026-12-01T11:38:24.815Z",
   "items": [
-    {
-      "source": "ohgo",
-      "route": "S.R. 73 Resurfacing and Turn Lane Addtiion",
-      "status": "Restricted",
-      "category": "Road Work - Planned",
-      "startISO": "2026-05-04",
-      "endISO": "2026-11-30",
-      "description": "Resurfacing S.R. 73, between Red Lion- Five Points Road and Harveysburg Road, as well as the installation of a left-turn lane on S.R. 73 at Old S.R. 73 near Waynesville. Traffic will be maintained in one lane in either direction with the use of flaggers and/or other traffic…",
-      "miles": 0.6
-    },
     {
       "source": "engineer",
       "title": "McIntyre Rd Closed",

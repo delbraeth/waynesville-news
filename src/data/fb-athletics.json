@@ -1,7 +1,14 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-11-30T11:36:56.757Z",
+  "updated": "2026-12-01T11:36:57.298Z",
   "items": [
+    {
+      "title": "Lady Spartans open up their season on the road TONIGHT at Massie! #SPARTANPRIDEGame 1! Varsity only!",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid03813iavVtMm4fWCamBoRXf6d5GSjM5K5f4jdCDQP2Pw59AQuM58Uiv3ryFX6LSayTl",
+      "date": "Mon, 30 Nov 2026 12:01:53 GMT",
+      "dateLabel": "Mon, Nov 30",
+      "excerpt": "Lady Spartans open up their season on the road TONIGHT at Massie! #SPARTANPRIDE Game 1! Varsity only!"
+    },
     {
       "title": "#SPARTANPRIDEChris Vogt has the game story at DaytonDailyNews.com. I drew a stepladder for the next kid in Waynesville’s...",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02nmMbYmCzcbCGi7hexwyMLDLrLKDBMoTY7iM83F3TtJMsUN2bd9H3aA6ezFZXTCdMl",
@@ -50,13 +57,6 @@
       "date": "Thu, 26 Nov 2026 15:14:16 GMT",
       "dateLabel": "Thu, Nov 26",
       "excerpt": "#SPARTANPRIDE A special thanks to University of Dayton Athletics for allowing us to use their indoor facility for our practice this morning!"
-    },
-    {
-      "title": "#SPARTANPRIDEThere have been plenty of flashing lights over at Waynesville High School recently. I’m grateful for the op...",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02cUQrqGuadMY5vknTZom564YwzNVACX8yDcJNSR8zkVuijCqWh2YEAzEs11BjhfL3l",
-      "date": "Thu, 26 Nov 2026 13:50:54 GMT",
-      "dateLabel": "Thu, Nov 26",
-      "excerpt": "#SPARTANPRIDE There have been plenty of flashing lights over at Waynesville High School recently. I’m grateful for the opportunity to photograph the media days for the boys and girls basketball programs and can’t wait to get to work on more projects ahead. Go Spartans! #spartanpride…"
     }
   ]
 }
