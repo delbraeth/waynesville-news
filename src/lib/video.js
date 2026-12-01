@@ -1,7 +1,8 @@
 // Daily video briefs in the feeds (editor, 2026-11-28): starting with the
-// Nov. 29, 2026 edition, /podcast.xml (Apple Podcasts), /facebook.xml (the
-// Zapier → Facebook Zap) and /video.xml (the Zapier → YouTube Zap) carry the
-// day's video instead of the MP3 or header graphic.
+// Nov. 29, 2026 edition, /podcast.xml (Apple Podcasts, and YouTube, which
+// imports the podcast feed), /facebook.xml (the Zapier → Facebook Zap) and
+// /video.xml (a spare video feed; nothing reads it) carry the day's video
+// instead of the MP3 or header graphic.
 //
 // The video is rendered about 10 minutes after the audio and listed in
 // src/data/video-index.json by the Daily video brief workflow, which pushes

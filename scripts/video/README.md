@@ -8,9 +8,10 @@ Cloudflare R2 at `https://audio.waynesville.news/video/<date>.mp4` (and
 attaches them to the run as a 14-day download, `video-<date>`. It then lists
 the video in `src/data/video-index.json` and pushes `claude/daily` and `main`,
 so the site rebuilds and, from the Nov. 29, 2026 edition on, `/podcast.xml`
-(Apple Podcasts), `/facebook.xml` (Zapier → Facebook) and `/video.xml`
-(Zapier → YouTube) carry the video (see `src/lib/video.js` and DEPLOY.md §6).
-Nothing here posts anywhere directly; the Zaps and Apple pick up the feeds.
+(Apple Podcasts, and YouTube, which imports the podcast feed), `/facebook.xml`
+(Zapier → Facebook) and `/video.xml` (a spare video feed; nothing reads it)
+carry the video (see `src/lib/video.js` and DEPLOY.md §6). Nothing here posts
+anywhere directly; the Facebook Zap, Apple and YouTube pick up the feeds.
 
 To render a day by hand: Actions → Daily video brief → Run workflow, with a date.
 

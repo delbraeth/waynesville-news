@@ -122,10 +122,10 @@ Dec. 21–Jan. 5.
   - Email sign-up open.
   - Facebook Zap on.
 - **Jan. 2–9:**
-  - Submit the podcast to Apple. Set up the YouTube Zap. Note (Nov. 30):
-    YouTube's podcast-feed import posts audio over a still image, even when
-    the feed carries the MP4, so real video on YouTube needs a direct
-    upload (the Zap on /video.xml, or an upload step in the workflow).
+  - Submit the podcast to Apple, and add Lebanon's podcast feed to YouTube
+    (YouTube takes the Daily Brief through its podcast RSS import, as for
+    Waynesville). Note (Nov. 30): that import posts audio over a still
+    image, even when the feed carries the MP4.
   - Add What We Do Wednesday and the seasonal features.
 
 ## Decisions needed from the editor (by Dec. 2)
