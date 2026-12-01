@@ -1,7 +1,7 @@
 name: Daily audio brief
 # The town is in the run name, so workflows that follow this one (Daily video
 # brief) can tell a Waynesville recording from another town's.
-run-name: Daily audio brief (${{ inputs.town || 'waynesville' }})
+run-name: Daily audio brief (${{ inputs.town || 'waynesville' }})${{ inputs.dry_run && ' dry run' || '' }}
 
 # Records today's Daily Brief with the ElevenLabs "Waynesville News" voice
 # after the edition is promoted to main, then publishes the MP3 and lists it in
@@ -20,6 +20,14 @@ run-name: Daily audio brief (${{ inputs.town || 'waynesville' }})
 # go under lebanon/audio/ in R2 (Waynesville's stay under audio/) and are
 # listed in src/data/towns/lebanon/audio-index.json. Lebanon gets its own
 # automatic trigger when its daily publishing goes live.
+#
+# Dry run (by hand, towns other than Waynesville): reads the town's dry-run
+# branch claude/<town>-daily instead of main, records the brief even though it
+# is unpublished and the town's audio.json still has enabled: false, and keeps
+# the MP3 only as a run artifact (7 days). Nothing is uploaded to R2, no audio
+# index is written, and nothing is pushed to claude/daily or main, so no Listen
+# player or podcast episode appears. The run name ends "(<town>) dry run"; the
+# Daily video brief already skips runs whose name contains "(lebanon)".
 #
 # Requires ELEVENLABS_API_KEY. Optional: R2_ACCOUNT_ID, R2_ACCESS_KEY_ID,
 # R2_SECRET_ACCESS_KEY, R2_BUCKET, R2_PUBLIC_URL (e.g. https://audio.waynesville.news).
@@ -42,6 +50,10 @@ on:
         type: choice
         options: ["waynesville", "lebanon"]
         default: "waynesville"
+      dry_run:
+        description: "Dry run: record the unpublished draft on claude/<town>-daily, keep the MP3 as a run artifact only (not for Waynesville)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -53,15 +65,21 @@ concurrency:
 env:
   # The automatic trigger has no inputs, so it records Waynesville.
   TOWN: ${{ inputs.town || 'waynesville' }}
+  DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
 
 jobs:
   record:
     if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
+      - name: Dry runs are for towns that aren't live yet
+        if: inputs.dry_run && (inputs.town || 'waynesville') == 'waynesville'
+        run: |
+          echo "::error::Dry run is only for towns with a claude/<town>-daily branch, not Waynesville."
+          exit 1
       - uses: actions/checkout@v5
         with:
-          ref: main
+          ref: ${{ inputs.dry_run && format('claude/{0}-daily', inputs.town) || 'main' }}
           fetch-depth: 0
       - uses: actions/setup-node@v5
         with:
@@ -73,7 +91,21 @@ jobs:
         env:
           DATE: ${{ inputs.date }}
           FORCE: ${{ inputs.force && '1' || '' }}
-        run: node scripts/audio-preflight.mjs
+        # A dry run checks only that the draft exists: the dry-run branch may
+        # carry an older preflight script, and the draft is unpublished and the
+        # town's audio not yet enabled by design.
+        run: |
+          if [ -z "$DRY_RUN" ]; then node scripts/audio-preflight.mjs; exit 0; fi
+          D="${DATE:-$(TZ=America/New_York date +%F)}"
+          echo "date=$D" >> "$GITHUB_OUTPUT"
+          F="src/content/towns/$TOWN/briefs/$D.md"
+          if [ -f "$F" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+            echo "audio: recording $D (dry run: unpublished draft on claude/$TOWN-daily, artifact only)"
+          else
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            echo "audio: skip — no draft $F on claude/$TOWN-daily"
+          fi
       - name: Require the ElevenLabs key
         if: steps.pre.outputs.go == 'true'
         env:
@@ -97,10 +129,16 @@ jobs:
         if: steps.rec.outputs.made == 'true'
         uses: actions/upload-artifact@v4
         with:
-          name: audio-${{ steps.pre.outputs.date }}
+          name: ${{ inputs.dry_run && format('dry-run-{0}-', inputs.town) || '' }}audio-${{ steps.pre.outputs.date }}
           path: ${{ runner.temp }}/audio/
+          # 0 = the repository's default retention (unchanged for live runs).
+          retention-days: ${{ inputs.dry_run && 7 || 0 }}
+      - name: Dry run done
+        if: steps.rec.outputs.made == 'true' && inputs.dry_run
+        run: |
+          echo "Dry run: the MP3 is in this run's artifacts only. Nothing uploaded, listed or pushed."
       - name: Publish and list it
-        if: steps.rec.outputs.made == 'true'
+        if: steps.rec.outputs.made == 'true' && !inputs.dry_run
         env:
           DATE: ${{ steps.pre.outputs.date }}
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
@@ -129,7 +167,7 @@ jobs:
           echo "ADD=$ADD" >> "$GITHUB_ENV"
           echo "audio url: $URL"
       - name: Commit on claude/daily and main
-        if: steps.rec.outputs.made == 'true'
+        if: steps.rec.outputs.made == 'true' && !inputs.dry_run
         env:
           DATE: ${{ steps.pre.outputs.date }}
         run: |
