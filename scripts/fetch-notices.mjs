@@ -76,6 +76,25 @@ async function revize(src) {
     .filter((i) => i.dateISO && i.dateISO >= cutoff);
 }
 
+// Revize "zbuilder" city sites (lebanonohio.gov since its Nov. 30, 2026
+// rebuild): the news page fills in from a JSON feed,
+// _includes_/published/news_list.json, keyed by id: { date: "Oct 30, 2026",
+// title, brief, link: "/articles/...php", options.category_name }. Items the
+// city files under "Archive" are skipped.
+async function revizeJson(src) {
+  const data = JSON.parse(await getText(src.url));
+  const rows = Array.isArray(data) ? data : Object.values(data ?? {});
+  if (rows.length === 0) throw new Error(`${src.issuer} news feed was empty — parse failed, not a quiet month`);
+  return rows
+    .filter((r) => !(r.options?.category_name ?? []).some((c) => /archive/i.test(c)))
+    .map((r) => {
+      const m = String(r.date ?? "").trim().toUpperCase().match(/^([A-Z]{3})[A-Z]*\.?\s+(\d{1,2}),\s*(\d{4})$/);
+      const dateISO = m && MONTHS[m[1]] ? `${m[3]}-${String(MONTHS[m[1]]).padStart(2, "0")}-${m[2].padStart(2, "0")}` : null;
+      return { source: src.key, issuer: src.issuer, title: decode(r.title), dateISO, summary: clip(decode(r.brief)), link: cleanLink(new URL(r.link ?? "", src.site ?? src.url).toString()) };
+    })
+    .filter((i) => i.title && i.dateISO && i.dateISO >= cutoff);
+}
+
 async function wordpress(src) {
   const posts = JSON.parse(await getText(src.url));
   if (!Array.isArray(posts)) throw new Error("township posts response was not a list");
@@ -94,7 +113,7 @@ async function wordpress(src) {
 const write = (data, note) =>
   writeFile(OUT, JSON.stringify({ _note: note, updated: new Date().toISOString(), ...data }, null, 2) + "\n");
 
-const READERS = { villageCms, revize, wordpress };
+const READERS = { villageCms, revize, revizeJson, wordpress };
 
 async function main() {
   if (!SOURCES.length) throw new Error(`no notices sources in ${town.name}'s town.json`);

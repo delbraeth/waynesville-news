@@ -172,10 +172,15 @@ const cityMeeting = nextCityMeeting(now);
 const cityDocLine = (() => {
   if (!cityMeetings.length) return null;
   const day = (m) => m.dateLabel.replace(/, \d{4}$/, "");
+  // Work sessions are listed too (since the city's Nov. 30, 2026 site rebuild); label them.
+  const ws = (m) => (/work session/i.test(m.kind ?? "") ? "work session " : "");
   const latest = cityMeetings[0];
-  const parts = latest.docs.filter((d) => !/minutes/i.test(d.label)).map((d) => `[${d.label.toLowerCase()}, ${day(latest)}](${d.link})`);
+  const parts = latest.docs.filter((d) => !/minutes/i.test(d.label)).map((d) => `[${ws(latest)}${d.label.toLowerCase()}, ${day(latest)}](${d.link})`);
+  // The latest regular meeting's agenda too, when a work session is newer.
+  const regular = ws(latest) ? cityMeetings.find((m) => !ws(m)) : null;
+  if (regular) parts.push(...regular.docs.filter((d) => /agenda/i.test(d.label)).map((d) => `[${d.label.toLowerCase()}, ${day(regular)}](${d.link})`));
   const withMinutes = cityMeetings.find((m) => m.docs.some((d) => /minutes/i.test(d.label)));
-  if (withMinutes) parts.push(...withMinutes.docs.filter((d) => /minutes/i.test(d.label)).map((d) => `[minutes, ${day(withMinutes)}](${d.link})`));
+  if (withMinutes) parts.push(...withMinutes.docs.filter((d) => /minutes/i.test(d.label)).map((d) => `[${ws(withMinutes)}minutes, ${day(withMinutes)}](${d.link})`));
   return parts.length ? `Latest posted by ${GOV.city.council}: ${parts.join(" · ")}.` : null;
 })();
 const cityMeetingLine = cityMeeting

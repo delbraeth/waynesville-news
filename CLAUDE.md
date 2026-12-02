@@ -38,3 +38,4 @@ The video makes one slide per paragraph and shows the brief's own text while the
 - Quality first. A run that finished isn't done: read, watch or listen to what goes out (brief, email, audio, video) and fix it, or hold it and say why, before calling it done. Say plainly what you couldn't test.
 - Facts only, each one verified on the organization's own page or a source the editor sends. Never invent details.
 - Never name private individuals or children. Use only public organizational contacts.
+- Public officials and public figures are fine to name (editor, 2026-12-02): elected and appointed officials, city, county, township and school staff in their public roles, and people a public body or a source the editor sends names in a public context, such as someone a council is honoring. Use names as the source gives them. Don't trim newsworthy details out of caution; leave out only what the privacy rules here exclude.
