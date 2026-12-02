@@ -1,4 +1,12 @@
 {
   "_note": "Daily video briefs stored on R2, written by .github/workflows/daily-video.yml after each upload (one entry per brief date: url of the MP4, thumb = its JPG thumbnail, bytes, seconds, stored = ISO time). Read by src/lib/video.js for /podcast.xml, /facebook.xml and /video.xml. Do not hand-edit except to remove a bad entry.",
-  "items": {}
+  "items": {
+    "2026-12-02": {
+      "url": "https://audio.waynesville.news/lebanon/video/2026-12-02.mp4?v=20261202234728",
+      "thumb": "https://audio.waynesville.news/lebanon/video/2026-12-02.jpg?v=20261202234728",
+      "bytes": 43741472,
+      "seconds": 241,
+      "stored": "2026-12-02T23:47:28.922Z"
+    }
+  }
 }
