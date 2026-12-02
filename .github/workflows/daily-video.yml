@@ -1,4 +1,5 @@
 name: Daily video brief
+run-name: Daily video brief (${{ inputs.town || (contains(github.event.workflow_run.display_title, '(lebanon)') && 'lebanon') || 'waynesville' }})
 
 # Renders today's Daily Brief episode as an animated 1080p video after the
 # daily audio is recorded. The MP4 and thumbnail are stored on Cloudflare R2
@@ -25,6 +26,11 @@ on:
         description: "Brief date to render (YYYY-MM-DD). Blank = today (Eastern)."
         required: false
         default: ""
+      town:
+        description: "Town to render"
+        type: choice
+        options: ["waynesville", "lebanon"]
+        default: "waynesville"
 
 permissions:
   contents: write # commits src/data/video-index.json
@@ -38,9 +44,13 @@ jobs:
   render:
     # Video is Waynesville-only for now: skip when the audio run that triggered
     # this was another town's (its run name ends "(lebanon)", etc.).
-    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && !contains(github.event.workflow_run.display_title, '(lebanon)'))
+    # Every town's published audio brief gets a video (Lebanon added 2026-12-02);
+    # audio dry runs don't.
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && !contains(github.event.workflow_run.display_title, 'dry run'))
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    env:
+      TOWN: ${{ inputs.town || (contains(github.event.workflow_run.display_title, '(lebanon)') && 'lebanon') || 'waynesville' }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -96,24 +106,26 @@ jobs:
           R2_PUBLIC_URL: ${{ secrets.R2_PUBLIC_URL }}
         run: |
           set -euo pipefail
-          MP4="video-out/waynesville-brief-$DATE.mp4"
+          MP4="video-out/$TOWN-brief-$DATE.mp4"
+          # Waynesville keeps the original video/ folder; other towns get their own.
+          if [ "$TOWN" = "waynesville" ]; then KEY="video/$DATE"; else KEY="$TOWN/video/$DATE"; fi
           if [ ! -f "$MP4" ]; then echo "no video for $DATE; nothing to store"; exit 0; fi
           if [ -z "$R2_ACCOUNT_ID" ] || [ -z "$AWS_ACCESS_KEY_ID" ] || [ -z "$R2_BUCKET" ]; then
             echo "::warning::R2 secrets not set; the video is only in this run's artifacts"; exit 0
           fi
           EP="https://$R2_ACCOUNT_ID.r2.cloudflarestorage.com"
-          aws s3 cp "$MP4" "s3://$R2_BUCKET/video/$DATE.mp4" --endpoint-url "$EP" --content-type video/mp4 --region auto
+          aws s3 cp "$MP4" "s3://$R2_BUCKET/$KEY.mp4" --endpoint-url "$EP" --content-type video/mp4 --region auto
           if [ -f "video-out/thumbnail-$DATE.jpg" ]; then
-            aws s3 cp "video-out/thumbnail-$DATE.jpg" "s3://$R2_BUCKET/video/$DATE.jpg" --endpoint-url "$EP" --content-type image/jpeg --region auto
+            aws s3 cp "video-out/thumbnail-$DATE.jpg" "s3://$R2_BUCKET/$KEY.jpg" --endpoint-url "$EP" --content-type image/jpeg --region auto
           fi
-          echo "stored: ${R2_PUBLIC_URL%/}/video/$DATE.mp4" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "stored: ${R2_PUBLIC_URL%/}/$KEY.mp4" | tee -a "$GITHUB_STEP_SUMMARY"
           if [ -z "$R2_PUBLIC_URL" ]; then echo "::warning::R2_PUBLIC_URL not set; not listing the video"; exit 0; fi
           # ?v= changes on every render, so a re-render isn't masked by a copy
           # a podcast app or Zapier already fetched under the old URL.
           V="$(date -u +%Y%m%d%H%M%S)"
           {
-            echo "VIDEO_URL=${R2_PUBLIC_URL%/}/video/$DATE.mp4?v=$V"
-            if [ -f "video-out/thumbnail-$DATE.jpg" ]; then echo "VIDEO_THUMB=${R2_PUBLIC_URL%/}/video/$DATE.jpg?v=$V"; fi
+            echo "VIDEO_URL=${R2_PUBLIC_URL%/}/$KEY.mp4?v=$V"
+            if [ -f "video-out/thumbnail-$DATE.jpg" ]; then echo "VIDEO_THUMB=${R2_PUBLIC_URL%/}/$KEY.jpg?v=$V"; fi
             echo "VIDEO_BYTES=$(stat -c %s "$MP4")"
             echo "VIDEO_SECONDS=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$MP4" | awk '{printf "%d", $1 + 0.5}')"
           } >> "$GITHUB_ENV"
@@ -137,14 +149,15 @@ jobs:
               git merge --no-edit -m "Merge main into claude/daily" origin/main
             fi
             node -e '
-              const fs = require("fs"); const p = "src/data/video-index.json";
+              const fs = require("fs"); const p = process.env.TOWN === "waynesville" ? "src/data/video-index.json" : `src/data/towns/${process.env.TOWN}/video-index.json`;
               const ix = fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : { items: {} };
               ix.items = ix.items || {};
               const e = process.env;
               ix.items[e.DATE] = { url: e.VIDEO_URL, ...(e.VIDEO_THUMB ? { thumb: e.VIDEO_THUMB } : {}), bytes: Number(e.VIDEO_BYTES), seconds: Number(e.VIDEO_SECONDS), stored: new Date().toISOString() };
               fs.writeFileSync(p, JSON.stringify(ix, null, 2) + "\n");'
-            git add src/data/video-index.json
-            git diff --cached --quiet || git commit -m "video: list $DATE brief"
+            if [ "$TOWN" = "waynesville" ]; then IDX="src/data/video-index.json"; MSG="video: list $DATE brief"; else IDX="src/data/towns/$TOWN/video-index.json"; MSG="video ($TOWN): list $DATE brief"; fi
+            git add "$IDX"
+            git diff --cached --quiet || git commit -m "$MSG"
             if git push origin HEAD:claude/daily; then ok=1; break; fi
             echo "push attempt $attempt failed, retrying..." && sleep 5
           done

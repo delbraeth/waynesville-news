@@ -22,7 +22,16 @@
 import fs from "node:fs";
 import path from "node:path";
 import { buildMap, workZoneLines, drivingRoute } from "./maps.mjs";
-import town, { dataFilePath, contentFilePath } from "../lib/town.mjs";
+import town, { TOWN_ID, dataFilePath, contentFilePath } from "../lib/town.mjs";
+// Town names for the slides (Waynesville, Lebanon, ...): site name, web address
+// and how the narrator says it (audio.json spokenSite).
+const SITE = town.siteName ?? `${town.name} News`;
+const DOMAIN = town.domain ?? "waynesville.news";
+const SPOKEN = (() => { try { return JSON.parse(fs.readFileSync(dataFilePath("audio.json"), "utf8")).spokenSite; } catch { return null; } })() || DOMAIN.replace(/\./g, " dot ");
+const spokenLink = (text, end) => {
+  const m = new RegExp(`${SPOKEN.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?: slash ([a-z ]+?))?${end}`, "i").exec(text);
+  return m ? `${DOMAIN}${m[1] ? "/" + m[1].trim().replace(/\s+/g, "-") : ""}` : "";
+};
 const reEsc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
 const read = (p) => JSON.parse(fs.readFileSync(p, "utf8"));
@@ -62,7 +71,7 @@ function narrative(md, heading) {
     .join(" ");
 }
 function leads(md) {
-  return section(md, "This morning in Waynesville")
+  return section(md, `This morning in ${town.name}`)
     .split("\n")
     .filter((l) => /^\d+\.\s/.test(l))
     .map((l) => {
@@ -72,6 +81,7 @@ function leads(md) {
 }
 
 const STOP = new Set(["about","after","again","their","there","these","those","which","while","where","would","could","should","waynesville","today","tonight","morning","friday","monday","tuesday","wednesday","thursday","saturday","sunday","through","until","before","other","first","second","third","around","every","since","under"]);
+STOP.add(String(town.name ?? "").toLowerCase());
 const SPORTS = new RegExp(`\\b(football|soccer|volleyball|basketball|wrestling|swim|cheer|${reEsc(town.schools.mascot)}|playoff|semifinal|state title|varsity)\\b`, "i");
 // A paragraph that opens with one of these is that section, never a lead.
 const OPENERS = [[/^(And |Also,? )?(in schools|at school)/i, "schools"], [/^(And |Also,? )?(in local government|at the (county|village|township))/i, "government"], [/^(And |Also,? )?on the roads/i, "roads"], [/^(And |Also,? )?(around town|around the area|looking ahead|nearby)/i, "around"]];
@@ -84,7 +94,7 @@ const kindOf = (p, i, n) => {
   if (i === 0) return "open";
   if (i === n - 1 && /That's your brief/i.test(p)) return "signoff";
   if (/is supported by/i.test(p)) return "sponsor";
-  if (/^Also from Waynesville News/i.test(p)) return "stories";
+  if (new RegExp(`^Also from ${SITE}`, "i").test(p)) return "stories";
   if (/^This week's What We Do Wednesday\b/i.test(first)) return "wwd";
   for (const [re, k] of OPENERS) if (re.test(first)) return k;
   if (WEATHER.test(first)) return "weather";
@@ -113,7 +123,8 @@ function weatherIcon(cond, big) {
 }
 
 const kicker = (text, r) => `<div class="kicker it" data-r="${r}">${esc(text)}</div>`;
-const helmet = '<img class="mark-h" src="spartans-helmet.svg" alt="">';
+// The Spartans helmet is Waynesville's; other towns have no mark yet.
+const helmet = TOWN_ID === "waynesville" ? '<img class="mark-h" src="spartans-helmet.svg" alt="">' : "";
 // Editor-made graphic for a date (src/data/video-graphics.json), or null.
 export function graphicFor(root, date) {
   const f = dataFilePath("video-graphics.json");
@@ -285,7 +296,7 @@ export async function buildSlides({ root, date, paras, sents, tilesDir }) {
       cls = "open";
       const bite = ps.slice(1).filter((s) => !/^It's \w+day/.test(s)).join(" ");
       html = `<div class="center"><div class="kicker it" data-r="-1">${esc(new Date(date + "T12:00:00Z").toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }))}</div>
-        <div class="h it" data-r="-1">Good morning,<br>Waynesville.</div>${bite ? `<div class="badge it" data-r="${s0 + Math.min(m - 1, 2)}">${esc(bite)}</div>` : ""}</div>`;
+        <div class="h it" data-r="-1">Good morning,<br>${esc(town.name)}.</div>${bite ? `<div class="badge it" data-r="${s0 + Math.min(m - 1, 2)}">${esc(bite)}</div>` : ""}</div>`;
     } else if (kind === "weather") {
       const days = [{ d: weather.periodName || "Today", hi: weather.highF ?? weather.tempF, lo: weather.lowF, c: weather.condition, today: true }, ...(weather.outlook ?? []).slice(0, 3).map((o) => ({ d: o.dayLabel, hi: o.highF, lo: o.lowF, c: o.condition }))];
       // Build day by day: today with the opening line, each later day when the
@@ -316,7 +327,7 @@ export async function buildSlides({ root, date, paras, sents, tilesDir }) {
       const leadNo = ++leadCount;
       const text = `${lead.title}. ${lead.body}`;
       const sports = SPORTS.test(lead.title) || SPORTS.test(ps[0] + " " + (ps[1] ?? ""));
-      const txt = `${kicker(leadNo === 1 ? "The top story" : "This morning in Waynesville", s0)}<div class="h md it" data-r="${s0}">${sports ? helmet : ""}${esc(lead.title)}</div>${rowsHtml(pick(sentences(lead.body)), s0, m)}`;
+      const txt = `${kicker(leadNo === 1 ? "The top story" : `This morning in ${town.name}`, s0)}<div class="h md it" data-r="${s0}">${sports ? helmet : ""}${esc(lead.title)}</div>${rowsHtml(pick(sentences(lead.body)), s0, m)}`;
       // a work zone only when that road is what the story is about (headline or opening line),
       // not when it's a side mention like a detour
       // the day's editor graphic replaces the map on the first sports lead it fits
@@ -344,9 +355,8 @@ export async function buildSlides({ root, date, paras, sents, tilesDir }) {
         .filter((l) => l && !/^<!--|TODO/.test(l)).join(" ");
       const name = /\*\*([^*]+)\*\*/.exec(sec)?.[1]?.trim() ?? "";
       const body = plain(sec);
-      const url = /waynesville dot news(?: slash ([a-z ]+?))?[.,!]?$/i.exec(p.trim());
-      const link = url ? `waynesville.news${url[1] ? "/" + url[1].trim().replace(/\s+/g, "-") : ""}` : "";
-      html = `${kicker("What We Do Wednesday", s0)}<div class="h md it" data-r="${s0}">${esc(name || "From Waynesville News")}</div>${rowsHtml(pick(body ? sentences(body) : ps.slice(1)), s0, m)}${link ? `<div class="badge it" data-r="${s0 + m - 1}">${esc(link)}</div>` : ""}`;
+      const link = spokenLink(p.trim(), "[.,!]?$");
+      html = `${kicker("What We Do Wednesday", s0)}<div class="h md it" data-r="${s0}">${esc(name || `From ${SITE}`)}</div>${rowsHtml(pick(body ? sentences(body) : ps.slice(1)), s0, m)}${link ? `<div class="badge it" data-r="${s0 + m - 1}">${esc(link)}</div>` : ""}`;
     } else if (kind === "sponsor") {
       cls = "sponsor";
       const sp = supporters.find((s) => p.includes(s.name));
@@ -363,20 +373,19 @@ export async function buildSlides({ root, date, paras, sents, tilesDir }) {
       const site = sp?.website ? sp.website.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "") : "";
       const contact = [sp?.phone, site].filter(Boolean).join("  ·  ");
       html = `<div class="center">${logo}<div class="kicker it" data-r="${s0}">Today’s Daily Brief is supported by</div><div class="h it" data-r="${s0}" data-o=".15">${esc(sp?.name ?? "")}</div>
-        ${sp?.what ? `<div class="sub it" data-r="${s0}" data-o=".35">${esc(sp.what)}</div>` : ""}${contact ? `<div class="badge it" data-r="${s0 + m - 1}">${esc(contact)}</div>` : `<div class="badge ghost it" data-r="${s0 + m - 1}">waynesville.news/supporters</div>`}</div>`;
+        ${sp?.what ? `<div class="sub it" data-r="${s0}" data-o=".35">${esc(sp.what)}</div>` : ""}${contact ? `<div class="badge it" data-r="${s0 + m - 1}">${esc(contact)}</div>` : `<div class="badge ghost it" data-r="${s0 + m - 1}">${esc(DOMAIN)}/supporters</div>`}</div>`;
     } else if (kind === "signoff") {
       cls = "open";
-      html = `<div class="center"><div class="kicker it" data-r="${s0}">That’s your brief</div><div class="h it" data-r="${s0}">Waynesville News</div>
-        <div class="sub it" data-r="${s0 + Math.min(1, m - 1)}">The full edition, with links to every source</div><div class="badge it" data-r="${s0 + m - 1}" data-o=".5">waynesville.news</div></div>`;
+      html = `<div class="center"><div class="kicker it" data-r="${s0}">That’s your brief</div><div class="h it" data-r="${s0}">${esc(SITE)}</div>
+        <div class="sub it" data-r="${s0 + Math.min(1, m - 1)}">The full edition, with links to every source</div><div class="badge it" data-r="${s0 + m - 1}" data-o=".5">${esc(DOMAIN)}</div></div>`;
     } else {
       // house spot, flagged stories, or anything unmatched: show the paragraph's own words
       cls = "sponsor";
-      const url = /waynesville dot news(?: slash ([a-z ]+?))?[.,]/i.exec(p);
-      const link = url ? `waynesville.news${url[1] ? "/" + url[1].trim().replace(/\s+/g, "-") : ""}` : "";
-      const head = ps[0].length <= 70 ? ps[0] : "From Waynesville News";
+      const link = spokenLink(p, "[.,]");
+      const head = ps[0].length <= 70 ? ps[0] : `From ${SITE}`;
       const sub = ps[0].length <= 70 ? ps.slice(1, 2).join(" ") : ps[0];
-      html = `<div class="center"><div class="kicker it" data-r="${s0}">${kind === "stories" ? "Also from Waynesville News" : "Waynesville News"}</div>
-        <div class="h md it" data-r="${s0}">${esc(head)}</div>${sub && !/waynesville dot news/i.test(sub) ? `<div class="sub it" data-r="${s0 + Math.min(1, m - 1)}">${esc(sub)}</div>` : ""}
+      html = `<div class="center"><div class="kicker it" data-r="${s0}">${kind === "stories" ? `Also from ${esc(SITE)}` : esc(SITE)}</div>
+        <div class="h md it" data-r="${s0}">${esc(head)}</div>${sub && !new RegExp(SPOKEN, "i").test(sub) ? `<div class="sub it" data-r="${s0 + Math.min(1, m - 1)}">${esc(sub)}</div>` : ""}
         ${link ? `<div class="badge it" data-r="${s0 + Math.min(1, m - 1)}">${esc(link)}</div>` : ""}</div>`;
     }
     segs.push({ from: pi === 0 ? -1 : s0, cls, kind, html, pi, lead: leadK, zone, roadNums });

@@ -6,7 +6,7 @@
 // exact spoken script with make-audio --script-only; get word timings
 // (timings.py, faster-whisper); build the slides from the brief and data
 // (slides.mjs); step through the episode with Playwright and pipe frames into
-// ffmpeg. Writes <out>/waynesville-brief-<date>.mp4 plus slides.json and a
+// ffmpeg. Writes <out>/<town>-brief-<date>.mp4 plus slides.json and a
 // thumbnail. Uploads nothing and changes nothing in the repo except new
 // cached map tiles in scripts/video/tiles.
 //
@@ -18,7 +18,7 @@ import { execFileSync, spawn } from "node:child_process";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import { buildSlides } from "./slides.mjs";
-import { dataFilePath, contentFilePath } from "../lib/town.mjs";
+import town, { TOWN_ID, dataFilePath, contentFilePath } from "../lib/town.mjs";
 
 const require = createRequire(import.meta.url);
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -37,7 +37,7 @@ if (!rec?.url) { console.log(`SKIP: no recording listed for ${date}`); process.e
 if (!fs.existsSync(contentFilePath(`briefs/${date}.md`))) { console.log(`SKIP: no brief for ${date}`); process.exit(0); }
 
 // 1. audio
-const url = rec.url.startsWith("http") ? rec.url : `https://waynesville.news${rec.url}`;
+const url = rec.url.startsWith("http") ? rec.url : `https://${town.domain ?? "waynesville.news"}${rec.url}`;
 const mp3 = path.join(work, "episode.mp3");
 const res = await fetch(url);
 if (!res.ok) throw new Error(`download ${url}: HTTP ${res.status}`);
@@ -88,7 +88,8 @@ fs.writeFileSync(path.join(outDir, `slides-${date}.json`), JSON.stringify(segs.m
 // 5. page: the template plus links to fonts, tiles and the helmet mark
 const page = path.join(work, "page");
 fs.mkdirSync(page);
-fs.copyFileSync(path.join(HERE, "frame.html"), path.join(page, "frame.html"));
+// The masthead names the town's site.
+fs.writeFileSync(path.join(page, "frame.html"), fs.readFileSync(path.join(HERE, "frame.html"), "utf8").replace('<div class="name">Waynesville News</div>', `<div class="name">${town.siteName ?? "Waynesville News"}</div>`));
 fs.copyFileSync(path.join(HERE, "spartans-helmet.svg"), path.join(page, "spartans-helmet.svg"));
 if (graphic) fs.copyFileSync(path.join(ROOT, "public", graphic.image), path.join(page, "graphic.webp"));
 for (const w of warnings) console.log(`::warning::${w}`);
@@ -134,7 +135,7 @@ const leadSent = lead ? sents[lead.from] : null;
 await tab.evaluate((t) => window.render(t), leadSent ? Math.min(leadSent.end + 4, duration - 1) : 12);
 await tab.screenshot({ path: path.join(outDir, `thumbnail-${date}.jpg`), type: "jpeg", quality: 90 });
 
-const out = path.join(outDir, `waynesville-brief-${date}.mp4`);
+const out = path.join(outDir, `${TOWN_ID}-brief-${date}.mp4`);
 const ff = spawn("ffmpeg", ["-y", "-v", "error", "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "mjpeg", "-i", "-", "-i", mp3,
   "-c:v", "libx264", "-preset", "medium", "-crf", "23", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-shortest", "-movflags", "+faststart", out],
   { stdio: ["pipe", "inherit", "inherit"] });
