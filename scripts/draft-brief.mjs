@@ -292,6 +292,18 @@ const clip = (text = "", words = 25) => {
 // Facebook post text can carry raw links (e.g. a Smore newsletter URL, which
 // the privacy gate rejects). Each item already links its post, so drop them.
 const noUrls = (s = "") => String(s).replace(/🔗\s*/gu, "").replace(/\bhttps?:\/\/\S+/gi, "").replace(/\s{2,}/g, " ").trim();
+// A Facebook post whose only text is a link (e.g. a shared newsletter URL)
+// renders as an empty "— (post)" line once URLs are stripped; skip it.
+const hasText = (p) => /[\p{L}\p{N}]/u.test(noUrls(`${p.title ?? ""} ${p.excerpt ?? ""}`));
+fbAthletics = fbAthletics.filter(hasText);
+fbSchools = fbSchools.filter(hasText);
+fbCaesarCreek = fbCaesarCreek.filter(hasText);
+fbTownship = fbTownship.filter(hasText);
+fbWcpd = fbWcpd.filter(hasText);
+fbWcpdFriends = fbWcpdFriends.filter(hasText);
+fbCity = fbCity.filter(hasText);
+fbLibrary = fbLibrary.filter(hasText);
+fbChamber = fbChamber.filter(hasText);
 const roadsOhgo = roads.filter((r) => r.source === "ohgo");
 const roadsCounty = roads.filter((r) => r.source === "engineer");
 const roadsBlock = roads.length
