@@ -105,6 +105,9 @@ let fbWcpd = [];
 try { fbWcpd = dropPastEventPosts((await readJSON("src/data/fb-wcpd.json")).items ?? []); } catch { /* optional */ }
 let cityMeetings = [];
 try { cityMeetings = (await readJSON("src/data/city-meetings.json")).items ?? []; } catch { /* optional; towns with a council agenda page */ }
+// Machine transcripts of recorded council meetings (scripts/transcribe-meetings.mjs).
+let meetingTranscripts = [];
+try { meetingTranscripts = (await readJSON("src/data/transcripts.json")).items ?? []; } catch { /* optional */ }
 let fbCity = [];
 try { fbCity = dropPastEventPosts((await readJSON("src/data/fb-city.json")).items ?? []); } catch { /* optional; towns with a city feed */ }
 let athleticsNews = [];
@@ -175,7 +178,7 @@ const cityDocLine = (() => {
   // Work sessions are listed too (since the city's Nov. 30, 2026 site rebuild); label them.
   const ws = (m) => (/work session/i.test(m.kind ?? "") ? "work session " : "");
   const latest = cityMeetings[0];
-  const parts = latest.docs.filter((d) => !/minutes/i.test(d.label)).map((d) => `[${ws(latest)}${d.label.toLowerCase()}, ${day(latest)}](${d.link})`);
+  const parts = latest.docs.filter((d) => !/minutes|audio/i.test(d.label)).map((d) => `[${ws(latest)}${d.label.toLowerCase()}, ${day(latest)}](${d.link})`);
   // The latest regular meeting's agenda too, when a work session is newer.
   const regular = ws(latest) ? cityMeetings.find((m) => !ws(m)) : null;
   if (regular) parts.push(...regular.docs.filter((d) => /agenda/i.test(d.label)).map((d) => `[${d.label.toLowerCase()}, ${day(regular)}](${d.link})`));
@@ -183,9 +186,16 @@ const cityDocLine = (() => {
   if (withMinutes) parts.push(...withMinutes.docs.filter((d) => /minutes/i.test(d.label)).map((d) => `[${ws(withMinutes)}minutes, ${day(withMinutes)}](${d.link})`));
   return parts.length ? `Latest posted by ${GOV.city.council}: ${parts.join(" · ")}.` : null;
 })();
-const cityMeetingLine = cityMeeting
+// A transcript of a council meeting from the past 10 days: point the writer to it.
+const transcriptNote = (() => {
+  const since = new Date(now.getTime() - 10 * 86_400_000).toISOString().slice(0, 10);
+  const recent = meetingTranscripts.filter((t) => t.dateISO >= since);
+  if (!recent.length) return "";
+  return `<!-- Editor note (stripped before publication): machine transcript${recent.length > 1 ? "s" : ""} of ${recent.map((t) => `the ${t.kind.toLowerCase()} of ${t.dateLabel} (${t.minutes ?? "?"} min): ${t.file}`).join("; ")}. If the meeting hasn't been covered yet, read it and summarize what was discussed in Local government, leading with what matters most to readers: say "discussed", "sponsored" or "on the agenda", and "approved" only for a vote the transcript clearly records. Speaker numbers aren't names; name officials only when the transcript or the packet makes clear who spoke. Check figures against the agenda and packet. Link the meeting's agenda or packet, not the transcript. Delete this note when done. -->\n`;
+})();
+const cityMeetingLine = (cityMeeting
   ? `Also next up: **${cityMeeting.body}**, ${cityMeeting.whenLabel}, ${cityMeeting.location} — [agendas](${GOV.city.meetingsUrl}).${cityDocLine ? `\n${cityDocLine}` : ""}\n`
-  : (cityDocLine ? `${cityDocLine}\n` : "");
+  : (cityDocLine ? `${cityDocLine}\n` : "")) + transcriptNote;
 const latestAgenda = townshipAgendas[0];
 
 // Commissioners: link the next meeting's agenda directly once the county has

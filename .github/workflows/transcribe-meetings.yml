@@ -1,0 +1,95 @@
+# Transcribe new recorded council meetings (editor, 2026-12-02). Lebanon posts
+# an audio recording of each City Council work session; this picks up new ones
+# from the council feed, transcribes each once with ElevenLabs speech-to-text
+# (billed per hour of audio, about $0.20/hour) and commits the transcript, so
+# the morning's Lebanon run can summarize the meeting.
+#
+# Credit watch: if a transcript ever draws on the ElevenLabs credits the daily
+# audio uses, or the balance gets too low for the rest of the cycle (then
+# nothing is transcribed), this opens a GitHub issue titled
+# "ElevenLabs credits: transcription warning" (or comments on the open one).
+name: Transcribe council meetings
+run-name: Transcribe council meetings (${{ inputs.town || 'lebanon' }})
+
+on:
+  schedule:
+    - cron: "0 10 * * *" # 5 a.m. Eastern (6 a.m. in summer), before the daily brief
+  workflow_dispatch:
+    inputs:
+      town:
+        description: "Town"
+        type: choice
+        options: ["lebanon"]
+        default: "lebanon"
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: daily-audio # shares the lock with the audio workflow's commits
+  cancel-in-progress: false
+
+env:
+  TOWN: ${{ inputs.town || 'lebanon' }}
+
+jobs:
+  transcribe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+      - name: Refresh the council feed
+        run: node scripts/fetch-city-meetings.mjs
+      - name: Transcribe new recordings
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          CREDIT_WARNING_FILE: ${{ runner.temp }}/credit-warning.md
+        run: node scripts/transcribe-meetings.mjs
+      - name: Warn about ElevenLabs credits
+        if: always() && hashFiles(format('{0}/credit-warning.md', runner.temp)) != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WARN: ${{ runner.temp }}/credit-warning.md
+        run: |
+          set -euo pipefail
+          TITLE="ElevenLabs credits: transcription warning"
+          BODY="$(printf '%s\n\n%s\n\nRun: %s' "$(cat "$WARN")" "Meeting transcription (.github/workflows/transcribe-meetings.yml) checks the ElevenLabs balance on every run. The daily audio briefs need those credits first." "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID")"
+          N=$(gh api "repos/$GITHUB_REPOSITORY/issues?state=open&per_page=100" --jq "map(select(.title == \"$TITLE\"))[0].number // empty")
+          if [ -n "$N" ]; then
+            gh api "repos/$GITHUB_REPOSITORY/issues/$N/comments" -f body="$BODY" >/dev/null
+            echo "commented on issue #$N"
+          else
+            gh api "repos/$GITHUB_REPOSITORY/issues" -f title="$TITLE" -f body="$BODY" --jq '"opened issue #\(.number)"'
+          fi
+      - name: Commit new transcripts on claude/daily and main
+        run: |
+          set -euo pipefail
+          if [ "$TOWN" = "waynesville" ]; then D="src/data"; else D="src/data/towns/$TOWN"; fi
+          if [ -z "$(git status --porcelain -- "$D/transcripts.json" "$D/transcripts")" ]; then echo "no new transcripts"; exit 0; fi
+          mkdir -p "$RUNNER_TEMP/t" && cp -r "$D/transcripts.json" "$D/transcripts" "$RUNNER_TEMP/t/"
+          git config user.name "waynesville-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          # Same pattern as the audio record: commit on top of claude/daily so
+          # the daily promotion keeps fast-forwarding, then fast-forward main.
+          ok=0
+          for attempt in 1 2 3; do
+            git fetch origin claude/daily main
+            git checkout -q -f -B record origin/claude/daily
+            if ! git merge-base --is-ancestor origin/main HEAD; then
+              git merge --no-edit -m "Merge main into claude/daily" origin/main
+            fi
+            rm -rf "$D/transcripts" && cp -r "$RUNNER_TEMP/t/transcripts" "$D/" && cp "$RUNNER_TEMP/t/transcripts.json" "$D/"
+            git add "$D/transcripts.json" "$D/transcripts"
+            git diff --cached --quiet || git commit -m "transcripts ($TOWN): new council meeting transcript"
+            if git push origin HEAD:claude/daily; then ok=1; break; fi
+            echo "push attempt $attempt failed, retrying..." && sleep 5
+          done
+          if [ "$ok" != "1" ]; then echo "::error::Transcribed but committing failed."; exit 1; fi
+          git push origin HEAD:main

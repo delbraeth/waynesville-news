@@ -20,7 +20,7 @@ const CITY = town.government.city;
 const URL_PAGE = CITY.meetingsUrl;
 const UA = { "User-Agent": `${town.name}DailyBrief/1.0 (${town.domain})` };
 const LOOKBACK_DAYS = 120;
-const DOC_LABELS = /^(agenda|packet|minutes|amended agenda|revised agenda|addendum)$/i;
+const DOC_LABELS = /^(agenda|packet|minutes|amended agenda|revised agenda|addendum|audio recording)$/i;
 
 const text = (s) => String(s ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/[<>]/g, "").replace(/\s+/g, " ").trim();
 
