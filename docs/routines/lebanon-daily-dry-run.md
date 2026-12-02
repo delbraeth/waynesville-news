@@ -1,5 +1,7 @@
 # Lebanon Daily Brief — dry run (STEP 9 of the "Daily Briefs" task)
 
+**Superseded (editor, 2026-12-02):** Lebanon now publishes daily; see lebanon-daily.md.
+
 **The separate 7:00 a.m. Lebanon routine is turned off** (editor,
 2026-11-30). The Lebanon dry run now runs as STEP 9 of the "Daily Briefs"
 task, after Waynesville's edition is done. The prompt below is the reference
