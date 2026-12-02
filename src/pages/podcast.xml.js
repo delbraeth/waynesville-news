@@ -10,6 +10,7 @@
 // podcasts using RSS", podcasters.apple.com/support/3684); its newer HLS video
 // route is only open to partner hosting companies.
 import { getCollection } from "astro:content";
+import supporters from "@data/supporters.json";
 import audioIndex from "@data/audio-index.json";
 import town, { areaList } from "../lib/town.js";
 import { videoFor, wantsVideo, pastVideoDeadline } from "../lib/video.js";
@@ -40,7 +41,10 @@ export async function GET(context) {
       ? { url: v.url, bytes: v.bytes, type: "video/mp4", seconds: v.seconds ?? a.seconds }
       : { url: a.url, bytes: a.bytes, type: "audio/mpeg", seconds: a.seconds };
     const page = `${site}/briefs/${b.id}/`;
-    const desc = `${b.data.dek ?? ""}${a.sponsor ? ` Supported by ${a.sponsor}.` : ""} Read the full edition, with links to every source: ${page}`.trim();
+    // Sponsor first, with contact when listed (editor, 2026-12-02).
+    const sp = a.sponsor ? (supporters.items ?? []).find((s) => s.name === a.sponsor || s.name.endsWith(a.sponsor)) : null;
+    const spLine = a.sponsor ? `Supported by ${sp?.name ?? a.sponsor}${[sp?.phone, sp?.website].filter(Boolean).length ? ` (${[sp?.phone, sp?.website].filter(Boolean).join(", ")})` : ""}. ` : "";
+    const desc = `${spLine}${b.data.dek ?? ""} Read the full edition, with links to every source: ${page}`.trim();
     const pub = new Date((v && v.stored) || a.recorded || b.data.date).toUTCString();
     return `    <item>
       <title>${esc(b.data.title)}</title>

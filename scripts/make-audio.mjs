@@ -279,7 +279,12 @@ if (storiesText) {
   script = script.slice(0, i) + "\n\n" + storiesText + script.slice(i);
   console.log(`podcast: flagged stories included: ${stories.map((s) => s.slug).join(", ")}`);
 }
-if (sponsorText) {
+// A paying sponsor leads the episode, right after the greeting (editor,
+// 2026-12-02); a house spot (no sponsor that day) still goes before the sign-off.
+if (sponsorText && sponsor) {
+  const i = script.indexOf("\n\n");
+  script = i > 0 ? script.slice(0, i) + "\n\n" + sponsorText + script.slice(i) : sponsorText + "\n\n" + script;
+} else if (sponsorText) {
   const i = script.lastIndexOf("\n\n");
   script = script.slice(0, i) + "\n\n" + sponsorText + script.slice(i);
 }
@@ -297,8 +302,23 @@ if (args.includes("--script-only")) {
 // ElevenLabs, never into --script-only output, so captions and the video's timing
 // use the plain script. "" turns it off.
 const pauseTag = String(cfg.paragraphPause ?? "").trim();
-const ttsText = pauseTag ? script.split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean).join(` ${pauseTag}\n\n`) : script;
+let ttsText = pauseTag ? script.split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean).join(` ${pauseTag}\n\n`) : script;
 if (pauseTag) console.log(`paragraph pause: ${pauseTag}`);
+// Pronunciations: audio.json pronounce maps a word to how the narrator should
+// say it, e.g. {"Lebanon": "Lebanin"} (editor, 2026-12-02). Whole words, any
+// case (the first letter's case is kept). Like the pause tag, it changes only
+// the text sent to ElevenLabs; captions and the video use the plain script.
+export function applyPronunciations(text, map = {}) {
+  let t = text;
+  for (const [word, say] of Object.entries(map)) {
+    t = t.replace(new RegExp(`\\b${reEsc(word)}\\b`, "gi"), (m) => (m[0] === m[0].toUpperCase() ? say[0].toUpperCase() : say[0].toLowerCase()) + say.slice(1));
+  }
+  return t;
+}
+if (cfg.pronounce && Object.keys(cfg.pronounce).length) {
+  ttsText = applyPronunciations(ttsText, cfg.pronounce);
+  console.log(`pronounce: ${Object.entries(cfg.pronounce).map(([w, s]) => `${w} -> ${s}`).join(", ")}`);
+}
 
 const key = process.env.ELEVENLABS_API_KEY;
 if (!key) { console.error("ELEVENLABS_API_KEY is not set"); process.exit(1); }
