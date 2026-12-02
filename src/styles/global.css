@@ -412,6 +412,9 @@ main { display: block; padding: 1.5rem 0 3rem; }
 .supporters .sp-name a:hover { color: var(--accent); text-decoration: none; }
 .supporters .sp-what { font-size: 0.86rem; color: var(--muted); margin-top: 0.1rem; }
 .supporters .sp-contact { font-family: var(--font-sans); font-size: 0.86rem; margin-top: 0.3rem; }
+.supporters li.has-logo { display: grid; grid-template-columns: 56px 1fr; column-gap: 0.9rem; align-items: start; }
+.supporters li.has-logo > :not(.sp-logo) { grid-column: 2; }
+.supporters .sp-logo { grid-row: 1 / span 3; width: 56px; height: 56px; object-fit: contain; }
 .sp-join { margin-top: 2.5rem; padding-top: 1.2rem; border-top: 2px solid var(--ink); }
 .site-footer .supported-by {
   font-size: 0.8rem; color: var(--muted); margin: 1.4rem 0 0; padding-top: 1rem; border-top: 1px solid var(--rule);
@@ -545,6 +548,9 @@ a.dir-supporter, a.dir-supporter:hover { color: #fff; text-decoration: none; }
 .brief-audio audio { width: 100%; }
 .brief-video video { width: 100%; height: auto; display: block; border-radius: 6px; background: #000; aspect-ratio: 16 / 9; }
 .brief-audio .small { margin: 0.5rem 0 0; }
+.brief-sponsor { display: flex; align-items: center; gap: 0.7rem; margin-top: 0.6rem; }
+.brief-sponsor .small { margin: 0; }
+.brief-sponsor-logo { width: 44px; height: 44px; object-fit: contain; flex: none; }
 
 /* Mailto forms: events/submit, tips, corrections/submit */
   .submit-form { display: grid; gap: 0.9rem; margin: 1.25rem 0; max-width: 36rem; }

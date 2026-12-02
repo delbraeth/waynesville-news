@@ -7,6 +7,7 @@ import site from "@data/site.json";
 import SubscribeBox from "../../components/SubscribeBox.astro";
 import audioIndex from "@data/audio-index.json";
 import audioCfg from "@data/audio.json";
+import supportersData from "@data/supporters.json";
 import { videoFor } from "../../lib/video.js";
 import { newsArticle } from "../../lib/structuredData.js";
 import { cardPath } from "../../lib/brief-card.js";
@@ -26,6 +27,15 @@ const audioLen = audio?.seconds ? `${Math.floor(audio.seconds / 60)}:${String(au
 
 const video = videoFor(entry.id) as { url: string; thumb?: string; seconds?: number } | null;
 const videoLen = video?.seconds ? `${Math.floor(video.seconds / 60)}:${String(video.seconds % 60).padStart(2, "0")}` : "";
+
+// The day's audio sponsor, with logo and contact when listed (editor, 2026-12-02).
+// Older episodes may carry an earlier form of the name ("Cassidy Travel").
+type Supporter = { name: string; website?: string; phone?: string; logo?: string };
+const sponsorInfo = audio?.sponsor
+  ? ((supportersData.items ?? []) as Supporter[]).find((s) => s.name === audio.sponsor || s.name.endsWith(audio.sponsor!)) ?? { name: audio.sponsor }
+  : null;
+const telHref = (p: string) => "tel:" + p.replace(/[^\d+]/g, "");
+const prettyUrl = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 
 const pod = audioCfg.podcast ?? {};
 const podLinks = [
@@ -64,7 +74,18 @@ const corrections = correctionsData.items.filter((c) => c.page === `/briefs/${en
       <div class="brief-audio" id="listen">
         <p class="brief-audio-label">🎧 Listen to this brief{audioLen && <> <span class="muted">({audioLen})</span></>}</p>
         <audio controls preload="none" src={audio.url}></audio>
-        {audio.sponsor && <p class="small brief-audio-sub">Today's audio brief is supported by <a href="/supporters/">{audio.sponsor}</a>.</p>}
+        {sponsorInfo && (
+          <div class="brief-sponsor">
+            {sponsorInfo.logo && <img class="brief-sponsor-logo" src={sponsorInfo.logo} alt="" width="44" height="44" loading="lazy" />}
+            <p class="small">
+              Today's audio brief is supported by <a href="/supporters/">{sponsorInfo.name}</a>.
+              {(sponsorInfo.phone || sponsorInfo.website) && <br />}
+              {sponsorInfo.phone && <a href={telHref(sponsorInfo.phone)}>{sponsorInfo.phone}</a>}
+              {sponsorInfo.phone && sponsorInfo.website && <span class="muted"> · </span>}
+              {sponsorInfo.website && <a href={sponsorInfo.website} target="_blank" rel="noopener">{prettyUrl(sponsorInfo.website)}</a>}
+            </p>
+          </div>
+        )}
         <p class="small muted brief-audio-sub">Get it every morning as a podcast:{podLinks.map((l) => <> <a href={l.href} target="_blank" rel="noopener">{l.label}</a> ·</>)} <a href="/podcast.xml">podcast feed</a></p>
       </div>
     )}

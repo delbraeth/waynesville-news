@@ -34,7 +34,8 @@ const prettyUrl = (u: string) => u.replace(/^https?:\/\/(www\.)?/, "").replace(/
     ) : (
       <ul class="supporters">
         {items.map((s) => (
-          <li>
+          <li class={s.logo ? "has-logo" : undefined}>
+            {s.logo && <img class="sp-logo" src={s.logo} alt="" width="56" height="56" loading="lazy" />}
             <div class="sp-name">
               {s.website ? <a href={s.website} target="_blank" rel="noopener">{s.name}</a> : s.name}
             </div>

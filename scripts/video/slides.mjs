@@ -350,8 +350,20 @@ export async function buildSlides({ root, date, paras, sents, tilesDir }) {
     } else if (kind === "sponsor") {
       cls = "sponsor";
       const sp = supporters.find((s) => p.includes(s.name));
-      html = `<div class="center"><div class="kicker it" data-r="${s0}">Today’s Daily Brief is supported by</div><div class="h it" data-r="${s0}" data-o=".15">${esc(sp?.name ?? "")}</div>
-        ${sp?.what ? `<div class="sub it" data-r="${s0}" data-o=".35">${esc(sp.what)}</div>` : ""}<div class="badge ghost it" data-r="${s0 + m - 1}">waynesville.news/supporters</div></div>`;
+      // Logo and contact when the supporter has them (editor, 2026-12-02).
+      // The logo is inlined as a data URI so the frame needs no extra file.
+      let logo = "";
+      if (sp?.logo) {
+        const f = path.join(root, "public", sp.logo.replace(/^\//, ""));
+        if (fs.existsSync(f)) {
+          const ext = path.extname(f).slice(1).toLowerCase().replace("jpg", "jpeg").replace("svg", "svg+xml");
+          logo = `<img class="sp-logo it" data-r="${s0}" src="data:image/${ext};base64,${fs.readFileSync(f).toString("base64")}" alt="">`;
+        }
+      }
+      const site = sp?.website ? sp.website.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "") : "";
+      const contact = [sp?.phone, site].filter(Boolean).join("  ·  ");
+      html = `<div class="center">${logo}<div class="kicker it" data-r="${s0}">Today’s Daily Brief is supported by</div><div class="h it" data-r="${s0}" data-o=".15">${esc(sp?.name ?? "")}</div>
+        ${sp?.what ? `<div class="sub it" data-r="${s0}" data-o=".35">${esc(sp.what)}</div>` : ""}${contact ? `<div class="badge it" data-r="${s0 + m - 1}">${esc(contact)}</div>` : `<div class="badge ghost it" data-r="${s0 + m - 1}">waynesville.news/supporters</div>`}</div>`;
     } else if (kind === "signoff") {
       cls = "open";
       html = `<div class="center"><div class="kicker it" data-r="${s0}">That’s your brief</div><div class="h it" data-r="${s0}">Waynesville News</div>
