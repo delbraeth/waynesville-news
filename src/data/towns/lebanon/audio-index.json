@@ -1,4 +1,14 @@
 {
   "_note": "One entry per recorded daily brief, written by the daily-audio workflow. url is the MP3; seconds is approximate; bytes is the file size (needed by the podcast feed). The brief page shows a Listen player and the podcast feed lists an episode when its date is here. Do not edit by hand except to remove a bad recording.",
-  "items": {}
+  "items": {
+    "2026-12-02": {
+      "url": "https://audio.waynesville.news/lebanon/audio/2026-12-02.mp3?v=20261202231806",
+      "seconds": 241,
+      "bytes": 1929133,
+      "chars": 3320,
+      "model": "eleven_v4_turbo",
+      "voice": "Alyson",
+      "recorded": "2026-12-02T23:18:07.232Z"
+    }
+  }
 }
