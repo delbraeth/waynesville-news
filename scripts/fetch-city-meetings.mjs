@@ -1,9 +1,13 @@
-// City council agendas, packets and minutes from a Revize city site's
-// "Agendas & Minutes" year page (town.json → government.city.meetingsUrl;
-// City of Lebanon). Each table row is one meeting: a "11/24/26 Council
-// Meeting" cell, then links labeled Agenda, Packet, Minutes. The link TEXT
-// names the document; file names are not trusted (some are misdated), and the
-// meeting date comes from the row, not the file. Writes city-meetings.json:
+// City council agendas, packets and minutes from the city's "Agendas &
+// Minutes" page (town.json → government.city.meetingsUrl; City of Lebanon).
+// The city's site was rebuilt on Nov. 30, 2026 (Revize, Bootstrap layout):
+// each meeting is an "agendalist" block with <time datetime="YYYY-MM-DD">, a
+// meeting type in <p class="h5"> ("Regular Meeting", "Work Session Meeting"),
+// and its documents as <span class="open-pdf" data-src="Documents/...pdf">
+// labeled Agenda, Packet, Minutes. The label names the document (file names
+// are not trusted; some are misdated) and the date comes from the block.
+// Document paths are relative to the site root. Regular meetings and work
+// sessions are both kept. Writes city-meetings.json:
 // { items: [{ dateISO, dateLabel, kind, docs: [{ label, link }] }] }, newest
 // first, last 120 days. Fail-safe: on error the previous file is kept for a
 // while (stale-cache.mjs).
@@ -16,7 +20,7 @@ const CITY = town.government.city;
 const URL_PAGE = CITY.meetingsUrl;
 const UA = { "User-Agent": `${town.name}DailyBrief/1.0 (${town.domain})` };
 const LOOKBACK_DAYS = 120;
-const DOC_LABELS = /^(agenda|packet|minutes|amended agenda|revised agenda|addendum)$/i;
+const DOC_LABELS = /^(agenda|packet|minutes|amended agenda|revised agenda|addendum|audio recording)$/i;
 
 const text = (s) => String(s ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/[<>]/g, "").replace(/\s+/g, " ").trim();
 
@@ -29,21 +33,29 @@ async function main() {
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const html = await res.text();
 
-  const rows = [...html.matchAll(/<tr>\s*<td[^>]*>\s*(\d{1,2})\/(\d{1,2})\/(\d{2,4})\s+([^<]*?)\s*<\/td>\s*<td[^>]*>([\s\S]*?)<\/td>\s*<\/tr>/g)];
-  // The year page always lists past meetings; zero rows means the markup changed.
-  if (rows.length === 0) throw new Error("council meeting table not found — parse failed, not an empty year");
+  const blocks = html.split(/<div class="agendalist-date(?=[\s"])/).slice(1);
+  // The page always lists past meetings; zero blocks means the markup changed.
+  if (blocks.length === 0) throw new Error("agenda list not found — parse failed, not an empty year");
 
+  const origin = new URL(URL_PAGE).origin + "/";
   const cutoff = new Date(Date.now() - LOOKBACK_DAYS * 86_400_000).toISOString().slice(0, 10);
-  const items = rows
-    .map(([, mm, dd, yy, kind, cell]) => {
-      const year = yy.length === 2 ? `20${yy}` : yy;
-      const dateISO = `${year}-${mm.padStart(2, "0")}-${dd.padStart(2, "0")}`;
-      const docs = [...cell.matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/gi)]
-        .map(([, href, label]) => ({ label: text(label), link: new URL(href.replace(/\?t=\d+$/, ""), URL_PAGE).toString().replace(/\(/g, "%28").replace(/\)/g, "%29") }))
-        .filter((d) => DOC_LABELS.test(d.label));
+  const items = blocks
+    .map((blk) => {
+      const dateISO = (/<time[^>]*datetime="(\d{4}-\d{2}-\d{2})/.exec(blk) || [])[1];
+      if (!dateISO) return null;
+      const rawKind = text((/<p class="h5[^"]*">([\s\S]*?)<\/p>/.exec(blk) || [])[1]);
+      const kind = /work session/i.test(rawKind) ? "Work Session" : (/regular/i.test(rawKind) || !rawKind ? "Council Meeting" : rawKind);
+      const seen = new Set();
+      const docs = [...blk.matchAll(/data-src="([^"]+)"[\s\S]*?<\/i>\s*([^<]+?)\s*<i/g)]
+        .map(([, src, label]) => ({
+          label: text(label),
+          link: new URL(text(src).replace(/\?t=\d+$/, ""), origin).toString().replace(/\(/g, "%28").replace(/\)/g, "%29"),
+        }))
+        .filter((d) => DOC_LABELS.test(d.label) && !seen.has(d.link) && seen.add(d.link));
       const dateLabel = new Date(`${dateISO}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
-      return { dateISO, dateLabel, kind: text(kind) || "Council Meeting", docs };
+      return { dateISO, dateLabel, kind, docs };
     })
+    .filter(Boolean)
     .filter((m) => m.dateISO >= cutoff && m.docs.length)
     .sort((a, b) => b.dateISO.localeCompare(a.dateISO));
 

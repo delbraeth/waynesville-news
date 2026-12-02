@@ -1,0 +1,28 @@
+{
+  "_note": "Machine transcripts of recorded City Council meetings (ElevenLabs speech-to-text, billed per hour of audio, not from the daily audio's credits), made by scripts/transcribe-meetings.mjs from the 'Audio Recording' documents in city-meetings.json. One file per meeting in transcripts/. Speaker numbers come from the software and are not names. The daily run uses a new transcript to summarize the meeting in Local government ('on the agenda', 'sponsored', 'discussed'; never 'approved' unless a vote is clearly recorded), checking names and figures against the agenda, packet or minutes. _config: maxPerRun (recordings per run), maxMinutes (a guide; longer ones are still transcribed and noted), lookbackDays (how far back to pick up recordings). credits: the ElevenLabs balance at the last run; a GitHub issue is opened if transcription ever uses credits or the balance runs low.",
+  "_config": {
+    "maxPerRun": 2,
+    "maxMinutes": 240,
+    "lookbackDays": 30
+  },
+  "items": [
+    {
+      "dateISO": "2026-11-16",
+      "dateLabel": "Nov 16, 2026",
+      "kind": "Work Session",
+      "audio": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020261116%20full.mp3",
+      "file": "src/data/towns/lebanon/transcripts/2026-11-16-work-session.txt",
+      "minutes": 44,
+      "words": 8091,
+      "model": "scribe_v2",
+      "creditsUsed": 0,
+      "transcribed": "2026-12-02T23:07:00.000Z"
+    }
+  ],
+  "updated": "2026-12-02T23:12:46.236Z",
+  "credits": {
+    "left": 181459,
+    "limit": 187998,
+    "checked": "2026-12-02T23:12:46.236Z"
+  }
+}

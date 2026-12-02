@@ -77,8 +77,8 @@
       "name": "City of Lebanon",
       "kind": "city",
       "council": "Lebanon City Council",
-      "meetingsUrl": "https://www.lebanonohio.gov/government/agendas___minutes/city_council_meeting_agendas___minutes/2026.php",
-      "newsUrl": "https://www.lebanonohio.gov/newslist.php",
+      "meetingsUrl": "https://www.lebanonohio.gov/government/agendas_minutes/index.php",
+      "newsUrl": "https://www.lebanonohio.gov/news/index.php",
       "meetingPlace": "Council Chambers, 50 S. Broadway, Lebanon",
       "councilUrl": "https://www.lebanonohio.gov/government/city_council/index.php",
       "schedule": {
@@ -197,7 +197,7 @@
     "librarySource": "Lebanon Public Library events — https://lebanonpl.libnet.info/events",
     "libraryCalendarUrl": "https://lebanonpl.libnet.info/events",
     "boardSource": "Lebanon City Schools Board of Education — https://www.lebanonschools.org/board-of-education/",
-    "citySource": "City of Lebanon — https://www.lebanonohio.gov/newslist.php · council agendas and minutes: https://www.lebanonohio.gov/government/agendas___minutes/city_council_meeting_agendas___minutes/2026.php",
+    "citySource": "City of Lebanon — https://www.lebanonohio.gov/news/index.php · council agendas and minutes: https://www.lebanonohio.gov/government/agendas_minutes/index.php",
     "aroundTownSources": [
       "Lebanon Area Chamber of Commerce — https://www.lebanonchamber.org/",
       "Harmon Museum — https://www.wchsmuseum.org/"
@@ -217,10 +217,10 @@
   "notices": [
     {
       "key": "city",
-      "kind": "revize",
+      "kind": "revizeJson",
       "issuer": "City of Lebanon",
-      "url": "https://www.lebanonohio.gov/newslist.php",
-      "site": "https://www.lebanonohio.gov/newslist.php"
+      "url": "https://www.lebanonohio.gov/_includes_/published/news_list.json",
+      "site": "https://www.lebanonohio.gov/news/index.php"
     },
     {
       "key": "township",

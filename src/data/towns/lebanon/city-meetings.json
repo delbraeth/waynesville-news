@@ -1,8 +1,23 @@
 {
-  "_note": "Lebanon City Council agendas, packets and minutes posted on the City of Lebanon site (https://www.lebanonohio.gov/government/agendas___minutes/city_council_meeting_agendas___minutes/2026.php), meetings in the past 120 days. Document labels and meeting dates as the city lists them.",
-  "updated": "2026-11-30T03:25:00.901Z",
-  "source": "https://www.lebanonohio.gov/government/agendas___minutes/city_council_meeting_agendas___minutes/2026.php",
+  "_note": "Lebanon City Council agendas, packets and minutes posted on the City of Lebanon site (https://www.lebanonohio.gov/government/agendas_minutes/index.php), meetings in the past 120 days. Document labels and meeting dates as the city lists them.",
+  "updated": "2026-12-02T23:11:19.048Z",
+  "source": "https://www.lebanonohio.gov/government/agendas_minutes/index.php",
   "items": [
+    {
+      "dateISO": "2026-12-01",
+      "dateLabel": "Dec 1, 2026",
+      "kind": "Work Session",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-%20Dec%201%202026.pdf"
+        },
+        {
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Dec%201%202026.pdf"
+        }
+      ]
+    },
     {
       "dateISO": "2026-11-24",
       "dateLabel": "Nov 24, 2026",
@@ -10,11 +25,30 @@
       "docs": [
         {
           "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Agendas%20&%20Minutes/2026/Agenda%20-Nov%2024%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-Nov%2024%202026.pdf"
         },
         {
           "label": "Packet",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Packets/2026/Council%20Packet%20-%20Nov%2024%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Nov%2024%202026.pdf"
+        }
+      ]
+    },
+    {
+      "dateISO": "2026-11-16",
+      "dateLabel": "Nov 16, 2026",
+      "kind": "Work Session",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-%20Nov%2016%202026.pdf"
+        },
+        {
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Nov%2016%202026.pdf"
+        },
+        {
+          "label": "Audio Recording",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020261116%20full.mp3"
         }
       ]
     },
@@ -25,15 +59,30 @@
       "docs": [
         {
           "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Agendas%20&%20Minutes/2026/Agenda%20-Nov%2010%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-Nov%2010%202026.pdf"
         },
         {
           "label": "Packet",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Packets/2026/Council%20Packet%20-%20Nov%2010%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Nov%2010%202026.pdf"
+        }
+      ]
+    },
+    {
+      "dateISO": "2026-11-04",
+      "dateLabel": "Nov 4, 2026",
+      "kind": "Work Session",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-%20Nov%204%202026.pdf"
         },
         {
-          "label": "Minutes",
-          "link": "https://www.lebanonohio.gov/11-10-2026.pdf"
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Nov%204%202026.pdf"
+        },
+        {
+          "label": "Audio Recording",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020261104%20full.mp3"
         }
       ]
     },
@@ -44,15 +93,34 @@
       "docs": [
         {
           "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Agendas%20&%20Minutes/2026/Agenda%20-Oct%2027%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-Oct%2027%202026.pdf"
         },
         {
           "label": "Packet",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Packets/2026/Council%20Packet%20-%20Oct%2027%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Oct%2027%202026.pdf"
         },
         {
           "label": "Minutes",
-          "link": "https://www.lebanonohio.gov/10-27-2026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/10-27-2026.pdf"
+        }
+      ]
+    },
+    {
+      "dateISO": "2026-10-19",
+      "dateLabel": "Oct 19, 2026",
+      "kind": "Work Session",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-%20Oct%2019%202026.pdf"
+        },
+        {
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Oct%2019%202026.pdf"
+        },
+        {
+          "label": "Audio Recording",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020261019.mp3"
         }
       ]
     },
@@ -63,15 +131,38 @@
       "docs": [
         {
           "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Agendas%20&%20Minutes/2026/Agenda%20-Oct%2013%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-Oct%2013%202026.pdf"
         },
         {
           "label": "Packet",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Packets/2026/Council%20Packet%20-%20Oct%2013%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Oct%2013%202026.pdf"
         },
         {
           "label": "Minutes",
-          "link": "https://www.lebanonohio.gov/10-13-2026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/10-13-2026.pdf"
+        }
+      ]
+    },
+    {
+      "dateISO": "2026-10-06",
+      "dateLabel": "Oct 6, 2026",
+      "kind": "Work Session",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-%20Oct%206%202026.pdf"
+        },
+        {
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Oct%206%202026.pdf"
+        },
+        {
+          "label": "Minutes",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/10-06-2026.pdf"
+        },
+        {
+          "label": "Audio Recording",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020261006.mp3"
         }
       ]
     },
@@ -82,15 +173,15 @@
       "docs": [
         {
           "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Agendas%20&%20Minutes/2026/Agenda%20-Sept%2023%202026%20%282%29.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-Sept%2023%202026.pdf"
         },
         {
           "label": "Packet",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Packets/2026/Council%20Packet%20-%20Sept%2023%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Sept%2023%202026.pdf"
         },
         {
           "label": "Minutes",
-          "link": "https://www.lebanonohio.gov/09-23-2026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/09-23-2026.pdf"
         }
       ]
     },
@@ -101,15 +192,38 @@
       "docs": [
         {
           "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Agendas%20&%20Minutes/2026/Agenda%20-Sept%208%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-Sept%208%202026.pdf"
         },
         {
           "label": "Packet",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Packets/2026/Council%20Packet%20-%20Sept%208%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Sept%208%202026.pdf"
         },
         {
           "label": "Minutes",
-          "link": "https://www.lebanonohio.gov/09-08-2026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/09-08-2026.pdf"
+        }
+      ]
+    },
+    {
+      "dateISO": "2026-09-01",
+      "dateLabel": "Sep 1, 2026",
+      "kind": "Work Session",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-%20Sep%201%202026.pdf"
+        },
+        {
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Sept%201%202026.pdf"
+        },
+        {
+          "label": "Minutes",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/09-01-2026.pdf"
+        },
+        {
+          "label": "Audio Recording",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020260901.mp3"
         }
       ]
     },
@@ -120,15 +234,38 @@
       "docs": [
         {
           "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Agendas%20&%20Minutes/2026/Agenda%20-August%2025%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-August%2025%202026.pdf"
         },
         {
           "label": "Packet",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Packets/2026/Council%20Packet%20-%20Aug%2025%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Aug%2025%202026.pdf"
         },
         {
           "label": "Minutes",
-          "link": "https://www.lebanonohio.gov/08-25-2026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/08-25-2026.pdf"
+        }
+      ]
+    },
+    {
+      "dateISO": "2026-08-17",
+      "dateLabel": "Aug 17, 2026",
+      "kind": "Work Session",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-%20Aug%2017%202026.pdf"
+        },
+        {
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20August%2017%202026.pdf"
+        },
+        {
+          "label": "Minutes",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/08-17-2026.pdf"
+        },
+        {
+          "label": "Audio Recording",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020260817.mp3"
         }
       ]
     },
@@ -139,15 +276,38 @@
       "docs": [
         {
           "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Agendas%20&%20Minutes/2026/Agenda%20-August%2011%202026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-August%2011%202026%20%281%29.pdf"
         },
         {
           "label": "Packet",
-          "link": "https://www.lebanonohio.gov/City%20Council%20Meeting%20Packets/2026/Council%20Packet%20-%20August%2011%202026_update.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20August%2011%202026_update.pdf"
         },
         {
           "label": "Minutes",
-          "link": "https://www.lebanonohio.gov/08-11-2026.pdf"
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/08-11-2026.pdf"
+        }
+      ]
+    },
+    {
+      "dateISO": "2026-08-05",
+      "dateLabel": "Aug 5, 2026",
+      "kind": "Work Session",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-%20Aug%205%202026.pdf"
+        },
+        {
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20August%205%202026.pdf"
+        },
+        {
+          "label": "Minutes",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/08-05-2026.pdf"
+        },
+        {
+          "label": "Audio Recording",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020260805.mp3"
         }
       ]
     }
