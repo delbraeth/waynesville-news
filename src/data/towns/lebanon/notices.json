@@ -1,6 +1,6 @@
 {
   "_note": "City of Lebanon and Turtlecreek Township notices posted in the past 14 days. Titles and synopses verbatim from each government's own site.",
-  "updated": "2026-11-30T03:23:28.354Z",
+  "updated": "2026-12-02T11:43:58.703Z",
   "items": [
     {
       "source": "township",
@@ -12,7 +12,7 @@
     }
   ],
   "sources": {
-    "city": "https://www.lebanonohio.gov/newslist.php",
+    "city": "FAILED",
     "township": "https://turtlecreektwpwcoh.gov/"
   }
 }

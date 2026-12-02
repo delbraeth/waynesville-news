@@ -1,6 +1,6 @@
 {
-  "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from MaxPreps (no school athletics feed for this town).",
-  "updated": "2026-11-30T01:53:43.671Z",
+  "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
+  "updated": "2026-12-02T11:43:53.977Z",
   "results": [
     {
       "dateISO": "2026-11-25T19:00:00",
@@ -80,6 +80,50 @@
       "result": null,
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-springboro/12-5-2026/?c=86ab689c-6300-4239-8012-07685a457e1d"
+    },
+    {
+      "dateISO": "2026-12-07T17:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Hamilton",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/hamilton-vs-lebanon/jv/12-7-2026/?c=7ab85214-97bd-46a1-b68e-eaade0fa06cb"
+    },
+    {
+      "dateISO": "2026-12-07T18:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Hamilton",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/hamilton-vs-lebanon/12-7-2026/?c=b3988e2a-39f4-4227-9af3-37b4d0d4f502"
+    },
+    {
+      "dateISO": "2026-12-08T18:15:00",
+      "sport": "Boys Basketball",
+      "level": "JV",
+      "opponent": "Beavercreek",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/beavercreek-vs-lebanon/jv/12-8-2026/?c=f8b5b9d4-9123-4094-862a-428601048e4e"
+    },
+    {
+      "dateISO": "2026-12-08T19:30:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Beavercreek",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/beavercreek-vs-lebanon/12-8-2026/?c=d76c109e-f549-4dfe-bbb8-bfeed2277b5a"
     }
   ]
 }

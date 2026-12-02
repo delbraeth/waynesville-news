@@ -1,7 +1,21 @@
 {
   "_note": "Recent Lebanon Area Chamber of Commerce Facebook posts via rss.app bridge. Title + link + short excerpt; the chamber's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-11-30T18:02:25.420Z",
+  "updated": "2026-12-02T11:43:41.581Z",
   "items": [
+    {
+      "title": "🎄 FREE PARKING & SHUTTLE! 🎄 Make getting to the Parade & Festival on December 5th easy! Park for FREE at Citygate…",
+      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid0usJJhPXTDXzRF8i8xr1sgnMBFrhDnchj6eDA2PxJpPJVdNtnv8uoM5eoDrL4dX84l",
+      "date": "Tue, 01 Dec 2026 19:00:04 GMT",
+      "dateLabel": "Tue, Dec 1",
+      "excerpt": "Church and hop aboard one of our complimentary shuttles for a convenient ride to the event. 🚌 The shuttle is free, however donations are greatly appreciated and help support this service. ♿ Shuttles are handicap accessible! 📍 Free Parking: Citygate Church – 1004 Columbus Ave. 📍 Shuttle…"
+    },
+    {
+      "title": "We’re excited to share this wonderful community initiative from Citygate Church! On Sunday, December 20, Citygate will…",
+      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid02cVHf559HFcrxWRgGYJaFuw3nZR6cXuREnzwLYhEbHWeuRY9yGLJmj62DroymE6PFl",
+      "date": "Mon, 30 Nov 2026 19:48:14 GMT",
+      "dateLabel": "Mon, Nov 30",
+      "excerpt": "give a FREE, brand-new bike to every child in preschool through 5th grade who attends a service. No registration, no cost — just a little extra Christmas magic for local kids! Local businesses and community members are invited to help make this happen through sponsorships. ❤️ ✨ Here’s how you…"
+    },
     {
       "title": "🎄 Christmas is coming to Citygate! Don’t miss ‘Christmas Time in the City’ on Wednesday, December 2nd at Citygate…",
       "link": "https://www.facebook.com/lebanonchamber/posts/pfbid02U7XDnqiqhncm3WtYGXEv4q47NnY2hqQdbPY39KKE46vzbJAG6fZHKMAWeQb6TXA8l",
@@ -22,13 +36,6 @@
       "date": "Thu, 26 Nov 2026 14:00:54 GMT",
       "dateLabel": "Thu, Nov 26",
       "excerpt": "what it is—our local businesses, Chamber members, volunteers, neighbors, and everyone who shows up to support Lebanon throughout the year. From downtown events and community gatherings to the everyday moments that make our hometown special, it’s the people who make Lebanon shine. Wishing you and…"
-    },
-    {
-      "title": "🎄 FREE PARKING & SHUTTLE! 🎄 Make getting to the Parade & Festival on December 5th easy! Park for FREE at Citygate…",
-      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid0jSiE4Bg1vWz8zWgb936sahkULCbCbJHiuPdyoP7uVkQKbRNNSFVC1fr6izMLgpY5l",
-      "date": "Tue, 24 Nov 2026 19:00:10 GMT",
-      "dateLabel": "Tue, Nov 24",
-      "excerpt": "Church and hop aboard one of our complimentary shuttles for a convenient ride to the event. 🚌 The shuttle is free, however donations are greatly appreciated and help support this service. ♿ Shuttles are handicap accessible! 📍 Free Parking: Citygate Church – 1004 Columbus Ave. 📍 Shuttle…"
     }
   ]
 }

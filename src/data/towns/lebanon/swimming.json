@@ -1,6 +1,14 @@
 {
   "_note": "Lebanon swimming & diving at invitational and championship meets listed on swimmeet.com: results from the past 7 days (team place and points as posted) and meets in the next 14 days with Lebanon entered. Dual meets are not covered.",
-  "updated": "2026-11-30T01:53:45.168Z",
+  "updated": "2026-12-02T11:43:55.398Z",
   "results": [],
-  "upcoming": []
+  "upcoming": [
+    {
+      "meet": "Mason Invitational",
+      "city": "Mason, OH",
+      "dateISO": "2026-12-05",
+      "endISO": "2026-12-05",
+      "link": "https://www.swimmeet.com/masoninv26/"
+    }
+  ]
 }
