@@ -1,7 +1,7 @@
 ---
 import town from "../lib/town.js";
-interface Props { title: string; dek?: string; dateLabel: string; href: string; listen?: string; }
-const { title, dek, dateLabel, href, listen } = Astro.props;
+interface Props { title: string; dek?: string; dateLabel: string; href: string; listen?: string; watch?: string; }
+const { title, dek, dateLabel, href, listen, watch } = Astro.props;
 const submitHref = `mailto:${town.publisher.email}?subject=` + encodeURIComponent("Story or event tip") +
   "&body=" + encodeURIComponent("What's happening:\n\nDate and time (for events):\n\nWhere:\n\nLink or source (if any):\n\nYour name and how to reach you (not published):\n");
 ---
@@ -12,6 +12,7 @@ const submitHref = `mailto:${town.publisher.email}?subject=` + encodeURIComponen
   <div class="featured-actions">
     <a class="btn" href={href}>Read today’s brief →</a>
     {listen && <a class="btn btn-outline" href={`${href}#listen`}>🎧 Listen ({listen})</a>}
+    {watch && <a class="btn btn-outline" href={`${href}#watch`}>▶ Watch ({watch})</a>}
     <a class="btn btn-outline" href={submitHref}>Submit a story or event</a>
   </div>
   <p class="muted small submit-note">Tips go to the editor and are reviewed before anything is published.</p>
