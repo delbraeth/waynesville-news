@@ -13,6 +13,7 @@ import { getPublicBriefs } from "../lib/briefs.js";
 import { getPublishedStories, storyHref } from "../lib/stories.js";
 import churchData from "@data/churches.json";
 import audioIndex from "@data/audio-index.json";
+import { videoFor } from "../lib/video.js";
 import orgData from "@data/organizations.json";
 import directoryData from "@data/directory.json";
 import { upcomingEvents } from "../lib/events.js";
@@ -45,6 +46,8 @@ const shortFmt = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric
 const dateLine = latest ? dateFmt.format(latest.data.date) : undefined;
 const audio = latest ? (audioIndex.items as Record<string, { seconds?: number }>)[latest.id] : undefined;
 const listen = audio?.seconds ? `${Math.max(1, Math.round(audio.seconds / 60))} min` : undefined;
+const video = latest ? videoFor(latest.id) : null;
+const watch = video ? (video.seconds ? `${Math.max(1, Math.round(video.seconds / 60))} min` : "video") : undefined;
 ---
 <Base dateLine={dateLine} jsonLd={website} description={`${town.name}, ${town.state}'s daily local news: today's brief, events, schools, government, businesses, churches and community groups in one place.`}>
   <h1 class="visually-hidden">{town.siteName}: daily local news for {town.name}, {town.state}</h1>
@@ -58,6 +61,7 @@ const listen = audio?.seconds ? `${Math.max(1, Math.round(audio.seconds / 60))} 
           dateLabel={shortFmt.format(latest.data.date)}
           href={`/briefs/${latest.id}/`}
           listen={listen}
+          watch={watch}
         />
         <SubscribeBox />
       </div>

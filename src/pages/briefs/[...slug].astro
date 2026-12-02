@@ -7,6 +7,7 @@ import site from "@data/site.json";
 import SubscribeBox from "../../components/SubscribeBox.astro";
 import audioIndex from "@data/audio-index.json";
 import audioCfg from "@data/audio.json";
+import { videoFor } from "../../lib/video.js";
 import { newsArticle } from "../../lib/structuredData.js";
 import { cardPath } from "../../lib/brief-card.js";
 
@@ -22,6 +23,9 @@ const { Content } = await render(entry);
 const patreonUrl = site.patreon?.url?.trim() || "";
 const audio = (audioIndex.items as Record<string, { url: string; seconds?: number; sponsor?: string }>)[entry.id];
 const audioLen = audio?.seconds ? `${Math.floor(audio.seconds / 60)}:${String(audio.seconds % 60).padStart(2, "0")}` : "";
+
+const video = videoFor(entry.id) as { url: string; thumb?: string; seconds?: number } | null;
+const videoLen = video?.seconds ? `${Math.floor(video.seconds / 60)}:${String(video.seconds % 60).padStart(2, "0")}` : "";
 
 const pod = audioCfg.podcast ?? {};
 const podLinks = [
@@ -62,6 +66,12 @@ const corrections = correctionsData.items.filter((c) => c.page === `/briefs/${en
         <audio controls preload="none" src={audio.url}></audio>
         {audio.sponsor && <p class="small brief-audio-sub">Today's audio brief is supported by <a href="/supporters/">{audio.sponsor}</a>.</p>}
         <p class="small muted brief-audio-sub">Get it every morning as a podcast:{podLinks.map((l) => <> <a href={l.href} target="_blank" rel="noopener">{l.label}</a> ·</>)} <a href="/podcast.xml">podcast feed</a></p>
+      </div>
+    )}
+    {video && !entry.data.demo && (
+      <div class="brief-audio brief-video" id="watch">
+        <p class="brief-audio-label">▶ Watch this brief{videoLen && <> <span class="muted">({videoLen})</span></>}</p>
+        <video controls playsinline preload="none" poster={video.thumb} src={video.url}></video>
       </div>
     )}
     {!entry.data.demo && <SubscribeBox />}
