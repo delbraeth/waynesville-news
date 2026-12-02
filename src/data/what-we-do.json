@@ -157,5 +157,10 @@
       "detail": "Say what you can search for (a road, a business, a meeting) and roughly how many editions there are in src/content/briefs/."
     }
   ],
-  "history": []
+  "history": [
+    {
+      "date": "2026-12-02",
+      "id": "holiday-lights"
+    }
+  ]
 }

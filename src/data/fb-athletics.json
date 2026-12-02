@@ -1,7 +1,14 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-01T11:36:57.298Z",
+  "updated": "2026-12-02T11:37:00.161Z",
   "items": [
+    {
+      "title": "2026 SWBL Boys Basketball Preview https://www.swblsports.com…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid037pTKtVvr9UQnYzdb3mRrBFpJhGvRyUQyV6a1KWhM4YHT8sbEbMDYhKHUTh2DWKKil",
+      "date": "Tue, 01 Dec 2026 17:47:05 GMT",
+      "dateLabel": "Tue, Dec 1",
+      "excerpt": ""
+    },
     {
       "title": "Lady Spartans open up their season on the road TONIGHT at Massie! #SPARTANPRIDEGame 1! Varsity only!",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid03813iavVtMm4fWCamBoRXf6d5GSjM5K5f4jdCDQP2Pw59AQuM58Uiv3ryFX6LSayTl",
@@ -50,13 +57,6 @@
       "date": "Thu, 26 Nov 2026 18:49:19 GMT",
       "dateLabel": "Thu, Nov 26",
       "excerpt": "Our SPARTANS are THANKFUL! #SPARTANPRIDE This Thanksgiving, we have so much to be thankful for. In this video, Waynesville Spartans Football players share a few of the things they are thankful for, and we take a moment to recognize the people who have supported them throughout this historic…"
-    },
-    {
-      "title": "#SPARTANPRIDEA special thanks to University of Dayton Athletics for allowing us to use their indoor facility for our pra...",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid029Ffs1WTa7gbwP7i7ph6DHWshTKtGJXm7FGFVapap7TJpA8ESaXst7QbfVK4xqVo4l",
-      "date": "Thu, 26 Nov 2026 15:14:16 GMT",
-      "dateLabel": "Thu, Nov 26",
-      "excerpt": "#SPARTANPRIDE A special thanks to University of Dayton Athletics for allowing us to use their indoor facility for our practice this morning!"
     }
   ]
 }
