@@ -180,7 +180,11 @@ export async function buildSlides({ root, date, paras, sents, tilesDir }) {
   const md = fs.readFileSync(contentFilePath(`briefs/${date}.md`), "utf8");
   const weather = read(dataFilePath("weather.json"));
   const roads = read(dataFilePath("roads.json"));
-  const places = read(path.join(path.dirname(new URL(import.meta.url).pathname), "places.json")).places;
+  // The home (dark reference) pin is the town the video is for: the place whose
+  // id is the town's id (lebanon), else the one marked home (Waynesville).
+  const allPlaces = read(path.join(path.dirname(new URL(import.meta.url).pathname), "places.json")).places;
+  const homeId = allPlaces.some((p) => p.id === TOWN_ID) ? TOWN_ID : allPlaces.find((p) => p.home)?.id;
+  const places = allPlaces.map((p) => ({ ...p, home: p.id === homeId }));
   const supporters = read(dataFilePath("supporters.json")).items ?? [];
   const L = leads(md);
   const home = places.find((p) => p.home);
