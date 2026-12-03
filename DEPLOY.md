@@ -103,6 +103,12 @@ posts it once, but with a dark "Feature" graphic at `/cards/feature/<story id>.p
 `section`, headline, dek and date) and a plain caption: headline, dek, link. Use one flag or the
 other, not both. The same 14-day window and "don't rename the file" rule apply.
 
+**Re-posting an edition.** Zapier posts an item only the first time it sees its guid. To post a
+daily brief again (say, one that was already in the feed when the Zap was switched on), add
+`facebookRepost: 1` to the brief's frontmatter. Its guid becomes `<brief URL>#repost-1`, a new item,
+and the Zap posts it on its next check. Bump the number to post it once more. Never lower or remove
+it, or the old guid comes back.
+
 Two ways to set up the Zap action:
 
 - **Photo post (biggest image in the feed):** Facebook Pages → *Create Page Photo*. Photo URL = the

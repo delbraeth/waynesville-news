@@ -41,6 +41,15 @@ const isReady = (b, now) =>
 const esc = (s = "") =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
+// A brief's guid is its URL. `facebookRepost: N` in its frontmatter makes it
+// "<url>#repost-N", a new item to Zapier, so the Zap posts the edition again
+// (e.g. one that went out before the Zap was switched on). Bump N to re-post
+// once more; never lower or remove it, or the old guid comes back.
+const guidFor = (b, page) =>
+  b.data.facebookRepost
+    ? `<guid isPermaLink="false">${esc(`${page}#repost-${b.data.facebookRepost}`)}</guid>`
+    : `<guid isPermaLink="true">${esc(page)}</guid>`;
+
 const FEED_ITEMS = 10;
 // Breaking stories stay in the feed this long (Zapier only needs to see an
 // item once; this just keeps the feed from filling up with old alerts).
@@ -124,7 +133,7 @@ export async function GET(context) {
       return `    <item>
       <title>${esc(b.data.title)}</title>
       <link>${esc(page)}</link>
-      <guid isPermaLink="true">${esc(page)}</guid>
+      ${guidFor(b, page)}
       <pubDate>${b.data.date.toUTCString()}</pubDate>
       <description>${esc(caption)}</description>
 ${media}
