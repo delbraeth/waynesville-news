@@ -9,6 +9,7 @@
 //   deadline) → all-day event across its dates; the dateLabel (which carries
 //   the daily hours) goes in the description.
 import town from "./town.js";
+import { datedEvents } from "./events.js";
 
 const SITE = town.siteUrl;
 
@@ -37,7 +38,29 @@ const ET = "America/New_York";
 const etDate = (iso) => new Date(iso).toLocaleDateString("en-CA", { timeZone: ET });
 const etTime = (iso) => new Date(iso).toLocaleTimeString("en-GB", { timeZone: ET, hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
 
-export const eventSlug = (e) => `${e.dateISO ? etDate(e.dateISO) : ""}-${titleSlug(e.title)}`;
+// Slug: "<ET date>-<title>". When a program runs more than once on the same
+// day ("Paint Party" at 10:30 and at noon), the earliest session keeps the
+// plain slug and each later session adds its Eastern start time
+// ("…-1200"), so every session gets its own .ics file and calendar UID while
+// slugs already published for single-session events don't change.
+const baseSlug = (e) => `${e.dateISO ? etDate(e.dateISO) : ""}-${titleSlug(e.title)}`;
+let earliest; // base slug -> earliest start (ms) among all dated events
+const earliestStart = (base) => {
+  if (!earliest) {
+    earliest = new Map();
+    for (const x of datedEvents()) {
+      const k = baseSlug(x), t = Date.parse(x.dateISO);
+      if (!(earliest.get(k) <= t)) earliest.set(k, t);
+    }
+  }
+  return earliest.get(base);
+};
+export const eventSlug = (e) => {
+  const base = baseSlug(e);
+  if (!e.dateISO) return base;
+  const first = earliestStart(base);
+  return first !== undefined && Date.parse(e.dateISO) > first ? `${base}-${etTime(e.dateISO).replace(":", "")}` : base;
+};
 export const icsHref = (e) => `/events/ical/${eventSlug(e)}.ics`;
 
 const ymd = (iso) => iso.slice(0, 10).replace(/-/g, "");
