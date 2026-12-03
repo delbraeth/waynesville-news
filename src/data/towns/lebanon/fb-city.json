@@ -1,7 +1,35 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-11-30T02:15:14.522Z",
+  "updated": "2026-12-03T11:44:49.160Z",
   "items": [
+    {
+      "title": "Check out the Harmon Museum’s December calendar of events! … #LebanonOhio #LebanonOH…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02Abm1CJDEcpxqGeQ8uvhNrxSB3jq8WFHCnDMYEN1JfjqzYsGMSvNFw89MgawXf9TLl",
+      "date": "Wed, 02 Dec 2026 17:45:15 GMT",
+      "dateLabel": "Wed, Dec 2",
+      "excerpt": ""
+    },
+    {
+      "title": "Today is Giving Tuesday! By donating to local non-profits, you are directly supporting programs that positively impact…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid032ZDFWoofWgbQnZCT5V8Ufj2WnSZoJ91M3Qk7RjhVpwAAcfnn9cA2AXsn7FcswFVil",
+      "date": "Tue, 01 Dec 2026 18:01:33 GMT",
+      "dateLabel": "Tue, Dec 1",
+      "excerpt": "individuals and families in the Lebanon community. For more information about Giving Tuesday in Lebanon, visit http://givingtuesdayleb.com/ … #LebanonOhio #LebanonOH #GivingTuesday"
+    },
+    {
+      "title": "Mark your calendar for events happening this month! … #LebanonOhio #LebanonOH…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid036YX5jHyRe8AcxCJGHBtqd2hXo44XL2R8rk42KPB5jMzZCULLZNenrhNGRx2QVYcFl",
+      "date": "Tue, 01 Dec 2026 13:15:22 GMT",
+      "dateLabel": "Tue, Dec 1",
+      "excerpt": ""
+    },
+    {
+      "title": "UPDATE (2:45 pm): The City of Lebanon website is now available. We appreciate your patience as we launched our new…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0idXrgddNsEkmyQ2dbQ6FXJXhmbUdx3B7ZWfcvASiRF2atSBnjhBgBGSt3FVLgqwdl",
+      "date": "Mon, 30 Nov 2026 17:35:24 GMT",
+      "dateLabel": "Mon, Nov 30",
+      "excerpt": "website, featuring a refreshed design, improved navigation and updated content. ... We’re working behind the scenes! The City of Lebanon’s website is temporarily unavailable as we perform upgrades and maintenance to improve your online experience. We appreciate your patience and we will be back…"
+    },
     {
       "title": "Update!!! Due to weather the carriage rides will be delayed and will run from 5-8pm and Santa will be in the City…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid02J5sJ6xiyXh3Q5Sj9TbfZfc9J77zBtxmtUQBNcnR75Jrs7itcj1aUcJ1XrbrpwKPDl",
@@ -29,13 +57,6 @@
       "date": "Tue, 24 Nov 2026 15:01:13 GMT",
       "dateLabel": "Tue, Nov 24",
       "excerpt": "trails! Enjoy hiking the French Run Trail (2.8 miles) while learning winter tree ID and the history of Colonial Park. All ages are welcome. We will start at Colonial Park South, behind the Lebanon Post Office, 425 N East Street. 1-8 pm: Enjoy a free horse drawn carriage ride around Downtown…"
-    },
-    {
-      "title": "Call for holiday kindness! There are still tags available on the Giving Tree, each representing the clothing needs of a…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0YBxmbbyyDVqs3yWAnRNH5jrs6mvjBDmL6SDk26KSMT8LpZoZLKKCmM7qc4Crm4Y2l",
-      "date": "Mon, 23 Nov 2026 15:20:38 GMT",
-      "dateLabel": "Mon, Nov 23",
-      "excerpt": "child in the Lebanon community. Extended Giving Tree Hours for November 24, 2026: The City Building will be open until 7 pm on Tuesday, November 24, for Giving Tree tag selection and gift drop off. The gift drop off deadline is Thursday, December 3. Want to help but don’t have time to shop for…"
     }
   ]
 }
