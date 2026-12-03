@@ -12,6 +12,9 @@ const briefs = defineCollection({
     dek: z.string().optional(),
     demo: z.boolean().default(false),
     published: z.boolean().default(false),
+    // Re-post to Facebook: bump this (1, 2, …) to give the edition a new guid
+    // in /facebook.xml, so the Zapier Zap posts it again (DEPLOY.md §6).
+    facebookRepost: z.number().int().positive().optional(),
   }),
 });
 
