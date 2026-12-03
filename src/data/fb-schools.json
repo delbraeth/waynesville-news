@@ -1,7 +1,14 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-02T11:36:59.531Z",
+  "updated": "2026-12-03T11:36:58.027Z",
   "items": [
+    {
+      "title": "Warren County Career Center is now taking applications for the 2027-28 school year! Learn more.👇Applications are offici...",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02c5UuMqApE1FLnpfQQX31j6kW32Fu5aA5WEFbW6d8E8Eewway2NHt815ZX3rvNtVvl",
+      "date": "Wed, 02 Dec 2026 12:43:07 GMT",
+      "dateLabel": "Wed, Dec 2",
+      "excerpt": "Warren County Career Center is now taking applications for the 2027-28 school year! Learn more.👇 Applications are officially open for the 2027–2028 school year! As a reminder, the priority application window closes at the end of January, and we will begin sending acceptance notifications in…"
+    },
     {
       "title": "Is new Spartan gear on your gift list? Check it out!👇Just in time for holiday shopping, our SPIRIT WEAR SALE is open! O...",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0nTmx8J9qwLRP3VScatv9DwUEcM1indrDviLCnaqakBqVWmERBaxLRuhWehGJDNoYl",
@@ -50,13 +57,6 @@
       "date": "Fri, 27 Nov 2026 15:57:03 GMT",
       "dateLabel": "Fri, Nov 27",
       "excerpt": "Valley High School in Ashville!"
-    },
-    {
-      "title": "State Semifinal tonight! The Spartans battle Ironton for a chance to play in the finals! Tickets can be found at https:/…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid06zWbAZZWRBKpqv2tLXapjxxpTWLZXrbGvgfqmMxVf8Lv5gNtK3zBFyo3Q3YYDoeFl",
-      "date": "Fri, 27 Nov 2026 13:27:19 GMT",
-      "dateLabel": "Fri, Nov 27",
-      "excerpt": "/www.ohsaa.org/tickets or CASH ONLY at the gate. Adult - $16 / Student - $10 Parking - $5 also CASH ONLY. Bag Policy - only bags 5” x 8” x 11” or smaller permitted"
     }
   ]
 }
