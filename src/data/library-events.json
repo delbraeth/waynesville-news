@@ -1,13 +1,7 @@
 {
   "_note": "Mary L. Cook Public Library — upcoming programs from the library's WhoFi event calendar (https://marylcook-main-oh.whofi.com/calendar/full). \"items\": next 14 days, for the daily brief (dateISO is Eastern wall-clock marked Z). \"calendar\": next 45 days for the events calendar, real offsets, with sign-up details read from each program's page (scripts/lib/signup.mjs). Canceled events and closures excluded.",
-  "updated": "2026-12-02T11:37:27.901Z",
+  "updated": "2026-12-03T12:12:26.681Z",
   "items": [
-    {
-      "title": "Baby Bookworms",
-      "dateISO": "2026-12-02T10:30:00Z",
-      "dateLabel": "Wed · Dec 2, 10:30 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358164/"
-    },
     {
       "title": "Preschool Storytime",
       "dateISO": "2026-12-03T10:30:00Z",
@@ -49,19 +43,15 @@
       "dateISO": "2026-12-08T15:00:00Z",
       "dateLabel": "Tue · Dec 8, 3:00 PM",
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/358187/"
+    },
+    {
+      "title": "Chapters Book Club",
+      "dateISO": "2026-12-08T16:00:00Z",
+      "dateLabel": "Tue · Dec 8, 4:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358173/"
     }
   ],
   "calendar": [
-    {
-      "title": "Baby Bookworms",
-      "dateISO": "2026-12-02T10:30:00-05:00",
-      "endISO": "2026-12-02T11:00:00-05:00",
-      "dateLabel": "Wed, Dec 2 · 10:30 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358164/",
-      "signup": {
-        "required": false
-      }
-    },
     {
       "title": "Preschool Storytime",
       "dateISO": "2026-12-03T10:30:00-05:00",
@@ -362,6 +352,30 @@
       "signup": {
         "required": true,
         "opens": "2026-12-28"
+      }
+    },
+    {
+      "title": "Paint Party at the Library (Snowy Pine on Wooden Board)",
+      "dateISO": "2027-01-16T10:30:00-05:00",
+      "endISO": "2027-01-16T11:30:00-05:00",
+      "dateLabel": "Sat, Jan 16 · 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358131/",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-30",
+        "cost": "$10 deposit"
+      }
+    },
+    {
+      "title": "Paint Party at the Library (Snowy Pine on Wooden Board)",
+      "dateISO": "2027-01-16T12:00:00-05:00",
+      "endISO": "2027-01-16T13:00:00-05:00",
+      "dateLabel": "Sat, Jan 16 · 12:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358132/",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-30",
+        "cost": "$10 deposit"
       }
     }
   ]
