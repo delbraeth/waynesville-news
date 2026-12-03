@@ -10,9 +10,14 @@ on:
   workflow_dispatch:
     inputs:
       voice:
-        description: "Recorded brief to wrap in the demos"
+        description: "Recorded brief to wrap in the demos (a path in the repo or an https URL)"
         required: false
         default: "public/audio/2026-11-03.mp3"
+      town:
+        description: "Style set: Waynesville's original or Lebanon's own"
+        type: choice
+        options: ["waynesville", "lebanon"]
+        default: "waynesville"
 
 permissions:
   contents: read
@@ -31,9 +36,11 @@ jobs:
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
           VOICE: ${{ inputs.voice }}
-        run: node scripts/make-jingles.mjs --out out --voice "$VOICE"
+          JTOWN: ${{ inputs.town }}
+        # A URL voice is a published brief, which already has the current intro/outro.
+        run: node scripts/make-jingles.mjs --out out --voice "$VOICE" --town "${JTOWN:-waynesville}" $(case "$VOICE" in http*) echo --strip-wrap;; esac)
       - uses: actions/upload-artifact@v4
         with:
-          name: audio-jingles
+          name: audio-jingles-${{ inputs.town || 'waynesville' }}
           path: out/
           if-no-files-found: error
