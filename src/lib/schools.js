@@ -104,7 +104,9 @@ export function schoolStatus(now = new Date()) {
     const next = nextSchoolDay(day);
     return { ...base, state: "weekend", label: "No school", detail: `Weekend${next ? `; classes resume ${fmtDay(next, { weekday: "long", month: "short", day: "numeric" })}` : ""}` };
   }
-  if (day < manual.firstDay || day > manual.lastDay) return { ...base, state: "summer", label: "Summer break", detail: "" };
+  // Blank firstDay/lastDay (a town whose calendar isn't filled in) must not
+  // read as summer: "" sorts before every date.
+  if ((manual.firstDay && day < manual.firstDay) || (manual.lastDay && day > manual.lastDay)) return { ...base, state: "summer", label: "Summer break", detail: "" };
 
   const early = cal.find((i) => i.kind === "early-release");
   if (early) return { ...base, state: "early", label: "2-hour early release", detail: early.title, link: CALENDAR_PAGE };

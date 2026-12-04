@@ -1,8 +1,8 @@
 {
-  "_note": "Hand-kept from the Wayne Local School District 2026-27 calendar (board approved 4/2025), read from the PDF on 2026-11-07: https://www.wayne-local.com/media/user/calendars-latest/School%20Calendar%202026-27%20Approved%204-2025.pdf. Covers dates the district hasn't put on its Google Calendar yet; where both list a day, src/lib/schools.js prefers the Google Calendar (src/data/school-calendar.json, refreshed daily). Shaded days in the PDF: yellow = No School - Holiday, blue = No School; Break/Day Off, gray = Conference Exchange Day, orange = Teacher Professional Day. Update each spring from the next year's approved calendar.",
-  "source": "",
+  "_note": "Hand-kept from the Warren County Educational Service Center's 2026-27 Combined Calendar for Area School Districts (Lebanon City S.D. row), read 2026-12-04: first day for students Aug. 14, 2026 (grades 7 and 9; grades 5, 6, 8, 10-12 Aug. 17; PK-4 Aug. 18), last day for students May 26, 2027. firstDay and lastDay bound the school year for the status box (src/lib/schools.js): outside them it shows Summer break. Day-off dates come from the district's Google Calendar (school-calendar.json); add items here only for dates it doesn't list. Update each spring from the next year's calendar.",
+  "source": "https://warrencountyesc.com/wp-content/uploads/2026/07/2026-2027-Combined-Calendar-for-Area-School-Districts-and-ESC-Programs.pdf",
   "schoolYear": "2026-27",
-  "firstDay": "",
-  "lastDay": "",
+  "firstDay": "2026-08-14",
+  "lastDay": "2027-05-26",
   "items": []
 }
