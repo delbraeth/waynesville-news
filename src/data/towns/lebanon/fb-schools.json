@@ -1,7 +1,21 @@
 {
   "_note": "Recent Lebanon City Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-03T11:44:47.946Z",
+  "updated": "2026-12-04T11:42:06.673Z",
   "items": [
+    {
+      "title": "Lebanon City Schools is looking for a compassionate Elementary Special Education Assistant to connect with our youngest…",
+      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid036MAQDvQAc4yq3xXmd6qRpo4fXfSek6zYmn8eCUPcdMjbbty8vqaLwUqNGWibStrCl",
+      "date": "Thu, 03 Dec 2026 19:53:17 GMT",
+      "dateLabel": "Thu, Dec 3",
+      "excerpt": "learners and provide the hands-on support they need to grow and thrive. In this rewarding role, you will assist elementary students with their daily classroom activities and personal care routines, which may include feeding and diapering. Candidates must have a high school diploma or higher,…"
+    },
+    {
+      "title": "Lebanon City Schools is actively looking for Building Substitute Teachers and Short- and Long-Term Substitute Aides to…",
+      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02UYCpcMDD34PLbWJgvKje5mzT9RypRBXWeVNpeFUr21fVftJmGPwubVf7mb25JjFHl",
+      "date": "Thu, 03 Dec 2026 17:03:07 GMT",
+      "dateLabel": "Thu, Dec 3",
+      "excerpt": "help support our students and staff! As a Building Substitute Teacher, you will earn $125/day working all days students are in session. You will be asked to step in wherever needed - from general and special education classrooms to specials, the media center, or the main office. As a Short- or…"
+    },
     {
       "title": "Important dates for NEW student registration: if you'd like your new student to attend Lebanon City Schools after the…",
       "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02wp7TfXGUnfxBuuPNpzS1BXnxewfGFsqFEnQb4Y7XNMBLSwzAWq1KsW8SRYGPCM17l",
@@ -29,13 +43,6 @@
       "date": "Mon, 30 Nov 2026 14:28:22 GMT",
       "dateLabel": "Mon, Nov 30",
       "excerpt": "mini chocolate and banana pudding pies topped with whipped cream and sprinkles. Students voted on their favorite flavor, mixed the ingredients together, assembled their pies, and helped clean up all the supplies afterward. It was a sweet way to wrap up the week and get ready for the holiday!"
-    },
-    {
-      "title": "WARRIOR PRIDE ALERT! Look who marched down Main Street, U.S.A.! Our Lebanon High School Marching Warriors delivered an…",
-      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid0gqZgpTUqDadF7afeJzN5poL9RLBEe1XJTE2LN1X2S1Z5eqrtLE4yZqJrscacPwsHl",
-      "date": "Mon, 23 Nov 2026 18:47:29 GMT",
-      "dateLabel": "Mon, Nov 23",
-      "excerpt": "unforgettable performance in the Magic Kingdom at Walt Disney World, filling the park with holiday spirit and music from Frozen. We are so proud of our students and directors for representing Lebanon City Schools with excellence!"
     }
   ]
 }

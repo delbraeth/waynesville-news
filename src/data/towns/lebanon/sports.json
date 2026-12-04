@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-03T11:45:06.003Z",
+  "updated": "2026-12-04T11:42:19.713Z",
   "results": [],
   "upcoming": [
     {
@@ -90,6 +90,17 @@
       "result": null,
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/game/beavercreek-vs-lebanon/12-8-2026/?c=d76c109e-f549-4dfe-bbb8-bfeed2277b5a"
+    },
+    {
+      "dateISO": "2026-12-10T18:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Turpin",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-turpin-cincinnati/12-10-2026/?c=4d67fb7e-ca37-496c-81a6-3a3604f8eb86"
     }
   ]
 }

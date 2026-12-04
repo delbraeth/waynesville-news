@@ -1,7 +1,21 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-03T11:44:49.160Z",
+  "updated": "2026-12-04T11:42:07.130Z",
   "items": [
+    {
+      "title": "Lace up your running shoes and join us for a jolly good time at the 2026 Twinkle Trot! Embrace the holiday spirit as we…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02ETy8xqxkEpjgnKMp55eHdenij2FBiH8z7v4gx2hAxHMRaPauyKZjyjY34pRuL9r8l",
+      "date": "Thu, 03 Dec 2026 18:01:07 GMT",
+      "dateLabel": "Thu, Dec 3",
+      "excerpt": "dash through twinkling lights on this festive 3-mile run/walk. NEW THIS YEAR! Commemorative Twinkle Trot ornaments will be available for purchase before the run/walk. Limited quantity available. Ornaments are $10 each, cash only. Proceeds benefit Lebanon Parks. 📅 December 10, 2026 ⏰ 6:30 pm 📍…"
+    },
+    {
+      "title": "Harmon Park Drive Access: Closed Until Friday, December 4 Due to construction occurring on East Street, the drive access…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0mvenLEyNsXHp5B4n7JzdFDLzG9rtT4LQZF4aX3hghWBegDGqtoX4w8Kyy51v3vQwl",
+      "date": "Thu, 03 Dec 2026 13:58:41 GMT",
+      "dateLabel": "Thu, Dec 3",
+      "excerpt": "to Harmon Park is closed and will be unavailable until late afternoon on Friday, December 4. Pedestrian access to the park will remain available. … #LebanonOhio #LebanonOH #LebanonOHParks"
+    },
     {
       "title": "Check out the Harmon Museum’s December calendar of events! … #LebanonOhio #LebanonOH…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid02Abm1CJDEcpxqGeQ8uvhNrxSB3jq8WFHCnDMYEN1JfjqzYsGMSvNFw89MgawXf9TLl",
@@ -43,20 +57,6 @@
       "date": "Thu, 26 Nov 2026 12:00:28 GMT",
       "dateLabel": "Thu, Nov 26",
       "excerpt": "November 30. … #LebanonOhio #LebanonOH"
-    },
-    {
-      "title": "City Offices will be closed November 26-27, 2026, in observance of Thanksgiving. We will reopen Monday, November 30.…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02qRTBZCRCDpmea37Qpo8nJhhMyMoFfdK7bRtcv2NoNGm2mkKA1EN8K8SNLwDKHJQel",
-      "date": "Wed, 25 Nov 2026 15:00:57 GMT",
-      "dateLabel": "Wed, Nov 25",
-      "excerpt": "#LebanonOhio #LebanonOH"
-    },
-    {
-      "title": "Join us for Lebanon Holiday Cheer on November 27! 10 am: Stretch out your legs, shake off that turkey coma and hit the…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid03325SFRq845QndwAKGea7Gaszk5DNYJLVNgpMqxdMwcbhvbwLBvHdgtS6sToUHH6fl",
-      "date": "Tue, 24 Nov 2026 15:01:13 GMT",
-      "dateLabel": "Tue, Nov 24",
-      "excerpt": "trails! Enjoy hiking the French Run Trail (2.8 miles) while learning winter tree ID and the history of Colonial Park. All ages are welcome. We will start at Colonial Park South, behind the Lebanon Post Office, 425 N East Street. 1-8 pm: Enjoy a free horse drawn carriage ride around Downtown…"
     }
   ]
 }

@@ -1,7 +1,13 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-03T11:44:58.513Z",
+  "updated": "2026-12-04T11:42:13.999Z",
   "items": [
+    {
+      "title": "Lebanon Teen Shares Story Behind International Science Competition Video as Voting Deadline Nears",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaUJ5RGJNNVFYZEJMZnlBSGZCNzktQTFHS0tJS0RwX1dBNWpjR25xUERLUGJKRUI1Q3VEV29YZlg3a1VETTNjQkZ4U0g0SjlqTVNmMFlUN19zMl93OWp6eldCWmU4RlBjZjRac0F0ZGZCNUtMZjJUaE9PUExybVFDVjE0YklZSkVGZVVtVFoxMTZmc1Jrc2ZNVEkyZDNqbDJaT0hZYndnLXhGZ1ZGQ25FMFhnVDVpWWxTWXJPYVNnWXk?oc=5",
+      "source": "Warren County Post",
+      "date": "Fri, 04 Dec 2026 02:48:52 GMT"
+    },
     {
       "title": "Night Sky Tour with Warren County Astronomical Society at Hisey Park",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZndMX1A1NjFjbWw5dHJQNVhXdTAyQWdncEQ4RFBvT2FLd29ybVpLRERSU0RyMU9keS1ST2ZNWndnYVdaT2dNMExaYlBLb2o2R0JEakp0elhOdmRIdmlmOWVacnRUVEtmTG1nbVRqTzhNLTdZSnVPSzdzUnpuTFFiODhJMnh2MlF5Smt5c09vUHBzVFhTWmdXRFFBV2Ywc0JKTk5oaS1fWkVFbi1SVkxGSg?oc=5",
@@ -9,14 +15,6 @@
       "date": "Thu, 03 Dec 2026 03:34:38 GMT",
       "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/e/399889/night-sky-tour-warren-county-astronomical-society-hisey-park",
       "excerpt": "Join volunteers from the Join volunteers from the Join volunteers from the Warren County Astronomical Society at the"
-    },
-    {
-      "title": "Warren County Launches Cooking Oil Recycling Program, Brings Back Holiday Light Collection",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcFJEMnUyaUNqRzY1dEZBOEFyUS1uMDl0SXc0NlcxaUlueXBxOThuYU1zQVo0aTBON0dPYjdfUjZOblpFTXZ1REEtUTVpS2MwQlMzcGFWa0tXOGpmVFg3bkxiYW44UzhXMFJtODF1T0l2YzdtQTI4NkNURzhDend4cXozSnk0WWhGR2pER05wXzRCeVhlcVdRZ2d4V1Azb3BvZklfZHB5cm9wem9Wam5KWjM4X3JjclktV09mbVNIWWk?oc=5",
-      "source": "Warren County Post",
-      "date": "Wed, 02 Dec 2026 03:42:25 GMT",
-      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/399796/warren-county-launches-cooking-oil-recycling-program-brings-back-holiday",
-      "excerpt": "Keeping Warren County clean"
     }
   ]
 }
