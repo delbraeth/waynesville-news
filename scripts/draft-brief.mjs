@@ -54,6 +54,9 @@ let obituaries = [];
 try { obituaries = (await readJSON("src/data/obituaries.json")).items ?? []; } catch { /* optional */ }
 let sheriffPosts = [];
 try { sheriffPosts = ((await readJSON("src/data/sheriff.json")).items ?? []).filter((p) => !/^RT by @/i.test(p.title ?? "")); } catch { /* optional */ }
+// Imagine Lebanon citizens' group (Lebanon): background only, never listed.
+let imaginePosts = [];
+try { imaginePosts = (await readJSON("src/data/fb-imagine.json")).items ?? []; } catch { /* optional; Lebanon only */ }
 let fbAthletics = [];
 try { fbAthletics = dropPastEventPosts((await readJSON("src/data/fb-athletics.json")).items ?? []); } catch { /* optional */ }
 let swimming = { results: [], upcoming: [] };
@@ -776,7 +779,7 @@ Next up: **${meeting.body}**, ${meeting.whenLabel} — ${nextAgendaLinks}.${late
 Also next up: **${townshipMeeting.body}**, ${townshipMeeting.whenLabel}, ${townshipMeeting.location}${latestAgenda ? ` — ${link(`latest posted agenda: ${latestAgenda.title}, ${latestAgenda.dateLabel}`, latestAgenda.link)}` : ` — [agendas](${townshipMeeting.source})`}.
 ${cityMeetingLine}TODO — ${GOV.city.kind} council & county items, each linked to the agenda/minutes. Check:
 ${listSrc("Local Government")}
-${noticesBlock ? `\n${noticesBlock}\n` : ""}${fbCityBlock ? `\n${fbCityBlock}\n` : ""}${fbTownshipBlock ? `\n${fbTownshipBlock}\n` : ""}${nwctpBlock ? `\n${nwctpBlock}\n` : ""}${electionBlock ? `\n${electionBlock}\n` : ""}${villageMinutesBlock ? `\n${villageMinutesBlock}\n` : ""}${boardRecapBlock ? `\n${boardRecapBlock}\n` : ""}
+${imaginePosts.length ? `<!-- Editor note (stripped before publication): recent posts in the Imagine Lebanon Facebook group, a citizens' discussion group. Nothing here is published unless you write it. Good for story leads. Use the main source whenever one exists: when a post points to something newsworthy (a public meeting, a city proposal, a project), get the facts from the city's, county's or organizer's own page, agenda or packet and cite that. Only when something comes directly from a post and no main source has it, attribute it to the Imagine Lebanon Facebook group and link the post. Members are private residents: never name a member (unless they're a public official speaking in that role), and don't report a post's opinions as news. Delete this note when done.\n${imaginePosts.slice(0, 6).map((p) => `- ${p.dateLabel}: ${noUrls(`${p.title} ${p.excerpt ?? ""}`).replace(/-->/g, "—>").slice(0, 400)} (link: ${p.link})`).join("\n")}\n-->\n` : ""}${noticesBlock ? `\n${noticesBlock}\n` : ""}${fbCityBlock ? `\n${fbCityBlock}\n` : ""}${fbTownshipBlock ? `\n${fbTownshipBlock}\n` : ""}${nwctpBlock ? `\n${nwctpBlock}\n` : ""}${electionBlock ? `\n${electionBlock}\n` : ""}${villageMinutesBlock ? `\n${villageMinutesBlock}\n` : ""}${boardRecapBlock ? `\n${boardRecapBlock}\n` : ""}
 
 ## Around town
 TODO — ${D.aroundTownPrompt ?? "new businesses, the antiques district"}. Check:

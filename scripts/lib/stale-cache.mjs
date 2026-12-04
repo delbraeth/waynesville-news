@@ -40,6 +40,7 @@ export const CEILINGS = {
   "fb-library": 3,      // recent public library posts (Lebanon)
   "fb-chamber": 3,      // recent chamber of commerce posts (Lebanon)
   "web-athletics": 3,   // recent athletics website stories (Lebanon)
+  "fb-imagine": 4,      // Imagine Lebanon citizens' group (background only; Lebanon)
   "city-meetings": 21,  // city council agendas and minutes (historical; Lebanon)
   closings: 1,          // a delay notice is only true for one morning
   "library-events": 7,  // dated, forward-looking
