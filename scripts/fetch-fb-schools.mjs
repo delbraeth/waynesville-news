@@ -147,13 +147,14 @@ const FEEDS = [
     // for the city (Lebanon, added 2026-12-04, per the editor). BACKGROUND
     // ONLY, like x-sheriff: posts are written by private residents, so they
     // are never auto-listed. The draft hands them to the writer in a stripped
-    // editor note as leads to check against official sources. No author
-    // names are kept.
+    // editor note as story leads; facts come from the main source (city, county,
+    // organizer) whenever one exists, and anything used directly from a post
+    // is attributed to the group and linked (editor, 2026-12-04). No author names are kept.
     label: "fb-imagine", // facebook.com/groups/imaginelebanon
     url: FEED_URLS["fb-imagine"],
     out: dataFile("fb-imagine.json"),
     what: "recent Imagine Lebanon group posts",
-    note: "Recent posts from the Imagine Lebanon citizens' Facebook group via rss.app bridge. Background for the writer only (leads to verify); never auto-listed or quoted in the brief, since members are private residents. Fail-safe: kept from last run if the bridge is down.",
+    note: "Recent posts from the Imagine Lebanon citizens' Facebook group via rss.app bridge. Background for the writer only (story leads to verify); never auto-listed. Anything used directly is attributed to the group and linked; members, private residents, are never named. Fail-safe: kept from last run if the bridge is down.",
   },
 ];
 const LOOKBACK_DAYS = 10;
