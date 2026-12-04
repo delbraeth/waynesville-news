@@ -1,20 +1,14 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-03T11:37:15.931Z",
+  "updated": "2026-12-04T11:36:30.184Z",
   "items": [
     {
-      "title": "Ghosts, Quakers and Curious Collections at the Museum at the Friends Home",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUzI2Y3dMeWxyeV9jN2ZLd19FS25peWx0azBLXy11d09najA5SWNVWmVwOVBqU2Q0UVM1SExNSlR3aS1HcU1teDlfQ3BGTnIydFMyQTZQTjNBd2dFeTdGOWZ3NVRQaTJQSzI1SkhXRk9SR3A2VXppWG5yaUQtWUF5ekdxNzQ2a0ZXTFdXQzBtdTFrQWhqMGo1cVFhc2R3SmJ2VFFYRnZJLV8tdw?oc=5",
-      "source": "Ohio.org",
-      "date": "Wed, 02 Dec 2026 20:44:58 GMT",
-      "sourceUrl": "https://ohio.org/travel-inspiration/articles/waynesville-museum-at-the-friends-home",
-      "excerpt": "Explore more than a century of local history inside a former boarding house in Waynesville."
-    },
-    {
-      "title": "Clifford Edinger Obituary (2026) - Waynesville, OH - Greene County Dailies",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzZFUDBMNG9meUJzNmVMZjZBTUxkUXFmNVRybmcwYnROTkg2eW9WcGRwRUdJRjB6VHp5MGJLU05zcURUS1lvZjF0MVg4SkYydVQ0aVJfbWVPTEJWVVlUQlNPckFRSkJLV215cFlfcThjbXFyZU9aZExCeHpLWThydmtKVERkbnNmQXRuZE9LcklramhIaFRwNUVOYw?oc=5",
-      "source": "Legacy",
-      "date": "Wed, 02 Dec 2026 22:00:32 GMT"
+      "title": "Hall Around Town's Who's Playing Out Dec., 3, 2026",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMWJ3QnFyb2lsVUdBc0Mxb1NzS01GVnRNeTNKVXVlcThFdEVSM2NQMXE1dmJaMWRfLWl2NXk3WGFucGRsdlhKNWxtTDVnWFN0Vk9nTWZhVjlZb2Y4bkQzQnZNS3k0X01BczJyZG9lVHpONndEMW5KQ1djZnVoLUY1V0lHems4UXRsY3VlQ2VLbUdfNVZjRk5jdkNRbm9VQXRB?oc=5",
+      "source": "Warren County Post",
+      "date": "Fri, 04 Dec 2026 03:48:59 GMT",
+      "sourceUrl": "https://warrencountypost.com/g/springboro-oh/n/399982/hall-around-towns-whos-playing-out-dec-3-2026",
+      "excerpt": "Who’s Playing Out – Thursday, December 3rd to Wednesday December 9th, 2026"
     },
     {
       "title": "Warren County data center moratorium remains in place following review",
@@ -23,10 +17,22 @@
       "date": "Tue, 01 Dec 2026 23:26:38 GMT"
     },
     {
-      "title": "Waynesville rewrites record books, Spartans surge into first state final four in program history",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbGd4T2FYa2pPb0F5Mllsd2tqTFZoZ19BcVVqNXBKYkU3bUVWU0ljWmNfZ1A2R0V6TWo3QWNMaGk3NmRGUWdES3FTUE53U2VxaDhqU0RhX2M2blRreDdXZGZkbkdHOUlNQlltTFg3UDZFbGhGQzJDSGY1aFA4UXE0Ykh4QWdRVWV0aWZhc3lQYW5PbW5vbzVndXJQN196anJPSHpfdFI1Zi1TbGkwZlN3?oc=5",
-      "source": "Yahoo Sports",
-      "date": "Fri, 27 Nov 2026 16:53:57 GMT"
+      "title": "Clifford Edinger Obituary (2026) - Waynesville, OH - Greene County Dailies",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzZFUDBMNG9meUJzNmVMZjZBTUxkUXFmNVRybmcwYnROTkg2eW9WcGRwRUdJRjB6VHp5MGJLU05zcURUS1lvZjF0MVg4SkYydVQ0aVJfbWVPTEJWVVlUQlNPckFRSkJLV215cFlfcThjbXFyZU9aZExCeHpLWThydmtKVERkbnNmQXRuZE9LcklramhIaFRwNUVOYw?oc=5",
+      "source": "Legacy",
+      "date": "Wed, 02 Dec 2026 22:00:32 GMT"
+    },
+    {
+      "title": "Congressman Landsman Introduces Resolution Honoring Fiona, Cincinnati's Beloved Hippo",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY1RDODJyVzRLN2l4aVZLTHBJYWF0RDFHSElWSFVDLWZPTUFsc1hNOU1JT2JYWTBuLUgxeTh6NHBUc3NXMVU3LVl0eU55UWVydGlnRDdFN2E4OTVLZEpQRHRHMGVUdkNqbGE4eXMyT0Y1M19RbndRMUEyVU9pWGhYdE1NdC1hd0lCRnRjYmFJMk92dXhYOThxSFA3ZFZILTdscTNiRDJ6UUNkWXprc0ZjaXA1OFNWcWxzQy1JNzE4eVdsMTY3MHdz?oc=5",
+      "source": "Warren County Post",
+      "date": "Thu, 03 Dec 2026 03:09:07 GMT"
+    },
+    {
+      "title": "Warren County, Ohio Data Center Moratorium Stays in Place",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQXzZsbUdqYmYzQ2tMRDJ1c196YURLQlNRZ01qZ0VsLThnaXJ1MEIxOF9FRE1fR21WM0hRUlVVZE40RzBVTk0tRlZ0Vml1bzFaS2lnZ0w1RU9kUUtHR2NqWkVuaC1MWEowVWdYSm9Fd2pXazMxcWNXR0s4aU1OX29pc0pOTENGYWs0blJBeEt0eEJTRjk2MVIycVE0QUp5cVB1LWhZMQ?oc=5",
+      "source": "Hoodline",
+      "date": "Wed, 02 Dec 2026 15:27:13 GMT"
     }
   ]
 }

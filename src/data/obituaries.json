@@ -1,5 +1,7 @@
 {
-  "_note": "Obituaries for the past 7 days: Stubbs-Conner Funeral Home (Waynesville) by date of death, plus Legacy.com notices from other funeral homes that list Waynesville, Corwin, Harveysburg or Oregonia as the hometown (by date posted). Names reproduced verbatim; each links to the full notice.",
-  "updated": "2026-12-01T11:37:50.940Z",
-  "items": []
+  "_note": "obituaries source unreachable since 2026-12-01; cached data passed the 2-day staleness ceiling and was dropped rather than republished stale.",
+  "updated": "2026-12-04T11:36:31.049Z",
+  "items": [],
+  "lastGoodUpdated": "2026-12-01T11:37:50.940Z",
+  "sourceDownSince": "2026-12-04T11:36:31.050Z"
 }

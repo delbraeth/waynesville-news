@@ -1,7 +1,14 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-03T11:36:58.027Z",
+  "updated": "2026-12-04T11:36:16.450Z",
   "items": [
+    {
+      "title": "🏈We’re throwing it back to the Sixth Grade Super Bowl, when our Waynesville Spartans defeated Clinton-Massie 20-12 to…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02BAXJuZupox1TK6Bfuo5kGHr43JYwWnvySySwLxfcuoriCxQja9upcEdCsXPSSZNkl",
+      "date": "Thu, 03 Dec 2026 21:26:58 GMT",
+      "dateLabel": "Thu, Dec 3",
+      "excerpt": "claim the championship title! #6thgrade #Champions #SPARTANPRIDE"
+    },
     {
       "title": "Warren County Career Center is now taking applications for the 2027-28 school year! Learn more.👇Applications are offici...",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02c5UuMqApE1FLnpfQQX31j6kW32Fu5aA5WEFbW6d8E8Eewway2NHt815ZX3rvNtVvl",
@@ -50,13 +57,6 @@
       "date": "Sat, 28 Nov 2026 03:20:33 GMT",
       "dateLabel": "Fri, Nov 27",
       "excerpt": "Congratulations on a GREAT season, Waynesville Spartans Football! We’re so proud of you! #SPARTANPRIDE The Spartans season comes to an end after a tough game against Ironton in the Division V State Semifinal."
-    },
-    {
-      "title": "🟠⚫️ Best of luck to the Waynesville Spartans as they take on Ironton in a Division V state semifinal tonight at Teays…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid029CwZJusQaycV9Mfoqj2TtX8DWSVsVbBkK7qTcu5LyPqjJSoe6ngBCDzx8396q6g7l",
-      "date": "Fri, 27 Nov 2026 15:57:03 GMT",
-      "dateLabel": "Fri, Nov 27",
-      "excerpt": "Valley High School in Ashville!"
     }
   ]
 }
