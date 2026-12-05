@@ -1,31 +1,46 @@
 {
   "_note": "Auto-refreshed from the NWS API (api.weather.gov, ILN/Wilmington office).",
   "location": "Lebanon, OH",
-  "tempF": 65,
-  "condition": "Showers And Thunderstorms",
+  "tempF": 64,
+  "condition": "Mostly Cloudy",
   "periodName": "Today",
-  "highF": 65,
-  "lowF": 54,
+  "highF": 64,
+  "lowF": 50,
   "outlook": [
     {
-      "dayLabel": "Saturday",
-      "highF": 64,
-      "lowF": 50,
-      "condition": "Mostly Cloudy"
-    },
-    {
       "dayLabel": "Sunday",
-      "highF": 67,
-      "lowF": 47,
-      "condition": "Showers And Thunderstorms"
+      "highF": 66,
+      "lowF": 41,
+      "condition": "Rain Showers"
     },
     {
       "dayLabel": "Monday",
-      "highF": 53,
-      "lowF": 32,
-      "condition": "Chance Light Rain"
+      "highF": 46,
+      "lowF": 28,
+      "condition": "Chance Rain Showers then Partly Sunny"
+    },
+    {
+      "dayLabel": "Tuesday",
+      "highF": 48,
+      "lowF": 29,
+      "condition": "Sunny"
     }
   ],
-  "alerts": [],
-  "updated": "2026-12-04T11:42:06.310Z"
+  "alerts": [
+    {
+      "event": "Special Weather Statement",
+      "headline": "Special Weather Statement issued December 5 at 5:45AM EST by NWS Wilmington OH",
+      "severity": "Moderate",
+      "expires": "2026-12-05T10:00:00-05:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.48d74b80048ceb34901b7131f4ad055ec3eaa71e.001.1"
+    },
+    {
+      "event": "Special Weather Statement",
+      "headline": "Special Weather Statement issued December 5 at 5:42AM EST by NWS Wilmington OH",
+      "severity": "Moderate",
+      "expires": "2026-12-05T10:00:00-05:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c78faad02582fc8ae1b670822a33a654c16dfddc.001.1"
+    }
+  ],
+  "updated": "2026-12-05T11:42:58.024Z"
 }

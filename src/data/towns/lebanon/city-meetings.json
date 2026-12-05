@@ -1,8 +1,23 @@
 {
   "_note": "Lebanon City Council agendas, packets and minutes posted on the City of Lebanon site (https://www.lebanonohio.gov/government/agendas_minutes/index.php), meetings in the past 120 days. Document labels and meeting dates as the city lists them.",
-  "updated": "2026-12-04T11:42:25.374Z",
+  "updated": "2026-12-05T11:43:19.015Z",
   "source": "https://www.lebanonohio.gov/government/agendas_minutes/index.php",
   "items": [
+    {
+      "dateISO": "2026-12-08",
+      "dateLabel": "Dec 8, 2026",
+      "kind": "Council Meeting",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-Dec%208%202026.pdf"
+        },
+        {
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Dec%208%202026.pdf"
+        }
+      ]
+    },
     {
       "dateISO": "2026-12-01",
       "dateLabel": "Dec 1, 2026",
@@ -15,6 +30,10 @@
         {
           "label": "Packet",
           "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Dec%201%202026.pdf"
+        },
+        {
+          "label": "Audio Recording",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020261201.mp3"
         }
       ]
     },

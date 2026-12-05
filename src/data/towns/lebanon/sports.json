@@ -1,30 +1,31 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-04T11:42:19.713Z",
-  "results": [],
-  "upcoming": [
+  "updated": "2026-12-05T11:43:13.393Z",
+  "results": [
     {
-      "dateISO": "2026-12-04T18:15:00",
-      "sport": "Boys Basketball",
-      "level": "JV",
-      "opponent": "Springboro",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-springboro/jv/12-4-2026/?c=1c3b6a05-790c-4d07-9290-1aa554d34325"
+      "dateISO": "2026-12-02T18:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Carroll",
+      "wayneScore": 50,
+      "opponentScore": 27,
+      "result": "W",
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/carroll-dayton-vs-lebanon/12-2-2026/?c=a876a056-fd36-4432-a89d-d6b183579010"
     },
     {
       "dateISO": "2026-12-04T19:30:00",
       "sport": "Boys Basketball",
       "level": "Varsity",
       "opponent": "Springboro",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
+      "wayneScore": 65,
+      "opponentScore": 75,
+      "result": "L",
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-springboro/12-4-2026/?c=d00ca59c-9ba6-49fd-8342-714dac5994e4"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "dateISO": "2026-12-05T10:00:00",
       "sport": "Girls Basketball",
@@ -101,6 +102,28 @@
       "result": null,
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-turpin-cincinnati/12-10-2026/?c=4d67fb7e-ca37-496c-81a6-3a3604f8eb86"
+    },
+    {
+      "dateISO": "2026-12-11T17:30:00",
+      "sport": "Boys Basketball",
+      "level": "JV",
+      "opponent": "Turpin",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-turpin-cincinnati/jv/12-11-2026/?c=936088c1-998f-44d0-a9f3-df000b9d1813"
+    },
+    {
+      "dateISO": "2026-12-11T19:30:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Turpin",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-turpin-cincinnati/12-11-2026/?c=d57a541d-91ed-48fb-bea6-f638bb3c264e"
     }
   ]
 }
