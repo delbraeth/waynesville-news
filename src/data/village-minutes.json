@@ -1,14 +1,51 @@
 {
   "_note": "Village of Waynesville Council — draft minutes of the meeting prior to the most recently posted agenda, OCR'd from that agenda packet's own embedded scan (the site's dedicated Minutes postings run months behind, but each agenda includes the previous meeting's minutes for approval). OCR output may contain occasional character errors; each vote's context text is extracted verbatim, not generated or paraphrased. Links to the full agenda PDF.",
-  "updated": "2026-12-04T11:37:00.455Z",
+  "updated": "2026-12-05T11:36:39.065Z",
   "item": {
-    "agendaDateLabel": "November 16, 2026",
-    "meetingDateLabel": "November 2, 2026",
-    "calledToOrder": null,
+    "agendaDateLabel": "December 7, 2026",
+    "meetingDateLabel": "November 16, 2026",
+    "calledToOrder": "7:00 p.m.",
     "adjourned": null,
-    "link": "https://www.villageofwaynesville.org/media/site/meetings/Council Agenda 11.16.2026.pdf",
-    "votes": [],
-    "voteCountTotal": 0,
-    "pagesScanned": 1
+    "link": "https://www.villageofwaynesville.org/media/site/meetings/Agenda 12.07.2026.pdf",
+    "votes": [
+      {
+        "context": "Mrs. Miller moved to excuse Mr. Powell from tonight’s meeting, and Mr. Nation seconded.",
+        "motion": "Miller",
+        "second": "Powell",
+        "rollCall": "6 yeas"
+      },
+      {
+        "context": "Mrs. Miller moved to approve the minutes for the Council meeting on November 2, 2026, as written, and Mr. Lauffer seconded.",
+        "motion": "Miller",
+        "second": "Lauffer",
+        "rollCall": "6 yeas"
+      },
+      {
+        "context": "Ordinance No. 2026-047 An Ordinance Appointing Jeffrey D. Forbes and the Law Firm of Wood & Lamping LLP as Law Director for the Village of Waynesville, Ohio, and Establishing the Compensation Mr. Gallagher moved to adopt Ordinance 2026-047, and Mr. Nation seconded the motion.",
+        "motion": "Gallagher",
+        "second": "Nation",
+        "rollCall": "6 yeas"
+      },
+      {
+        "context": "Ordinance No. 2026-048 An Ordinance Accepting and Confirming the Dedication of the Public Street Right-of-Way Extending Between Third Street and Main Street, Dedicated in Part as Chapman Street and in Part as Tyler Street, and Declaring that the Entire Right-of-Way Shall be Known as Chapman Street Mr. Gallagher moved to adopt Ordinance 2026-048, and Mr. Colvin seconded the motion.",
+        "motion": "Gallagher",
+        "second": "Colvin",
+        "rollCall": "6 yeas"
+      },
+      {
+        "context": "Ordinance No. 2026-051 An Ordinance Establishing Certain Positions and Amending the Base Pay Rates and Ranges of Village of Waynesville Employees Mr. Colvin moved to adopt Ordinance 2026-051, and Mr. Nation seconded the motion.",
+        "motion": "Colvin",
+        "second": "Nation",
+        "rollCall": "6 yeas"
+      },
+      {
+        "context": "Ordinance No. 2026-052 Authorizing the Mayor to Execute an Amendment to the Employment Agreement with Gary L. Copeland Mr. Gallagher moved to adopt Ordinance 2026-052, and Mr. Lauffer seconded the motion.",
+        "motion": "Gallagher",
+        "second": "Lauffer",
+        "rollCall": "6 yeas"
+      }
+    ],
+    "voteCountTotal": 7,
+    "pagesScanned": 6
   }
 }

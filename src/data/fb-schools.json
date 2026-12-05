@@ -1,7 +1,21 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-04T11:36:16.450Z",
+  "updated": "2026-12-05T11:36:17.020Z",
   "items": [
+    {
+      "title": "WHS Foreign Language Club members brought big holiday cheer to Ohio Living Quaker Heights this week! Our students sang…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02fEC3fN7y4u4UmX2X2JHc9j7QzJVvBYMxpZsGA7FhCs5JqVyktZkYoHjsruM9CUMvl",
+      "date": "Fri, 04 Dec 2026 21:27:56 GMT",
+      "dateLabel": "Fri, Dec 4",
+      "excerpt": "Christmas carols in Spanish, shared stories, and spent time coloring and chatting with residents. 🧡Thank you, Quaker Heights residents and staff, for welcoming these students with open arms and warm smiles. Moments like these remind us what the holiday season and connecting across cultures are…"
+    },
+    {
+      "title": "Today's WLS Fiscal Focus: Understanding Ohio's School Funding Learning how Ohio funds its public schools is key to…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02J93AFV69L6LRb3m3o17AahF6nKP2ibwLCZ3hWDkvNjEc63PJKwPQnJkKGipQaPQal",
+      "date": "Fri, 04 Dec 2026 18:05:32 GMT",
+      "dateLabel": "Fri, Dec 4",
+      "excerpt": "understanding the financial challenges facing Wayne Local Schools and districts across the state. As we plan for our district's financial future, it's important to understand the relationship between state funding and local tax revenue. Gain a better understanding of Ohio's school funding system…"
+    },
     {
       "title": "🏈We’re throwing it back to the Sixth Grade Super Bowl, when our Waynesville Spartans defeated Clinton-Massie 20-12 to…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02BAXJuZupox1TK6Bfuo5kGHr43JYwWnvySySwLxfcuoriCxQja9upcEdCsXPSSZNkl",
@@ -43,20 +57,6 @@
       "date": "Sun, 29 Nov 2026 20:31:22 GMT",
       "dateLabel": "Sun, Nov 29",
       "excerpt": "district's financial future. The district will host a Community Levy Listening Session on Monday, December 7, from 6:00 p.m. to 7:30 p.m. in the Performing Arts Center Lobby. The purpose of the session is to share information about the district's financial outlook and gather community input on…"
-    },
-    {
-      "title": "#SPARTANPRIDE🟠⚫️ Waynesville fell to Ironton 35-10 in a Division V state semifinal on Friday night. Congratulations to...",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid036zwqCARP73Nx8ZtC5rFSHvoqKP28U3PeKHCBsRxiCD28aPGsrN69NxRnudzcetswl",
-      "date": "Sat, 28 Nov 2026 03:34:09 GMT",
-      "dateLabel": "Fri, Nov 27",
-      "excerpt": "#SPARTANPRIDE 🟠⚫️ Waynesville fell to Ironton 35-10 in a Division V state semifinal on Friday night. Congratulations to the Spartans on a phenomenal season!"
-    },
-    {
-      "title": "Congratulations on a GREAT season, Waynesville Spartans Football! We’re so proud of you! #SPARTANPRIDEThe Spartans seaso...",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0iZbkbdYBvhZzJunuorSonmL6XMaufF2pCJsQoJKS3Pt8dd7JvUCgeHd8uXvxBhSTl",
-      "date": "Sat, 28 Nov 2026 03:20:33 GMT",
-      "dateLabel": "Fri, Nov 27",
-      "excerpt": "Congratulations on a GREAT season, Waynesville Spartans Football! We’re so proud of you! #SPARTANPRIDE The Spartans season comes to an end after a tough game against Ironton in the Division V State Semifinal."
     }
   ]
 }
