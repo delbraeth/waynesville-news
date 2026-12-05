@@ -7,6 +7,18 @@
   },
   "items": [
     {
+      "dateISO": "2026-12-01",
+      "dateLabel": "Dec 1, 2026",
+      "kind": "Work Session",
+      "audio": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020261201.mp3",
+      "file": "src/data/towns/lebanon/transcripts/2026-12-01-work-session.txt",
+      "minutes": 123,
+      "words": 22070,
+      "model": "scribe_v2",
+      "creditsUsed": 2247,
+      "transcribed": "2026-12-05T18:39:09.538Z"
+    },
+    {
       "dateISO": "2026-11-16",
       "dateLabel": "Nov 16, 2026",
       "kind": "Work Session",
@@ -31,10 +43,10 @@
       "transcribed": "2026-12-04T07:05:45.408Z"
     }
   ],
-  "updated": "2026-12-04T07:05:45.414Z",
+  "updated": "2026-12-05T18:39:09.542Z",
   "credits": {
-    "left": 175881,
+    "left": 170833,
     "limit": 187998,
-    "checked": "2026-12-04T07:05:45.414Z"
+    "checked": "2026-12-05T18:39:09.542Z"
   }
 }
