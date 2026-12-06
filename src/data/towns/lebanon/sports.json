@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-05T11:43:13.393Z",
+  "updated": "2026-12-06T11:44:44.963Z",
   "results": [
     {
       "dateISO": "2026-12-02T18:30:00",
@@ -23,31 +23,20 @@
       "result": "L",
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-springboro/12-4-2026/?c=d00ca59c-9ba6-49fd-8342-714dac5994e4"
-    }
-  ],
-  "upcoming": [
-    {
-      "dateISO": "2026-12-05T10:00:00",
-      "sport": "Girls Basketball",
-      "level": "JV",
-      "opponent": "Springboro",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-springboro/jv/12-5-2026/?c=7eda0477-0394-4021-95f9-1682ff6c836c"
     },
     {
       "dateISO": "2026-12-05T11:30:00",
       "sport": "Girls Basketball",
       "level": "Varsity",
       "opponent": "Springboro",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
+      "wayneScore": 48,
+      "opponentScore": 74,
+      "result": "L",
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-springboro/12-5-2026/?c=86ab689c-6300-4239-8012-07685a457e1d"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "dateISO": "2026-12-07T17:00:00",
       "sport": "Girls Basketball",
