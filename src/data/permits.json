@@ -1,6 +1,6 @@
 {
   "_note": "Warren County Building Department monthly permit report, filtered to Wayne Township and the villages of Waynesville and Corwin. Published ~5-6 weeks after the month ends. Residential permits: street name only, no house number or names.",
-  "updated": "2026-12-06T11:44:07.298Z",
+  "updated": "2026-12-06T15:07:43.833Z",
   "reportMonth": "2026-11",
   "reportLabel": "November 2026",
   "reportUrl": "https://www.warrencountyohio.gov/bldginsp/doc/BuildingElectrical/MonthlyReportsWC\\2026\\11.pdf",
@@ -14,7 +14,7 @@
       "type": "Residential",
       "jurisdiction": "Wayne Township",
       "useGroup": "U-CO UTILITY/MISC",
-      "location": "CEDAR GENERATOR HILL ROAD INSTALL WITH GAS LINE",
+      "location": "CEDAR HILL ROAD",
       "projectName": null,
       "description": "GENERATOR INSTALL WITH GAS LINE",
       "cost": 17937
@@ -25,8 +25,8 @@
       "type": "Commercial",
       "jurisdiction": "Village of Waynesville",
       "useGroup": "B - BUSINESS - NEW STRUCTURE",
-      "location": "1020 Coleman office FRANKLIN addition ROAD",
-      "projectName": null,
+      "location": "1020 FRANKLIN ROAD",
+      "projectName": "Coleman office addition",
       "description": "Add 1435sf to west side of existing office.",
       "cost": 475000
     },
@@ -36,7 +36,7 @@
       "type": "Residential",
       "jurisdiction": "Wayne Township",
       "useGroup": "C-4 DET GARAGE/CARP ORT, RES STORA",
-      "location": "NORTH Accessory LYTLE TRAILS Structure with ROAD electric",
+      "location": "NORTH LYTLE TRAILS ROAD",
       "projectName": null,
       "description": "Covered patio",
       "cost": 40000
@@ -47,7 +47,7 @@
       "type": "Residential",
       "jurisdiction": "Wayne Township",
       "useGroup": "C-1 - 1 FAMILY/RES",
-      "location": "THOMAS Gallagher DRIVE",
+      "location": "THOMAS DRIVE",
       "projectName": null,
       "description": "New single family residence",
       "cost": 800000
@@ -58,7 +58,7 @@
       "type": "Residential",
       "jurisdiction": "Wayne Township",
       "useGroup": "C-1R - REMODEL",
-      "location": "SANDY Nelson RUN DR Basement",
+      "location": "SANDY RUN DR",
       "projectName": null,
       "description": "Basement Finishing",
       "cost": 140000
@@ -69,7 +69,7 @@
       "type": "Residential",
       "jurisdiction": "Wayne Township",
       "useGroup": "C-1 - 1 FAMILY/RES",
-      "location": "FERRY Siemens ROAD",
+      "location": "FERRY ROAD",
       "projectName": null,
       "description": "Single family home",
       "cost": 600000
@@ -80,7 +80,7 @@
       "type": "Residential",
       "jurisdiction": "Wayne Township",
       "useGroup": "U-CO UTILITY/MISC",
-      "location": "MOUNT ELEC TO AG HOLLY ROAD BARN",
+      "location": "MOUNT HOLLY ROAD",
       "projectName": null,
       "description": "ELEC TO AG BARN",
       "cost": null
@@ -91,7 +91,7 @@
       "type": "Residential",
       "jurisdiction": "Village of Waynesville",
       "useGroup": "U-CO UTILITY/MISC",
-      "location": "FRANKLIN Electrical ROAD service upgrade",
+      "location": "FRANKLIN ROAD",
       "projectName": null,
       "description": "Install a new 300-amp overhead meter center and 100-amp Square D breaker panels in each of the 3 apartments",
       "cost": 10000
@@ -102,7 +102,7 @@
       "type": "Residential",
       "jurisdiction": "Village of Waynesville",
       "useGroup": "U-CO UTILITY/MISC",
-      "location": "FRANKLIN Electrical ROAD service upgrade",
+      "location": "FRANKLIN ROAD",
       "projectName": null,
       "description": "Install a new 300-amp overhead meter center and 100-amp Square D breaker panels in each of the 3 apartments",
       "cost": 10000
@@ -113,7 +113,7 @@
       "type": "Residential",
       "jurisdiction": "Village of Waynesville",
       "useGroup": "U-CO UTILITY/MISC",
-      "location": "FRANKLIN Electrical ROAD service upgrade",
+      "location": "FRANKLIN ROAD",
       "projectName": null,
       "description": "Install a new 300-amp overhead meter center and 100-amp Square D breaker panels in each of the 3 apartments",
       "cost": 10000

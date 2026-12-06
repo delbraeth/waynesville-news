@@ -29,9 +29,13 @@ const JURISDICTIONS = /^(wayne|village of waynesville|village of corwin)$/i;
 // Left edge (pt) of each column in the report's landscape layout.
 const COLUMNS = [
   ["issued", 0], ["permit", 90], ["applicant", 160], ["subdivision", 208], ["useGroup", 250],
-  ["address", 295], ["projectName", 338], ["description", 380], ["valuation", 425],
+  ["address", 295], ["projectName", 332], ["description", 380], ["valuation", 425],
   ["cost", 490], ["sqft", 555], ["comRes", 580], ["lot", 635], ["jurisdiction", 665], ["parcel", 695],
 ];
+// Project Name's edge has slack too: the November 2026 report starts the
+// column at ~335.9pt, just under the old 336pt cutoff, which glued project
+// names (often the homeowner's surname) onto the street ("THOMAS Gallagher
+// DRIVE"). Address text starts at ~293pt and never reaches 330pt.
 // Parcel's edge sits well left of where its digits start (~711–713pt): the
 // October 2026 report moved the column ~2pt left, and a tight edge glued every
 // parcel number onto the jurisdiction ("Wayne 0513115003"), so no row matched.
