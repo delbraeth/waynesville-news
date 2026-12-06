@@ -1,7 +1,21 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-05T11:36:17.020Z",
+  "updated": "2026-12-06T11:36:22.417Z",
   "items": [
+    {
+      "title": "🍪Waynesville Elementary kindergartners had a sweet week in more ways than one! These students have been enjoying a…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid029htN6yGh15Q8mjzddqrfPbo5ivHdMyXHXJqQqTUf4grVQysNv2uADYtoLT2w48Dhl",
+      "date": "Sat, 05 Dec 2026 23:50:02 GMT",
+      "dateLabel": "Sat, Dec 5",
+      "excerpt": "gingerbread-themed week of reading, featuring The Gingerbread Man, Gingerbread Baby, Tough Cookie, and The Little Cookie. Our kindergartners even had the opportunity to taste gingerbread cookies, adding a delicious twist to their classroom activities!"
+    },
+    {
+      "title": "#SPARTANPRIDE front and center!BACK on the mat 👏👏 Thank you Lebanon High School Cheer for Hosting us! We always love c...",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0Q2yaiVhmKrB5vakwhx8RCSix1xjBdhoUdjSCdXZrG4iAVCkLujkseW1ZzsNg9SnYl",
+      "date": "Sat, 05 Dec 2026 23:03:37 GMT",
+      "dateLabel": "Sat, Dec 5",
+      "excerpt": "#SPARTANPRIDE front and center! BACK on the mat 👏👏 Thank you Lebanon High School Cheer for Hosting us! We always love competing with you! 📣"
+    },
     {
       "title": "WHS Foreign Language Club members brought big holiday cheer to Ohio Living Quaker Heights this week! Our students sang…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02fEC3fN7y4u4UmX2X2JHc9j7QzJVvBYMxpZsGA7FhCs5JqVyktZkYoHjsruM9CUMvl",
@@ -43,20 +57,6 @@
       "date": "Tue, 01 Dec 2026 19:21:33 GMT",
       "dateLabel": "Tue, Dec 1",
       "excerpt": "lobby! The student council diligently worked on this project over the break. When Matt Mongin, owner of Spring Valley Tree Farm and employer of Student Council member Ali Larsen, heard about the project, he generously donated a Christmas tree to complete the holiday display!🎄 A BIG thank you to…"
-    },
-    {
-      "title": "🎨Waynesville MS and HS student artists are set to showcase their talents and creativity! On Thursday, December 10, from…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0Qw4nqHbTSbNtfTVWnMza3qgcUyymuB3NZbvouUPR6rRbeoW5DwcHuGLKEupymcBKl",
-      "date": "Sun, 29 Nov 2026 23:18:04 GMT",
-      "dateLabel": "Sun, Nov 29",
-      "excerpt": "4–7 p.m., WMS and WHS will host their annual Winter Art Exhibition at the WLS Performing Arts Center. This one-night event is FREE and open to the public! Our students in grades 6-12 have spent the semester developing their artistic skills and creating some incredible pieces. Join us in…"
-    },
-    {
-      "title": "Wayne Local Schools invites parents, staff, and community members to join us for an important conversation about the…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02PCUwoQarynsbs38q1a8EFF7bQq15VPAKZGRpSXEgmQLvh5VZRx84GA3PPyx6fi9il",
-      "date": "Sun, 29 Nov 2026 20:31:22 GMT",
-      "dateLabel": "Sun, Nov 29",
-      "excerpt": "district's financial future. The district will host a Community Levy Listening Session on Monday, December 7, from 6:00 p.m. to 7:30 p.m. in the Performing Arts Center Lobby. The purpose of the session is to share information about the district's financial outlook and gather community input on…"
     }
   ]
 }

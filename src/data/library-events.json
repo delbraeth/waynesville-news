@@ -1,13 +1,7 @@
 {
   "_note": "Mary L. Cook Public Library — upcoming programs from the library's WhoFi event calendar (https://marylcook-main-oh.whofi.com/calendar/full). \"items\": next 14 days, for the daily brief (dateISO is Eastern wall-clock marked Z). \"calendar\": next 45 days for the events calendar, real offsets, with sign-up details read from each program's page (scripts/lib/signup.mjs). Canceled events and closures excluded.",
-  "updated": "2026-12-05T11:36:26.374Z",
+  "updated": "2026-12-06T11:37:03.802Z",
   "items": [
-    {
-      "title": "Santa Open House",
-      "dateISO": "2026-12-05T10:30:00Z",
-      "dateLabel": "Sat · Dec 5, 10:30 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/357815/"
-    },
     {
       "title": "Art Class for Kids: Shrinky Dink Keychains",
       "dateISO": "2026-12-07T16:15:00Z",
@@ -49,20 +43,15 @@
       "dateISO": "2026-12-09T10:30:00Z",
       "dateLabel": "Wed · Dec 9, 10:30 AM",
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/358165/"
+    },
+    {
+      "title": "Dungeons and Dragons (Teen)",
+      "dateISO": "2026-12-09T15:00:00Z",
+      "dateLabel": "Wed · Dec 9, 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358189/"
     }
   ],
   "calendar": [
-    {
-      "title": "Santa Open House",
-      "dateISO": "2026-12-05T10:30:00-05:00",
-      "endISO": "2026-12-05T12:30:00-05:00",
-      "dateLabel": "Sat, Dec 5 · 10:30 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/357815/",
-      "signup": {
-        "required": true,
-        "deadline": "2026-11-09"
-      }
-    },
     {
       "title": "Art Class for Kids: Shrinky Dink Keychains",
       "dateISO": "2026-12-07T16:15:00-05:00",

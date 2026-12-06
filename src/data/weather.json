@@ -1,46 +1,39 @@
 {
   "_note": "Auto-refreshed from the NWS API (api.weather.gov, ILN/Wilmington office).",
   "location": "Waynesville, OH",
-  "tempF": 64,
-  "condition": "Mostly Cloudy",
+  "tempF": 66,
+  "condition": "Rain",
   "periodName": "Today",
-  "highF": 64,
-  "lowF": 50,
+  "highF": 66,
+  "lowF": 38,
   "outlook": [
     {
-      "dayLabel": "Sunday",
-      "highF": 66,
-      "lowF": 40,
-      "condition": "Rain Showers"
-    },
-    {
       "dayLabel": "Monday",
-      "highF": 46,
-      "lowF": 28,
-      "condition": "Chance Rain Showers then Partly Sunny"
+      "highF": 43,
+      "lowF": 26,
+      "condition": "Partly Sunny"
     },
     {
       "dayLabel": "Tuesday",
+      "highF": 47,
+      "lowF": 26,
+      "condition": "Sunny"
+    },
+    {
+      "dayLabel": "Wednesday",
       "highF": 48,
-      "lowF": 27,
+      "lowF": 29,
       "condition": "Sunny"
     }
   ],
   "alerts": [
     {
-      "event": "Special Weather Statement",
-      "headline": "Special Weather Statement issued December 5 at 5:45AM EST by NWS Wilmington OH",
+      "event": "Dense Fog Advisory",
+      "headline": "Dense Fog Advisory issued December 6 at 2:26AM EST until December 6 at 8:00AM EST by NWS Wilmington OH",
       "severity": "Moderate",
-      "expires": "2026-12-05T10:00:00-05:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.48d74b80048ceb34901b7131f4ad055ec3eaa71e.001.1"
-    },
-    {
-      "event": "Special Weather Statement",
-      "headline": "Special Weather Statement issued December 5 at 5:42AM EST by NWS Wilmington OH",
-      "severity": "Moderate",
-      "expires": "2026-12-05T10:00:00-05:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.c78faad02582fc8ae1b670822a33a654c16dfddc.001.1"
+      "expires": "2026-12-06T08:00:00-05:00",
+      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6c4f5b5d18d2faf8202913f401863f2e4452ee0.002.1"
     }
   ],
-  "updated": "2026-12-05T11:36:17.031Z"
+  "updated": "2026-12-06T11:36:22.015Z"
 }

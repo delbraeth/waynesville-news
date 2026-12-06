@@ -1,7 +1,14 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-05T11:36:17.703Z",
+  "updated": "2026-12-06T11:36:22.707Z",
   "items": [
+    {
+      "title": "Varsity only at Middletown Christian today!…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid021HVrmQTTVSjiHAmEMCm4UoCLwWrdwaLsQzVMfjrZiCJaWx4cNyKzjm8NV7Z9qbNfl",
+      "date": "Sat, 05 Dec 2026 13:26:57 GMT",
+      "dateLabel": "Sat, Dec 5",
+      "excerpt": ""
+    },
     {
       "title": "#SPARTANPRIDEWOW, what a fall season! Our Spartans were hard at work and had a historic fall, one for the record books....",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid085kJj2JvVvh4Ng4BGjL1VbaeNzvqHt5eiKgjAjpsLQugsmbieAt3uBrztkeLPJbtl",
@@ -50,13 +57,6 @@
       "date": "Sat, 28 Nov 2026 13:46:04 GMT",
       "dateLabel": "Sat, Nov 28",
       "excerpt": "historic journey that brought them here. Incredible season, Spartans. #SpartanPride"
-    },
-    {
-      "title": "#SPARTANPRIDE🟠⚫️ Waynesville fell to Ironton 35-10 in a Division V state semifinal on Friday night. Congratulations to...",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02sAuZsmeXAM5PPbGc15kgnyeLKpHUaaTerqtBXDoTirzjV6G1cmD5ExNkuU4MnriPl",
-      "date": "Sat, 28 Nov 2026 03:04:28 GMT",
-      "dateLabel": "Fri, Nov 27",
-      "excerpt": "#SPARTANPRIDE 🟠⚫️ Waynesville fell to Ironton 35-10 in a Division V state semifinal on Friday night. Congratulations to the Spartans on a phenomenal season!"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-05T11:36:22.850Z",
+  "updated": "2026-12-06T11:36:53.568Z",
   "results": [
     {
       "dateISO": "2026-11-30T18:00:00",
@@ -24,20 +24,20 @@
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/brookville-vs-waynesville/12-2-2026/?c=1d19917c-3f23-4b51-8c76-38c92df8f4c5",
       "maxprepsTime": "18:45"
-    }
-  ],
-  "upcoming": [
+    },
     {
       "dateISO": "2026-12-05T12:00:00",
       "sport": "Girls Basketball",
       "level": "Varsity",
       "opponent": "Middletown Christian",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
+      "wayneScore": 43,
+      "opponentScore": 53,
+      "result": "L",
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/middletown-christian-franklin-vs-waynesville/12-5-2026/?c=5a09e624-69a5-448f-8e9f-da822d3ef874"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "dateISO": "2026-12-08T18:00:00",
       "sport": "Boys Basketball",
@@ -103,6 +103,28 @@
       "result": null,
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/game/brookville-vs-waynesville/12-11-2026/?c=27b337fa-0bca-45e6-ade0-6846577667ea"
+    },
+    {
+      "dateISO": "2026-12-12T12:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Oakwood",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/oakwood-dayton-vs-waynesville/jv/12-12-2026/?c=439a9777-eede-4db1-bab7-33fd703fac11"
+    },
+    {
+      "dateISO": "2026-12-12T13:15:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Oakwood",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/oakwood-dayton-vs-waynesville/12-12-2026/?c=44969140-c318-4f6b-a6e4-bf9b235ca1e2"
     }
   ]
 }
