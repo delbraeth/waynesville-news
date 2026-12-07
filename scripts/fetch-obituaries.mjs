@@ -8,7 +8,7 @@
 // listing; each links straight to the full tribute page. Nothing invented.
 import { writeFile, readFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
-import { keepOrExpire } from "./lib/stale-cache.mjs";
+import { keepOrExpire, CEILINGS } from "./lib/stale-cache.mjs";
 import town, { dataFile } from "./lib/town.mjs";
 
 const HOME = town.news.funeralHome ?? null;
@@ -18,8 +18,10 @@ const UA = `${town.name}DailyBrief/1.0 (${town.domain})`;
 const LOOKBACK_DAYS = 7;
 const OUT = dataFile("obituaries.json");
 
-const write = (items, note) =>
-  writeFile(OUT, JSON.stringify({ _note: note, updated: new Date().toISOString(), items }, null, 2) + "\n");
+// `extra` carries the partial-run fields (see main): homeDown, homeDownSince,
+// homeLastGood. A full run writes homeLastGood only.
+const write = (items, note, extra = {}) =>
+  writeFile(OUT, JSON.stringify({ _note: note, updated: new Date().toISOString(), ...extra, items }, null, 2) + "\n");
 
 // "Jul. 11, 1934 - Sep. 02, 2026" -> Date(Sep 02 2026), or null.
 const diedFrom = (dateRange) => {
@@ -44,7 +46,7 @@ const TRIBUTE_RE = town.news.tributeArchive
   ? new RegExp(`^(.+?) Obituary \\| (.+?) \\| (${TOWNS.join("|")}), OH - Tribute Archive$`)
   : null;
 
-async function otherHomes(cutoff) {
+async function otherHomes(cutoff, { includeHome = false } = {}) {
   const url = `https://news.google.com/rss/search?q=${encodeURIComponent(NEWS_Q)}&hl=en-US&gl=US&ceid=US:en`;
   const res = await fetch(url, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(20_000) });
   if (!res.ok) throw new Error(`Google News HTTP ${res.status}`);
@@ -57,7 +59,9 @@ async function otherHomes(cutoff) {
     if (m) [, name, town, source] = m;
     else if (TRIBUTE_RE && (m = TRIBUTE_RE.exec(title))) [, name, source, town] = m;
     else continue;
-    if (HOME && source.toLowerCase().includes(HOME.name.toLowerCase().split(" ")[0])) continue; // already read directly above
+    // The local home's own notices are read directly above, so skip them here,
+    // unless that read failed: then Legacy.com is the only way to see them.
+    if (HOME && !includeHome && source.toLowerCase().includes(HOME.name.toLowerCase().split(" ")[0])) continue;
     const posted = new Date(/<pubDate>([^<]+)<\/pubDate>/.exec(item)?.[1] ?? "");
     if (isNaN(posted) || posted < cutoff) continue;
     const link = /<link>([^<]+)<\/link>/.exec(item)?.[1];
@@ -120,26 +124,71 @@ async function main() {
   // LOOKBACK_DAYS ago is dropped — a silently one-day-short window.
   cutoff.setHours(0, 0, 0, 0);
 
-  const items = INDEX_URL ? await funeralHome(cutoff) : [];
+  // The local home's list and the Legacy.com notices fail independently. If
+  // the home's site is down (it has sat behind a Cloudflare challenge on and
+  // off since Sep 2026) but Google News answers, publish the Legacy.com
+  // notices rather than drop the whole section, and mark the file partial so
+  // the outage stays visible in check-staleness and the run report. Only when
+  // both fail does the cache/expiry path below decide what ships.
+  let prev = null;
+  if (existsSync(OUT)) { try { prev = JSON.parse(await readFile(OUT, "utf8")); } catch { /* ignore */ } }
+  let items = [];
+  let homeError = null;
+  if (INDEX_URL) {
+    try { items = await funeralHome(cutoff); } catch (e) { homeError = e; }
+  }
 
   // Other funeral homes (added 2026-11-12): notices that Legacy.com files
   // under Waynesville, Corwin, Harveysburg or Oregonia, found through Google
   // News. Catches residents served by homes in Lebanon, Springboro,
   // Wilmington and beyond, whose own sites are script-rendered or
-  // bot-blocked. Best-effort: a failure here never costs the Stubbs-Conner list.
+  // bot-blocked. Best-effort: a failure here never costs the local home's list.
+  let others;
   try {
-    for (const extra of await otherHomes(cutoff)) {
-      if (items.some((i) => nameKey(i.name) === nameKey(extra.name))) continue;
-      items.push(extra);
-    }
+    others = await otherHomes(cutoff, { includeHome: !!homeError });
   } catch (e) {
+    if (homeError) throw homeError; // nothing fresh at all: let keepOrExpire decide
     console.error("obituaries: other funeral homes skipped:", e.message);
+    others = [];
+  }
+
+  const now = new Date().toISOString();
+  let extra = { homeLastGood: now };
+  if (homeError) {
+    // Carry the home's own entries from its last good read while that read is
+    // inside the obituaries ceiling and the entries are inside the window.
+    // Last good read of the home's list: recorded directly since this change;
+    // before it, a fully expired file keeps it in lastGoodUpdated.
+    const lastGood = prev?.homeLastGood ?? (prev?.sourceDownSince ? prev.lastGoodUpdated : prev && !prev.homeDown ? prev.updated : null) ?? null;
+    const ageDays = lastGood ? (Date.now() - new Date(lastGood).getTime()) / 86400000 : Infinity;
+    if (ageDays <= (CEILINGS.obituaries ?? 2)) {
+      for (const i of prev?.items ?? []) {
+        if (i.postedISO) continue; // a Legacy.com notice, re-read fresh below
+        const died = diedFrom(i.dateRange);
+        if (died && died >= cutoff) items.push(i);
+      }
+    }
+    // "Down since" = the last good read when we know it, else first failure seen.
+    const since = prev?.homeDownSince ?? lastGood ?? now;
+    extra = { homeDown: `${HOME.name}: ${homeError.message}`, homeDownSince: since, homeLastGood: lastGood ?? null };
+    console.error(
+      `OBITUARIES PARTIAL: ${HOME.name} unreadable (${homeError.message}) since ${since.slice(0, 10)}; ` +
+        `publishing Legacy.com notices${items.length ? ` plus ${items.length} entr${items.length === 1 ? "y" : "ies"} from its last good read` : ""}. ` +
+        `Its own list is NOT being checked. Fix the source.`
+    );
+  }
+  for (const extraItem of others) {
+    if (items.some((i) => nameKey(i.name) === nameKey(extraItem.name))) continue;
+    items.push(extraItem);
   }
 
   const towns = TOWNS.length > 1 ? `${TOWNS.slice(0, -1).join(", ")} or ${TOWNS.at(-1)}` : TOWNS[0];
-  await write(items, HOME
+  await write(items, HOME && !homeError
     ? `Obituaries for the past 7 days: ${HOME.name} (${town.name}) by date of death, plus Legacy.com notices from other funeral homes that list ${towns} as the hometown (by date posted). Names reproduced verbatim; each links to the full notice.`
-    : `Obituaries for the past 7 days: Legacy.com notices from funeral homes that list ${towns} as the hometown (by date posted). Names reproduced verbatim; each links to the full notice.`);
+    : HOME
+      ? `PARTIAL — ${HOME.name}'s own list could not be read; obituaries for the past 7 days from Legacy.com notices that list ${towns} as the hometown (by date posted), including ${HOME.name}'s notices filed there, plus any entries from its last good read within the staleness ceiling. Names reproduced verbatim; each links to the full notice.`
+      : `Obituaries for the past 7 days: Legacy.com notices from funeral homes that list ${towns} as the hometown (by date posted). Names reproduced verbatim; each links to the full notice.`,
+    HOME ? extra : {});
   console.log(`obituaries.json: ${items.length} item(s) in the past ${LOOKBACK_DAYS} days`);
 }
 

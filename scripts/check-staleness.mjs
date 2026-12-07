@@ -56,8 +56,11 @@ for (const f of files) {
     // A ceiling-bearing source that parsed fine but produced nothing is not
     // self-evidently healthy — it looks identical to a silently broken scrape.
     else if (count === 0) state = "empty?";
+    // A fetcher that read some of its sources but not all (obituaries: the
+    // funeral home down, Legacy.com notices still read) is fresh but incomplete.
+    if (state === "ok" || state === "empty?") { if (d?.homeDown) state = "PARTIAL"; }
   }
-  rows.push({ label, age, ceiling, state, count });
+  rows.push({ label, age, ceiling, state, count, partial: d?.homeDown ? `${d.homeDown}${d.homeDownSince ? `, since ${String(d.homeDownSince).slice(0, 10)}` : ""}` : null });
 }
 
 const pad = (s, n) => String(s).padEnd(n);
@@ -79,7 +82,12 @@ if (bad.length) {
   console.log(`ATTENTION: ${bad.length} source(s) past their ceiling or unreadable — ` +
     `${bad.map((r) => r.label).join(", ")}. Those sections are being omitted from the brief.`);
 }
+const partial = rows.filter((r) => r.state === "PARTIAL");
+if (partial.length) {
+  console.log(`PARTIAL: ${partial.map((r) => `${r.label} (${r.partial})`).join("; ")}. ` +
+    `Published from the sources that answered; the rest are NOT being checked.`);
+}
 if (aging.length) {
   console.log(`Watch: ${aging.map((r) => `${r.label} (${r.age.toFixed(1)}d)`).join(", ")} approaching the ceiling.`);
 }
-if (!bad.length && !aging.length) console.log("All sources fresh.");
+if (!bad.length && !aging.length && !partial.length) console.log("All sources fresh.");
