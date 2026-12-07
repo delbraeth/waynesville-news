@@ -1,6 +1,6 @@
 {
   "_note": "Visiting Waynesville (/visit/). Hand-kept. Facts only from official sources (village, township, county, ODNR, Chamber, Merchants, event organizers), each with a verified date. Organizations and businesses only; no private individuals. Checked monthly by scripts/check-resources.mjs.",
-  "updated": "2026-11-25",
+  "updated": "2026-12-07",
   "sections": [
     {
       "id": "getting-here",
@@ -445,6 +445,20 @@
               "url": "https://www.friendshomemuseum.org/copy-of-waynesville-ungrd-rr-commit"
             }
           ]
+        },
+        {
+          "name": "Great Council State Park (Xenia)",
+          "what": "Between Xenia and Yellow Springs, Ohio's 76th state park opened in June 2024 on the site of Old Chillicothe, a large Shawnee town led by Chief Blackfish in the 1770s. It is the first state park built to tell the story of Ohio's Native people, created with the three federally recognized Shawnee tribes: the Shawnee Tribe, the Eastern Shawnee Tribe of Oklahoma and the Absentee Shawnee Tribe. The 12,000-square-foot, three-floor interpretive center is modeled on the Shawnee council house, with a theater, a gallery, interactive exhibits and a living stream of native fish; a statue of Tecumseh stands near the entrance, and a trail loops through native prairie. Call ahead for the center's hours.",
+          "address": "1587 U.S. 68 N., Xenia, OH 45385",
+          "phone": "937-502-0057",
+          "website": "https://www.nps.gov/places/great-council-state-park.htm",
+          "source": [
+            "https://www.nps.gov/places/great-council-state-park.htm",
+            "https://www.ohiomagazine.com/travel/article/how-great-council-state-park-honors-ohio-s-shawnee-heritage",
+            "https://dam.assets.ohio.gov/image/upload/ohiodnr.gov/documents/parks/projects/Great-Council-Fact-Sheet.pdf",
+            "https://www.wyso.org/indigenous-affairs/2025-06-23/one-year-of-great-council-state-park-in-xenia-brings-welcome-addition-to-ohios-story"
+          ],
+          "verified": "2026-12-07"
         }
       ]
     },
