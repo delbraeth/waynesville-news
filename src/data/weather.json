@@ -1,39 +1,31 @@
 {
   "_note": "Auto-refreshed from the NWS API (api.weather.gov, ILN/Wilmington office).",
   "location": "Waynesville, OH",
-  "tempF": 66,
-  "condition": "Rain",
+  "tempF": 41,
+  "condition": "Mostly Cloudy",
   "periodName": "Today",
-  "highF": 66,
-  "lowF": 38,
+  "highF": 41,
+  "lowF": 25,
   "outlook": [
-    {
-      "dayLabel": "Monday",
-      "highF": 43,
-      "lowF": 26,
-      "condition": "Partly Sunny"
-    },
     {
       "dayLabel": "Tuesday",
       "highF": 47,
       "lowF": 26,
-      "condition": "Sunny"
+      "condition": "Mostly Sunny"
     },
     {
       "dayLabel": "Wednesday",
-      "highF": 48,
-      "lowF": 29,
-      "condition": "Sunny"
-    }
-  ],
-  "alerts": [
+      "highF": 49,
+      "lowF": 32,
+      "condition": "Mostly Sunny"
+    },
     {
-      "event": "Dense Fog Advisory",
-      "headline": "Dense Fog Advisory issued December 6 at 2:26AM EST until December 6 at 8:00AM EST by NWS Wilmington OH",
-      "severity": "Moderate",
-      "expires": "2026-12-06T08:00:00-05:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e6c4f5b5d18d2faf8202913f401863f2e4452ee0.002.1"
+      "dayLabel": "Thursday",
+      "highF": 48,
+      "lowF": 32,
+      "condition": "Chance Light Rain"
     }
   ],
-  "updated": "2026-12-06T11:36:22.015Z"
+  "alerts": [],
+  "updated": "2026-12-07T11:36:22.477Z"
 }

@@ -1,7 +1,14 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-06T11:36:22.707Z",
+  "updated": "2026-12-07T11:36:23.706Z",
   "items": [
+    {
+      "title": "The Spartans kick off the 26-27 season at home against Tri-County North this Tuesday, December 8th…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02aWHxTYXQPvkzeFqrqPWJ44W1LRcYfsrdYF6jaTrq8vgF8X8dpztgDKCQ17bQpfmxl",
+      "date": "Sun, 06 Dec 2026 20:56:00 GMT",
+      "dateLabel": "Sun, Dec 6",
+      "excerpt": ""
+    },
     {
       "title": "Varsity only at Middletown Christian today!…",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid021HVrmQTTVSjiHAmEMCm4UoCLwWrdwaLsQzVMfjrZiCJaWx4cNyKzjm8NV7Z9qbNfl",
@@ -50,13 +57,6 @@
       "date": "Sat, 28 Nov 2026 14:10:43 GMT",
       "dateLabel": "Sat, Nov 28",
       "excerpt": "#SPARTANPRIDE Chris Vogt has the game story at DaytonDailyNews.com. I drew a stepladder for the next kid in Waynesville’s weight room. Looking at where Mac Sullivan and Hayden Harrison left the bar, I’d trade it for whatever the fire department has on the truck. 🪜🏈 After his last high school…"
-    },
-    {
-      "title": "Sideline stills between recordings. These frames tell the emotional story of an ending. What they don't capture is the…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02vY4nPAzszkVFQPr83bwaNFjksVqk1syUdNGWLjMyPknsuBQxjuwboqeRZuVmfNrFl",
-      "date": "Sat, 28 Nov 2026 13:46:04 GMT",
-      "dateLabel": "Sat, Nov 28",
-      "excerpt": "historic journey that brought them here. Incredible season, Spartans. #SpartanPride"
     }
   ]
 }

@@ -1,25 +1,7 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-06T11:36:46.245Z",
+  "updated": "2026-12-07T11:36:46.606Z",
   "items": [
-    {
-      "title": "The Last Day of Deer Gun Season",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGVaSDRxWndXNjJlRzJfTlQyRjN3aWE2ellzbzlfRjJJWmd6VXljenRnclNnUDFEWmpXUUdPOWRIeUNoaTJSOHVJenhqMU14c0dvX2NVREpnTjJFemtLZlhQYWZpRTN0THNxNEwwX1JkYTMwc1NGME5fNnJYekxhVA?oc=5",
-      "source": "Warren County Post",
-      "date": "Sun, 06 Dec 2026 09:52:52 GMT"
-    },
-    {
-      "title": "Ghosts, Quakers and Curious Collections at the Museum at the Friends Home",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUzI2Y3dMeWxyeV9jN2ZLd19FS25peWx0azBLXy11d09najA5SWNVWmVwOVBqU2Q0UVM1SExNSlR3aS1HcU1teDlfQ3BGTnIydFMyQTZQTjNBd2dFeTdGOWZ3NVRQaTJQSzI1SkhXRk9SR3A2VXppWG5yaUQtWUF5ekdxNzQ2a0ZXTFdXQzBtdTFrQWhqMGo1cVFhc2R3SmJ2VFFYRnZJLV8tdw?oc=5",
-      "source": "Ohio.org",
-      "date": "Wed, 02 Dec 2026 20:44:58 GMT"
-    },
-    {
-      "title": "Warren County data center moratorium remains in place following review",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWndaTUQ2M0RzVDQtblBFdDlvYlh0aWJFM2hLTWI3c2dWdWxRWHBwSHlGSWRVV1h2WnY2S1U1WjNUR2wyb3ZQZm5KTERuRVFMNkF4ODNaVzFtQ2h4bGdXdHpOR0tqTUxkbFBPU0cxZ3BkZWdnemsxb09UMlJYY3BRUktJZlNXeFpONmhTcXN2VldwUXFPSGpHa3dVN0drNTV5ODBrc1NYb1ZEMkJwaWtCbVRJM21CY094STZ4OHVOSmJMSEZIR1M3aXhtUTROLUJFRzF4dVVn?oc=5",
-      "source": "WCPO 9 News",
-      "date": "Tue, 01 Dec 2026 23:26:38 GMT"
-    },
     {
       "title": "Waynesville Christmas in the Village",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRTh1WFBpN09YWXNrOHJJbkRONDdPZERyUWxLcFB1c04yNlFwcW1URU1Gdk5MUkJsUU1TckNORkZLaEFLQlJaaWdyMTJpbmUyT29Ja3ltVmJqLTR1Vi1wbXk0dlBDendQU0ZaSWROTU45b2tMak12elZvR1lTVTVWd0V1Q2Z0N3ZzN2NEQnR5RGM?oc=5",
@@ -29,18 +11,38 @@
       "excerpt": "Historic Waynesville  Ohio posted a press release or public notice on Fri December 4, 2026 9:16 pm"
     },
     {
+      "title": "Ghosts, Quakers and Curious Collections at the Museum at the Friends Home",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUzI2Y3dMeWxyeV9jN2ZLd19FS25peWx0azBLXy11d09najA5SWNVWmVwOVBqU2Q0UVM1SExNSlR3aS1HcU1teDlfQ3BGTnIydFMyQTZQTjNBd2dFeTdGOWZ3NVRQaTJQSzI1SkhXRk9SR3A2VXppWG5yaUQtWUF5ekdxNzQ2a0ZXTFdXQzBtdTFrQWhqMGo1cVFhc2R3SmJ2VFFYRnZJLV8tdw?oc=5",
+      "source": "Ohio.org",
+      "date": "Wed, 02 Dec 2026 20:44:58 GMT",
+      "sourceUrl": "https://ohio.org/travel-inspiration/articles/waynesville-museum-at-the-friends-home",
+      "excerpt": "Explore more than a century of local history inside a former boarding house in Waynesville."
+    },
+    {
+      "title": "Warren County data center moratorium remains in place following review",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWndaTUQ2M0RzVDQtblBFdDlvYlh0aWJFM2hLTWI3c2dWdWxRWHBwSHlGSWRVV1h2WnY2S1U1WjNUR2wyb3ZQZm5KTERuRVFMNkF4ODNaVzFtQ2h4bGdXdHpOR0tqTUxkbFBPU0cxZ3BkZWdnemsxb09UMlJYY3BRUktJZlNXeFpONmhTcXN2VldwUXFPSGpHa3dVN0drNTV5ODBrc1NYb1ZEMkJwaWtCbVRJM21CY094STZ4OHVOSmJMSEZIR1M3aXhtUTROLUJFRzF4dVVn?oc=5",
+      "source": "WCPO 9 News",
+      "date": "Tue, 01 Dec 2026 23:26:38 GMT"
+    },
+    {
       "title": "Waynesville Revitalization Partnership",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemVZUjB4VF80R3VDbXdXYzc5T3hVU0NvMm5iTUprUjNESVI3dVkzWnpJSmdEMDJHVTJfb3g2Q2ZJRTNmcHVlcXZZaFhodm5vWlpmSFlmODBraGF3THdoV2hrUHVnd2dvMFZ4aHNqeVhJa3pLd0JYa0hja1d1WXZpeVhWNDVVOWhDdlprc3lvTkRTQ2oxNDI2RHFaaTM?oc=5",
       "source": "Warren County Post",
-      "date": "Thu, 03 Dec 2026 03:33:04 GMT",
-      "sourceUrl": "https://warrencountypost.com/g/waynesville-oh/post/399869/waynesville-revitalization-partnership",
-      "excerpt": "Historic Waynesville  Ohio posted a press release or public notice on Wed December 2, 2026 8:17 pm"
+      "date": "Thu, 03 Dec 2026 03:33:04 GMT"
+    },
+    {
+      "title": "The Last Day of Deer Gun Season",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGVaSDRxWndXNjJlRzJfTlQyRjN3aWE2ellzbzlfRjJJWmd6VXljenRnclNnUDFEWmpXUUdPOWRIeUNoaTJSOHVJenhqMU14c0dvX2NVREpnTjJFemtLZlhQYWZpRTN0THNxNEwwX1JkYTMwc1NGME5fNnJYekxhVA?oc=5",
+      "source": "Warren County Post",
+      "date": "Sun, 06 Dec 2026 09:52:52 GMT"
     },
     {
       "title": "Congressman Landsman Introduces Resolution Honoring Fiona, Cincinnati's Beloved Hippo",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY1RDODJyVzRLN2l4aVZLTHBJYWF0RDFHSElWSFVDLWZPTUFsc1hNOU1JT2JYWTBuLUgxeTh6NHBUc3NXMVU3LVl0eU55UWVydGlnRDdFN2E4OTVLZEpQRHRHMGVUdkNqbGE4eXMyT0Y1M19RbndRMUEyVU9pWGhYdE1NdC1hd0lCRnRjYmFJMk92dXhYOThxSFA3ZFZILTdscTNiRDJ6UUNkWXprc0ZjaXA1OFNWcWxzQy1JNzE4eVdsMTY3MHdz?oc=5",
       "source": "Warren County Post",
-      "date": "Thu, 03 Dec 2026 03:09:07 GMT"
+      "date": "Thu, 03 Dec 2026 03:09:07 GMT",
+      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/399885/congressman-landsman-introduces-resolution-honoring-fiona-cincinnatis-beloved",
+      "excerpt": "A Celebration of Life is scheduled for Fiono on Saturday, Dec. 5, at 11 a.m. at Washington Park in Cincinnati."
     }
   ]
 }
