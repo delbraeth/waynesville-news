@@ -1,6 +1,6 @@
 {
   "_note": "Local business directory. Built by scripts/fetch-directory.mjs from the Waynesville Area Chamber of Commerce's public member directory (name, location, phone, website, and the Chamber's description, as published) plus hand-added listings in directory-manual.json. Contact names, emails and hours are deliberately not copied from the Chamber; an hours line appears only when the owner supplied it (hours + hoursChecked in directory-manual.json). Do not edit by hand — edit directory-manual.json and re-run `npm run refresh:directory` (or `npm run refresh:directory -- --manual-only` to merge manual edits without re-reading the Chamber site).",
-  "updated": "2026-11-28T20:00:18.767Z",
+  "updated": "2026-12-08T03:53:48.077Z",
   "sections": [
     {
       "id": "food",
@@ -800,7 +800,9 @@
       "website": "",
       "about": "Serving soups, salads, sandwiches, paninis, and Young's Dairy Ice Cream. Also available is an assortment of homemade baked goods.",
       "local": true,
-      "from": "chamber"
+      "from": "chamber",
+      "hours": "Winter hours: Mon–Sat 11–7; Sun 11–6",
+      "hoursChecked": "2026-12-07"
     },
     {
       "id": "chamber-670",
