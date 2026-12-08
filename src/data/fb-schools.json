@@ -1,7 +1,14 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-07T11:36:23.008Z",
+  "updated": "2026-12-08T11:36:13.176Z",
   "items": [
+    {
+      "title": "We’re excited to share our Lip Dub video celebrating Sources of Strength and the importance of mental health awareness…",
+      "link": "https://www.facebook.com/reel/1663137875312485/",
+      "date": "Mon, 07 Dec 2026 20:15:29 GMT",
+      "dateLabel": "Mon, Dec 7",
+      "excerpt": "throughout our school community. This was such a fun and meaningful way to bring our students and staff together while sharing an important message: we all play a role in supporting one another. Through connection, kindness, encouragement, and belonging, we can spread the message of hope, help,…"
+    },
     {
       "title": "Wayne Local Schools invites parents, staff, and community members to join us for an important conversation about the…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid036rehtM6cnSYUMw4Ho5t4bbvU79wkXW2cGgxUZ89cs82aauWKPbNwWo2wEY41Zmfnl",
@@ -50,13 +57,6 @@
       "date": "Fri, 04 Dec 2026 21:27:56 GMT",
       "dateLabel": "Fri, Dec 4",
       "excerpt": "Christmas carols in Spanish, shared stories, and spent time coloring and chatting with residents. 🧡Thank you, Quaker Heights residents and staff, for welcoming these students with open arms and warm smiles. Moments like these remind us what the holiday season and connecting across cultures are…"
-    },
-    {
-      "title": "Today's WLS Fiscal Focus: Understanding Ohio's School Funding Learning how Ohio funds its public schools is key to…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02J93AFV69L6LRb3m3o17AahF6nKP2ibwLCZ3hWDkvNjEc63PJKwPQnJkKGipQaPQal",
-      "date": "Fri, 04 Dec 2026 18:05:32 GMT",
-      "dateLabel": "Fri, Dec 4",
-      "excerpt": "understanding the financial challenges facing Wayne Local Schools and districts across the state. As we plan for our district's financial future, it's important to understand the relationship between state funding and local tax revenue. Gain a better understanding of Ohio's school funding system…"
     }
   ]
 }

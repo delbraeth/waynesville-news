@@ -1,18 +1,7 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-07T11:36:56.044Z",
+  "updated": "2026-12-08T11:36:44.756Z",
   "results": [
-    {
-      "dateISO": "2026-11-30T18:00:00",
-      "sport": "Girls Basketball",
-      "level": "Varsity",
-      "opponent": "Clinton-Massie",
-      "wayneScore": 34,
-      "opponentScore": 44,
-      "result": "L",
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/clinton-massie-clarksville-vs-waynesville/11-30-2026/?c=23d7f11f-eb6d-443e-a84e-d4ee6951cbb5"
-    },
     {
       "dateISO": "2026-12-02T19:15:00",
       "sport": "Girls Basketball",
@@ -125,6 +114,28 @@
       "result": null,
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/oakwood-dayton-vs-waynesville/12-12-2026/?c=44969140-c318-4f6b-a6e4-bf9b235ca1e2"
+    },
+    {
+      "dateISO": "2026-12-14T17:30:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Hillsboro",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/hillsboro-vs-waynesville/jv/12-14-2026/?c=c1c23bdf-3c79-4f5f-ad43-3a81ab2c5bfa"
+    },
+    {
+      "dateISO": "2026-12-14T19:00:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Hillsboro",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/hillsboro-vs-waynesville/12-14-2026/?c=74af9d50-77ef-40ab-b952-2cb3eb410b6c"
     }
   ]
 }

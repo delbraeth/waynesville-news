@@ -1,19 +1,7 @@
 {
   "_note": "Mary L. Cook Public Library — upcoming programs from the library's WhoFi event calendar (https://marylcook-main-oh.whofi.com/calendar/full). \"items\": next 14 days, for the daily brief (dateISO is Eastern wall-clock marked Z). \"calendar\": next 45 days for the events calendar, real offsets, with sign-up details read from each program's page (scripts/lib/signup.mjs). Canceled events and closures excluded.",
-  "updated": "2026-12-07T11:37:06.989Z",
+  "updated": "2026-12-08T11:36:55.643Z",
   "items": [
-    {
-      "title": "Art Class for Kids: Shrinky Dink Keychains",
-      "dateISO": "2026-12-07T16:15:00Z",
-      "dateLabel": "Mon · Dec 7, 4:15 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/354839/"
-    },
-    {
-      "title": "Trivia Night",
-      "dateISO": "2026-12-07T18:00:00Z",
-      "dateLabel": "Mon · Dec 7, 6:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358128/"
-    },
     {
       "title": "Toddler Time",
       "dateISO": "2026-12-08T10:30:00Z",
@@ -39,6 +27,12 @@
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/358129/"
     },
     {
+      "title": "Library Regular Board Meeting",
+      "dateISO": "2026-12-08T18:30:00Z",
+      "dateLabel": "Tue · Dec 8, 6:30 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/364275/"
+    },
+    {
       "title": "Baby Bookworms",
       "dateISO": "2026-12-09T10:30:00Z",
       "dateLabel": "Wed · Dec 9, 10:30 AM",
@@ -49,30 +43,15 @@
       "dateISO": "2026-12-09T15:00:00Z",
       "dateLabel": "Wed · Dec 9, 3:00 PM",
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/358189/"
+    },
+    {
+      "title": "Preschool Storytime",
+      "dateISO": "2026-12-10T10:30:00Z",
+      "dateLabel": "Thu · Dec 10, 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358168/"
     }
   ],
   "calendar": [
-    {
-      "title": "Art Class for Kids: Shrinky Dink Keychains",
-      "dateISO": "2026-12-07T16:15:00-05:00",
-      "endISO": "2026-12-07T17:00:00-05:00",
-      "dateLabel": "Mon, Dec 7 · 4:15 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/354839/",
-      "signup": {
-        "required": true,
-        "opens": "2026-11-23"
-      }
-    },
-    {
-      "title": "Trivia Night",
-      "dateISO": "2026-12-07T18:00:00-05:00",
-      "endISO": "2026-12-07T19:00:00-05:00",
-      "dateLabel": "Mon, Dec 7 · 6:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358128/",
-      "signup": {
-        "required": true
-      }
-    },
     {
       "title": "Toddler Time",
       "dateISO": "2026-12-08T10:30:00-05:00",
@@ -113,6 +92,13 @@
       "signup": {
         "required": false
       }
+    },
+    {
+      "title": "Library Regular Board Meeting",
+      "dateISO": "2026-12-08T18:30:00-05:00",
+      "endISO": "2026-12-08T19:30:00-05:00",
+      "dateLabel": "Tue, Dec 8 · 6:30 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/364275/"
     },
     {
       "title": "Baby Bookworms",
@@ -358,6 +344,17 @@
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/334492/",
       "signup": {
         "required": true
+      }
+    },
+    {
+      "title": "Creative Writing Club",
+      "dateISO": "2027-01-21T17:30:00-05:00",
+      "endISO": "2027-01-21T18:30:00-05:00",
+      "dateLabel": "Thu, Jan 21 · 5:30 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358179/",
+      "signup": {
+        "required": true,
+        "opens": "2027-01-04"
       }
     }
   ]

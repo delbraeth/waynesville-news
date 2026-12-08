@@ -1,7 +1,27 @@
 {
-  "_note": "obituaries source unreachable since 2026-12-01; cached data passed the 2-day staleness ceiling and was dropped rather than republished stale.",
-  "updated": "2026-12-07T11:36:47.842Z",
-  "items": [],
-  "lastGoodUpdated": "2026-12-01T11:37:50.940Z",
-  "sourceDownSince": "2026-12-07T11:36:47.843Z"
+  "_note": "PARTIAL — Stubbs-Conner Funeral Home's own list could not be read; obituaries for the past 7 days from Legacy.com notices that list Waynesville, Corwin, Harveysburg or Oregonia as the hometown (by date posted), including Stubbs-Conner Funeral Home's notices filed there, plus any entries from its last good read within the staleness ceiling. Names reproduced verbatim; each links to the full notice.",
+  "updated": "2026-12-08T11:36:38.295Z",
+  "homeDown": "Stubbs-Conner Funeral Home: HTTP 403",
+  "homeDownSince": "2026-12-01T11:37:50.940Z",
+  "homeLastGood": "2026-12-01T11:37:50.940Z",
+  "items": [
+    {
+      "name": "Lloyd Eaton",
+      "dateRange": "Waynesville, Ohio · notice posted Dec 7, 2026 (Stubbs-Conner Funeral Home & Cremation Services)",
+      "postedISO": "2026-12-07T18:45:26.000Z",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lT2h6Wk9QbUY0UnZjV2FpbDZCUGQwRFRHLUJOU01UbDlnaVNhYmtIVjd0NGlrV2gxMTljZ0cza0lDb2tjZi1WWVZQQll6RXlCNU5FUl9XaWxheEdDaExMMFBmNkdaUXJMZ08ydUVNZ29uTHdDemhPbEgtNHM5NWM?oc=5"
+    },
+    {
+      "name": "Karen Sue Dawson",
+      "dateRange": "Waynesville, Ohio · notice posted Dec 1, 2026 (Stubbs-Conner Funeral Home & Cremation Services)",
+      "postedISO": "2026-12-02T00:22:27.000Z",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWjNXZDhiZDRTX2ZwZVV2amVkXzdITWctS3Z5YzJvd0poUE5VeWtUU1dESFhTSlpwZkVpNmtyOFF4Yi1keFZMNVdVSzZEUE1ybS1DbjNFRkFZZThMTnNTUjA4ZXl4RnB2MXpBNVUwMVdxbFZoVEw2TmxRcHlOQXJqRg?oc=5"
+    },
+    {
+      "name": "Clifford M. Edinger",
+      "dateRange": "Waynesville, Ohio · notice posted Dec 3, 2026 (Stubbs-Conner Funeral Home & Cremation Services)",
+      "postedISO": "2026-12-03T18:52:49.000Z",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1dESjhJYXNndl9mQ2tQV3pGbG5fMGhXVlYwa1JjRFRiellBczgzaU1xbDU4eE83UGxWOVkwZ2p3OWNuRHdWazQxRnBna1oxMGJjTnREMHk5cFZ6dmx4Y1g5NG9NOU1iZzBaWW9YbGo2VE11Qk1uazlNREZMR0o0dEhNbFZGZw?oc=5"
+    }
+  ]
 }

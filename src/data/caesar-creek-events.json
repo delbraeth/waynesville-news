@@ -1,6 +1,6 @@
 {
   "_note": "Caesar Creek State Park programs from the ODNR events calendar, next 60 days. Titles, times and meeting points reproduced from ODNR's own listing.",
-  "updated": "2026-12-07T11:37:24.758Z",
+  "updated": "2026-12-08T11:37:01.341Z",
   "source": "https://ohiodnr.gov/go-and-do/plan-a-visit/events-calendar/events-calendar?keyword=Caesar%20Creek",
   "items": [
     {
@@ -65,6 +65,15 @@
       "meetAt": "Meet at the Nature Center",
       "summary": "Meet at the Nature Center",
       "link": "https://ohiodnr.gov/home/news-and-events/all-events/parks-wc-events/SW-Ohio/WinterWonderlandPerimeterHikeCaesarCreek-1-22-27."
+    },
+    {
+      "title": "Knot Tying",
+      "dateISO": "2027-02-05T18:00:00.000Z",
+      "endISO": "2027-02-05T19:00:00.000Z",
+      "dateLabel": "Fri, Feb 5 · 1:00 PM–2:00 PM",
+      "meetAt": "Meet at the Nature Center",
+      "summary": "Meet at the Nature Center",
+      "link": "https://ohiodnr.gov/home/news-and-events/all-events/parks-wc-events/SW-Ohio/KnotTyingCaesarCreek-2-5-27."
     }
   ]
 }

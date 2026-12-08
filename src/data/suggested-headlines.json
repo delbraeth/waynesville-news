@@ -1,14 +1,24 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-07T11:36:46.606Z",
+  "updated": "2026-12-08T11:36:37.359Z",
   "items": [
+    {
+      "title": "Warren County could connect two major interstates",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmhSU2lYY0xfeUM0ZGFvUXlJeHZ1VUx5eDJLdEFWcXhBb3d6dFRvTVlDek5yYmZDS00yd3BfeTJKYmhCNkQ5N20zQUtmQkN4eDRKMHgzLXZXMjVhNndXSW9NVUN1Y3Mzc29iYkVJaVJXOWl6VUJIcXplU0F3OUNBU3pXNFdmTW1rbFdsbURXZXdGeWFMT0FublRxZm9COWdjemJlQk1FWFRmSjNLa1g2dXJHZw?oc=5",
+      "source": "Cincinnati Enquirer",
+      "date": "Tue, 08 Dec 2026 02:30:00 GMT"
+    },
     {
       "title": "Waynesville Christmas in the Village",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRTh1WFBpN09YWXNrOHJJbkRONDdPZERyUWxLcFB1c04yNlFwcW1URU1Gdk5MUkJsUU1TckNORkZLaEFLQlJaaWdyMTJpbmUyT29Ja3ltVmJqLTR1Vi1wbXk0dlBDendQU0ZaSWROTU45b2tMak12elZvR1lTVTVWd0V1Q2Z0N3ZzN2NEQnR5RGM?oc=5",
       "source": "Warren County Post",
-      "date": "Sat, 05 Dec 2026 02:56:53 GMT",
-      "sourceUrl": "https://warrencountypost.com/g/waynesville-oh/post/400080/waynesville-christmas-village",
-      "excerpt": "Historic Waynesville  Ohio posted a press release or public notice on Fri December 4, 2026 9:16 pm"
+      "date": "Sat, 05 Dec 2026 02:56:53 GMT"
+    },
+    {
+      "title": "‘No clear frontrunner’ in where to put Warren County east-west connector",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQzQtSXBWaXFwc19nRE55bHZsNHlsVFpIeW1BaE5Eek9EeDF2MEo0WnpzOTdRMFVUZlBSTS1oOHZaSnRCOW1ULURZVnVmZVp5YjN2ZGZ2c1Rvekdva3VqOEJ1TEVCSXFHMEZwSDY4OWtHdEd3TTNOWWVDM21OQ21PTV8yNXhFcDUydUV2RFVQbExMOF9f?oc=5",
+      "source": "Dayton Daily News",
+      "date": "Mon, 07 Dec 2026 16:03:46 GMT"
     },
     {
       "title": "Ghosts, Quakers and Curious Collections at the Museum at the Friends Home",
@@ -26,23 +36,21 @@
     },
     {
       "title": "Waynesville Revitalization Partnership",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnNRZmlCUW9uZGdVeFgyRU00Qy1yeEdScXktZVgzbFRPOEZzYlZybHRZZG5TTDZ4TGRtN2RaYklNNnMyUndGWm1DbERJaGtfcERqOHl0SGRleU1BNHhHRW00WGFiQW1wS2RCZ1RrTTlnSDRDSXRKcGVUeUZ1Qkp3NF9ieG5BUEZuREJTY3dsQjRkdnJhbTlOMTZwVW8?oc=5",
+      "source": "Warren County Post",
+      "date": "Thu, 03 Dec 2026 22:44:20 GMT"
+    },
+    {
+      "title": "Clifford Edinger Obituary (2026) - Wilmington, OH - Greene County Dailies",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzZFUDBMNG9meUJzNmVMZjZBTUxkUXFmNVRybmcwYnROTkg2eW9WcGRwRUdJRjB6VHp5MGJLU05zcURUS1lvZjF0MVg4SkYydVQ0aVJfbWVPTEJWVVlUQlNPckFRSkJLV215cFlfcThjbXFyZU9aZExCeHpLWThydmtKVERkbnNmQXRuZE9LcklramhIaFRwNUVOYw?oc=5",
+      "source": "Legacy | Obituary",
+      "date": "Wed, 02 Dec 2026 22:00:32 GMT"
+    },
+    {
+      "title": "Waynesville Revitalization Partnership",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemVZUjB4VF80R3VDbXdXYzc5T3hVU0NvMm5iTUprUjNESVI3dVkzWnpJSmdEMDJHVTJfb3g2Q2ZJRTNmcHVlcXZZaFhodm5vWlpmSFlmODBraGF3THdoV2hrUHVnd2dvMFZ4aHNqeVhJa3pLd0JYa0hja1d1WXZpeVhWNDVVOWhDdlprc3lvTkRTQ2oxNDI2RHFaaTM?oc=5",
       "source": "Warren County Post",
       "date": "Thu, 03 Dec 2026 03:33:04 GMT"
-    },
-    {
-      "title": "The Last Day of Deer Gun Season",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGVaSDRxWndXNjJlRzJfTlQyRjN3aWE2ellzbzlfRjJJWmd6VXljenRnclNnUDFEWmpXUUdPOWRIeUNoaTJSOHVJenhqMU14c0dvX2NVREpnTjJFemtLZlhQYWZpRTN0THNxNEwwX1JkYTMwc1NGME5fNnJYekxhVA?oc=5",
-      "source": "Warren County Post",
-      "date": "Sun, 06 Dec 2026 09:52:52 GMT"
-    },
-    {
-      "title": "Congressman Landsman Introduces Resolution Honoring Fiona, Cincinnati's Beloved Hippo",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQY1RDODJyVzRLN2l4aVZLTHBJYWF0RDFHSElWSFVDLWZPTUFsc1hNOU1JT2JYWTBuLUgxeTh6NHBUc3NXMVU3LVl0eU55UWVydGlnRDdFN2E4OTVLZEpQRHRHMGVUdkNqbGE4eXMyT0Y1M19RbndRMUEyVU9pWGhYdE1NdC1hd0lCRnRjYmFJMk92dXhYOThxSFA3ZFZILTdscTNiRDJ6UUNkWXprc0ZjaXA1OFNWcWxzQy1JNzE4eVdsMTY3MHdz?oc=5",
-      "source": "Warren County Post",
-      "date": "Thu, 03 Dec 2026 03:09:07 GMT",
-      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/399885/congressman-landsman-introduces-resolution-honoring-fiona-cincinnatis-beloved",
-      "excerpt": "A Celebration of Life is scheduled for Fiono on Saturday, Dec. 5, at 11 a.m. at Washington Park in Cincinnati."
     }
   ]
 }
