@@ -94,7 +94,9 @@
       "kinds": [
         "Restaurant"
       ],
-      "reason": "cafe, not a venue rental (Chamber tag)"
+      "hours": "Winter hours: Mon–Sat 11–7; Sun 11–6",
+      "hoursChecked": "2026-12-07",
+      "reason": "cafe, not a venue rental (Chamber tag); winter hours from the cafe's own Facebook post (2026-12-07, sent by the editor)"
     },
     {
       "name": "The Village Family Restaurant",
