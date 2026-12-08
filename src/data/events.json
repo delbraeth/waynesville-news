@@ -464,6 +464,19 @@
       "category": "Government",
       "source": "https://warrencountyohio.gov/emergencyservices/doc/dispatch/newsletter/2023/08-August.pdf",
       "note": "Warren County tests its outdoor warning (tornado) sirens at noon on the first Wednesday of every month, including the sirens that cover Waynesville. If you hear them then, it is only the monthly test. The county may cancel a test in extreme below-freezing temperatures, which can damage the sirens."
+    },
+    {
+      "title": "Meet & Greet Santa Claus at Stone House Tavern",
+      "dateISO": "2026-12-20T12:00:00-05:00",
+      "endISO": "2026-12-20T13:00:00-05:00",
+      "dateLabel": "Sun, Dec 20 · 12:00–1:00 PM",
+      "venue": "Stone House Tavern, 258 S. Main St., Waynesville",
+      "category": "Family",
+      "source": "/images/events/2026-12-20-santa-stone-house-tavern.webp",
+      "note": "Meet Santa at Stone House Tavern, with cookie decorating, letters to Santa and hot chocolate, per the tavern's flyer.",
+      "tags": [
+        "holiday"
+      ]
     }
   ]
 }
