@@ -1,20 +1,27 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-07T11:43:13.872Z",
+  "updated": "2026-12-08T11:42:17.259Z",
   "items": [
+    {
+      "title": "Thank you to the event organizers, City employees and volunteers who brought holiday magic to Lebanon for the Lebanon…",
+      "link": "https://www.facebook.com/reel/3361985900857620/",
+      "date": "Mon, 07 Dec 2026 21:11:00 GMT",
+      "dateLabel": "Mon, Dec 7",
+      "excerpt": "Area Chamber of Commerce’s 37th Annual Horse Drawn Carriage Parade! We’re also thankful for the horsemen who made the trip with their beautiful horses and carriages. This special tradition wouldn’t be possible without all of you, and we truly appreciate everyone who helped make the event a…"
+    },
+    {
+      "title": "Lace up your running shoes and join us for a jolly good time at the 2026 Twinkle Trot! Embrace the holiday spirit as we…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0ZBC8Y9rt5crGQvy3bDM6aZWmD5PvCfzp6EKzkDiqkFMGTW9Xo1C7pwVyDELyVo4Kl",
+      "date": "Mon, 07 Dec 2026 14:01:29 GMT",
+      "dateLabel": "Mon, Dec 7",
+      "excerpt": "dash through twinkling lights on this festive 3-mile run/walk. NEW THIS YEAR! Commemorative Twinkle Trot ornaments will be available for purchase before the run/walk. Limited quantity available. Ornaments are $10 each, cash only. Proceeds benefit Lebanon Parks. 📅 December 10, 2026 ⏰ 6:30 pm 📍…"
+    },
     {
       "title": "Please note the City Offices closing schedule. … #LebanonOhio #LebanonOH…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid02JQ7H5TF3SgfckuQercTB57ND3BozYFeCZUy1Sz7Ajp86XdkATs8RxRFYNK61r1q2l",
       "date": "Fri, 04 Dec 2026 14:02:10 GMT",
       "dateLabel": "Fri, Dec 4",
       "excerpt": ""
-    },
-    {
-      "title": "Lace up your running shoes and join us for a jolly good time at the 2026 Twinkle Trot! Embrace the holiday spirit as we…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02ETy8xqxkEpjgnKMp55eHdenij2FBiH8z7v4gx2hAxHMRaPauyKZjyjY34pRuL9r8l",
-      "date": "Thu, 03 Dec 2026 18:01:07 GMT",
-      "dateLabel": "Thu, Dec 3",
-      "excerpt": "dash through twinkling lights on this festive 3-mile run/walk. NEW THIS YEAR! Commemorative Twinkle Trot ornaments will be available for purchase before the run/walk. Limited quantity available. Ornaments are $10 each, cash only. Proceeds benefit Lebanon Parks. 📅 December 10, 2026 ⏰ 6:30 pm 📍…"
     },
     {
       "title": "Harmon Park Drive Access: Closed Until Friday, December 4 Due to construction occurring on East Street, the drive access…",
@@ -50,13 +57,6 @@
       "date": "Mon, 30 Nov 2026 17:35:24 GMT",
       "dateLabel": "Mon, Nov 30",
       "excerpt": "website, featuring a refreshed design, improved navigation and updated content. ... We’re working behind the scenes! The City of Lebanon’s website is temporarily unavailable as we perform upgrades and maintenance to improve your online experience. We appreciate your patience and we will be back…"
-    },
-    {
-      "title": "Update!!! Due to weather the carriage rides will be delayed and will run from 5-8pm and Santa will be in the City…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02J5sJ6xiyXh3Q5Sj9TbfZfc9J77zBtxmtUQBNcnR75Jrs7itcj1aUcJ1XrbrpwKPDl",
-      "date": "Fri, 27 Nov 2026 13:00:42 GMT",
-      "dateLabel": "Fri, Nov 27",
-      "excerpt": "Building from still from 6-8pm. Today is Lebanon Holiday Cheer! Lebanon Holiday Cheer Schedule of Events | November 27, 2026 10 am: Stretch out your legs, shake off that turkey coma and hit the trails! Enjoy hiking the French Run Trail (2.8 miles) while learning winter tree ID and the history of…"
     }
   ]
 }

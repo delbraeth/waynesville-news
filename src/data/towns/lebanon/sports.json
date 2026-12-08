@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-07T11:43:35.643Z",
+  "updated": "2026-12-08T11:42:51.589Z",
   "results": [
     {
       "dateISO": "2026-12-02T18:30:00",
@@ -25,6 +25,17 @@
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-springboro/12-4-2026/?c=d00ca59c-9ba6-49fd-8342-714dac5994e4"
     },
     {
+      "dateISO": "2026-12-05T10:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Springboro",
+      "wayneScore": 13,
+      "opponentScore": 43,
+      "result": "L",
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-springboro/jv/12-5-2026/?c=7eda0477-0394-4021-95f9-1682ff6c836c"
+    },
+    {
       "dateISO": "2026-12-05T11:30:00",
       "sport": "Girls Basketball",
       "level": "Varsity",
@@ -37,28 +48,6 @@
     }
   ],
   "upcoming": [
-    {
-      "dateISO": "2026-12-07T17:00:00",
-      "sport": "Girls Basketball",
-      "level": "JV",
-      "opponent": "Hamilton",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/hamilton-vs-lebanon/jv/12-7-2026/?c=7ab85214-97bd-46a1-b68e-eaade0fa06cb"
-    },
-    {
-      "dateISO": "2026-12-07T18:30:00",
-      "sport": "Girls Basketball",
-      "level": "Varsity",
-      "opponent": "Hamilton",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/hamilton-vs-lebanon/12-7-2026/?c=b3988e2a-39f4-4227-9af3-37b4d0d4f502"
-    },
     {
       "dateISO": "2026-12-08T18:15:00",
       "sport": "Boys Basketball",
@@ -124,6 +113,28 @@
       "result": null,
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-turpin-cincinnati/12-11-2026/?c=d57a541d-91ed-48fb-bea6-f638bb3c264e"
+    },
+    {
+      "dateISO": "2026-12-14T17:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Winton Woods",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-winton-woods-cincinnati/jv/12-14-2026/?c=32e6f36b-4557-46ae-b2f6-2cd92fd0a0db"
+    },
+    {
+      "dateISO": "2026-12-14T18:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Winton Woods",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-winton-woods-cincinnati/12-14-2026/?c=58d7e372-d030-4bd6-8a3a-1d13b0077755"
     }
   ]
 }

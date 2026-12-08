@@ -1,5 +1,5 @@
 {
-  "_note": "Real venues and sources, verified against each listed source on 2026-12-07: Lebanon Area Chamber of Commerce (carriage parade page), City of Lebanon events calendar, news posts and City Council page, Lebanon Public Library event pages, Harmon Museum / Warren County Historical Society pages and events calendar, LM&M Railroad event pages and booking calendar, and the Turtlecreek Township Board of Trustees page and calendar. Recurring meetings (City Council on the 2nd and 4th Tuesdays, Turtlecreek trustees on the 2nd Monday and last Tuesday) are listed per date through February. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Lebanon area vs. regional: an event counts as Lebanon-area when its venue names Lebanon or Turtlecreek (one word) or ZIP 45036 (see src/lib/events.js and the town's localPlaces); always put the town in the venue. South Lebanon is a separate village: set \"local\": false on its events, since its name contains \"Lebanon\". Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online program from a Lebanon organization). For sign-ups, use \"registrationUrl\" plus \"signup\": {\"required\": true} (optional \"opens\": \"YYYY-MM-DD\"). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
+  "_note": "Real venues and sources, verified against each listed source on 2026-12-08: Lebanon Area Chamber of Commerce (carriage parade page), City of Lebanon events calendar, news posts and City Council page, Lebanon Public Library event pages, Harmon Museum / Warren County Historical Society pages and events calendar, LM&M Railroad event pages and booking calendar, and the Turtlecreek Township Board of Trustees page and calendar. Recurring meetings (City Council on the 2nd and 4th Tuesdays, Turtlecreek trustees on the 2nd Monday and last Tuesday) are listed per date through February. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Lebanon area vs. regional: an event counts as Lebanon-area when its venue names Lebanon or Turtlecreek (one word) or ZIP 45036 (see src/lib/events.js and the town's localPlaces); always put the town in the venue. South Lebanon is a separate village: set \"local\": false on its events, since its name contains \"Lebanon\". Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online program from a Lebanon organization). For sign-ups, use \"registrationUrl\" plus \"signup\": {\"required\": true} (optional \"opens\": \"YYYY-MM-DD\"). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
   "items": [
     {
       "title": "Holiday Exhibits at the Harmon Museum",
@@ -24,29 +24,6 @@
       "source": "https://www.wchsmuseum.org/yoga.html",
       "note": "Weekly Wednesday-morning yoga class at the Harmon Museum. Sign up online or pay at the door.",
       "cost": "$5 per class"
-    },
-    {
-      "title": "Lebanon Giving Tree: gifts due at the City Building",
-      "dateISO": "2026-12-03T00:00:00-05:00",
-      "dateLabel": "Thu, Dec 3 · gift return deadline",
-      "venue": "Lebanon City Building, 50 S. Broadway, Lebanon",
-      "category": "Community",
-      "source": "https://www.lebanonohio.gov/articles/2026-Lebanon-Giving-Tree-77.php",
-      "note": "Thursday, Dec. 3 is the deadline to return gifts for the City of Lebanon's Giving Tree, now in its 35th year, which provides clothing to children in the Lebanon School District from birth to age 18. Donations by check or gift cards to local stores are also welcome. Recipients pick up gifts on Dec. 12. Questions: the Giving Tree Coordinator, 513-228-3735 or givingtree@lebanonohio.gov."
-    },
-    {
-      "title": "Christmas Book Bedazzling (Special Edition Beyond the Book Club)",
-      "dateISO": "2026-12-03T17:30:00-05:00",
-      "endISO": "2026-12-03T19:15:00-05:00",
-      "dateLabel": "Thu, Dec 3 · 5:30 PM–7:15 PM",
-      "venue": "Lebanon Public Library, 101 S. Broadway, Lebanon",
-      "category": "Library",
-      "source": "https://lebanonpl.libnet.info/event/17057774",
-      "note": "A crossover book club and craft night: discuss this month's book, Spare by Prince Harry, while making bedazzled book gifts to take home. Ages 18 and up. Copies of the book are available on request in the library's Technology Center or as an eBook. Registration required.",
-      "registrationUrl": "https://lebanonpl.libnet.info/event/17057774",
-      "signup": {
-        "required": true
-      }
     },
     {
       "title": "North Pole Express (LM&M Railroad)",

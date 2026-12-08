@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon City Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-07T11:43:13.424Z",
+  "updated": "2026-12-08T11:42:16.802Z",
   "items": [
+    {
+      "title": "WARRIOR PRIDE ALERT! ❄️❤️ A huge shoutout to this group of Lebanon High School seniors from Student Council who spent…",
+      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid0dZ7687ynhYP2np8aJyjBT2byqbJE4cBzBsNi2iF7WZupyaqaibTZeyuC3pAgUzjWl",
+      "date": "Mon, 07 Dec 2026 16:19:39 GMT",
+      "dateLabel": "Mon, Dec 7",
+      "excerpt": "time volunteering at the Ronald McDonald House in Dayton! Alongside other volunteers, they helped write names on more than 7,000 snowflakes that now cover the windows, creating a festive winter wonderland for the families staying there this season. Thank you for representing LHS with such heart…"
+    },
     {
       "title": "This quarter, students in Ms. Murphy's fourth grade class at Donovan Elementary have been learning how to analyze…",
       "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02zHqNcQhPijUQNGjoqKetvLQ2dtyz2Gehd2XPiEG3BzzqorrkCSsyn9ErPCFH6BPgl",
@@ -50,13 +57,6 @@
       "date": "Tue, 01 Dec 2026 15:22:12 GMT",
       "dateLabel": "Tue, Dec 1",
       "excerpt": "region! Through the Ohio River Foundation’s Mussels in the Classroom program, students got an up-close look at these animals and learned how they help keep Ohio’s rivers and streams healthy by filtering water as they feed. The visit brought Ohio’s fourth-grade life science standard to life as…"
-    },
-    {
-      "title": "Join us for a workshop titled \"Why Can't My Child Stay on Track - From Scattered to Centered - Tools to Help your Child…",
-      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02hZpyvuJYuQ6rvYY6fyGLv747tsmp1Ednj5tCJmuNJyx4b723TiU48CHug6PpWcXCl",
-      "date": "Mon, 30 Nov 2026 20:05:03 GMT",
-      "dateLabel": "Mon, Nov 30",
-      "excerpt": "Focus and Thrive\" to be held this Wednesday, December 2 at Bowman Primary School. Registration is required: https://tinyurl.com/2sn5mtww. This workshop is presented in partnership with Parent Connext Academy, run by Beech Acres Parenting Center."
     }
   ]
 }
