@@ -1,8 +1,15 @@
 {
   "_note": "North Warren County Transportation Plan project site, tracked via ArcGIS Online's public REST API (items published by the project account, with page text). `changes` lists items first seen as new/updated/removed, newest first, dated by the Eastern date of the run that noticed them. Titles and text are as published. Built by scripts/fetch-nwctp.mjs.",
-  "updated": "2026-12-08T11:42:15.559Z",
+  "updated": "2026-12-09T11:36:58.368Z",
   "hub": "https://northwarrencountytransportationplan-burgessniple.hub.arcgis.com",
   "items": [
+    {
+      "id": "8dae095ab7eb47b1a235a0a20577e5e8",
+      "type": "Form",
+      "title": "North Warren County Transportation Plan Comments",
+      "modified": "2026-12-08T12:41:43.000Z",
+      "link": "https://survey123.arcgis.com/share/8dae095ab7eb47b1a235a0a20577e5e8"
+    },
     {
       "id": "ef1881134f464a43bcd072d6ab490aa5",
       "type": "Hub Site Application",
@@ -38,13 +45,6 @@
       "title": "North Warren County Transportation Plan Comments_form",
       "modified": "2026-11-19T13:28:56.000Z",
       "link": "https://www.arcgis.com/home/item.html?id=a6ff9b63a12942098ec01ccfe50f1981"
-    },
-    {
-      "id": "8dae095ab7eb47b1a235a0a20577e5e8",
-      "type": "Form",
-      "title": "North Warren County Transportation Plan Comments",
-      "modified": "2026-11-13T12:52:36.000Z",
-      "link": "https://survey123.arcgis.com/share/8dae095ab7eb47b1a235a0a20577e5e8"
     },
     {
       "id": "2156fd5cba494a4788d296ac591ce0c4",
@@ -129,6 +129,14 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-09",
+      "kind": "updated",
+      "id": "8dae095ab7eb47b1a235a0a20577e5e8",
+      "type": "Form",
+      "title": "North Warren County Transportation Plan Comments",
+      "link": "https://survey123.arcgis.com/share/8dae095ab7eb47b1a235a0a20577e5e8"
+    },
     {
       "date": "2026-11-20",
       "kind": "removed",

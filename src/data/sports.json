@@ -1,6 +1,6 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-08T11:36:44.756Z",
+  "updated": "2026-12-09T11:36:20.184Z",
   "results": [
     {
       "dateISO": "2026-12-02T19:15:00",
@@ -27,28 +27,6 @@
     }
   ],
   "upcoming": [
-    {
-      "dateISO": "2026-12-08T18:00:00",
-      "sport": "Boys Basketball",
-      "level": "JV",
-      "opponent": "Tri-County North",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/game/tri-county-north-lewisburg-vs-waynesville/jv/12-8-2026/?c=f17e3b26-6bfa-4773-bde9-ba1ecb6ea4b1"
-    },
-    {
-      "dateISO": "2026-12-08T19:15:00",
-      "sport": "Boys Basketball",
-      "level": "Varsity",
-      "opponent": "Tri-County North",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/game/tri-county-north-lewisburg-vs-waynesville/12-8-2026/?c=baac0226-dcbb-480f-bd13-862e5bdea4bf"
-    },
     {
       "dateISO": "2026-12-09T18:00:00",
       "sport": "Girls Basketball",
@@ -136,6 +114,28 @@
       "result": null,
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/hillsboro-vs-waynesville/12-14-2026/?c=74af9d50-77ef-40ab-b952-2cb3eb410b6c"
+    },
+    {
+      "dateISO": "2026-12-15T18:00:00",
+      "sport": "Boys Basketball",
+      "level": "JV",
+      "opponent": "Eaton",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/game/eaton-vs-waynesville/jv/12-15-2026/?c=7adcd583-46f8-4a72-9bf6-84b3c347a356"
+    },
+    {
+      "dateISO": "2026-12-15T19:15:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Eaton",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/game/eaton-vs-waynesville/12-15-2026/?c=461394d5-b54e-47af-a0e1-5531e37ce7ba"
     }
   ]
 }

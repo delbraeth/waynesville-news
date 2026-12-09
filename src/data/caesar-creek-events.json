@@ -1,6 +1,6 @@
 {
   "_note": "Caesar Creek State Park programs from the ODNR events calendar, next 60 days. Titles, times and meeting points reproduced from ODNR's own listing.",
-  "updated": "2026-12-08T11:37:01.341Z",
+  "updated": "2026-12-09T11:36:34.960Z",
   "source": "https://ohiodnr.gov/go-and-do/plan-a-visit/events-calendar/events-calendar?keyword=Caesar%20Creek",
   "items": [
     {
@@ -74,6 +74,15 @@
       "meetAt": "Meet at the Nature Center",
       "summary": "Meet at the Nature Center",
       "link": "https://ohiodnr.gov/home/news-and-events/all-events/parks-wc-events/SW-Ohio/KnotTyingCaesarCreek-2-5-27."
+    },
+    {
+      "title": "Winter Wonderland Perimeter Hike",
+      "dateISO": "2027-02-06T15:00:00.000Z",
+      "endISO": "2027-02-06T21:30:00.000Z",
+      "dateLabel": "Sat, Feb 6 · 10:00 AM–4:30 PM",
+      "meetAt": "Nature Center",
+      "summary": "Meet at the Nature Center",
+      "link": "https://ohiodnr.gov/home/news-and-events/all-events/parks-wc-events/SW-Ohio/WinterWonderlandPerimeterHikeCaesarCreek-2-6-27."
     }
   ]
 }

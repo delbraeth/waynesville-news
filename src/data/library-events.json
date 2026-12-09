@@ -1,37 +1,7 @@
 {
   "_note": "Mary L. Cook Public Library — upcoming programs from the library's WhoFi event calendar (https://marylcook-main-oh.whofi.com/calendar/full). \"items\": next 14 days, for the daily brief (dateISO is Eastern wall-clock marked Z). \"calendar\": next 45 days for the events calendar, real offsets, with sign-up details read from each program's page (scripts/lib/signup.mjs). Canceled events and closures excluded.",
-  "updated": "2026-12-08T11:36:55.643Z",
+  "updated": "2026-12-09T11:36:28.464Z",
   "items": [
-    {
-      "title": "Toddler Time",
-      "dateISO": "2026-12-08T10:30:00Z",
-      "dateLabel": "Tue · Dec 8, 10:30 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358162/"
-    },
-    {
-      "title": "Teen Tuesday (6th-12th Grade)",
-      "dateISO": "2026-12-08T15:00:00Z",
-      "dateLabel": "Tue · Dec 8, 3:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358187/"
-    },
-    {
-      "title": "Chapters Book Club",
-      "dateISO": "2026-12-08T16:00:00Z",
-      "dateLabel": "Tue · Dec 8, 4:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358173/"
-    },
-    {
-      "title": "The Loop Group (Fiber Crafts Club)",
-      "dateISO": "2026-12-08T17:30:00Z",
-      "dateLabel": "Tue · Dec 8, 5:30 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358129/"
-    },
-    {
-      "title": "Library Regular Board Meeting",
-      "dateISO": "2026-12-08T18:30:00Z",
-      "dateLabel": "Tue · Dec 8, 6:30 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/364275/"
-    },
     {
       "title": "Baby Bookworms",
       "dateISO": "2026-12-09T10:30:00Z",
@@ -49,57 +19,39 @@
       "dateISO": "2026-12-10T10:30:00Z",
       "dateLabel": "Thu · Dec 10, 10:30 AM",
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/358168/"
+    },
+    {
+      "title": "Rootfinders",
+      "dateISO": "2026-12-12T10:00:00Z",
+      "dateLabel": "Sat · Dec 12, 10:00 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/357930/"
+    },
+    {
+      "title": "The Art of Living Talk Series with Brother Brian",
+      "dateISO": "2026-12-12T10:00:00Z",
+      "dateLabel": "Sat · Dec 12, 10:00 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/357929/"
+    },
+    {
+      "title": "Interactive Movie Kit Pick-up (Elf)",
+      "dateISO": "2026-12-14T09:00:00Z",
+      "dateLabel": "Mon · Dec 14, 9:00 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358177/"
+    },
+    {
+      "title": "Make an Ugly Christmas T-shirt Workshop",
+      "dateISO": "2026-12-14T16:00:00Z",
+      "dateLabel": "Mon · Dec 14, 4:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358176/"
+    },
+    {
+      "title": "Toddler Time",
+      "dateISO": "2026-12-15T10:30:00Z",
+      "dateLabel": "Tue · Dec 15, 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358163/"
     }
   ],
   "calendar": [
-    {
-      "title": "Toddler Time",
-      "dateISO": "2026-12-08T10:30:00-05:00",
-      "endISO": "2026-12-08T11:00:00-05:00",
-      "dateLabel": "Tue, Dec 8 · 10:30 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358162/",
-      "signup": {
-        "required": false
-      }
-    },
-    {
-      "title": "Teen Tuesday (6th-12th Grade)",
-      "dateISO": "2026-12-08T15:00:00-05:00",
-      "endISO": "2026-12-08T16:00:00-05:00",
-      "dateLabel": "Tue, Dec 8 · 3:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358187/",
-      "signup": {
-        "required": false
-      }
-    },
-    {
-      "title": "Chapters Book Club",
-      "dateISO": "2026-12-08T16:00:00-05:00",
-      "endISO": "2026-12-08T16:45:00-05:00",
-      "dateLabel": "Tue, Dec 8 · 4:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358173/",
-      "signup": {
-        "required": true,
-        "opens": "2026-08-17"
-      }
-    },
-    {
-      "title": "The Loop Group (Fiber Crafts Club)",
-      "dateISO": "2026-12-08T17:30:00-05:00",
-      "endISO": "2026-12-08T18:30:00-05:00",
-      "dateLabel": "Tue, Dec 8 · 5:30 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358129/",
-      "signup": {
-        "required": false
-      }
-    },
-    {
-      "title": "Library Regular Board Meeting",
-      "dateISO": "2026-12-08T18:30:00-05:00",
-      "endISO": "2026-12-08T19:30:00-05:00",
-      "dateLabel": "Tue, Dec 8 · 6:30 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/364275/"
-    },
     {
       "title": "Baby Bookworms",
       "dateISO": "2026-12-09T10:30:00-05:00",
@@ -302,7 +254,7 @@
       }
     },
     {
-      "title": "Art Class for Kids (Musical Masterpieces)",
+      "title": "Art Class for Kids (Model Magic)",
       "dateISO": "2027-01-11T16:15:00-05:00",
       "endISO": "2027-01-11T17:00:00-05:00",
       "dateLabel": "Mon, Jan 11 · 4:15 PM",
