@@ -1,7 +1,14 @@
 {
   "_note": "Recent posts from the Imagine Lebanon citizens' Facebook group via rss.app bridge. Background for the writer only (story leads to verify); never auto-listed. Anything used directly is attributed to the group and linked; members, private residents, are never named. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-08T11:42:17.573Z",
+  "updated": "2026-12-09T11:43:47.875Z",
   "items": [
+    {
+      "title": "City Council Meeting December 8,…",
+      "link": "https://www.facebook.com/groups/imaginelebanon/posts/1933461417822689/",
+      "date": "Wed, 09 Dec 2026 04:24:46 GMT",
+      "dateLabel": "Tue, Dec 8",
+      "excerpt": "2026 Summary"
+    },
     {
       "title": "Map of Colonial Park…",
       "link": "https://www.facebook.com/groups/imaginelebanon/posts/1927670388401792/",
@@ -50,13 +57,6 @@
       "date": "Thu, 03 Dec 2026 04:18:26 GMT",
       "dateLabel": "Wed, Dec 2",
       "excerpt": "Questions About Downtown Lebanon?"
-    },
-    {
-      "title": "Lebanon City Council Work Session…",
-      "link": "https://www.facebook.com/groups/imaginelebanon/posts/1925580145277483/",
-      "date": "Wed, 02 Dec 2026 03:57:27 GMT",
-      "dateLabel": "Tue, Dec 1",
-      "excerpt": "– December 1, 2026 Summary"
     }
   ]
 }

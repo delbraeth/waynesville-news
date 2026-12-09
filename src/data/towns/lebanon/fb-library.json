@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon Public Library Facebook posts via rss.app bridge. Title + link + short excerpt; the library's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-08T11:42:17.333Z",
+  "updated": "2026-12-09T11:43:47.630Z",
   "items": [
+    {
+      "title": "For millennia, the Moon has captivated our imagination as a calendar, a mythic deity, and a frontier for science. Join…",
+      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02wv84dnXzQXcwXEGmxBtgStMMP9WV3oCpHxw1hJRa5LyiN9M7GGZ1XtWqZghk1Whgl",
+      "date": "Tue, 08 Dec 2026 15:07:48 GMT",
+      "dateLabel": "Tue, Dec 8",
+      "excerpt": "us for a fascinating virtual conversation with Smithsonian National Air and Space Museum curator Matthew Shindell as we explore his book, Lunar: A History of the Moon in Myths, Maps, and Matter on Tuesday, December 15th at 2 pm via digital live-stream in partnership with Lebanon Public Library!…"
+    },
     {
       "title": "🎄 Can’t make it to the 37th Annual Lebanon Horse-Drawn Carriage Parade in person? You can still be part of the…",
       "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02uRdp1UpeyZ9DoWcqCdxktneZMiBCLDjUwK5jcuzGsraW3Rtq9QuShQC4U3phfLGGl",
@@ -50,13 +57,6 @@
       "date": "Wed, 02 Dec 2026 15:07:00 GMT",
       "dateLabel": "Wed, Dec 2",
       "excerpt": "? Join us for an extraordinary online conversation with author and essayist Ana Hebra Flaster as we discuss her sweeping yet deeply intimate memoir, Property of the Revolution: From a Cuban Barrio to a New Hampshire Mill Town on Tuesday, December 8th at 2 PM via digital live-stream in…"
-    },
-    {
-      "title": "🎄 Parade Tip #1: Know where the warmest rest stop in town will be during the Horse Drawn Carriage Parade? 📍 The…",
-      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid03pVdkUfs9fwXpU1MPRNUuftLXSV8zuePNkuCp4j4jPT5uNoXaxTfsgLRBbpV3kXal",
-      "date": "Tue, 01 Dec 2026 18:00:10 GMT",
-      "dateLabel": "Tue, Dec 1",
-      "excerpt": "Library! We'll be open from 9 AM - 8 PM on Saturday, December 5, so stop in anytime for a warm-up break, a comfy seat, and a quick recharge before heading back out to enjoy the festivities. #LebanonPublicLibrary #HorseDrawnCarriageParade #ParadePitStop #DowntownLebanon"
     }
   ]
 }

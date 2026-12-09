@@ -1,7 +1,21 @@
 {
   "_note": "Recent Lebanon City Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-08T11:42:16.802Z",
+  "updated": "2026-12-09T11:43:47.020Z",
   "items": [
+    {
+      "title": "Lebanon High School Business Academy students spent Friday exploring the American Sign Museum! Students from the…",
+      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02cXNH8WX78KLkDK7CcyNEP5KVs9zixrzyacS7q6qsCGWvVh4rjVRMF8sg62dURy6Hl",
+      "date": "Tue, 08 Dec 2026 18:22:23 GMT",
+      "dateLabel": "Tue, Dec 8",
+      "excerpt": "Management and Marketing classes spent the morning learning about visual design and the important role that logos, fonts, and colors play in branding and communicating a message. Students had the opportunity to see real-world examples up close before putting these concepts into practice by…"
+    },
+    {
+      "title": "Important dates for NEW student registration: if you'd like your new student to attend Lebanon City Schools after the…",
+      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid0KdY25PwKEDUknfkgpzEC1aq4aWTdKKpgPsan3FT7Wd8KGYDLT3vQCihmzZjKtKZAl",
+      "date": "Tue, 08 Dec 2026 15:41:25 GMT",
+      "dateLabel": "Tue, Dec 8",
+      "excerpt": "holiday break - beginning January 5, 2027 - registration must be completed by December 14, 2026. Begin the two-part registration process online: https://www.lebanonschools.org/depart…/student-registration/"
+    },
     {
       "title": "WARRIOR PRIDE ALERT! ❄️❤️ A huge shoutout to this group of Lebanon High School seniors from Student Council who spent…",
       "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid0dZ7687ynhYP2np8aJyjBT2byqbJE4cBzBsNi2iF7WZupyaqaibTZeyuC3pAgUzjWl",
@@ -43,20 +57,6 @@
       "date": "Thu, 03 Dec 2026 17:03:07 GMT",
       "dateLabel": "Thu, Dec 3",
       "excerpt": "help support our students and staff! As a Building Substitute Teacher, you will earn $125/day working all days students are in session. You will be asked to step in wherever needed - from general and special education classrooms to specials, the media center, or the main office. As a Short- or…"
-    },
-    {
-      "title": "Important dates for NEW student registration: if you'd like your new student to attend Lebanon City Schools after the…",
-      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02wp7TfXGUnfxBuuPNpzS1BXnxewfGFsqFEnQb4Y7XNMBLSwzAWq1KsW8SRYGPCM17l",
-      "date": "Tue, 01 Dec 2026 17:53:58 GMT",
-      "dateLabel": "Tue, Dec 1",
-      "excerpt": "holiday break - beginning January 5, 2027 - registration must be completed by December 14, 2026. Begin the two-part registration process online: https://www.lebanonschools.org/depart…/student-registration/"
-    },
-    {
-      "title": "Donovan Elementary’s fourth graders welcomed some unusual classroom visitors: live freshwater mussels native to our…",
-      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02XN23wt2wunbZ4Aq8uhjPf7QQvP5WNt2BLcNEX3J6qHZjDJZGNd8QfCMj7JuaMkbPl",
-      "date": "Tue, 01 Dec 2026 15:22:12 GMT",
-      "dateLabel": "Tue, Dec 1",
-      "excerpt": "region! Through the Ohio River Foundation’s Mussels in the Classroom program, students got an up-close look at these animals and learned how they help keep Ohio’s rivers and streams healthy by filtering water as they feed. The visit brought Ohio’s fourth-grade life science standard to life as…"
     }
   ]
 }
