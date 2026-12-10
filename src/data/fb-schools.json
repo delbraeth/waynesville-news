@@ -1,7 +1,14 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-09T11:36:11.204Z",
+  "updated": "2026-12-10T11:15:56.109Z",
   "items": [
+    {
+      "title": "🎨Join us for a special Waynesville Winter Art Exhibition brought to you by our talented student artists at WMS and WHS!…",
+      "link": "https://www.facebook.com/reel/1630045945014054/",
+      "date": "Wed, 09 Dec 2026 20:49:26 GMT",
+      "dateLabel": "Wed, Dec 9",
+      "excerpt": "This free event is open to the public. Come see all of the impressive artwork our students have created! ⭐Thursday, December 10 from 4-7 p.m. at the PAC⭐"
+    },
     {
       "title": "Thank you to everyone who attended last night’s WLS Community Levy Listening Session! We appreciate your time,…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02nS2mSwwCCzJ2b1yg9af2p6TjANH73nrVSFBL7NfDncPuH5H1jFyCH4bS3xRvkVXWl",
@@ -50,13 +57,6 @@
       "date": "Sun, 06 Dec 2026 17:31:02 GMT",
       "dateLabel": "Sun, Dec 6",
       "excerpt": "we need your help! The drive will continue through Friday, December 11! Students are encouraged to bring in non-perishable food items and participate in a classroom competition. All donations will go directly to American Legion Post 615 to support families in our community who need a little…"
-    },
-    {
-      "title": "Do you know a team or individual who should be nominated for the Waynesville Athletics Hall of Fame Class of 2027?…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0S16qBX3MJwFYJZmp3WtUDHJwRydx96eY2eme5TsfUxb4Mz6Q98mDjAvrMfpKgdX7l",
-      "date": "Sun, 06 Dec 2026 15:27:07 GMT",
-      "dateLabel": "Sun, Dec 6",
-      "excerpt": "Nominations are open through January 31, 2027. 🔗https://forms.gle/iFcQ1g15DPKS9R5U8 Nominations are being accepted now thru Jan. 31st for the upcoming Waynesville Athletic Hall of Fame Class of 2027. Please use the link below to nominate. https://forms.gle/iFcQ1g15DPKS9R5U8"
     }
   ]
 }

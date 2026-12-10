@@ -1,7 +1,25 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-08T11:36:37.359Z",
+  "updated": "2026-12-10T11:17:06.562Z",
   "items": [
+    {
+      "title": "As heating costs rise, help is available for Warren County residents",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREU0RGQySlBtUEdlSDIxeWtOelRaSnhJTXcxdzhVNU5kYURUSHZQTHVUdjN1ekZXaktQMi1MT19BTDJSVjlDeWUzNTNZN3lRZVhYSVl4YlU5TW9IbDdBbG94TUp5Y1dJMWRId1VUUHdJZnBZOFhrRnBVNzI1Tl9UUTJMYXp4NFBjclE2YngxdEMzMEV5Z0YtcFk2YTItSF9sWHBUbkRmSQ?oc=5",
+      "source": "WCPO 9 News",
+      "date": "Thu, 10 Dec 2026 03:45:28 GMT"
+    },
+    {
+      "title": "Advocates want Ohio to fence ponds after drowning deaths involving kids with autism",
+      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNYjNpdVBkVk0yMS1wdmJwM3BNdFM4bmMwakZiV3ZEbDFUVVpldndabnR1eXh6ZU5oVXRoSHZCTWNaUDBIaDhQMUlFcGJqX2ZCOE5uUVJIQzAtUER2X0tOSXR3Zmdxb09SNWw1RjdlQ2ctWWFtTWRZQzMxVEw4V0dSWG5heXU4RU5JeW9TbnhKd1dnMkpFbnloaGRhODF4QTdOVER3WGZMZEYyNWsyZmpaclBjQUxZcHd5X0NjVmlIM0NqS2NYU3g3cDRQLXd4OFl4a2ZuUTRFcmV0LTVKRW5WQ2ZmWHcxYUJZOW9VS1gzN3lRYzc3RW9DMjR5OElZQzhwVTV2a09nRDg0anlJdXdKalZJRWhLTVVnajNpaWppU016eGN4OU91TWtPSGo3RE5LbjhDeQ?oc=5",
+      "source": "WKRC",
+      "date": "Thu, 10 Dec 2026 04:04:35 GMT"
+    },
+    {
+      "title": "Officials seek feedback on improving I-75, I-71 connection",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjYydFV6dEUxaXZzTFRjX05Nc0NXd25uQkVWOV9DSEpvUnZVOGRYTnIwOS0zNHlGOVZ0cFhHMjZmcms5WGp1bV9Hb0VYU0YzbE9sdzR5TVl0T2pHYUFkQ1lOSU8zb2kxOUsxNHc2ZmtvRHdnMG9oTk1yQnFVdHhsX215TVVMODFaN0tXVjBQZVBLdw?oc=5",
+      "source": "FOX19 | Cincinnati",
+      "date": "Wed, 09 Dec 2026 19:20:00 GMT"
+    },
     {
       "title": "Warren County could connect two major interstates",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmhSU2lYY0xfeUM0ZGFvUXlJeHZ1VUx5eDJLdEFWcXhBb3d6dFRvTVlDek5yYmZDS00yd3BfeTJKYmhCNkQ5N20zQUtmQkN4eDRKMHgzLXZXMjVhNndXSW9NVUN1Y3Mzc29iYkVJaVJXOWl6VUJIcXplU0F3OUNBU3pXNFdmTW1rbFdsbURXZXdGeWFMT0FublRxZm9COWdjemJlQk1FWFRmSjNLa1g2dXJHZw?oc=5",
@@ -21,36 +39,16 @@
       "date": "Mon, 07 Dec 2026 16:03:46 GMT"
     },
     {
-      "title": "Ghosts, Quakers and Curious Collections at the Museum at the Friends Home",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUzI2Y3dMeWxyeV9jN2ZLd19FS25peWx0azBLXy11d09najA5SWNVWmVwOVBqU2Q0UVM1SExNSlR3aS1HcU1teDlfQ3BGTnIydFMyQTZQTjNBd2dFeTdGOWZ3NVRQaTJQSzI1SkhXRk9SR3A2VXppWG5yaUQtWUF5ekdxNzQ2a0ZXTFdXQzBtdTFrQWhqMGo1cVFhc2R3SmJ2VFFYRnZJLV8tdw?oc=5",
-      "source": "Ohio.org",
-      "date": "Wed, 02 Dec 2026 20:44:58 GMT",
-      "sourceUrl": "https://ohio.org/travel-inspiration/articles/waynesville-museum-at-the-friends-home",
-      "excerpt": "Explore more than a century of local history inside a former boarding house in Waynesville."
+      "title": "Warren County",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80RWoxVVoyU182NTNqU3A4QXdSRW9fUUpyenhYUnI5WUpYenNVMy1FUFRQRFpsNTNaOHBhUWRRS1ctXzU0QVFVaGc5RUpHbGF1V2RBVW9TdE93VFZ5eFNKdmk5SGZVOW1NMTRVU192aUQ?oc=5",
+      "source": "Marcellus Drilling News",
+      "date": "Tue, 08 Dec 2026 16:36:01 GMT"
     },
     {
-      "title": "Warren County data center moratorium remains in place following review",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWndaTUQ2M0RzVDQtblBFdDlvYlh0aWJFM2hLTWI3c2dWdWxRWHBwSHlGSWRVV1h2WnY2S1U1WjNUR2wyb3ZQZm5KTERuRVFMNkF4ODNaVzFtQ2h4bGdXdHpOR0tqTUxkbFBPU0cxZ3BkZWdnemsxb09UMlJYY3BRUktJZlNXeFpONmhTcXN2VldwUXFPSGpHa3dVN0drNTV5ODBrc1NYb1ZEMkJwaWtCbVRJM21CY094STZ4OHVOSmJMSEZIR1M3aXhtUTROLUJFRzF4dVVn?oc=5",
-      "source": "WCPO 9 News",
-      "date": "Tue, 01 Dec 2026 23:26:38 GMT"
-    },
-    {
-      "title": "Waynesville Revitalization Partnership",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnNRZmlCUW9uZGdVeFgyRU00Qy1yeEdScXktZVgzbFRPOEZzYlZybHRZZG5TTDZ4TGRtN2RaYklNNnMyUndGWm1DbERJaGtfcERqOHl0SGRleU1BNHhHRW00WGFiQW1wS2RCZ1RrTTlnSDRDSXRKcGVUeUZ1Qkp3NF9ieG5BUEZuREJTY3dsQjRkdnJhbTlOMTZwVW8?oc=5",
+      "title": "Ohio’s 2026 Deer Gun Hunting Season Results",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHFuV0JwR0YyR3p0M1pNVlZja2s4Ulo5OWVzN01zWWpqU3h2NWtZNnpSeW9VWWIyTWk4X1NHRGpyekdFUjVLdXpTZ0x3UVhoVzJKM3ZjSnNmRmhZQ2JTeHZLWmVtRDJaM1R6VzhGWEpEcFQ3Tkp0eDRHV3UyVFB1dEFaNjdGVjRHQ1k5SWwzTmwzbEFCTDh5Rg?oc=5",
       "source": "Warren County Post",
-      "date": "Thu, 03 Dec 2026 22:44:20 GMT"
-    },
-    {
-      "title": "Clifford Edinger Obituary (2026) - Wilmington, OH - Greene County Dailies",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUzZFUDBMNG9meUJzNmVMZjZBTUxkUXFmNVRybmcwYnROTkg2eW9WcGRwRUdJRjB6VHp5MGJLU05zcURUS1lvZjF0MVg4SkYydVQ0aVJfbWVPTEJWVVlUQlNPckFRSkJLV215cFlfcThjbXFyZU9aZExCeHpLWThydmtKVERkbnNmQXRuZE9LcklramhIaFRwNUVOYw?oc=5",
-      "source": "Legacy | Obituary",
-      "date": "Wed, 02 Dec 2026 22:00:32 GMT"
-    },
-    {
-      "title": "Waynesville Revitalization Partnership",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemVZUjB4VF80R3VDbXdXYzc5T3hVU0NvMm5iTUprUjNESVI3dVkzWnpJSmdEMDJHVTJfb3g2Q2ZJRTNmcHVlcXZZaFhodm5vWlpmSFlmODBraGF3THdoV2hrUHVnd2dvMFZ4aHNqeVhJa3pLd0JYa0hja1d1WXZpeVhWNDVVOWhDdlprc3lvTkRTQ2oxNDI2RHFaaTM?oc=5",
-      "source": "Warren County Post",
-      "date": "Thu, 03 Dec 2026 03:33:04 GMT"
+      "date": "Wed, 09 Dec 2026 03:42:16 GMT"
     }
   ]
 }

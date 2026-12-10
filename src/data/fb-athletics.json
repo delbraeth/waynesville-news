@@ -1,7 +1,21 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-09T11:36:11.961Z",
+  "updated": "2026-12-10T11:15:56.463Z",
   "items": [
+    {
+      "title": "Home opener tonight vs Eaton!…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0359i4EuWJswDbE524BtxWTxwT7cUUgTGCLpBaq8mkNCB8JHdrnc25hoWyRakgAHMQl",
+      "date": "Wed, 09 Dec 2026 11:52:25 GMT",
+      "dateLabel": "Wed, Dec 9",
+      "excerpt": ""
+    },
+    {
+      "title": "#SPARTANPRIDEOne final round of honors for our Spartans!",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02ttx2chwVJLQFSPMPf5USNRSDkTVAWhSdjVQcbUWJthmvEuKbidSWzSmu7rodKhStl",
+      "date": "Wed, 09 Dec 2026 11:15:28 GMT",
+      "dateLabel": "Wed, Dec 9",
+      "excerpt": "#SPARTANPRIDE One final round of honors for our Spartans!"
+    },
     {
       "title": "THAT’S A SWEEP!!! VARSITY FINAL SCORE 77-38! Way to start the season, Spartans!! Keep it up! #SPARTANPRIDE…",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid027vuKro7cueMLj6NMfpQzbPe8tZGfesdTYZr5JFRFVvtzPssYZ8dFCjPiidV27nx2l",
@@ -43,20 +57,6 @@
       "date": "Sun, 06 Dec 2026 20:56:00 GMT",
       "dateLabel": "Sun, Dec 6",
       "excerpt": ""
-    },
-    {
-      "title": "Varsity only at Middletown Christian today!…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid021HVrmQTTVSjiHAmEMCm4UoCLwWrdwaLsQzVMfjrZiCJaWx4cNyKzjm8NV7Z9qbNfl",
-      "date": "Sat, 05 Dec 2026 13:26:57 GMT",
-      "dateLabel": "Sat, Dec 5",
-      "excerpt": ""
-    },
-    {
-      "title": "#SPARTANPRIDEWOW, what a fall season! Our Spartans were hard at work and had a historic fall, one for the record books....",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid085kJj2JvVvh4Ng4BGjL1VbaeNzvqHt5eiKgjAjpsLQugsmbieAt3uBrztkeLPJbtl",
-      "date": "Fri, 04 Dec 2026 15:27:59 GMT",
-      "dateLabel": "Fri, Dec 4",
-      "excerpt": "#SPARTANPRIDE WOW, what a fall season! Our Spartans were hard at work and had a historic fall, one for the record books. Let's keep the momentum rolling into the Winter Sports Season. We've added a few members since our last Thank You post, so we wanted to share again and remind you how…"
     }
   ]
 }
