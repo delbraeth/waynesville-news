@@ -1,5 +1,5 @@
 {
-  "_note": "Real venues and sources, verified against each listed source on 2026-12-09: Lebanon Area Chamber of Commerce (carriage parade page), City of Lebanon events calendar, news posts and City Council page, Lebanon Public Library event pages, Harmon Museum / Warren County Historical Society pages and events calendar, LM&M Railroad event pages and booking calendar, and the Turtlecreek Township Board of Trustees page and calendar. Recurring meetings (City Council on the 2nd and 4th Tuesdays, Turtlecreek trustees on the 2nd Monday and last Tuesday) are listed per date through February. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Lebanon area vs. regional: an event counts as Lebanon-area when its venue names Lebanon or Turtlecreek (one word) or ZIP 45036 (see src/lib/events.js and the town's localPlaces); always put the town in the venue. South Lebanon is a separate village: set \"local\": false on its events, since its name contains \"Lebanon\". Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online program from a Lebanon organization). For sign-ups, use \"registrationUrl\" plus \"signup\": {\"required\": true} (optional \"opens\": \"YYYY-MM-DD\"). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
+  "_note": "Real venues and sources, verified against each listed source on 2026-12-10: Lebanon Area Chamber of Commerce (carriage parade page), City of Lebanon events calendar, news posts and City Council page, Lebanon Public Library event pages, Harmon Museum / Warren County Historical Society pages and events calendar, LM&M Railroad event pages and booking calendar, and the Turtlecreek Township Board of Trustees page and calendar. Recurring meetings (City Council on the 2nd and 4th Tuesdays, Turtlecreek trustees on the 2nd Monday and last Tuesday) are listed per date through February. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Lebanon area vs. regional: an event counts as Lebanon-area when its venue names Lebanon or Turtlecreek (one word) or ZIP 45036 (see src/lib/events.js and the town's localPlaces); always put the town in the venue. South Lebanon is a separate village: set \"local\": false on its events, since its name contains \"Lebanon\". Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online program from a Lebanon organization). For sign-ups, use \"registrationUrl\" plus \"signup\": {\"required\": true} (optional \"opens\": \"YYYY-MM-DD\"). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
   "items": [
     {
       "title": "Holiday Exhibits at the Harmon Museum",
@@ -40,20 +40,6 @@
       ]
     },
     {
-      "title": "Lebanon Horse-Drawn Carriage Parade & Christmas Festival",
-      "dateISO": "2026-12-05T10:00:00-05:00",
-      "endISO": "2026-12-05T20:00:00-05:00",
-      "dateLabel": "Sat, Dec 5 · festival 10 AM–8 PM; parades 1 PM and 7 PM",
-      "venue": "Downtown Lebanon",
-      "category": "Festival",
-      "source": "https://www.lebanonchamber.org/carriage-parade-visitors/",
-      "note": "The 37th annual Horse-Drawn Carriage Parade fills historic downtown Lebanon with decorated, horse-drawn carriages: the Daylight Parade at 1:00 p.m. and the Candlelight Parade at 7:00 p.m. The Christmas Festival and Market runs 10 a.m. to 8 p.m. with food trucks, local vendors, holiday shopping and pictures with Santa. Free parking at Citygate Church, 1004 Columbus Ave., with free shuttles to downtown (drop-off at OhioMeansJobs, 300 E. Silver St.); donations for the shuttle are welcome. Presented by the Lebanon Area Chamber of Commerce and MANE, Inc.",
-      "accessibility": "The free parking shuttles are handicap accessible.",
-      "tags": [
-        "holiday"
-      ]
-    },
-    {
       "title": "Using AI for Ancestry: A Beginner's Guide to Smart Genealogy",
       "dateISO": "2026-12-08T18:00:00-05:00",
       "endISO": "2026-12-08T19:15:00-05:00",
@@ -73,7 +59,7 @@
       "dateLabel": "Tue, Dec 8 · 7:00 PM",
       "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
       "category": "Government",
-      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "source": "https://www.lebanonohio.gov/government/city_council/index.php",
       "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
     },
     {
@@ -235,6 +221,15 @@
       ]
     },
     {
+      "title": "Lebanon City Council — Regular Meeting",
+      "dateISO": "2026-12-22T19:00:00-05:00",
+      "dateLabel": "Tue, Dec 22 · 7:00 PM",
+      "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
+      "category": "Government",
+      "source": "https://www.lebanonohio.gov/government/city_council/index.php",
+      "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
+    },
+    {
       "title": "Turtlecreek Township Trustees — Regular Meeting",
       "dateISO": "2026-12-29T08:00:00-05:00",
       "dateLabel": "Tue, Dec 29 · 8:00 AM",
@@ -353,7 +348,7 @@
       "dateLabel": "Tue, Jan 12 · 7:00 PM",
       "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
       "category": "Government",
-      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "source": "https://www.lebanonohio.gov/government/city_council/index.php",
       "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
     },
     {
@@ -494,7 +489,7 @@
       "dateLabel": "Tue, Jan 26 · 7:00 PM",
       "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
       "category": "Government",
-      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "source": "https://www.lebanonohio.gov/government/city_council/index.php",
       "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
     },
     {
@@ -550,7 +545,7 @@
       "dateLabel": "Tue, Feb 9 · 7:00 PM",
       "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
       "category": "Government",
-      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "source": "https://www.lebanonohio.gov/government/city_council/index.php",
       "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
     },
     {
@@ -590,7 +585,7 @@
       "dateLabel": "Tue, Feb 23 · 7:00 PM",
       "venue": "Council Chambers, City Building, 50 S. Broadway, Lebanon",
       "category": "Government",
-      "source": "https://www.lebanonohio.gov/government/city_council.php",
+      "source": "https://www.lebanonohio.gov/government/city_council/index.php",
       "note": "Lebanon City Council holds its regular meetings on the 2nd and 4th Tuesdays of each month at 7:00 p.m. in Council Chambers on the second floor of the City Building. Meetings are open to the public and shown live on Lebanon Channel 6 and on the city's YouTube channel; agendas are posted on the city's Agendas & Minutes page."
     },
     {

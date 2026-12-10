@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon Public Library Facebook posts via rss.app bridge. Title + link + short excerpt; the library's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-09T11:43:47.630Z",
+  "updated": "2026-12-10T11:23:26.856Z",
   "items": [
+    {
+      "title": "Looking for something new to read? Tell us a favorite genre, author, or a book you've enjoyed recently, and we'll reply…",
+      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02Vwu1s4WY1aJi7qV6DvKQ7CpRMdo3XQYmow4uRtZR7eA2XhULP65hHJaBJbo5xHA9l",
+      "date": "Wed, 09 Dec 2026 15:03:20 GMT",
+      "dateLabel": "Wed, Dec 9",
+      "excerpt": "with a personalized recommendation from our collection. Personalized recommendations from your librarians, no algorithm required. ❤️ #BookRecommendations #LibraryReads #BookLovers #ReadersOfInstagram #LebanonPublicLibrary"
+    },
     {
       "title": "For millennia, the Moon has captivated our imagination as a calendar, a mythic deity, and a frontier for science. Join…",
       "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02wv84dnXzQXcwXEGmxBtgStMMP9WV3oCpHxw1hJRa5LyiN9M7GGZ1XtWqZghk1Whgl",
@@ -50,13 +57,6 @@
       "date": "Thu, 03 Dec 2026 00:00:50 GMT",
       "dateLabel": "Wed, Dec 2",
       "excerpt": "Author Talks here: https://buff.ly/KXjGYPA"
-    },
-    {
-      "title": "What happens when the country you love forces you out, leaving you just 48 hours to abandon everything you’ve ever known…",
-      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02DQUy1WQXjKcLsnKCtd17ZCJgyrYLZGYKwMxn162UoF3WwHi9SVi3ZWvrvzFARraNl",
-      "date": "Wed, 02 Dec 2026 15:07:00 GMT",
-      "dateLabel": "Wed, Dec 2",
-      "excerpt": "? Join us for an extraordinary online conversation with author and essayist Ana Hebra Flaster as we discuss her sweeping yet deeply intimate memoir, Property of the Revolution: From a Cuban Barrio to a New Hampshire Mill Town on Tuesday, December 8th at 2 PM via digital live-stream in…"
     }
   ]
 }
