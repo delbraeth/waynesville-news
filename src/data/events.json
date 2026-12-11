@@ -1,5 +1,5 @@
 {
-  "_note": "Real venues and sources, verified against each listed source on 2026-12-10; Warren County tourism calendar re-checked 2026-12-10 (daily automated refresh). Wayne Local school dates per The Spartan (September, October and November 2026) and the district Community Events & Activities newsletter (October 2026) and Board Meeting Recap (October and November 2026). Waynesville Elementary book fair, PTO meeting and Holiday Shop dates per the school’s upcoming-events graphic (November 2026). Mary L. Cook Public Library programs per the library's monthly newsletter (November 2026). Recurring items (rodeo, commissioners, ghost walk, Lions Club meetings on the 2nd and 4th Tuesdays) show the next occurrence. Warren County siren tests (first Wednesday of every month, noon, per the county Communications Center) are listed per date through June; keep adding the next months. Warren County Park District events page SUSPENDED as a source per Cap'n (2026-10-03): it sits behind a Cloudflare bot challenge (403 since 2026-09-24). Do not fetch it or report it as failing; its items from the 2026-12-06 check are kept until they expire. Resume only when Cap'n provides a working source. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Waynesville area vs. regional: an event counts as Waynesville-area when its venue names Waynesville, Corwin, Harveysburg, Oregonia, Ridgeville, Lytle, Mount Holly, Crosswick, Caesar Creek or ZIP 45068/45054/45065 (see src/lib/events.js); always put the town in the venue. Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online survey about Waynesville, or an out-of-town group serving Waynesville families). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
+  "_note": "Real venues and sources, verified against each listed source on 2026-12-11; Warren County tourism calendar re-checked 2026-12-11 (daily automated refresh). Wayne Local school dates per The Spartan (September, October and November 2026) and the district Community Events & Activities newsletter (October 2026) and Board Meeting Recap (October and November 2026). Waynesville Elementary book fair, PTO meeting and Holiday Shop dates per the school’s upcoming-events graphic (November 2026). Mary L. Cook Public Library programs per the library's monthly newsletter (November 2026). Recurring items (rodeo, commissioners, ghost walk, Lions Club meetings on the 2nd and 4th Tuesdays) show the next occurrence. Warren County siren tests (first Wednesday of every month, noon, per the county Communications Center) are listed per date through June; keep adding the next months. Warren County Park District events page SUSPENDED as a source per Cap'n (2026-10-03): it sits behind a Cloudflare bot challenge (403 since 2026-09-24). Do not fetch it or report it as failing; its items from the 2026-12-06 check are kept until they expire. Resume only when Cap'n provides a working source. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Waynesville area vs. regional: an event counts as Waynesville-area when its venue names Waynesville, Corwin, Harveysburg, Oregonia, Ridgeville, Lytle, Mount Holly, Crosswick, Caesar Creek or ZIP 45068/45054/45065 (see src/lib/events.js); always put the town in the venue. Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online survey about Waynesville, or an out-of-town group serving Waynesville families). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
   "items": [
     {
       "title": "Little Miami Scenic Trail",
@@ -46,19 +46,6 @@
         "holiday"
       ],
       "local": false
-    },
-    {
-      "title": "Christmas in the Village",
-      "dateISO": "2026-12-04T13:00:00-05:00",
-      "endISO": "2026-12-06T16:00:00-05:00",
-      "dateLabel": "Fri–Sun, Dec 4–6",
-      "venue": "Historic downtown Waynesville (Main Street)",
-      "category": "Festival",
-      "source": "https://www.waynesvilleohio.com/events",
-      "note": "Fri 1–9 PM (shops open 11 AM), Sat noon–9 PM, Sun 10 AM–4 PM. More than 1,000 luminaries line Main Street Friday and Saturday evenings. Santa arrives by fire truck at the Gazebo on Main Street (Fri 6 PM, Sat 1 PM) and visits Fri 6–9 PM and Sat 1–4 and 5–8 PM; heated entertainment tent and strolling characters; Sunday Holiday Christmas Market Street Faire with the Parade of Santas at 1 PM.",
-      "tags": [
-        "holiday"
-      ]
     },
     {
       "title": "Friends of the Library Holiday Auction",
@@ -327,16 +314,6 @@
       "category": "Schools",
       "source": "/images/events/2026-12-07-spartanettes-flagline.webp",
       "note": "The Waynesville Middle School Color Guard starts a new Spartanettes flagline, open to students in grades 6–8: color guard dance, spinning and tossing flags, and competitions. The first practice is followed by a parent meeting; practices after that are Mondays and Thursdays. Questions go to the color guard at the email address on the flyer (tap Details)."
-    },
-    {
-      "title": "Deer gun season at Caesar Creek State Park",
-      "dateISO": "2026-11-30T00:00:00-05:00",
-      "endISO": "2026-12-06T23:59:00-05:00",
-      "dateLabel": "Mon, Nov 30 – Sun, Dec 6",
-      "venue": "Caesar Creek State Park, Waynesville",
-      "category": "Outdoors",
-      "source": "https://www.facebook.com/CaesarCreekStatePark/posts/pfbid0biJ1PZTCMmykERocXwRcSdurHCoUEvPzbDRvKH4MupEiMhE5CqVCEhGVynAbR4EYl",
-      "note": "Ohio’s regular deer gun hunting week. Hunter orange is required for all hunters and strongly recommended for anyone hiking or outdoors in the park. Before heading out, check the park’s hunting map for designated hunting areas, wear bright colors and stay on marked trails."
     },
     {
       "title": "Bonus deer gun weekend at Caesar Creek State Park",

@@ -1,7 +1,28 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-10T11:15:56.109Z",
+  "updated": "2026-12-11T11:03:10.202Z",
   "items": [
+    {
+      "title": "Sending a BIG shout-out to our elementary students performing in tonight’s first-ever Spartans Got Talent Show at 6 p.m…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid034hiYZuX3mWpmRmGm5Lj6Fmqad7zArLGRKpEzfuoycGhgTS3NnGhuiLzmtgfy3DJsl",
+      "date": "Thu, 10 Dec 2026 19:30:02 GMT",
+      "dateLabel": "Thu, Dec 10",
+      "excerpt": "in the PAC! We can’t wait to see you do your thing. Have a blast up there! We’re all cheering for you!🧡 Sophia W. Curtis W. Emmi D. Marley R. Phoenix R. River R Harper S. Kaisley B. Aavya H. Bihan G. Everleigh M. Rebecca H. Audessa H. Sygri H. Scarlett W. Charlotte L. Jillian B Emma C. Erin C.…"
+    },
+    {
+      "title": "⭐Spartans Got Talent – and LOTS of it! Our Waynesville Elementary performers gave their student body a sneak peek of…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0vj6zUdMtdPFnE2Qxj5RBMtej3k8uVhuomRyc8dkL6mPNQxdAfBpR11dhfVuVoBdnl",
+      "date": "Thu, 10 Dec 2026 18:00:02 GMT",
+      "dateLabel": "Thu, Dec 10",
+      "excerpt": "tonight's show, and they brought the house down! From singing and dancing to gymnastics, comedy skits, and more, these talented performers won over a tough audience: their classmates. The practice, courage, creativity, and talent all came together, and THEY ARE READY for tonight's inaugural…"
+    },
+    {
+      "title": "We're grateful for generous school partners! Thanks to Crossview Church, Morningstar Baptist Church, and Waynesville…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0kdxRQjVSRMZnX3swuvfooAciJdx3dmUop251UKEm3MtWG9qTTo2eoQfrXURQoc9Hl",
+      "date": "Thu, 10 Dec 2026 16:45:44 GMT",
+      "dateLabel": "Thu, Dec 10",
+      "excerpt": "Community Church, our staff connected over delicious donuts and hot coffee on Tuesday morning. It was the perfect way to start a school day and kick off the holiday season together!🧡🤍🖤 #Relationships #Community #WeAreWayneLocal"
+    },
     {
       "title": "🎨Join us for a special Waynesville Winter Art Exhibition brought to you by our talented student artists at WMS and WHS!…",
       "link": "https://www.facebook.com/reel/1630045945014054/",
@@ -36,27 +57,6 @@
       "date": "Mon, 07 Dec 2026 20:15:29 GMT",
       "dateLabel": "Mon, Dec 7",
       "excerpt": "throughout our school community. This was such a fun and meaningful way to bring our students and staff together while sharing an important message: we all play a role in supporting one another. Through connection, kindness, encouragement, and belonging, we can spread the message of hope, help,…"
-    },
-    {
-      "title": "Wayne Local Schools invites parents, staff, and community members to join us for an important conversation about the…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid036rehtM6cnSYUMw4Ho5t4bbvU79wkXW2cGgxUZ89cs82aauWKPbNwWo2wEY41Zmfnl",
-      "date": "Sun, 06 Dec 2026 21:30:01 GMT",
-      "dateLabel": "Sun, Dec 6",
-      "excerpt": "district's financial future. Your voice matters. The district will host a Community Levy Listening Session on Monday, December 7, from 6:00 p.m. to 7:30 p.m. in the Performing Arts Center Lobby. The purpose of the session is to share information about the district's financial outlook and gather…"
-    },
-    {
-      "title": "🎤Get ready for an evening of creativity, confidence, and incredible talent! Waynesville Elementary School will host its…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02Tf6YdgCBksn6k7B1TJEBz2txfsiub7JEJC7UeMHL7W8Es9BgH2wcynpsJsunHSBRl",
-      "date": "Sun, 06 Dec 2026 19:15:02 GMT",
-      "dateLabel": "Sun, Dec 6",
-      "excerpt": "first-ever Spartans Got Talent Show on Thursday, December 10, from 6–9 p.m. Our WES team has been working for months to bring this exciting opportunity to our students. We look forward to celebrating their unique talents and cheering them on as they take the stage at the PAC!"
-    },
-    {
-      "title": "Waynesville Student Council is partnering with American Legion Post 615 for our annual Spartan Holiday Food Drive, and…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0kZ3G1SL5T2EWcEpYizsPJb2yWQfWyjRRb8kLKvfvqw8zNC4sEkUM1VPMxBdXfP8Jl",
-      "date": "Sun, 06 Dec 2026 17:31:02 GMT",
-      "dateLabel": "Sun, Dec 6",
-      "excerpt": "we need your help! The drive will continue through Friday, December 11! Students are encouraged to bring in non-perishable food items and participate in a classroom competition. All donations will go directly to American Legion Post 615 to support families in our community who need a little…"
     }
   ]
 }

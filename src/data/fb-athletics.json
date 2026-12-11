@@ -1,7 +1,21 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-10T11:15:56.463Z",
+  "updated": "2026-12-11T11:03:10.851Z",
   "items": [
+    {
+      "title": "CONGRATULATIONS to Griffin Armstrong, this weeks Altafiber ATHLETE OF THE WEEK! #SPARTANPRIDE #AltafiberAthlete…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0EBhdJzAPuDr7N4U4pbDscFBFZZZiSWR7mGyfyBKDDoYBGvCFDHsCruX2cnSGEXZal",
+      "date": "Thu, 10 Dec 2026 19:30:16 GMT",
+      "dateLabel": "Thu, Dec 10",
+      "excerpt": ""
+    },
+    {
+      "title": "Good Luck to our Swim Team competing TONIGHT at the Wayne Invite! #SPARTANPRIDE…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid031tSuqgYt1xhTLkQr4xXt926vUQB7wV72n8EKLEoh2qePza72ucKePCyzrHLDvYjnl",
+      "date": "Thu, 10 Dec 2026 15:03:20 GMT",
+      "dateLabel": "Thu, Dec 10",
+      "excerpt": ""
+    },
     {
       "title": "Home opener tonight vs Eaton!…",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0359i4EuWJswDbE524BtxWTxwT7cUUgTGCLpBaq8mkNCB8JHdrnc25hoWyRakgAHMQl",
@@ -43,20 +57,6 @@
       "date": "Mon, 07 Dec 2026 20:41:29 GMT",
       "dateLabel": "Mon, Dec 7",
       "excerpt": "#SPARTANPRIDE We’re excited to share our Lip Dub video celebrating Sources of Strength and the importance of mental health awareness throughout our school community. This was such a fun and meaningful way to bring our students and staff together while sharing an important message: we all play a…"
-    },
-    {
-      "title": "13 of our high school wrestlers opened up their season at Wilmington on Saturday. It was a great start to their season!…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02HVMxvWGJQCFtZMEDhJnu3gfSTvPc9yMqXUUWitogmHxMciE9qaBmFQamTpddMpvSl",
-      "date": "Mon, 07 Dec 2026 16:52:28 GMT",
-      "dateLabel": "Mon, Dec 7",
-      "excerpt": "#SPARTANPRIDE"
-    },
-    {
-      "title": "The Spartans kick off the 26-27 season at home against Tri-County North this Tuesday, December 8th…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02aWHxTYXQPvkzeFqrqPWJ44W1LRcYfsrdYF6jaTrq8vgF8X8dpztgDKCQ17bQpfmxl",
-      "date": "Sun, 06 Dec 2026 20:56:00 GMT",
-      "dateLabel": "Sun, Dec 6",
-      "excerpt": ""
     }
   ]
 }

@@ -1,18 +1,9 @@
 {
   "_note": "Village of Waynesville and Wayne Township notices posted in the past 14 days. Titles and synopses verbatim from each government's own site.",
-  "updated": "2026-12-10T11:15:58.640Z",
-  "items": [
-    {
-      "source": "township",
-      "issuer": "Wayne Township",
-      "title": "Snow Emergency Levels",
-      "dateISO": "2026-12-07",
-      "summary": "Sheriff Riley has sent a notice to the Township to remind our drivers about snow emergency levels and how to stay informed. You may find Sheriff Riley's notice here.",
-      "link": "https://waynetwpwarrencooh.gov/4656-2/"
-    }
-  ],
+  "updated": "2026-12-11T11:04:50.178Z",
+  "items": [],
   "sources": {
     "village": "https://www.villageofwaynesville.org/news/",
-    "township": "https://waynetwpwarrencooh.gov/"
+    "township": "FAILED"
   }
 }
