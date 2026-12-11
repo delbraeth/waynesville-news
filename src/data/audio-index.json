@@ -353,6 +353,15 @@
       "model": "eleven_v4_turbo",
       "voice": "Alyson",
       "recorded": "2026-12-10T11:21:11.360Z"
+    },
+    "2026-12-11": {
+      "url": "https://audio.waynesville.news/audio/2026-12-11.mp3?v=20261211110812",
+      "seconds": 233,
+      "bytes": 1860797,
+      "chars": 3264,
+      "model": "eleven_v4_turbo",
+      "voice": "Brody",
+      "recorded": "2026-12-11T11:08:13.079Z"
     }
   }
 }
