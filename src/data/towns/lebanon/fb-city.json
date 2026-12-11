@@ -1,7 +1,21 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-10T11:23:26.757Z",
+  "updated": "2026-12-11T11:09:47.693Z",
   "items": [
+    {
+      "title": "The Twinkle Trot is tonight, December 10, at 6:30 pm! We will meet at Bicentennial Park, 135 E Mulberry Street. NEW…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02g4uHsdrFqd8D2wXjdtikD3nM6Ft9dbTcV7JSbkNuMtJNXZRD15KKanSyTfQVc1jLl",
+      "date": "Thu, 10 Dec 2026 14:25:21 GMT",
+      "dateLabel": "Thu, Dec 10",
+      "excerpt": "THIS YEAR! Commemorative Twinkle Trot ornaments will be available for purchase before the run/walk. Limited quantity available. Ornaments are $10 each, cash only. Proceeds benefit Lebanon Parks. This event is free; Pre-registration is required: https://lebanonoh.rja.revize.com/forms/12991 ……"
+    },
+    {
+      "title": "Reminder: City Offices will be closed tomorrow, December 11, from 11 am to 1:30 pm. We will reopen at 1:30 pm. ……",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02qmfMTyzuixkfrLbR8AxfLzHdcpyNv5zVbNnaXCVAkdarTNtxu36vpB1H58RGbo18l",
+      "date": "Thu, 10 Dec 2026 14:01:06 GMT",
+      "dateLabel": "Thu, Dec 10",
+      "excerpt": "#LebanonOhio #LebanonOH"
+    },
     {
       "title": "Lace up your running shoes and join us for a jolly good time at the 2026 Twinkle Trot! Embrace the holiday spirit as we…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid0ULXKbmUHrBsAUs3Yu56XLy7aQ4sQ9VraGjn9ZRGLBbvTAjgeCkxhxwyrS7T6NB5Sl",
@@ -42,20 +56,6 @@
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid02JQ7H5TF3SgfckuQercTB57ND3BozYFeCZUy1Sz7Ajp86XdkATs8RxRFYNK61r1q2l",
       "date": "Fri, 04 Dec 2026 14:02:10 GMT",
       "dateLabel": "Fri, Dec 4",
-      "excerpt": ""
-    },
-    {
-      "title": "Harmon Park Drive Access: Closed Until Friday, December 4 Due to construction occurring on East Street, the drive access…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0mvenLEyNsXHp5B4n7JzdFDLzG9rtT4LQZF4aX3hghWBegDGqtoX4w8Kyy51v3vQwl",
-      "date": "Thu, 03 Dec 2026 13:58:41 GMT",
-      "dateLabel": "Thu, Dec 3",
-      "excerpt": "to Harmon Park is closed and will be unavailable until late afternoon on Friday, December 4. Pedestrian access to the park will remain available. … #LebanonOhio #LebanonOH #LebanonOHParks"
-    },
-    {
-      "title": "Check out the Harmon Museum’s December calendar of events! … #LebanonOhio #LebanonOH…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02Abm1CJDEcpxqGeQ8uvhNrxSB3jq8WFHCnDMYEN1JfjqzYsGMSvNFw89MgawXf9TLl",
-      "date": "Wed, 02 Dec 2026 17:45:15 GMT",
-      "dateLabel": "Wed, Dec 2",
       "excerpt": ""
     }
   ]

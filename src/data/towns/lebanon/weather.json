@@ -1,18 +1,12 @@
 {
   "_note": "Auto-refreshed from the NWS API (api.weather.gov, ILN/Wilmington office).",
   "location": "Lebanon, OH",
-  "tempF": 50,
+  "tempF": 43,
   "condition": "Mostly Sunny",
   "periodName": "Today",
-  "highF": 50,
-  "lowF": 35,
+  "highF": 43,
+  "lowF": 31,
   "outlook": [
-    {
-      "dayLabel": "Friday",
-      "highF": 44,
-      "lowF": 30,
-      "condition": "Mostly Sunny"
-    },
     {
       "dayLabel": "Saturday",
       "highF": 55,
@@ -21,11 +15,17 @@
     },
     {
       "dayLabel": "Sunday",
-      "highF": 51,
-      "lowF": 38,
+      "highF": 49,
+      "lowF": 41,
+      "condition": "Light Rain"
+    },
+    {
+      "dayLabel": "Monday",
+      "highF": 49,
+      "lowF": 29,
       "condition": "Light Rain"
     }
   ],
   "alerts": [],
-  "updated": "2026-12-10T11:23:23.791Z"
+  "updated": "2026-12-11T11:09:46.888Z"
 }

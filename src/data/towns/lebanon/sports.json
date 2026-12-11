@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-10T11:24:00.327Z",
+  "updated": "2026-12-11T11:10:08.100Z",
   "results": [
     {
       "dateISO": "2026-12-04T19:30:00",
@@ -48,28 +48,6 @@
     }
   ],
   "upcoming": [
-    {
-      "dateISO": "2026-12-10T17:00:00",
-      "sport": "Girls Basketball",
-      "level": "JV",
-      "opponent": "Turpin",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-turpin-cincinnati/jv/12-10-2026/?c=5516d9ea-f78c-4676-9ae9-c3dcaf59ec8b"
-    },
-    {
-      "dateISO": "2026-12-10T18:30:00",
-      "sport": "Girls Basketball",
-      "level": "Varsity",
-      "opponent": "Turpin",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-turpin-cincinnati/12-10-2026/?c=4d67fb7e-ca37-496c-81a6-3a3604f8eb86"
-    },
     {
       "dateISO": "2026-12-11T17:30:00",
       "sport": "Boys Basketball",
@@ -135,6 +113,28 @@
       "result": null,
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-winton-woods-cincinnati/12-15-2026/?c=572e8f70-5c14-4f42-93b8-3e59e8c3a2ae"
+    },
+    {
+      "dateISO": "2026-12-17T17:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Milford",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-milford/jv/12-17-2026/?c=a7bb116d-37c2-4522-b2cf-42e46ee4302e"
+    },
+    {
+      "dateISO": "2026-12-17T18:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Milford",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-milford/12-17-2026/?c=b32899df-e1f9-429f-a6f4-21823c6f3c14"
     }
   ]
 }

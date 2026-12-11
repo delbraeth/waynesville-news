@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon Public Library Facebook posts via rss.app bridge. Title + link + short excerpt; the library's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-10T11:23:26.856Z",
+  "updated": "2026-12-11T11:09:47.781Z",
   "items": [
+    {
+      "title": "🎄❤️ 'Tis the season for a little holiday cheer! Curl up with all your favorite Christmas movies and enjoy heartwarming…",
+      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid03747wh3BZJQnQFrQC6C4SrYKsasWGBj1DykRAVkxJWpoGsGbSarrJVh1USkLGd3Qhl",
+      "date": "Thu, 10 Dec 2026 15:05:36 GMT",
+      "dateLabel": "Thu, Dec 10",
+      "excerpt": "romance, festive fun, and feel-good holiday moments with Hoopla's Lifetime holiday collection. Grab a blanket, pour some cocoa, and start streaming today: https://buff.ly/FF2o1Ql #LebanonPublicLibrary #HooplaDigital #HolidayMovies #ChristmasMovies #StreamWithYourLibrary"
+    },
     {
       "title": "Looking for something new to read? Tell us a favorite genre, author, or a book you've enjoyed recently, and we'll reply…",
       "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02Vwu1s4WY1aJi7qV6DvKQ7CpRMdo3XQYmow4uRtZR7eA2XhULP65hHJaBJbo5xHA9l",
@@ -50,13 +57,6 @@
       "date": "Thu, 03 Dec 2026 15:06:40 GMT",
       "dateLabel": "Thu, Dec 3",
       "excerpt": "engaging as reading your favorite graphic novel! Join us for a virtual conversation with artist and author Robin Ha as we explore her New York Times bestselling book, Cook Korean!: A Comic Book Cookbook on Thursday, December 10th at 2 pm via digital live-stream in partnership with Lebanon Public…"
-    },
-    {
-      "title": "Add a celebration of books and reading to your December festivities! Register, submit questions, and view more Online…",
-      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid0pcpeJpbzbrajNYpVtog2aX1CRvmVtjiGWPpzqVfxu9pF7LxJ8r1sgG5Y54LdrVBRl",
-      "date": "Thu, 03 Dec 2026 00:00:50 GMT",
-      "dateLabel": "Wed, Dec 2",
-      "excerpt": "Author Talks here: https://buff.ly/KXjGYPA"
     }
   ]
 }

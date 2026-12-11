@@ -1,7 +1,14 @@
 {
   "_note": "Recent posts from the Imagine Lebanon citizens' Facebook group via rss.app bridge. Background for the writer only (story leads to verify); never auto-listed. Anything used directly is attributed to the group and linked; members, private residents, are never named. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-10T11:23:27.564Z",
+  "updated": "2026-12-11T11:09:48.054Z",
   "items": [
+    {
+      "title": "🌟 Welcome to Imagine Lebanon!…",
+      "link": "https://www.facebook.com/groups/imaginelebanon/posts/1934418057727025/",
+      "date": "Thu, 10 Dec 2026 22:03:44 GMT",
+      "dateLabel": "Thu, Dec 10",
+      "excerpt": "🌟"
+    },
     {
       "title": "City Council Meeting December 8,…",
       "link": "https://www.facebook.com/groups/imaginelebanon/posts/1933461417822689/",
@@ -50,13 +57,6 @@
       "date": "Thu, 03 Dec 2026 21:58:27 GMT",
       "dateLabel": "Thu, Dec 3",
       "excerpt": "🌟"
-    },
-    {
-      "title": "Are We Asking the Wrong…",
-      "link": "https://www.facebook.com/groups/imaginelebanon/posts/1926656971836467/",
-      "date": "Thu, 03 Dec 2026 04:18:26 GMT",
-      "dateLabel": "Wed, Dec 2",
-      "excerpt": "Questions About Downtown Lebanon?"
     }
   ]
 }
