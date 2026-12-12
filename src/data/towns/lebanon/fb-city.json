@@ -1,7 +1,21 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-11T11:09:47.693Z",
+  "updated": "2026-12-12T11:12:33.193Z",
   "items": [
+    {
+      "title": "Today we celebrated our City staff members for their hard work, dedication and contribution to the City of Lebanon at…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02B72tSfo9LN4mNuAE412kM2UFa18NbwXfZLyLgJwuUZ4LKZA7D7DBkQmBMuPqRj7xl",
+      "date": "Fri, 11 Dec 2026 18:56:03 GMT",
+      "dateLabel": "Fri, Dec 11",
+      "excerpt": "the Annual Staff Member Awards. The City would like to recognize the following individuals for their achievements: Staff Member of the Year: Joe Cox, Lebanon Municipal Court Joe goes above and beyond every day to support the Lebanon Municipal Court and our police agencies. Known for his positive…"
+    },
+    {
+      "title": "Enjoy free horse-drawn carriage rides and a visit with Santa at the Beedle Log Cabin on Saturday, December 12!…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02tbhKsdFVyXVWdDwJV5goCRrCKaNWC7XWL41bviGwUB87dhTQ3u61eAqPsfoY2fZpl",
+      "date": "Fri, 11 Dec 2026 18:00:54 GMT",
+      "dateLabel": "Fri, Dec 11",
+      "excerpt": "Horse-drawn carriage rides are from 1-6 pm, starting and ending in front of the City Building (50 S Broadway). Visit Santa at the Beedle Log Cabin (141 S Broadway) to share your holiday wishes from 2-4 pm. … #LebanonOhio #LebanonOH"
+    },
     {
       "title": "The Twinkle Trot is tonight, December 10, at 6:30 pm! We will meet at Bicentennial Park, 135 E Mulberry Street. NEW…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid02g4uHsdrFqd8D2wXjdtikD3nM6Ft9dbTcV7JSbkNuMtJNXZRD15KKanSyTfQVc1jLl",
@@ -31,13 +45,6 @@
       "excerpt": ""
     },
     {
-      "title": "Enjoy free horse-drawn carriage rides and a visit with Santa at the Beedle Log Cabin on Saturday, December 12!…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02po6AsJ8MJxR8czubkPf6zrfKzkVBEeKaE82zjRJgaHSvU5Hy8ESdzFPaSVbFnAsWl",
-      "date": "Tue, 08 Dec 2026 18:00:59 GMT",
-      "dateLabel": "Tue, Dec 8",
-      "excerpt": "Horse-drawn carriage rides are from 1-6 pm, starting and ending in front of the City Building (50 S Broadway). Visit Santa at the Beedle Log Cabin (141 S Broadway) to share your holiday wishes from 2-4 pm. … #LebanonOhio #LebanonOH"
-    },
-    {
       "title": "Lebanon City Council meets tonight, December 8, at 7 pm. Attend in person: City Council meetings are held in Council…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid0bnZLYHZce5untr7qCkvkf763P111HUSoLjorWYWQQc1TsYR5KtvkTgxfRbUFJ85Ml",
       "date": "Tue, 08 Dec 2026 16:03:16 GMT",
@@ -50,13 +57,6 @@
       "date": "Mon, 07 Dec 2026 21:11:00 GMT",
       "dateLabel": "Mon, Dec 7",
       "excerpt": "Area Chamber of Commerce’s 37th Annual Horse Drawn Carriage Parade! We’re also thankful for the horsemen who made the trip with their beautiful horses and carriages. This special tradition wouldn’t be possible without all of you, and we truly appreciate everyone who helped make the event a…"
-    },
-    {
-      "title": "Please note the City Offices closing schedule. … #LebanonOhio #LebanonOH…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02JQ7H5TF3SgfckuQercTB57ND3BozYFeCZUy1Sz7Ajp86XdkATs8RxRFYNK61r1q2l",
-      "date": "Fri, 04 Dec 2026 14:02:10 GMT",
-      "dateLabel": "Fri, Dec 4",
-      "excerpt": ""
     }
   ]
 }

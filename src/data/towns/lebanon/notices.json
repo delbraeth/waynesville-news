@@ -1,9 +1,18 @@
 {
   "_note": "City of Lebanon and Turtlecreek Township notices posted in the past 14 days. Titles and synopses verbatim from each government's own site.",
-  "updated": "2026-12-11T11:10:10.128Z",
-  "items": [],
+  "updated": "2026-12-12T11:13:10.210Z",
+  "items": [
+    {
+      "source": "township",
+      "issuer": "Turtlecreek Township",
+      "title": "Dog License – Warren County",
+      "dateISO": "2026-12-02",
+      "summary": "2027 Application Fee – $15.00 Renewal period December 1, 2026 through January 31, 2027 Dog License Application – for applying by mail Dog License – Order and Pay Online Here Ohio law (955.01 O.R.C.) requires that all dogs more than three months of age be licensed each year not later than January 31st. A…",
+      "link": "https://turtlecreektwpwcoh.gov/dog-license-warren-county/"
+    }
+  ],
   "sources": {
     "city": "https://www.lebanonohio.gov/news/index.php",
-    "township": "FAILED"
+    "township": "https://turtlecreektwpwcoh.gov/"
   }
 }

@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon City Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-11T11:09:47.230Z",
+  "updated": "2026-12-12T11:12:32.179Z",
   "items": [
+    {
+      "title": "Yesterday, Lebanon High School students joined peers from across Warren County for the Warren County Career Pathway Expo…",
+      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid0YWKHSBNcn7DpygGofbvHmvqfhcT7KUBXjZif79a9XvUqYGba8UA9aU8CxPfxCp3hl",
+      "date": "Fri, 11 Dec 2026 19:41:01 GMT",
+      "dateLabel": "Fri, Dec 11",
+      "excerpt": "! This year's event brought students and local employers together to showcase student skills, explore career opportunities, and build connections with potential future employers. Through programs like Career Experience, Business Academy, AFJROTC, Project Lead the Way, and Warren County Career…"
+    },
     {
       "title": "In May 2001, Lebanon voters said \"yes\" to building a new high school, a new elementary school, and brighter futures for…",
       "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid0gJzSHmUFC3vAayTojFSqBbwshea1oWUPNvZrc6VecUrsQBv4p3wqvqdLbzQAYwSvl",
@@ -50,13 +57,6 @@
       "date": "Fri, 04 Dec 2026 17:14:49 GMT",
       "dateLabel": "Fri, Dec 4",
       "excerpt": "students pictured were awarded the Community Builder Award this week! Each week, Bowman staff members recognize students who demonstrate the qualities of being reflective, respectful, and responsible in their classrooms, hallways, cafeteria, and during recess. These students receive a…"
-    },
-    {
-      "title": "1,473 BOOKS AND COUNTING! Huge thank you to Anna Marie from B105 for visiting Lebanon Junior High School on Tuesday! She…",
-      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02Bx4gyKGwn65bsfvUHfvTcYCbMFV8gpyWUUzqZ9YtwGnoA9aovMZ5VHeHR5Vnuai3l",
-      "date": "Fri, 04 Dec 2026 13:05:16 GMT",
-      "dateLabel": "Fri, Dec 4",
-      "excerpt": "stopped by Mrs. Rutherford’s 7th bell class to read from their current novel, Peak, and to chat with students about her career in radio, life after high school, and why reading and writing matter so much. In honor of her visit, students were challenged to donate new or gently used books to the…"
     }
   ]
 }

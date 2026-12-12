@@ -1,7 +1,21 @@
 {
   "_note": "Recent Lebanon Area Chamber of Commerce Facebook posts via rss.app bridge. Title + link + short excerpt; the chamber's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-11T11:09:47.890Z",
+  "updated": "2026-12-12T11:12:33.690Z",
   "items": [
+    {
+      "title": "Wrapping up the year with our monthly coffees and safety council meetings! We ❤️ our members and all they do for the…",
+      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid0PHWmqiSGYsbrvnXo3p4R6m87ojJvC3xeGAYDSCUgXtatbfi6FjuxJKnhCvHRfhKQl",
+      "date": "Fri, 11 Dec 2026 15:20:53 GMT",
+      "dateLabel": "Fri, Dec 11",
+      "excerpt": "Lebanon Area Chamber of Commerce | Ohio and their communities!"
+    },
+    {
+      "title": "What an Incredible day showcasing these AMAZING Warren County students. The Warren County Career Pathway Expo…",
+      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid02VLd8651XpzFnVJBnhYo84VzCEiGMKrhCAPamaUyGwjR5U4Hm968FTq2nnHjhxY8gl",
+      "date": "Fri, 11 Dec 2026 15:01:35 GMT",
+      "dateLabel": "Fri, Dec 11",
+      "excerpt": "represented students throughout the County culminating a semester of incredibly hard work in their field of interest. Today they presented their work to community members and businesses! Congratulations...Our future is bight because of you! #Lebanon #LittleMiami #WarrenCountyCareerCenter #Kings…"
+    },
     {
       "title": "JOIN THE CHAMBER! 🤝 Looking to grow your business, connect with your community, and get more involved locally? Chamber…",
       "link": "https://www.facebook.com/lebanonchamber/posts/pfbid02jYwQtPup89rzXkJq4tqGXCkmj3ipW5NTK7uSFnBk2xNFYhgo2LrTnfmRRnmsmBfgl",
@@ -29,13 +43,6 @@
       "date": "Thu, 03 Dec 2026 14:01:56 GMT",
       "dateLabel": "Thu, Dec 3",
       "excerpt": "Join us in downtown Lebanon for one of our favorite holiday traditions, featuring beautifully decorated horse-drawn carriages, festive lights, and Christmas cheer! 🐴 Parade Times: 1PM & 7PM 📍 Location: Downtown Lebanon, Ohio And the fun doesn’t stop with the parade! The rest of the day is…"
-    },
-    {
-      "title": "🎄 FREE PARKING & SHUTTLE! 🎄 Make getting to the Parade & Festival on December 5th easy! Park for FREE at Citygate…",
-      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid0usJJhPXTDXzRF8i8xr1sgnMBFrhDnchj6eDA2PxJpPJVdNtnv8uoM5eoDrL4dX84l",
-      "date": "Tue, 01 Dec 2026 19:00:04 GMT",
-      "dateLabel": "Tue, Dec 1",
-      "excerpt": "Church and hop aboard one of our complimentary shuttles for a convenient ride to the event. 🚌 The shuttle is free, however donations are greatly appreciated and help support this service. ♿ Shuttles are handicap accessible! 📍 Free Parking: Citygate Church – 1004 Columbus Ave. 📍 Shuttle…"
     }
   ]
 }
