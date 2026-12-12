@@ -90,6 +90,15 @@
       "model": "eleven_v4_turbo",
       "voice": "Alyson",
       "recorded": "2026-12-11T11:16:55.018Z"
+    },
+    "2026-12-12": {
+      "url": "https://audio.waynesville.news/lebanon/audio/2026-12-12.mp3?v=20261212111927",
+      "seconds": 210,
+      "bytes": 1682746,
+      "chars": 2864,
+      "model": "eleven_v4_turbo",
+      "voice": "Alyson",
+      "recorded": "2026-12-12T11:19:28.130Z"
     }
   }
 }
