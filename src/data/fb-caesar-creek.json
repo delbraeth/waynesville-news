@@ -1,6 +1,6 @@
 {
   "_note": "Recent Caesar Creek State Park Facebook posts via rss.app bridge. Title + link + short excerpt; the park's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-11T11:03:10.422Z",
+  "updated": "2026-12-12T11:06:12.510Z",
   "items": [
     {
       "title": "Holiday Traditions Workshop! Join us for the last session tomorrow, Friday Dec 11, 10am-noon. Meet at the Day Lodge.…",
@@ -50,13 +50,6 @@
       "date": "Thu, 03 Dec 2026 22:26:05 GMT",
       "dateLabel": "Thu, Dec 3",
       "excerpt": ""
-    },
-    {
-      "title": "We're Hiring at Caesar Creek State Park! Looking for a rewarding job in the great outdoors? Caesar Creek State Park is…",
-      "link": "https://www.facebook.com/reel/1847252869685530/",
-      "date": "Tue, 01 Dec 2026 20:37:38 GMT",
-      "dateLabel": "Tue, Dec 1",
-      "excerpt": "currently hiring a part-time Custodial Worker to help keep our park facilities clean, safe, and welcoming for visitors. Starting pay is $19.44/hour This position works weekends year-round and holidays during our busy season (March through October). If you enjoy working independently, take pride…"
     }
   ]
 }

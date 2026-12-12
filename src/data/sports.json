@@ -1,6 +1,6 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-11T11:04:16.456Z",
+  "updated": "2026-12-12T11:07:22.596Z",
   "results": [
     {
       "dateISO": "2026-12-05T12:00:00",
@@ -45,31 +45,20 @@
       "result": "L",
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/eaton-vs-waynesville/12-9-2026/?c=902470a5-9b51-4290-a285-030715562d64"
-    }
-  ],
-  "upcoming": [
-    {
-      "dateISO": "2026-12-11T18:00:00",
-      "sport": "Boys Basketball",
-      "level": "JV",
-      "opponent": "Brookville",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/game/brookville-vs-waynesville/jv/12-11-2026/?c=79b6dde9-cc32-4b1c-9e6d-3295ce059c9f"
     },
     {
       "dateISO": "2026-12-11T19:15:00",
       "sport": "Boys Basketball",
       "level": "Varsity",
       "opponent": "Brookville",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
+      "wayneScore": 68,
+      "opponentScore": 32,
+      "result": "W",
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/game/brookville-vs-waynesville/12-11-2026/?c=27b337fa-0bca-45e6-ade0-6846577667ea"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "dateISO": "2026-12-12T12:00:00",
       "sport": "Girls Basketball",
@@ -135,6 +124,28 @@
       "result": null,
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/eaton-vs-waynesville/12-15-2026/?c=461394d5-b54e-47af-a0e1-5531e37ce7ba"
+    },
+    {
+      "dateISO": "2026-12-18T18:00:00",
+      "sport": "Boys Basketball",
+      "level": "JV",
+      "opponent": "Oakwood",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/oakwood-dayton-vs-waynesville/jv/12-18-2026/?c=2af8eda6-6799-4215-9189-360ad1e17937"
+    },
+    {
+      "dateISO": "2026-12-18T19:15:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Oakwood",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/oakwood-dayton-vs-waynesville/12-18-2026/?c=fc83dc9a-2e47-4ae1-beed-0b3674ac0e30"
     }
   ]
 }

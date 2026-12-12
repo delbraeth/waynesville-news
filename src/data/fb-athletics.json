@@ -1,7 +1,14 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-11T11:03:10.851Z",
+  "updated": "2026-12-12T11:06:13.134Z",
   "items": [
+    {
+      "title": "IT’S GAME DAY, SPARTANS! See you tonight at Brookville! Come loud and proud! Let’s pack the gym 🏀 JVB 4:30... JVA 5:45...",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02chk8Ehn6gS4ifcJm5bRrzWGK5UKGgLE5eBoUTBP9pLE3KAVDhPEwUGPfyQ2AQjjDl",
+      "date": "Fri, 11 Dec 2026 16:22:40 GMT",
+      "dateLabel": "Fri, Dec 11",
+      "excerpt": "IT’S GAME DAY, SPARTANS! See you tonight at Brookville! Come loud and proud! Let’s pack the gym 🏀 JVB 4:30 JVA 5:45 VARSITY 7:15 ￼📍Brookville HS"
+    },
     {
       "title": "CONGRATULATIONS to Griffin Armstrong, this weeks Altafiber ATHLETE OF THE WEEK! #SPARTANPRIDE #AltafiberAthlete…",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0EBhdJzAPuDr7N4U4pbDscFBFZZZiSWR7mGyfyBKDDoYBGvCFDHsCruX2cnSGEXZal",
@@ -50,13 +57,6 @@
       "date": "Tue, 08 Dec 2026 14:35:21 GMT",
       "dateLabel": "Tue, Dec 8",
       "excerpt": "! JVB (vs Massie) - 4:30pm JVA - 5:45pm VARSITY - 7:15pm #SPARTANPRIDE"
-    },
-    {
-      "title": "#SPARTANPRIDEWe’re excited to share our Lip Dub video celebrating Sources of Strength and the importance of mental healt...",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02cDnT4eNHpW6qsPsC4AcDH54XU6s3R72ZtzuUxtYEQfsNdkSCapA93kcssY4oKqfml",
-      "date": "Mon, 07 Dec 2026 20:41:29 GMT",
-      "dateLabel": "Mon, Dec 7",
-      "excerpt": "#SPARTANPRIDE We’re excited to share our Lip Dub video celebrating Sources of Strength and the importance of mental health awareness throughout our school community. This was such a fun and meaningful way to bring our students and staff together while sharing an important message: we all play a…"
     }
   ]
 }
