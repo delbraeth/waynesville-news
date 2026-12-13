@@ -1,7 +1,21 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-12T11:06:13.134Z",
+  "updated": "2026-12-13T11:06:10.242Z",
   "items": [
+    {
+      "title": "#SPARTANPRIDE🏀🎄 SPARTAN PRIDE IS ABOUT MORE THAN BASKETBALL! 🎄🏀 This Christmas season, our Waynesville Boys Basketba...",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02cNQzv4q6CXzDdveJwm6dJ8n6ZwBciU4Xuic9jnDcgV7LUDW2HdMtFrR91op88CSNl",
+      "date": "Sat, 12 Dec 2026 18:18:34 GMT",
+      "dateLabel": "Sat, Dec 12",
+      "excerpt": "#SPARTANPRIDE 🏀🎄 SPARTAN PRIDE IS ABOUT MORE THAN BASKETBALL! 🎄🏀 This Christmas season, our Waynesville Boys Basketball team adopted three children from our community and spent time shopping to help make sure they have a Christmas to remember! 🎁 While we love watching these young men…"
+    },
+    {
+      "title": "The Lady Spartans take on Oakwood today at Oakwood HS…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0QvXYKGhJ57xguc5oAedhrn7D4RxqcuRmFjbmqsfPcjqEu69xB3927xWYU9AbN1vBl",
+      "date": "Sat, 12 Dec 2026 12:53:51 GMT",
+      "dateLabel": "Sat, Dec 12",
+      "excerpt": ""
+    },
     {
       "title": "IT’S GAME DAY, SPARTANS! See you tonight at Brookville! Come loud and proud! Let’s pack the gym 🏀 JVB 4:30... JVA 5:45...",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02chk8Ehn6gS4ifcJm5bRrzWGK5UKGgLE5eBoUTBP9pLE3KAVDhPEwUGPfyQ2AQjjDl",
@@ -43,20 +57,6 @@
       "date": "Wed, 09 Dec 2026 02:47:42 GMT",
       "dateLabel": "Tue, Dec 8",
       "excerpt": ""
-    },
-    {
-      "title": "Come out and support the Lady Spartans for their home opener against Eaton on Wednesday, Dec. 9!…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02BqBm2iveVQdnYVZS3URUCd3k6a2KnZs78f45Rm2MgcaYWYnt31dNoM5aWxt7PiK3l",
-      "date": "Wed, 09 Dec 2026 01:01:12 GMT",
-      "dateLabel": "Tue, Dec 8",
-      "excerpt": ""
-    },
-    {
-      "title": "OUR SPARTANS KICK OFF THEIR 2026-2027 SEASON TONIGHT AT WHS!! Come loud, come proud! Let’s pack the gym and get that WIN…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0sX1TsaNdAXwiA7kXtSQWXFJZAnWCUvJXFRFTuamBb3kEtVSBxgLqGEJruBSsVSryl",
-      "date": "Tue, 08 Dec 2026 14:35:21 GMT",
-      "dateLabel": "Tue, Dec 8",
-      "excerpt": "! JVB (vs Massie) - 4:30pm JVA - 5:45pm VARSITY - 7:15pm #SPARTANPRIDE"
     }
   ]
 }

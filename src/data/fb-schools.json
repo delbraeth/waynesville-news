@@ -1,7 +1,14 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-12T11:06:12.254Z",
+  "updated": "2026-12-13T11:06:09.932Z",
   "items": [
+    {
+      "title": "#SPARTANPRIDE right here!🏀🎄 SPARTAN PRIDE IS ABOUT MORE THAN BASKETBALL! 🎄🏀 This Christmas season, our Waynesville B...",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02DFXrqiCDgDZAq14TeYxtk9c216TyZSAeiY45aHrue8aEwF4uKqhQKQK9SaaE1e8Al",
+      "date": "Sat, 12 Dec 2026 18:16:40 GMT",
+      "dateLabel": "Sat, Dec 12",
+      "excerpt": "#SPARTANPRIDE right here! 🏀🎄 SPARTAN PRIDE IS ABOUT MORE THAN BASKETBALL! 🎄🏀 This Christmas season, our Waynesville Boys Basketball team adopted three children from our community and spent time shopping to help make sure they have a Christmas to remember! 🎁 While we love watching these…"
+    },
     {
       "title": "WLS Fiscal Focus: Who Decides How School Money Is Spent? 👥School finance is a team effort. ✅The Board of Education…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02EApvDNs8t2D5TUTY8RWQKdcsXjJo9KoiwBJndZaGxmufskJ4YkSCAbGMn9XAdc3dl",
@@ -50,13 +57,6 @@
       "date": "Wed, 09 Dec 2026 00:22:10 GMT",
       "dateLabel": "Tue, Dec 8",
       "excerpt": "thoughtful questions, and valuable feedback as the Board of Education considers next steps for the district’s financial future. For those unable to attend, we will soon share the presentation."
-    },
-    {
-      "title": "🇮🇹WES first graders stopped in Italy today on their Christmas Around the World adventure, and what better way to…",
-      "link": "https://www.facebook.com/reel/1775432806855248/",
-      "date": "Tue, 08 Dec 2026 17:32:17 GMT",
-      "dateLabel": "Tue, Dec 8",
-      "excerpt": "explore Italian culture than by making and eating pizza?🍕 What's the secret to the perfect pizza? According to these young chefs, it's extra sauce and extra cheese, of course!😋 Throughout December, our first graders are exploring holiday traditions in Sweden, Australia, Italy, Germany, Israel,…"
     }
   ]
 }
