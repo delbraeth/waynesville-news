@@ -1,7 +1,21 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-13T11:06:09.932Z",
+  "updated": "2026-12-14T11:06:16.812Z",
   "items": [
+    {
+      "title": "This month’s regular meeting of the Wayne Local Schools Board of Education is on Monday, December 14, at 6:00 p.m. in…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0CgLNonw6Zg1GTxzbxyShtWBkchXkjz8a3LMqGDEpi5BXc5mBHwx9WqUKmTbaE1WYl",
+      "date": "Sun, 13 Dec 2026 20:26:13 GMT",
+      "dateLabel": "Sun, Dec 13",
+      "excerpt": "the Performing Arts Center, second floor, at 625 Dayton Rd. Attending a Board meeting is a great way to learn more about the planning, decisions, and discussions that help guide our schools and community. Please join us!"
+    },
+    {
+      "title": "💚Our kindergartners had a very merry, very green kind of week last week! They celebrated Grinch Week with plenty of…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02TSDLNstgmEYxb9gyjQUEviuw9sDd91VKUXh3eaFuJN9Dg549ckRcKyeMpwUCEeYul",
+      "date": "Sun, 13 Dec 2026 17:55:05 GMT",
+      "dateLabel": "Sun, Dec 13",
+      "excerpt": "silliness. As for stealing Christmas? Not a chance with this crew!"
+    },
     {
       "title": "#SPARTANPRIDE right here!🏀🎄 SPARTAN PRIDE IS ABOUT MORE THAN BASKETBALL! 🎄🏀 This Christmas season, our Waynesville B...",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02DFXrqiCDgDZAq14TeYxtk9c216TyZSAeiY45aHrue8aEwF4uKqhQKQK9SaaE1e8Al",
@@ -43,20 +57,6 @@
       "date": "Thu, 10 Dec 2026 16:45:44 GMT",
       "dateLabel": "Thu, Dec 10",
       "excerpt": "Community Church, our staff connected over delicious donuts and hot coffee on Tuesday morning. It was the perfect way to start a school day and kick off the holiday season together!🧡🤍🖤 #Relationships #Community #WeAreWayneLocal"
-    },
-    {
-      "title": "🎨Join us for a special Waynesville Winter Art Exhibition brought to you by our talented student artists at WMS and WHS!…",
-      "link": "https://www.facebook.com/reel/1630045945014054/",
-      "date": "Wed, 09 Dec 2026 20:49:26 GMT",
-      "dateLabel": "Wed, Dec 9",
-      "excerpt": "This free event is open to the public. Come see all of the impressive artwork our students have created! ⭐Thursday, December 10 from 4-7 p.m. at the PAC⭐"
-    },
-    {
-      "title": "Thank you to everyone who attended last night’s WLS Community Levy Listening Session! We appreciate your time,…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02nS2mSwwCCzJ2b1yg9af2p6TjANH73nrVSFBL7NfDncPuH5H1jFyCH4bS3xRvkVXWl",
-      "date": "Wed, 09 Dec 2026 00:22:10 GMT",
-      "dateLabel": "Tue, Dec 8",
-      "excerpt": "thoughtful questions, and valuable feedback as the Board of Education considers next steps for the district’s financial future. For those unable to attend, we will soon share the presentation."
     }
   ]
 }

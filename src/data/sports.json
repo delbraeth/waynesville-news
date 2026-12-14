@@ -1,6 +1,6 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-13T11:06:55.106Z",
+  "updated": "2026-12-14T11:07:13.991Z",
   "results": [
     {
       "dateISO": "2026-12-08T18:00:00",
@@ -45,6 +45,17 @@
       "result": "W",
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/game/brookville-vs-waynesville/12-11-2026/?c=27b337fa-0bca-45e6-ade0-6846577667ea"
+    },
+    {
+      "dateISO": "2026-12-12T13:15:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Oakwood",
+      "wayneScore": 23,
+      "opponentScore": 50,
+      "result": "L",
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/oakwood-dayton-vs-waynesville/12-12-2026/?c=44969140-c318-4f6b-a6e4-bf9b235ca1e2"
     }
   ],
   "upcoming": [
