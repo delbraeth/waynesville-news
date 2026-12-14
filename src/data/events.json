@@ -378,6 +378,22 @@
       "tags": [
         "holiday"
       ]
+    },
+    {
+      "title": "Paint Party at the Library (Snowy Pine on Wooden Board)",
+      "dateISO": "2027-01-16T10:30:00-05:00",
+      "endISO": "2027-01-16T13:00:00-05:00",
+      "dateLabel": "Sat, Jan 16 · 10:30–11:30 AM or 12:00–1:00 PM",
+      "venue": "Mary L. Cook Public Library, 381 Old Stage Rd., Waynesville",
+      "category": "Library",
+      "source": "/images/events/2027-01-16-library-paint-party.webp",
+      "note": "A guided step-by-step painting class, a snowy pine on a wooden board, led by Paint Your Party LLC. Adults only (18+). Choose the 10:30 or noon session. Registration is required, with a $10 deposit that's returned on the day of the program; sign-up opens Wednesday, Dec. 30. Tap Details for the flyer.",
+      "registrationUrl": "https://marylcook-main-oh.whofi.com/calendar/event/358131/",
+      "signup": {
+        "required": true,
+        "opens": "2026-12-30",
+        "cost": "$10 deposit"
+      }
     }
   ]
 }
