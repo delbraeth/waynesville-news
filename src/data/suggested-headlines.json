@@ -1,7 +1,13 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-14T11:07:04.018Z",
+  "updated": "2026-12-15T11:07:14.659Z",
   "items": [
+    {
+      "title": "Boys testify in trial of Warren County man accused of grooming, molesting children",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOU9lTmFIMlM1anQydUlDcTNDd0FDWXRVZG9Qc0ZpcVpDSGNrbHZWVGJDNGFaVE5aTWJZT1VrU3hVVGV5aUE2ak1KMVVxUk5ralV3eFk3eS1MbHcwS3JsY0pRTkFJYWlvcDJTTV9DVldYRkZSekJVbUdfc0lXUkVxejVTUVdKMzV0NmkzcnlWYzNXbGkt?oc=5",
+      "source": "WLWT",
+      "date": "Mon, 14 Dec 2026 22:38:00 GMT"
+    },
     {
       "title": "Fall Getaway to Warren County, OH",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Zakk5Z0FPUmVvTmI5djN1bXlpbEFpTTAtYl9VM0d0cy16WFpkWHNYNFZaZEpfN0NSMzkxWlcwTElrZ0VqaW1jNE8xRnBkeEtPZHdXU01PQUgtUFBzYncxeGVISDJsYkZKcWxXYjc0UEY1Zw?oc=5",
@@ -14,21 +20,25 @@
       "title": "Landsman Calls on Israel’s New Government to End Settler Violence, Rebuild Gaza and Pursue Peace",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPd2FrSmdpbDZwZnF3Tm9TSWpjWFBENHA0b1YydzRFdF9PRG84RTc4RnE0azA2THg0d01oeC1LUkdSOHM3OEJrN3AzMGVTWkFWYVExM19RN2J0RFFTMzM5MmctN0tfNmZEUm9PcFBWR1dhN1V3N2dBejAyd2xGYWtfenA4eEpjUlY2bk9UaHYtSnNtREVoWllZTjlXYzUwUHJKZzhraU43NjRuT0lZemIzdFQtVklRWl9nQ0R4NWdfVll5TmVr?oc=5",
       "source": "Warren County Post",
-      "date": "Mon, 14 Dec 2026 02:36:53 GMT",
-      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/400864/landsman-calls-israels-new-government-end-settler-violence-rebuild-gaza-and",
-      "excerpt": "Gadi Eisenkot, a retired Israeli general, was sworn in as Israel’s new prime minister, replacing Benjamin Netanyahu"
+      "date": "Mon, 14 Dec 2026 02:36:53 GMT"
+    },
+    {
+      "title": "Jeffery Richards Obituary (2026) - Waynesville, OH - Dayton Daily News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2FnSS16eWExa0Q2MGxEdGYwTlhoSzlCNGpPSUlmSnZXMHpjNS0yMWtqZ0s3LV9zQjJnV0ppTGFkYjhXUU5KUVgxdmFBdEdLNTdvMVA5S21WSHdZa0Q3NTRyakRCcGpxY05OOVotWC1NQVFlSy1kbzRtQXRPYmFWaUtlRkpyTF9LTzJzLWtIUQ?oc=5",
+      "source": "Legacy | Obituary",
+      "date": "Fri, 11 Dec 2026 06:32:58 GMT"
     },
     {
       "title": "Christmas Rewind brings music, shopping and cocoa to downtown Waynesville Saturday",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZ2RnamhQU3o0V0diVnpmeEJrQ0hoWHpCQkRBSGVleW9MZDFXcXNRSDNGYy03cDFHZlhQYW0tQ01xZlJpMF9UU0tqYWFFbjFJM3VodVRrWVV1WTQ0MjlBLVpCaGhPT0x6alhhTTdWQkx6NldBZ19tc3FhUkUtZlNuNkpoT3BkbV9IUDRNWFZIcVFUaml0S1Z6YXhpd1k3RktXaXY4Q0FINjZ6dVJHRWNvRG1OSEgta0xxSUJ4MjBlNWdILXp1VU5lbkxjUDhBb29TUVl2Q1dRbWZSZlNt?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVjlzak9Hb3g5M0hGUWMxV3ozRmwyRTlPNno3M3lhemhxOHJ1V0RRQTZXRWx2QXZyc3BSRUtBNzR2akViS2p6MlkzbXhQV2FtZHZnVnU3Q0Z6X2hMSUljWVdpLWdITDMzMEVDN2ttTTJzWkxzMkVkR1FzYUlTUklycjRsQ1NFeWtab1c1eUxlc29nSWFLQkZ4Z3lDTHh5bTJFU0tpUWc1LWNpMXNpU2xQMVR1Xy1HR3ZBenppUlVYWQ?oc=5",
       "source": "WKEF",
       "date": "Fri, 11 Dec 2026 21:05:10 GMT"
     },
     {
-      "title": "Advocates push for retention pond fencing after 9-year-old girl with autism drowns in Warren County",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYUVlcTNrLXNwWHRsMkJJQXl6Wi1yOVo5SmtrVjZvd1QzYUo1V0I5cDBjR3FDRTNiVjVZNjI3MVV1dEFZVXdPYm5rbmhVZjBlOWhzcFM0empKQUpzb3J1bTZqejdWVlFBcEI1WWw2TnhlZFhWQ09CYXF1N1JtZWhIY0p5VWJVNmw5RGhqVUxwMjZ0OUFjTFluY093ZlFOMWVJbmROa2IxS1dHU1FwM1JCUXB4YlV0VlVSNEhlTTVEb3JCejRr0gHYAUFVX3lxTFBMbWtIMEMxVUxOeFpSa3ZUYk40X0FVYzA2bmI0Y25KVU9TdE5jWWVPcHhwc3BVM3NfeDNtVkxTV25oX0hGX2FSc1p6aWJFVG1PNHZiMjZ4VElpdXp2TURfZnhwTVI5d2ZFUUk4MC1IQV95azBhS3lTV1ZGRHFXcGwyWGhLZHB4b3B3NVVVWTQydDYwQVpveVAtM1V2c2pnd0lIa3FKVTFGMzViVTFqd2dFb1duc3REVHdiTlR1RFlEcmtXZ2ZZOUh5dEtCWGlGbTM0M2piUDYxXw?oc=5",
+      "title": "Traveling between I-75 and I-71 in Warren County could get easier",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjYydFV6dEUxaXZzTFRjX05Nc0NXd25uQkVWOV9DSEpvUnZVOGRYTnIwOS0zNHlGOVZ0cFhHMjZmcms5WGp1bV9Hb0VYU0YzbE9sdzR5TVl0T2pHYUFkQ1lOSU8zb2kxOUsxNHc2ZmtvRHdnMG9oTk1yQnFVdHhsX215TVVMODFaN0tXVjBQZVBLd9IBpgFBVV95cUxQUjFOd1R4bHBiTzdrWlRWQzdKbVdtQ1E1cmh3cGhDaUdSVlAyOVY4WEpsZmpqM052eTBIMkU1WDVkWE13c1RlVjM4WUlmSGZqVW9RaERacnI1Ukh1MUNCR2hwVG1DSHMyc3FMTldCaVRDYVJPTkZXWjlrVmtRcGh4ZFllLUotemdYWnhCVW8zMlNxMHFZYmFmRVByem1yNnpIdnJKc1Rn?oc=5",
       "source": "FOX19 | Cincinnati",
-      "date": "Thu, 10 Dec 2026 03:42:00 GMT"
+      "date": "Wed, 09 Dec 2026 19:20:00 GMT"
     },
     {
       "title": "As heating costs rise, help is available for Warren County residents",
@@ -37,22 +47,10 @@
       "date": "Thu, 10 Dec 2026 03:45:28 GMT"
     },
     {
-      "title": "Advocates want Ohio to fence ponds after drowning deaths involving kids with autism",
-      "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNYjNpdVBkVk0yMS1wdmJwM3BNdFM4bmMwakZiV3ZEbDFUVVpldndabnR1eXh6ZU5oVXRoSHZCTWNaUDBIaDhQMUlFcGJqX2ZCOE5uUVJIQzAtUER2X0tOSXR3Zmdxb09SNWw1RjdlQ2ctWWFtTWRZQzMxVEw4V0dSWG5heXU4RU5JeW9TbnhKd1dnMkpFbnloaGRhODF4QTdOVER3WGZMZEYyNWsyZmpaclBjQUxZcHd5X0NjVmlIM0NqS2NYU3g3cDRQLXd4OFl4a2ZuUTRFcmV0LTVKRW5WQ2ZmWHcxYUJZOW9VS1gzN3lRYzc3RW9DMjR5OElZQzhwVTV2a09nRDg0anlJdXdKalZJRWhLTVVnajNpaWppU016eGN4OU91TWtPSGo3RE5LbjhDeQ?oc=5",
-      "source": "WKRC",
-      "date": "Thu, 10 Dec 2026 04:04:35 GMT"
-    },
-    {
-      "title": "Jeffery Richards Obituary (2026) - Waynesville, OH - Dayton Daily News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2FnSS16eWExa0Q2MGxEdGYwTlhoSzlCNGpPSUlmSnZXMHpjNS0yMWtqZ0s3LV9zQjJnV0ppTGFkYjhXUU5KUVgxdmFBdEdLNTdvMVA5S21WSHdZa0Q3NTRyakRCcGpxY05OOVotWC1NQVFlSy1kbzRtQXRPYmFWaUtlRkpyTF9LTzJzLWtIUQ?oc=5",
-      "source": "Legacy | Obituary",
-      "date": "Fri, 11 Dec 2026 07:37:33 GMT"
-    },
-    {
-      "title": "Warren County could connect two major interstates",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYmhSU2lYY0xfeUM0ZGFvUXlJeHZ1VUx5eDJLdEFWcXhBb3d6dFRvTVlDek5yYmZDS00yd3BfeTJKYmhCNkQ5N20zQUtmQkN4eDRKMHgzLXZXMjVhNndXSW9NVUN1Y3Mzc29iYkVJaVJXOWl6VUJIcXplU0F3OUNBU3pXNFdmTW1rbFdsbURXZXdGeWFMT0FublRxZm9COWdjemJlQk1FWFRmSjNLa1g2dXJHZw?oc=5",
-      "source": "Cincinnati Enquirer",
-      "date": "Tue, 08 Dec 2026 02:30:00 GMT"
+      "title": "Warren County Community Services, Inc. (WCCS) Offers Winter Crisis Program to Help Warren County Residents Keep the Heat On",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbVF1Ui0ybmtwV2cyU25sbktSY1RHZEhfTzdreUtxRm45RDVNSEVUQzZLMnc3VktZUWVxVDhRZnQ1TlFBMUVRM1B1OVo1elRFU003eDd2d0xpQm84MERJdC1NTDl1Rm5pNnRhSUFoNFUwTVpCQUtOMVNUMkpIVmVQOFJLS3kzUFZYR2pPckkxaU15VXNSQ055alFiRnpHMW1GV2VWS01YMFVKX2t0cUp2NGs5bTVmYldaVVFsSVJKS2x1c2Zp?oc=5",
+      "source": "Warren County Post",
+      "date": "Fri, 11 Dec 2026 03:02:12 GMT"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "_note": "Obituaries for the past 7 days: Stubbs-Conner Funeral Home (Waynesville) by date of death, plus Legacy.com notices from other funeral homes that list Waynesville, Corwin, Harveysburg or Oregonia as the hometown (by date posted). Names reproduced verbatim; each links to the full notice.",
-  "updated": "2026-12-14T11:07:05.548Z",
-  "homeLastGood": "2026-12-14T11:07:05.548Z",
+  "updated": "2026-12-15T11:07:16.239Z",
+  "homeLastGood": "2026-12-15T11:07:16.239Z",
   "items": [
     {
       "name": "Laura E. Cook",
@@ -9,9 +9,10 @@
       "link": "https://www.stubbsconner.com/obituaries/laura-cook-8"
     },
     {
-      "name": "Jeffery E. Richards",
-      "dateRange": "Sep. 23, 1956 - Dec. 07, 2026",
-      "link": "https://www.stubbsconner.com/obituaries/jeffery-richards-2"
+      "name": "Jeffery Richards",
+      "dateRange": "Waynesville, Ohio · notice posted Dec 11, 2026 (Dayton Daily News)",
+      "postedISO": "2026-12-11T06:32:58.000Z",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ2FnSS16eWExa0Q2MGxEdGYwTlhoSzlCNGpPSUlmSnZXMHpjNS0yMWtqZ0s3LV9zQjJnV0ppTGFkYjhXUU5KUVgxdmFBdEdLNTdvMVA5S21WSHdZa0Q3NTRyakRCcGpxY05OOVotWC1NQVFlSy1kbzRtQXRPYmFWaUtlRkpyTF9LTzJzLWtIUQ?oc=5"
     }
   ]
 }

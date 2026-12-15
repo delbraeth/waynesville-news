@@ -1,7 +1,15 @@
 {
   "_note": "State-route work within 8 miles of Waynesville (ODOT OHGO; Restricted/Closed only, ODOT's own descriptions) plus Warren County Engineer closure releases starting within 21 days back / 14 ahead (countywide; title, start date, and the end date the release states; ended closures dropped).",
-  "updated": "2026-12-14T11:07:48.815Z",
-  "items": [],
+  "updated": "2026-12-15T11:08:03.364Z",
+  "items": [
+    {
+      "source": "engineer",
+      "title": "Red Lion-Five Points Rd Closure to be extended",
+      "startISO": "2026-12-11",
+      "link": "https://engineer.warrencountyohio.gov/doc/Information/NewsReleases/2026/20261211_Red_Lion-Five_Points_Rd_Closure_to_be_extended.pdf",
+      "endISO": "2026-12-18"
+    }
+  ],
   "sources": {
     "ohgo": "api.ohgo.com (keyless)",
     "engineer": "https://engineer.warrencountyohio.gov/Information/NewsReleases/Index"

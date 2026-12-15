@@ -1,7 +1,14 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-14T11:06:16.812Z",
+  "updated": "2026-12-15T11:06:15.507Z",
   "items": [
+    {
+      "title": "🎉Big congratulations to our SRO Shannon Mermann for being recognized as the Officer of the Year by the Waynesville…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid025dn9hdD9wXT2ovo41KVRLMGw8zyJg8X1tggTV1bw53d6vANZHhKKUuA2n3nn9cofl",
+      "date": "Mon, 14 Dec 2026 16:34:01 GMT",
+      "dateLabel": "Mon, Dec 14",
+      "excerpt": "Police Department this past weekend!"
+    },
     {
       "title": "This month’s regular meeting of the Wayne Local Schools Board of Education is on Monday, December 14, at 6:00 p.m. in…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0CgLNonw6Zg1GTxzbxyShtWBkchXkjz8a3LMqGDEpi5BXc5mBHwx9WqUKmTbaE1WYl",
@@ -50,13 +57,6 @@
       "date": "Thu, 10 Dec 2026 18:00:02 GMT",
       "dateLabel": "Thu, Dec 10",
       "excerpt": "tonight's show, and they brought the house down! From singing and dancing to gymnastics, comedy skits, and more, these talented performers won over a tough audience: their classmates. The practice, courage, creativity, and talent all came together, and THEY ARE READY for tonight's inaugural…"
-    },
-    {
-      "title": "We're grateful for generous school partners! Thanks to Crossview Church, Morningstar Baptist Church, and Waynesville…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0kdxRQjVSRMZnX3swuvfooAciJdx3dmUop251UKEm3MtWG9qTTo2eoQfrXURQoc9Hl",
-      "date": "Thu, 10 Dec 2026 16:45:44 GMT",
-      "dateLabel": "Thu, Dec 10",
-      "excerpt": "Community Church, our staff connected over delicious donuts and hot coffee on Tuesday morning. It was the perfect way to start a school day and kick off the holiday season together!🧡🤍🖤 #Relationships #Community #WeAreWayneLocal"
     }
   ]
 }
