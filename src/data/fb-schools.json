@@ -1,7 +1,14 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-15T11:06:15.507Z",
+  "updated": "2026-12-16T11:06:24.594Z",
   "items": [
+    {
+      "title": "Happy National Athletic Directors Day to our AD, Jamie Manley, and Assistant AD, Brandon Philpot. They keep Waynesville…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02B3eekZbdkjPZTu73rjQjzDyhQQqJtoNnuXDrjMBL3gJ6PW4zGqpmyDaqkB5YE68Rl",
+      "date": "Tue, 15 Dec 2026 18:09:50 GMT",
+      "dateLabel": "Tue, Dec 15",
+      "excerpt": "Athletics running strong. From coordinating schedules and managing athletic events to supporting our student-athletes and coaches, they do a lot of behind-the-scenes work to make it all happen. While many see the wins and losses, what matters most are the opportunities ADs and coaches create for…"
+    },
     {
       "title": "🎉Big congratulations to our SRO Shannon Mermann for being recognized as the Officer of the Year by the Waynesville…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid025dn9hdD9wXT2ovo41KVRLMGw8zyJg8X1tggTV1bw53d6vANZHhKKUuA2n3nn9cofl",
@@ -50,13 +57,6 @@
       "date": "Thu, 10 Dec 2026 19:30:02 GMT",
       "dateLabel": "Thu, Dec 10",
       "excerpt": "in the PAC! We can’t wait to see you do your thing. Have a blast up there! We’re all cheering for you!🧡 Sophia W. Curtis W. Emmi D. Marley R. Phoenix R. River R Harper S. Kaisley B. Aavya H. Bihan G. Everleigh M. Rebecca H. Audessa H. Sygri H. Scarlett W. Charlotte L. Jillian B Emma C. Erin C.…"
-    },
-    {
-      "title": "⭐Spartans Got Talent – and LOTS of it! Our Waynesville Elementary performers gave their student body a sneak peek of…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0vj6zUdMtdPFnE2Qxj5RBMtej3k8uVhuomRyc8dkL6mPNQxdAfBpR11dhfVuVoBdnl",
-      "date": "Thu, 10 Dec 2026 18:00:02 GMT",
-      "dateLabel": "Thu, Dec 10",
-      "excerpt": "tonight's show, and they brought the house down! From singing and dancing to gymnastics, comedy skits, and more, these talented performers won over a tough audience: their classmates. The practice, courage, creativity, and talent all came together, and THEY ARE READY for tonight's inaugural…"
     }
   ]
 }
