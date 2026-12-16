@@ -1,5 +1,5 @@
 {
-  "_note": "Real venues and sources, verified against each listed source on 2026-12-15: Lebanon Area Chamber of Commerce (carriage parade page), City of Lebanon events calendar, news posts and City Council page, Lebanon Public Library event pages, Harmon Museum / Warren County Historical Society pages and events calendar, LM&M Railroad event pages and booking calendar, and the Turtlecreek Township Board of Trustees page and calendar. Recurring meetings (City Council on the 2nd and 4th Tuesdays, Turtlecreek trustees on the 2nd Monday and last Tuesday) are listed per date through February. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Lebanon area vs. regional: an event counts as Lebanon-area when its venue names Lebanon or Turtlecreek (one word) or ZIP 45036 (see src/lib/events.js and the town's localPlaces); always put the town in the venue. South Lebanon is a separate village: set \"local\": false on its events, since its name contains \"Lebanon\". Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online program from a Lebanon organization). For sign-ups, use \"registrationUrl\" plus \"signup\": {\"required\": true} (optional \"opens\": \"YYYY-MM-DD\"). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
+  "_note": "Real venues and sources, verified against each listed source on 2026-12-16: Lebanon Area Chamber of Commerce (carriage parade page), City of Lebanon events calendar, news posts and City Council page, Lebanon Public Library event pages, Harmon Museum / Warren County Historical Society pages and events calendar, LM&M Railroad event pages and booking calendar, and the Turtlecreek Township Board of Trustees page and calendar. Recurring meetings (City Council on the 2nd and 4th Tuesdays, Turtlecreek trustees on the 2nd Monday and last Tuesday) are listed per date through February. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Lebanon area vs. regional: an event counts as Lebanon-area when its venue names Lebanon or Turtlecreek (one word) or ZIP 45036 (see src/lib/events.js and the town's localPlaces); always put the town in the venue. South Lebanon is a separate village: set \"local\": false on its events, since its name contains \"Lebanon\". Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online program from a Lebanon organization). For sign-ups, use \"registrationUrl\" plus \"signup\": {\"required\": true} (optional \"opens\": \"YYYY-MM-DD\"). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
   "items": [
     {
       "title": "Holiday Exhibits at the Harmon Museum",
@@ -600,6 +600,19 @@
       "source": "https://www.ltcplays.com/2027-preview.html",
       "cost": "$22 a person; season tickets $80",
       "note": "Lebanon Theatre Company stages Peter Pan Goes Wrong. Performances are typically Fridays and Saturdays at 7:30 p.m. and Sundays at 2 p.m.; check the theater’s ticket page for the exact schedule. The company notes its season is subject to change."
+    },
+    {
+      "title": "Last Minute – Late Night Shopping in Downtown Lebanon",
+      "dateISO": "2026-12-19T10:00:00-05:00",
+      "endISO": "2026-12-19T20:00:00-05:00",
+      "dateLabel": "Sat, Dec 19 · 10 AM–8 PM",
+      "venue": "Downtown Lebanon",
+      "category": "Community",
+      "source": "https://www.facebook.com/lebanonchamber/posts/pfbid03J9BANNLBDpopZmTUbQpj2MK2dPrsfBs2xzHohcDtjjNqhqCZe6GXry5qok69NPxl",
+      "note": "The Lebanon Area Chamber of Commerce’s final shopping event of the year: finish your holiday shopping and support downtown Lebanon’s local businesses, open late until 8 p.m.",
+      "tags": [
+        "holiday"
+      ]
     }
   ]
 }

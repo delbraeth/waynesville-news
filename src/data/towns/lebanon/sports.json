@@ -1,18 +1,7 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-15T11:14:12.863Z",
+  "updated": "2026-12-16T11:31:28.850Z",
   "results": [
-    {
-      "dateISO": "2026-12-08T19:30:00",
-      "sport": "Boys Basketball",
-      "level": "Varsity",
-      "opponent": "Beavercreek",
-      "wayneScore": 53,
-      "opponentScore": 66,
-      "result": "L",
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/game/beavercreek-vs-lebanon/12-8-2026/?c=d76c109e-f549-4dfe-bbb8-bfeed2277b5a"
-    },
     {
       "dateISO": "2026-12-11T19:30:00",
       "sport": "Boys Basketball",
@@ -26,28 +15,6 @@
     }
   ],
   "upcoming": [
-    {
-      "dateISO": "2026-12-15T17:45:00",
-      "sport": "Boys Basketball",
-      "level": "JV",
-      "opponent": "Winton Woods",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-winton-woods-cincinnati/jv/12-15-2026/?c=9fdeaac3-0d70-41df-b48d-5c8fcc146d0c"
-    },
-    {
-      "dateISO": "2026-12-15T19:30:00",
-      "sport": "Boys Basketball",
-      "level": "Varsity",
-      "opponent": "Winton Woods",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-winton-woods-cincinnati/12-15-2026/?c=572e8f70-5c14-4f42-93b8-3e59e8c3a2ae"
-    },
     {
       "dateISO": "2026-12-17T17:00:00",
       "sport": "Girls Basketball",
@@ -93,6 +60,17 @@
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-milford/12-18-2026/?c=7dd320cd-91e2-4716-9d34-aba6473909a4"
     },
     {
+      "dateISO": "2026-12-18T19:30:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Milford",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-milford/12-18-2026/?c=235551a0-4d5a-45ca-88ce-659ede4289a5"
+    },
+    {
       "dateISO": "2026-12-21T18:00:00",
       "sport": "Boys Basketball",
       "level": "JV",
@@ -102,6 +80,28 @@
       "result": null,
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-west-clermont-cincinnati/jv/12-21-2026/?c=73756dd5-2038-4df0-9794-d170e1b4dd54"
+    },
+    {
+      "dateISO": "2026-12-22T17:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "West Clermont",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-west-clermont-cincinnati/12-22-2026/?c=80a75f69-2390-4bd2-926b-ed0057f1e9c5"
+    },
+    {
+      "dateISO": "2026-12-22T19:30:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "West Clermont",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-west-clermont-cincinnati/12-22-2026/?c=a16e183a-2b33-42ef-9aff-c94e98704f2a"
     }
   ]
 }
