@@ -1,5 +1,5 @@
 {
-  "_note": "Real venues and sources, verified against each listed source on 2026-12-16; Warren County tourism calendar re-checked 2026-12-16 (daily automated refresh). Wayne Local school dates per The Spartan (September, October and November 2026) and the district Community Events & Activities newsletter (October 2026) and Board Meeting Recap (October and November 2026). Waynesville Elementary book fair, PTO meeting and Holiday Shop dates per the school’s upcoming-events graphic (November 2026). Mary L. Cook Public Library programs per the library's monthly newsletter (November 2026). Recurring items (rodeo, commissioners, ghost walk, Lions Club meetings on the 2nd and 4th Tuesdays) show the next occurrence. Warren County siren tests (first Wednesday of every month, noon, per the county Communications Center) are listed per date through June; keep adding the next months. Warren County Park District events page SUSPENDED as a source per Cap'n (2026-10-03): it sits behind a Cloudflare bot challenge (403 since 2026-09-24). Do not fetch it or report it as failing; its items from the 2026-12-06 check are kept until they expire. Resume only when Cap'n provides a working source. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Waynesville area vs. regional: an event counts as Waynesville-area when its venue names Waynesville, Corwin, Harveysburg, Oregonia, Ridgeville, Lytle, Mount Holly, Crosswick, Caesar Creek or ZIP 45068/45054/45065 (see src/lib/events.js); always put the town in the venue. Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online survey about Waynesville, or an out-of-town group serving Waynesville families). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
+  "_note": "Real venues and sources, verified against each listed source on 2026-12-17; Warren County tourism calendar re-checked 2026-12-17 (daily automated refresh). Wayne Local school dates per The Spartan (September, October and November 2026) and the district Community Events & Activities newsletter (October 2026) and Board Meeting Recap (October and November 2026). Waynesville Elementary book fair, PTO meeting and Holiday Shop dates per the school’s upcoming-events graphic (November 2026). Mary L. Cook Public Library programs per the library's monthly newsletter (November 2026). Recurring items (rodeo, commissioners, ghost walk, Lions Club meetings on the 2nd and 4th Tuesdays) show the next occurrence. Warren County siren tests (first Wednesday of every month, noon, per the county Communications Center) are listed per date through June; keep adding the next months. Warren County Park District events page SUSPENDED as a source per Cap'n (2026-10-03): it sits behind a Cloudflare bot challenge (403 since 2026-09-24). Do not fetch it or report it as failing; its items from the 2026-12-06 check are kept until they expire. Resume only when Cap'n provides a working source. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Waynesville area vs. regional: an event counts as Waynesville-area when its venue names Waynesville, Corwin, Harveysburg, Oregonia, Ridgeville, Lytle, Mount Holly, Crosswick, Caesar Creek or ZIP 45068/45054/45065 (see src/lib/events.js); always put the town in the venue. Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online survey about Waynesville, or an out-of-town group serving Waynesville families). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
   "items": [
     {
       "title": "Little Miami Scenic Trail",
@@ -56,33 +56,6 @@
       "category": "Family",
       "source": "https://www.mlcook.lib.oh.us/",
       "note": "Drop letters to Santa in the library's special mailbox. Letters mailed by Dec 15 get a reply from Santa's elves, who try to answer before Dec 25.",
-      "tags": [
-        "holiday"
-      ]
-    },
-    {
-      "title": "Waynesville Christmas Rewind",
-      "dateISO": "2026-12-12T16:00:00-05:00",
-      "endISO": "2026-12-12T21:00:00-05:00",
-      "dateLabel": "Sat, Dec 12 · 4:00–9:00 PM",
-      "venue": "Downtown Waynesville",
-      "category": "Festival",
-      "source": "https://www.facebook.com/events/1659555119293827",
-      "note": "A nostalgic Christmas evening downtown: shop local for last-minute gifts, hot cocoa, Christmas music and classic-Christmas-movie fun. Free, no tickets needed.",
-      "tags": [
-        "holiday"
-      ]
-    },
-    {
-      "title": "Christmas Open House at the Museum at the Friends Home",
-      "dateISO": "2026-12-12T16:00:00-05:00",
-      "endISO": "2026-12-12T21:00:00-05:00",
-      "dateLabel": "Sat, Dec 12 · 4:00–9:00 PM",
-      "venue": "Museum at the Friends Home, 115 S. Fourth St., Waynesville",
-      "category": "Family",
-      "source": "https://www.facebook.com/100057282805188",
-      "note": "An evening exploring three floors of Waynesville-area history, with every room open, Christmas decorations and Christmas music throughout. Mrs. Claus visits from 4 to 7 PM, with light refreshments, cookies, hot chocolate and hot apple cider. Free admission; donations appreciated, and membership forms will be available.",
-      "cost": "Free (donations appreciated)",
       "tags": [
         "holiday"
       ]
@@ -204,18 +177,6 @@
       "category": "Schools",
       "source": "https://www.wayne-local.com/",
       "note": "Per The Spartan (November 2026): no school for students; teachers have a professional day."
-    },
-    {
-      "title": "Christmas in the Village Horse Parade (South Lebanon)",
-      "dateISO": "2026-12-12T16:00:00-05:00",
-      "dateLabel": "Sat, Dec 12 · 4:00 PM",
-      "venue": "Rogers Park, South Lebanon",
-      "category": "Festival",
-      "source": "/images/events/2026-12-12-south-lebanon-horse-parade-route.webp",
-      "note": "The 8th annual holiday horse parade through South Lebanon: wagons, single riders, carts, lead-line horses and walkers. Lineup and staging at Rogers Park at 3:30 PM; the parade starts at 4:00 PM and loops Hobart Avenue, Main, Pike and High streets, Forest Avenue, Mary Ellen Street and East Broadway Street back to the park. Free hot chocolate and cookie stands at Mt. Zion Baptist Church and at Heritage Park (hosted by LCNB's South Lebanon team). Weather permitting; if weather is bad it moves to Saturday, Dec. 19. All participants, walkers included, must register in advance with the organizers. Not affiliated with the Lebanon Carriage Parade. Tap Details for the route map.",
-      "tags": [
-        "holiday"
-      ]
     },
     {
       "title": "Night of Poe",

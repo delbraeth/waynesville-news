@@ -1,18 +1,26 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-16T11:06:59.456Z",
+  "updated": "2026-12-17T11:07:12.570Z",
   "items": [
+    {
+      "title": "Warren County man found guilty of sex crimes involving neighborhood children",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVI1c2VDUUFqTllLYTMweGtTaFcxTUtaejh0dzloU1VrRDl3bXR1Q0hMNjkyV2NxSWJaNW1VNHE2YVBhdGphcE5XUVZrdDQ3Q2Z3dHhkY1JYdS1sa2VnLVdkemlIWmxEZFRMLWRrY2ozT2I3SDk3ZHNkU0R5SW50ejBKSHlqOXVOQklaaGhfdVA2TERTU0dlNWZxSzk5T3poakE?oc=5",
+      "source": "WLWT",
+      "date": "Wed, 16 Dec 2026 22:17:00 GMT"
+    },
     {
       "title": "Fall Getaway to Warren County, OH",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Zakk5Z0FPUmVvTmI5djN1bXlpbEFpTTAtYl9VM0d0cy16WFpkWHNYNFZaZEpfN0NSMzkxWlcwTElrZ0VqaW1jNE8xRnBkeEtPZHdXU01PQUgtUFBzYncxeGVISDJsYkZKcWxXYjc0UEY1Zw?oc=5",
       "source": "Louisville Family Fun",
-      "date": "Mon, 14 Dec 2026 00:19:46 GMT"
+      "date": "Mon, 14 Dec 2026 00:19:46 GMT",
+      "sourceUrl": "https://louisvillefamilyfun.net/fall-getaway-to-warren-county-o/",
+      "excerpt": "I was hosted for part of the trip for purpose [...]"
     },
     {
-      "title": "Laura Cook Obituary (2026) - Wilmington, OH - Dayton Daily News",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTR1N1hCQksxTW9udF9PT2l2cW0zRERrYnoybU9sSmd5cENDcDgtUFpUMzhra2VoNWdHMUhLTG9ScTR1WlN0b3pzTl9zVkFWX2RUbGtpQWpPXzVHeEYxMXZjMW9vbWhDRHlydW01SnZadzA2VFZFczhtcFlaSkp5VjdSLV9SVms?oc=5",
+      "title": "Jeffery E. Richards Obituary (2026) - Waynesville, OH - Stubbs-Conner Funeral Home & Cremation Services",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjUyZlFlbDlURXl5ZzByYUlWcEpSakdJTENPc09mUDhGS0swandXX1N3SEZKVUw2Um1jRjk3RXFoR2dPelEyRWQxUXQyZFdraUNRNmU1cXg1Zk9sWmNuV0ZaalBLVEQwWVNnQld2bHVMb0gwbVUydmR5OFNBUzhRTUQ0RTBndw?oc=5",
       "source": "Legacy | Obituary",
-      "date": "Wed, 16 Dec 2026 07:17:57 GMT"
+      "date": "Sat, 12 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "Landsman Calls on Israel’s New Government to End Settler Violence, Rebuild Gaza and Pursue Peace",
@@ -21,10 +29,16 @@
       "date": "Mon, 14 Dec 2026 02:36:53 GMT"
     },
     {
-      "title": "Boys testify in trial of Warren County man accused of grooming, molesting children",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOU9lTmFIMlM1anQydUlDcTNDd0FDWXRVZG9Qc0ZpcVpDSGNrbHZWVGJDNGFaVE5aTWJZT1VrU3hVVGV5aUE2ak1KMVVxUk5ralV3eFk3eS1MbHcwS3JsY0pRTkFJYWlvcDJTTV9DVldYRkZSekJVbUdfc0lXUkVxejVTUVdKMzV0NmkzcnlWYzNXbGkt?oc=5",
+      "title": "It’s no longer nap time during winter months for Warren County’s tourism industry",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVVkQ3ZLVUh5bDRQR1BJbHpMbWxzbjdLMy1vU3BScGcwSUluMTloN0cxVkN2VGhzNGh0UGMzeWozbjVnTm1SQ0JVd3lRam1yQjBqWkpkZmJqc1RpMElxY3dZOEdMckZyUC1rM203VmMxTjl6MEVKTjAzOGY1ODN5ZEVXcF9oVjJXbGh4bEtNdDVzM1ps?oc=5",
+      "source": "Dayton Daily News",
+      "date": "Mon, 14 Dec 2026 02:27:07 GMT"
+    },
+    {
+      "title": "Man charged after tactical units called to serve warrant at Warren County home",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaEtpa2VwV1FURWNZQnFCc2Zlbl9PdWNaWkhFUEk4LU5ucmlpdjV1RWdkUnZXT1E5QkFaTkRMSHYwaFh4OUlKa2xuRndqa3QzMGU1MHdUaFlqS2Z1cU5DODZfYk5za1ZPckhGSEI4dFF5VlFETlM1dmI2ZEttQVlXbi1KNHdXNlBoZ05zbzZ6RHBEZ3hXNjNBX2FuT2ZwRHg2Yjhn?oc=5",
       "source": "WLWT",
-      "date": "Mon, 14 Dec 2026 22:38:00 GMT"
+      "date": "Wed, 16 Dec 2026 13:14:43 GMT"
     },
     {
       "title": "Christmas Rewind brings music, shopping and cocoa to downtown Waynesville Saturday",
@@ -33,22 +47,10 @@
       "date": "Fri, 11 Dec 2026 21:05:10 GMT"
     },
     {
-      "title": "Traveling between I-75 and I-71 in Warren County could get easier",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdjYydFV6dEUxaXZzTFRjX05Nc0NXd25uQkVWOV9DSEpvUnZVOGRYTnIwOS0zNHlGOVZ0cFhHMjZmcms5WGp1bV9Hb0VYU0YzbE9sdzR5TVl0T2pHYUFkQ1lOSU8zb2kxOUsxNHc2ZmtvRHdnMG9oTk1yQnFVdHhsX215TVVMODFaN0tXVjBQZVBLd9IBpgFBVV95cUxQUjFOd1R4bHBiTzdrWlRWQzdKbVdtQ1E1cmh3cGhDaUdSVlAyOVY4WEpsZmpqM052eTBIMkU1WDVkWE13c1RlVjM4WUlmSGZqVW9RaERacnI1Ukh1MUNCR2hwVG1DSHMyc3FMTldCaVRDYVJPTkZXWjlrVmtRcGh4ZFllLUotemdYWnhCVW8zMlNxMHFZYmFmRVByem1yNnpIdnJKc1Rn?oc=5",
-      "source": "FOX19 | Cincinnati",
-      "date": "Wed, 09 Dec 2026 19:20:00 GMT"
-    },
-    {
-      "title": "As heating costs rise, help is available for Warren County residents",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNREU0RGQySlBtUEdlSDIxeWtOelRaSnhJTXcxdzhVNU5kYURUSHZQTHVUdjN1ekZXaktQMi1MT19BTDJSVjlDeWUzNTNZN3lRZVhYSVl4YlU5TW9IbDdBbG94TUp5Y1dJMWRId1VUUHdJZnBZOFhrRnBVNzI1Tl9UUTJMYXp4NFBjclE2YngxdEMzMEV5Z0YtcFk2YTItSF9sWHBUbkRmSQ?oc=5",
-      "source": "WCPO 9 News",
-      "date": "Thu, 10 Dec 2026 03:45:28 GMT"
-    },
-    {
-      "title": "Laura Cook Obituary (2026) - Wilmington, OH - Greene County Dailies",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOd01vSzczT3J4UlBCdnpNLUFqNTg1T2F0YU5aVmUtVzloR3RuUjAtenhHeUR0UmRUNUh4REdqUlVpRGpXeVdzMGxIYU81QW00eE84dHJ2MlFOTklmcEpXRDFhUVR0NzhLTDFySHpZUldSdUMyaDVUWjJFcHFJVnZYSzlEZGNjeGVfb21neTh5Y1hnelk?oc=5",
+      "title": "Laura Cook Obituary (2026) - Wilmington, OH - Dayton Daily News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTR1N1hCQksxTW9udF9PT2l2cW0zRERrYnoybU9sSmd5cENDcDgtUFpUMzhra2VoNWdHMUhLTG9ScTR1WlN0b3pzTl9zVkFWX2RUbGtpQWpPXzVHeEYxMXZjMW9vbWhDRHlydW01SnZadzA2VFZFczhtcFlaSkp5VjdSLV9SVms?oc=5",
       "source": "Legacy | Obituary",
-      "date": "Tue, 15 Dec 2026 16:31:01 GMT"
+      "date": "Wed, 16 Dec 2026 07:17:57 GMT"
     }
   ]
 }

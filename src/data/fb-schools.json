@@ -1,7 +1,21 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-16T11:06:24.594Z",
+  "updated": "2026-12-17T11:06:16.953Z",
   "items": [
+    {
+      "title": "🎉We've been working on something and are excited to share it. Our new district website went LIVE today! The old WLS…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02Lde23abMvU99isg57YqeaqYVtTRHL3H4GgBDYP9YyQcpiZTx8zMXhb7st8wzJRm6l",
+      "date": "Wed, 16 Dec 2026 23:47:18 GMT",
+      "dateLabel": "Wed, Dec 16",
+      "excerpt": "website address will soon automatically redirect visitors to our new website. We wanted to give Wayne Local Schools a fresh digital face, but more importantly, make it easier for our families and community to find what they need. We hope you’ll find - 🏫Simpler access to important school…"
+    },
+    {
+      "title": "A little creativity, a friendly competition, and a powerful message: You Belong. Our WMS students transformed their…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0kN88wzXpgfCuvuzRZ9A4bjQHgiX445qcXvK3qZ3tPk8pbAhCMjvcEAaZKqiyxvQUl",
+      "date": "Wed, 16 Dec 2026 21:18:26 GMT",
+      "dateLabel": "Wed, Dec 16",
+      "excerpt": "classroom doors into festive, colorful reminders of what it means to create a culture of kindness, acceptance, and belonging. What a great idea, middle schoolers! Every Spartan matters. Every Spartan belongs.🧡"
+    },
     {
       "title": "Happy National Athletic Directors Day to our AD, Jamie Manley, and Assistant AD, Brandon Philpot. They keep Waynesville…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02B3eekZbdkjPZTu73rjQjzDyhQQqJtoNnuXDrjMBL3gJ6PW4zGqpmyDaqkB5YE68Rl",
@@ -43,20 +57,6 @@
       "date": "Fri, 11 Dec 2026 22:11:30 GMT",
       "dateLabel": "Fri, Dec 11",
       "excerpt": "establishes policy and approves budgets and many financial actions. ✅Administrators and staff identify needs and manage programs. ✅The Treasurer and her team oversee the financial process, monitor resources, pay bills, process payroll, invest funds, maintain records, and provide financial…"
-    },
-    {
-      "title": "Relevance ➕ Community = Real-World Opportunities! Ten WHS students showcased their internship experiences at yesterday's…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0oMSLrDTYyM5QztK67X6SrfRdqQTGdNobWqq1tVJkEmA7Z9BbZf8WXfJfu4pYGWqcl",
-      "date": "Fri, 11 Dec 2026 20:28:01 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "Warren County Career Pathway Expo, presenting to families, business leaders, educators, and community stakeholders. They joined students from Warren County Career Center, Lebanon HS, Kings HS, Little Miami HS, and the Greater Ohio Virtual School. This is what Relevance (one of our 3 Rs) and…"
-    },
-    {
-      "title": "Sending a BIG shout-out to our elementary students performing in tonight’s first-ever Spartans Got Talent Show at 6 p.m…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid034hiYZuX3mWpmRmGm5Lj6Fmqad7zArLGRKpEzfuoycGhgTS3NnGhuiLzmtgfy3DJsl",
-      "date": "Thu, 10 Dec 2026 19:30:02 GMT",
-      "dateLabel": "Thu, Dec 10",
-      "excerpt": "in the PAC! We can’t wait to see you do your thing. Have a blast up there! We’re all cheering for you!🧡 Sophia W. Curtis W. Emmi D. Marley R. Phoenix R. River R Harper S. Kaisley B. Aavya H. Bihan G. Everleigh M. Rebecca H. Audessa H. Sygri H. Scarlett W. Charlotte L. Jillian B Emma C. Erin C.…"
     }
   ]
 }

@@ -1,18 +1,7 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-16T11:07:08.944Z",
+  "updated": "2026-12-17T11:07:40.362Z",
   "results": [
-    {
-      "dateISO": "2026-12-09T19:15:00",
-      "sport": "Girls Basketball",
-      "level": "Varsity",
-      "opponent": "Eaton",
-      "wayneScore": 38,
-      "opponentScore": 66,
-      "result": "L",
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/eaton-vs-waynesville/12-9-2026/?c=902470a5-9b51-4290-a285-030715562d64"
-    },
     {
       "dateISO": "2026-12-11T19:15:00",
       "sport": "Boys Basketball",
