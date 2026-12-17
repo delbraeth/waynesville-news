@@ -343,6 +343,17 @@
         "opens": "2026-12-30",
         "cost": "$10 deposit"
       }
+    },
+    {
+      "title": "Warren County Fair",
+      "dateISO": "2027-07-19T08:00:00-04:00",
+      "endISO": "2027-07-24T23:00:00-04:00",
+      "dateLabel": "Mon, July 19 – Sat, July 24, 2027",
+      "venue": "Warren County Fairgrounds, 665 N. Broadway St., Lebanon",
+      "category": "Festival",
+      "source": "https://www.warrencountyfairohio.org/fair",
+      "note": "The annual Warren County Fair, from Opening Day Monday through Championship Saturday. Tuesday, July 20, is Military Day, free with proper ID. Ages 2 and under get in free; daily admission prices, the ride schedule and the full schedule of events are still to come, so check the fair website closer to the date.",
+      "local": false
     }
   ]
 }
