@@ -1,7 +1,14 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-16T11:31:04.496Z",
+  "updated": "2026-12-17T11:36:34.590Z",
   "items": [
+    {
+      "title": "Preparation is key to keeping your water pipes safe in freezing temperatures. Help prevent frozen pipes by following…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0Z5jicqoMjdq34KkdaUiiJHr3Z8wLCqKBmXDChNhXTvtxiJtYrBSxRQPNEcJc6Zr8l",
+      "date": "Wed, 16 Dec 2026 18:15:26 GMT",
+      "dateLabel": "Wed, Dec 16",
+      "excerpt": "these simple steps. … #LebanonOhio #LebanonOH"
+    },
     {
       "title": "Road Closure: McClure Road Railroad Crossing Starting December 15, 2026 The McClure Road Railroad Crossing will be…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid0zwdMkaQnSnNh4Rvveazx6KmxmJYHAZVMUt98MEGToXTir1zP4WJSnfuvDFNxvP7ml",
@@ -50,13 +57,6 @@
       "date": "Thu, 10 Dec 2026 14:01:06 GMT",
       "dateLabel": "Thu, Dec 10",
       "excerpt": "#LebanonOhio #LebanonOH"
-    },
-    {
-      "title": "Lace up your running shoes and join us for a jolly good time at the 2026 Twinkle Trot! Embrace the holiday spirit as we…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0ULXKbmUHrBsAUs3Yu56XLy7aQ4sQ9VraGjn9ZRGLBbvTAjgeCkxhxwyrS7T6NB5Sl",
-      "date": "Wed, 09 Dec 2026 17:55:16 GMT",
-      "dateLabel": "Wed, Dec 9",
-      "excerpt": "dash through twinkling lights on this festive 3-mile run/walk. NEW THIS YEAR! Commemorative Twinkle Trot ornaments will be available for purchase before the run/walk. Limited quantity available. Ornaments are $10 each, cash only. Proceeds benefit Lebanon Parks. 📅 December 10, 2026 ⏰ 6:30 pm 📍…"
     }
   ]
 }
