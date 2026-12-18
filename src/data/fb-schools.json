@@ -1,7 +1,21 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-17T11:06:16.953Z",
+  "updated": "2026-12-18T11:06:10.832Z",
   "items": [
+    {
+      "title": "There’s only one day left to get your spirit wear orders in to guarantee they’ll be ready for Christmas! Everyone wants…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02eAGz1T4TxPZnJpgHZiYCJfWRfcbukLw45UHhB7KDzDVHsXX4RpRuJDMaeVppuPQFl",
+      "date": "Fri, 18 Dec 2026 00:55:47 GMT",
+      "dateLabel": "Thu, Dec 17",
+      "excerpt": "a little spartan spirit under the tree, order by 5:00 tomorrow to check that off your list 🖤🧡"
+    },
+    {
+      "title": "🎉Congratulations, Spartans! #SPARTANPRIDECONGRATULATIONS to our COMP CHEER SQUAD, this weeks Altafiber ATHLETES OF THE...",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0Vk7ELkJ3aQ9DYXRiCB7ew1sQGaPkEQ7NAFFpmuZ5uutBNKp7xHe6oSmr7p4QGwiAl",
+      "date": "Thu, 17 Dec 2026 15:01:42 GMT",
+      "dateLabel": "Thu, Dec 17",
+      "excerpt": "🎉Congratulations, Spartans! #SPARTANPRIDE CONGRATULATIONS to our COMP CHEER SQUAD, this weeks Altafiber ATHLETES OF THE WEEK! #SPARTANPRIDE #AltafiberAthlete"
+    },
     {
       "title": "🎉We've been working on something and are excited to share it. Our new district website went LIVE today! The old WLS…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02Lde23abMvU99isg57YqeaqYVtTRHL3H4GgBDYP9YyQcpiZTx8zMXhb7st8wzJRm6l",
@@ -43,20 +57,6 @@
       "date": "Sun, 13 Dec 2026 17:55:05 GMT",
       "dateLabel": "Sun, Dec 13",
       "excerpt": "silliness. As for stealing Christmas? Not a chance with this crew!"
-    },
-    {
-      "title": "#SPARTANPRIDE right here!🏀🎄 SPARTAN PRIDE IS ABOUT MORE THAN BASKETBALL! 🎄🏀 This Christmas season, our Waynesville B...",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02DFXrqiCDgDZAq14TeYxtk9c216TyZSAeiY45aHrue8aEwF4uKqhQKQK9SaaE1e8Al",
-      "date": "Sat, 12 Dec 2026 18:16:40 GMT",
-      "dateLabel": "Sat, Dec 12",
-      "excerpt": "#SPARTANPRIDE right here! 🏀🎄 SPARTAN PRIDE IS ABOUT MORE THAN BASKETBALL! 🎄🏀 This Christmas season, our Waynesville Boys Basketball team adopted three children from our community and spent time shopping to help make sure they have a Christmas to remember! 🎁 While we love watching these…"
-    },
-    {
-      "title": "WLS Fiscal Focus: Who Decides How School Money Is Spent? 👥School finance is a team effort. ✅The Board of Education…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02EApvDNs8t2D5TUTY8RWQKdcsXjJo9KoiwBJndZaGxmufskJ4YkSCAbGMn9XAdc3dl",
-      "date": "Fri, 11 Dec 2026 22:11:30 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "establishes policy and approves budgets and many financial actions. ✅Administrators and staff identify needs and manage programs. ✅The Treasurer and her team oversee the financial process, monitor resources, pay bills, process payroll, invest funds, maintain records, and provide financial…"
     }
   ]
 }

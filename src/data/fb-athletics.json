@@ -1,7 +1,21 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-17T11:06:17.288Z",
+  "updated": "2026-12-18T11:06:11.108Z",
   "items": [
+    {
+      "title": "#SPARTANPRIDEWaynesville was tested against Eaton, but the Spartans remain unbeaten. Next up: Oakwood. #SpartanPride",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02cELSdiTUNmZGusnuCvhhVQPp7dF62Z11S1hpJaMPLP8vQivNUTGgzT3dhhRr5uuhl",
+      "date": "Fri, 18 Dec 2026 01:49:16 GMT",
+      "dateLabel": "Thu, Dec 17",
+      "excerpt": "#SPARTANPRIDE Waynesville was tested against Eaton, but the Spartans remain unbeaten. Next up: Oakwood. #SpartanPride"
+    },
+    {
+      "title": "CONGRATULATIONS to our COMP CHEER SQUAD, this weeks Altafiber ATHLETES OF THE WEEK! #SPARTANPRIDE #AltafiberAthlete…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid034hq6sE2jFaknFjtT9oNMHE6ExbW6XXT3qUm7mTZBsPNjS9tjj4nJNetk1b4UAHRYl",
+      "date": "Thu, 17 Dec 2026 14:22:19 GMT",
+      "dateLabel": "Thu, Dec 17",
+      "excerpt": ""
+    },
     {
       "title": "*** Due to the Success of our Football Program clinic/performance dates have changed***…",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid031H4qHu8hwVFXm8pt5Hv9WG71rAhFkC7EwwCCKgizE2rFJsqKetWCmqSWtPc5zjEXl",
@@ -42,20 +56,6 @@
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0QvXYKGhJ57xguc5oAedhrn7D4RxqcuRmFjbmqsfPcjqEu69xB3927xWYU9AbN1vBl",
       "date": "Sat, 12 Dec 2026 12:53:51 GMT",
       "dateLabel": "Sat, Dec 12",
-      "excerpt": ""
-    },
-    {
-      "title": "IT’S GAME DAY, SPARTANS! See you tonight at Brookville! Come loud and proud! Let’s pack the gym 🏀 JVB 4:30... JVA 5:45...",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02chk8Ehn6gS4ifcJm5bRrzWGK5UKGgLE5eBoUTBP9pLE3KAVDhPEwUGPfyQ2AQjjDl",
-      "date": "Fri, 11 Dec 2026 16:22:40 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "IT’S GAME DAY, SPARTANS! See you tonight at Brookville! Come loud and proud! Let’s pack the gym 🏀 JVB 4:30 JVA 5:45 VARSITY 7:15 ￼📍Brookville HS"
-    },
-    {
-      "title": "CONGRATULATIONS to Griffin Armstrong, this weeks Altafiber ATHLETE OF THE WEEK! #SPARTANPRIDE #AltafiberAthlete…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0EBhdJzAPuDr7N4U4pbDscFBFZZZiSWR7mGyfyBKDDoYBGvCFDHsCruX2cnSGEXZal",
-      "date": "Thu, 10 Dec 2026 19:30:16 GMT",
-      "dateLabel": "Thu, Dec 10",
       "excerpt": ""
     }
   ]

@@ -1,28 +1,8 @@
 {
-  "_note": "Waynesville swimming & diving at invitational and championship meets listed on swimmeet.com: results from the past 7 days (team place and points as posted) and meets in the next 14 days with Waynesville entered. Dual meets are not covered.",
-  "updated": "2026-12-16T11:07:10.805Z",
-  "results": [
-    {
-      "meet": "Wayne Warrior Invitational",
-      "city": "Trotwood, OH",
-      "dateISO": "2026-12-10",
-      "endISO": "2026-12-10",
-      "link": "https://www.swimmeet.com/warrior-invite26/",
-      "places": [
-        {
-          "team": "Girls",
-          "place": 7,
-          "of": 20,
-          "score": "142.0"
-        },
-        {
-          "team": "Boys",
-          "place": 14,
-          "of": 20,
-          "score": "44.0"
-        }
-      ]
-    }
-  ],
-  "upcoming": []
+  "_note": "swimming source unreachable since 2026-12-16; cached data passed the 2-day staleness ceiling and was dropped rather than republished stale.",
+  "updated": "2026-12-18T11:07:44.591Z",
+  "results": [],
+  "upcoming": [],
+  "lastGoodUpdated": "2026-12-16T11:07:10.805Z",
+  "sourceDownSince": "2026-12-18T11:07:44.592Z"
 }

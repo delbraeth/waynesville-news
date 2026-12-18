@@ -1,19 +1,7 @@
 {
   "_note": "Mary L. Cook Public Library — upcoming programs from the library's WhoFi event calendar (https://marylcook-main-oh.whofi.com/calendar/full). \"items\": next 14 days, for the daily brief (dateISO is Eastern wall-clock marked Z). \"calendar\": next 45 days for the events calendar, real offsets, with sign-up details read from each program's page (scripts/lib/signup.mjs). Canceled events and closures excluded.",
-  "updated": "2026-12-17T11:07:45.690Z",
+  "updated": "2026-12-18T11:07:53.888Z",
   "items": [
-    {
-      "title": "Preschool Storytime",
-      "dateISO": "2026-12-17T10:30:00Z",
-      "dateLabel": "Thu · Dec 17, 10:30 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358169/"
-    },
-    {
-      "title": "Early Readers Kindergarten Book Club",
-      "dateISO": "2026-12-17T16:00:00Z",
-      "dateLabel": "Thu · Dec 17, 4:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358174/"
-    },
     {
       "title": "Pick-up Gingerbread Man Trap Take and Make",
       "dateISO": "2026-12-21T14:00:00Z",
@@ -49,30 +37,15 @@
       "dateISO": "2026-12-29T17:00:00Z",
       "dateLabel": "Tue · Dec 29, 5:00 PM",
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/357927/"
+    },
+    {
+      "title": "New Year's Day",
+      "dateISO": "2027-01-01T00:00:00Z",
+      "dateLabel": "Fri · Jan 1, 12:00 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/5216/"
     }
   ],
   "calendar": [
-    {
-      "title": "Preschool Storytime",
-      "dateISO": "2026-12-17T10:30:00-05:00",
-      "endISO": "2026-12-17T11:00:00-05:00",
-      "dateLabel": "Thu, Dec 17 · 10:30 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358169/",
-      "signup": {
-        "required": false
-      }
-    },
-    {
-      "title": "Early Readers Kindergarten Book Club",
-      "dateISO": "2026-12-17T16:00:00-05:00",
-      "endISO": "2026-12-17T16:45:00-05:00",
-      "dateLabel": "Thu, Dec 17 · 4:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358174/",
-      "signup": {
-        "required": true,
-        "opens": "2026-08-17"
-      }
-    },
     {
       "title": "Pick-up Gingerbread Man Trap Take and Make",
       "dateISO": "2026-12-21T14:00:00-05:00",
@@ -128,6 +101,16 @@
       }
     },
     {
+      "title": "Teen Tuesday (6th-12th Grade)",
+      "dateISO": "2027-01-05T15:00:00-05:00",
+      "endISO": "2027-01-05T16:00:00-05:00",
+      "dateLabel": "Tue, Jan 5 · 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366531/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
       "title": "Baby Bookworms",
       "dateISO": "2027-01-06T10:30:00-05:00",
       "endISO": "2027-01-06T11:00:00-05:00",
@@ -148,6 +131,20 @@
       }
     },
     {
+      "title": "Teen Anime and Manga Club",
+      "dateISO": "2027-01-07T15:00:00-05:00",
+      "endISO": "2027-01-07T16:00:00-05:00",
+      "dateLabel": "Thu, Jan 7 · 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366553/"
+    },
+    {
+      "title": "Interactive Movie Kit Pick-up (The Lego Movie)",
+      "dateISO": "2027-01-11T09:00:00-05:00",
+      "endISO": "2027-01-11T19:00:00-05:00",
+      "dateLabel": "Mon, Jan 11 · 9:00 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366523/"
+    },
+    {
       "title": "Art Class for Kids (Model Magic)",
       "dateISO": "2027-01-11T16:15:00-05:00",
       "endISO": "2027-01-11T17:00:00-05:00",
@@ -157,6 +154,54 @@
         "required": true,
         "opens": "2026-12-28"
       }
+    },
+    {
+      "title": "Toddler Time",
+      "dateISO": "2027-01-12T10:30:00-05:00",
+      "endISO": "2027-01-12T11:00:00-05:00",
+      "dateLabel": "Tue, Jan 12 · 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366511/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Teen Tuesday (6th-12th Grade)",
+      "dateISO": "2027-01-12T15:00:00-05:00",
+      "endISO": "2027-01-12T16:00:00-05:00",
+      "dateLabel": "Tue, Jan 12 · 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366532/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Chapters Book Club",
+      "dateISO": "2027-01-12T16:00:00-05:00",
+      "endISO": "2027-01-12T16:45:00-05:00",
+      "dateLabel": "Tue, Jan 12 · 4:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366520/",
+      "signup": {
+        "required": true,
+        "opens": "2026-08-17"
+      }
+    },
+    {
+      "title": "Baby Bookworms",
+      "dateISO": "2027-01-13T10:30:00-05:00",
+      "endISO": "2027-01-13T11:00:00-05:00",
+      "dateLabel": "Wed, Jan 13 · 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366514/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Dungeons and Dragons (Teen)",
+      "dateISO": "2027-01-13T15:00:00-05:00",
+      "endISO": "2027-01-13T16:00:00-05:00",
+      "dateLabel": "Wed, Jan 13 · 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366536/"
     },
     {
       "title": "Paint Party at the Library (Snowy Pine on Wooden Board)",
@@ -183,6 +228,79 @@
       }
     },
     {
+      "title": "Toddler Time",
+      "dateISO": "2027-01-19T10:30:00-05:00",
+      "endISO": "2027-01-19T11:00:00-05:00",
+      "dateLabel": "Tue, Jan 19 · 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366512/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Teen Tuesday (6th-12th Grade)",
+      "dateISO": "2027-01-19T15:00:00-05:00",
+      "endISO": "2027-01-19T16:00:00-05:00",
+      "dateLabel": "Tue, Jan 19 · 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366533/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Rapid Readers Book Club",
+      "dateISO": "2027-01-19T16:00:00-05:00",
+      "endISO": "2027-01-19T16:45:00-05:00",
+      "dateLabel": "Tue, Jan 19 · 4:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366522/",
+      "signup": {
+        "required": true,
+        "opens": "2026-08-17"
+      }
+    },
+    {
+      "title": "Baby Bookworms",
+      "dateISO": "2027-01-20T10:30:00-05:00",
+      "endISO": "2027-01-20T11:00:00-05:00",
+      "dateLabel": "Wed, Jan 20 · 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366515/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Special Preschool Storytime (Bird Watch)",
+      "dateISO": "2027-01-21T10:30:00-05:00",
+      "endISO": "2027-01-21T11:00:00-05:00",
+      "dateLabel": "Thu, Jan 21 · 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366517/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Teen Craft: Felt Pennant Flag",
+      "dateISO": "2027-01-21T15:00:00-05:00",
+      "endISO": "2027-01-21T16:00:00-05:00",
+      "dateLabel": "Thu, Jan 21 · 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366559/",
+      "signup": {
+        "required": true,
+        "opens": "2027-01-04"
+      }
+    },
+    {
+      "title": "Early Readers Kindergarten Book Club",
+      "dateISO": "2027-01-21T16:00:00-05:00",
+      "endISO": "2027-01-21T16:45:00-05:00",
+      "dateLabel": "Thu, Jan 21 · 4:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366519/",
+      "signup": {
+        "required": true,
+        "opens": "2026-08-17"
+      }
+    },
+    {
       "title": "Creative Writing Club",
       "dateISO": "2027-01-21T17:30:00-05:00",
       "endISO": "2027-01-21T18:30:00-05:00",
@@ -191,6 +309,73 @@
       "signup": {
         "required": true,
         "opens": "2027-01-04"
+      }
+    },
+    {
+      "title": "Drop-in Family Master Builders",
+      "dateISO": "2027-01-23T11:00:00-05:00",
+      "endISO": "2027-01-23T13:30:00-05:00",
+      "dateLabel": "Sat, Jan 23 · 11:00 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366525/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Toddler Time",
+      "dateISO": "2027-01-26T10:30:00-05:00",
+      "endISO": "2027-01-26T11:00:00-05:00",
+      "dateLabel": "Tue, Jan 26 · 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366513/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Teen Tuesday (6th-12th Grade)",
+      "dateISO": "2027-01-26T15:00:00-05:00",
+      "endISO": "2027-01-26T16:00:00-05:00",
+      "dateLabel": "Tue, Jan 26 · 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366534/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Toddler Drive-in Movie",
+      "dateISO": "2027-01-26T18:00:00-05:00",
+      "endISO": "2027-01-26T18:30:00-05:00",
+      "dateLabel": "Tue, Jan 26 · 6:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366526/",
+      "signup": {
+        "required": true
+      }
+    },
+    {
+      "title": "Baby Bookworms",
+      "dateISO": "2027-01-27T10:30:00-05:00",
+      "endISO": "2027-01-27T11:00:00-05:00",
+      "dateLabel": "Wed, Jan 27 · 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366516/",
+      "signup": {
+        "required": false
+      }
+    },
+    {
+      "title": "Dungeons and Dragons (Teen)",
+      "dateISO": "2027-01-27T15:00:00-05:00",
+      "endISO": "2027-01-27T16:00:00-05:00",
+      "dateLabel": "Wed, Jan 27 · 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366537/"
+    },
+    {
+      "title": "Preschool Storytime",
+      "dateISO": "2027-01-28T10:30:00-05:00",
+      "endISO": "2027-01-28T11:00:00-05:00",
+      "dateLabel": "Thu, Jan 28 · 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366518/",
+      "signup": {
+        "required": false
       }
     },
     {

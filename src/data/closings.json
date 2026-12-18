@@ -1,5 +1,7 @@
 {
-  "_note": "Wayne Local Schools delays/closings posted on wayne-local.com/district-news in the last 36 hours. The district's own words, linked. Built by scripts/fetch-closings.mjs.",
-  "updated": "2026-12-16T11:10:48.047Z",
-  "items": []
+  "_note": "closings source unreachable since 2026-12-16; cached data passed the 1-day staleness ceiling and was dropped rather than republished stale.",
+  "updated": "2026-12-18T11:09:27.241Z",
+  "items": [],
+  "lastGoodUpdated": "2026-12-16T11:10:48.047Z",
+  "sourceDownSince": "2026-12-18T11:09:27.243Z"
 }
