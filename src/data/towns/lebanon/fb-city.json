@@ -1,7 +1,14 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-17T11:36:34.590Z",
+  "updated": "2026-12-18T11:20:14.446Z",
   "items": [
+    {
+      "title": "Don’t toss your unwanted holiday lights. Recycle them! Drop off your holiday lights (working or broken) in the…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid031dpMTeAzAkVrQwZAJYLFat6s8XDgV58ZqsY89Lp5c4mvWF6mHzRgR2azBDNR4BgUl",
+      "date": "Thu, 17 Dec 2026 18:00:52 GMT",
+      "dateLabel": "Thu, Dec 17",
+      "excerpt": "designated recycling bin in the City Building lobby, Monday through Friday, from 8 am to 4:30 pm, now until February 2. … #LebanonOhio #LebanonOH"
+    },
     {
       "title": "Preparation is key to keeping your water pipes safe in freezing temperatures. Help prevent frozen pipes by following…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid0Z5jicqoMjdq34KkdaUiiJHr3Z8wLCqKBmXDChNhXTvtxiJtYrBSxRQPNEcJc6Zr8l",
@@ -50,13 +57,6 @@
       "date": "Thu, 10 Dec 2026 14:25:21 GMT",
       "dateLabel": "Thu, Dec 10",
       "excerpt": "THIS YEAR! Commemorative Twinkle Trot ornaments will be available for purchase before the run/walk. Limited quantity available. Ornaments are $10 each, cash only. Proceeds benefit Lebanon Parks. This event is free; Pre-registration is required: https://lebanonoh.rja.revize.com/forms/12991 ……"
-    },
-    {
-      "title": "Reminder: City Offices will be closed tomorrow, December 11, from 11 am to 1:30 pm. We will reopen at 1:30 pm. ……",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02qmfMTyzuixkfrLbR8AxfLzHdcpyNv5zVbNnaXCVAkdarTNtxu36vpB1H58RGbo18l",
-      "date": "Thu, 10 Dec 2026 14:01:06 GMT",
-      "dateLabel": "Thu, Dec 10",
-      "excerpt": "#LebanonOhio #LebanonOH"
     }
   ]
 }
