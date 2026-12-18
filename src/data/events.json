@@ -315,6 +315,24 @@
       "source": "https://www.warrencountyfairohio.org/fair",
       "note": "The annual Warren County Fair, from Opening Day Monday through Championship Saturday. Tuesday, July 20, is Military Day, free with proper ID. Ages 2 and under get in free; daily admission prices, the ride schedule and the full schedule of events are still to come, so check the fair website closer to the date.",
       "local": false
+    },
+    {
+      "title": "Wayne Local Schools Board of Education — Organizational Meeting",
+      "dateISO": "2027-01-04T18:00:00-05:00",
+      "dateLabel": "Mon, Jan 4 · 6:00 PM",
+      "venue": "WLS Performing Arts Center (second floor), 625 Dayton Rd, Waynesville",
+      "category": "Government",
+      "source": "https://www.wayne-local.com/",
+      "note": "Per Wayne Local Board Meeting Recap (Dec. 14, 2026): the board’s annual organizational meeting. Open to the public."
+    },
+    {
+      "title": "Wayne Local Schools Board of Education — Special Meeting",
+      "dateISO": "2027-01-20T18:00:00-05:00",
+      "dateLabel": "Wed, Jan 20 · 6:00 PM",
+      "venue": "WLS Performing Arts Center, 625 Dayton Rd, Waynesville",
+      "category": "Government",
+      "source": "https://www.wayne-local.com/",
+      "note": "Per Wayne Local Board Meeting Recap (Dec. 14, 2026): a special board meeting. Open to the public."
     }
   ]
 }
