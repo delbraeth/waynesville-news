@@ -1,9 +1,9 @@
 {
   "_note": "State-route work within 8 miles of Lebanon (ODOT OHGO; Restricted/Closed only, ODOT's own descriptions) plus Warren County Engineer closure releases starting within 21 days back / 14 ahead (countywide; title, start date, and the end date the release states; ended closures dropped).",
-  "updated": "2026-12-18T11:19:30.314Z",
+  "updated": "2026-12-19T11:18:16.029Z",
   "items": [],
   "sources": {
     "ohgo": "api.ohgo.com (keyless)",
-    "engineer": "FAILED"
+    "engineer": "https://engineer.warrencountyohio.gov/Information/NewsReleases/Index"
   }
 }

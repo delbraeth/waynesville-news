@@ -1,7 +1,21 @@
 {
   "_note": "Recent Lebanon City Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-18T11:20:13.176Z",
+  "updated": "2026-12-19T11:18:39.702Z",
   "items": [
+    {
+      "title": "A festive day of learning, collaboration, and fun at Lebanon High School! As part of Ms. Osborne’s Fundamentals of Art…",
+      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02kXQZKhhogdz97LwzeePdR6VgnV6xPrkt8RgywvCmAr1Dmex5SevBUyNZ9zytyZi7l",
+      "date": "Fri, 18 Dec 2026 19:21:34 GMT",
+      "dateLabel": "Fri, Dec 18",
+      "excerpt": "class, Teacher Academy students teamed up with students from Ms. Rodgers’ and Mrs. Gordon’s classes for a special holiday celebration. The Teacher Academy students put their creativity to work by designing and leading holiday activities that incorporated science, math, and art. They also adapted…"
+    },
+    {
+      "title": "Kindness, creativity, and pajama fun at Bowman Primary School! Bowman’s first and second graders have had a week full…",
+      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02vaNSjYUmKeXDkWKkXuHaAmWBxnCvDvryckZGqzGtEGV3Q82egrjQuLAyQ3EhfjHal",
+      "date": "Fri, 18 Dec 2026 18:39:17 GMT",
+      "dateLabel": "Fri, Dec 18",
+      "excerpt": "of holiday cheer and well-deserved celebrations. Each year, students create holiday cards for residents at local nursing homes, sharing colorful creations and thoughtful messages to brighten someone’s day. Through their cards and kind words, students are learning that even small gestures can…"
+    },
     {
       "title": "Something fresh is growing at Lebanon Junior High School! Thanks to a grant written by Child Nutrition team members…",
       "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02K2vGcHBbu99PcZnSZDQV1oTZ6rDbgnq45FAsa9NUL5PguciRuPzPWVmEvQnhLGw6l",
@@ -36,20 +50,6 @@
       "date": "Wed, 09 Dec 2026 18:23:06 GMT",
       "dateLabel": "Wed, Dec 9",
       "excerpt": "putting physics to the test this week with a custom-built 12-foot luge track! Working in teams with limited materials, students are designing, building, and testing sleds to carry Santa and his cargo safely to the finish line. Along the way, they are experiencing forces and motion in action.…"
-    },
-    {
-      "title": "Lebanon High School Business Academy students spent Friday exploring the American Sign Museum! Students from the…",
-      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid02cXNH8WX78KLkDK7CcyNEP5KVs9zixrzyacS7q6qsCGWvVh4rjVRMF8sg62dURy6Hl",
-      "date": "Tue, 08 Dec 2026 18:22:23 GMT",
-      "dateLabel": "Tue, Dec 8",
-      "excerpt": "Management and Marketing classes spent the morning learning about visual design and the important role that logos, fonts, and colors play in branding and communicating a message. Students had the opportunity to see real-world examples up close before putting these concepts into practice by…"
-    },
-    {
-      "title": "Important dates for NEW student registration: if you'd like your new student to attend Lebanon City Schools after the…",
-      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid0KdY25PwKEDUknfkgpzEC1aq4aWTdKKpgPsan3FT7Wd8KGYDLT3vQCihmzZjKtKZAl",
-      "date": "Tue, 08 Dec 2026 15:41:25 GMT",
-      "dateLabel": "Tue, Dec 8",
-      "excerpt": "holiday break - beginning January 5, 2027 - registration must be completed by December 14, 2026. Begin the two-part registration process online: https://www.lebanonschools.org/depart…/student-registration/"
     }
   ]
 }

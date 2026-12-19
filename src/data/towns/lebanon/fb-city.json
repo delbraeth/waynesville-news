@@ -1,7 +1,14 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-18T11:20:14.446Z",
+  "updated": "2026-12-19T11:18:41.035Z",
   "items": [
+    {
+      "title": "Did you know that more than half of home fire deaths occur between November and March? Winter is also an especially…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid08kxmrV42aM2y5p7h7ZKDEpn9WG5sj9DYkTwUCkfwqH4xvMUXU5bKfnjngNS2dzMfl",
+      "date": "Fri, 18 Dec 2026 13:44:16 GMT",
+      "dateLabel": "Fri, Dec 18",
+      "excerpt": "important time to have working carbon monoxide detectors. To help keep our community safe, we provide and install free smoke and carbon monoxide detectors for homeowners within Lebanon city limits. If you rent your home and need assistance with your detectors, please contact your landlord or…"
+    },
     {
       "title": "Don’t toss your unwanted holiday lights. Recycle them! Drop off your holiday lights (working or broken) in the…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid031dpMTeAzAkVrQwZAJYLFat6s8XDgV58ZqsY89Lp5c4mvWF6mHzRgR2azBDNR4BgUl",
@@ -50,13 +57,6 @@
       "date": "Fri, 11 Dec 2026 18:00:54 GMT",
       "dateLabel": "Fri, Dec 11",
       "excerpt": "Horse-drawn carriage rides are from 1-6 pm, starting and ending in front of the City Building (50 S Broadway). Visit Santa at the Beedle Log Cabin (141 S Broadway) to share your holiday wishes from 2-4 pm. … #LebanonOhio #LebanonOH"
-    },
-    {
-      "title": "The Twinkle Trot is tonight, December 10, at 6:30 pm! We will meet at Bicentennial Park, 135 E Mulberry Street. NEW…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02g4uHsdrFqd8D2wXjdtikD3nM6Ft9dbTcV7JSbkNuMtJNXZRD15KKanSyTfQVc1jLl",
-      "date": "Thu, 10 Dec 2026 14:25:21 GMT",
-      "dateLabel": "Thu, Dec 10",
-      "excerpt": "THIS YEAR! Commemorative Twinkle Trot ornaments will be available for purchase before the run/walk. Limited quantity available. Ornaments are $10 each, cash only. Proceeds benefit Lebanon Parks. This event is free; Pre-registration is required: https://lebanonoh.rja.revize.com/forms/12991 ……"
     }
   ]
 }
