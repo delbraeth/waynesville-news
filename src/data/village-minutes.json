@@ -1,51 +1,51 @@
 {
   "_note": "Village of Waynesville Council — draft minutes of the meeting prior to the most recently posted agenda, OCR'd from that agenda packet's own embedded scan (the site's dedicated Minutes postings run months behind, but each agenda includes the previous meeting's minutes for approval). OCR output may contain occasional character errors; each vote's context text is extracted verbatim, not generated or paraphrased. Links to the full agenda PDF.",
-  "updated": "2026-12-18T11:08:24.693Z",
+  "updated": "2026-12-19T11:07:53.641Z",
   "item": {
-    "agendaDateLabel": "December 7, 2026",
-    "meetingDateLabel": "November 16, 2026",
+    "agendaDateLabel": "December 21, 2026",
+    "meetingDateLabel": "December 7, 2026",
     "calledToOrder": "7:00 p.m.",
     "adjourned": null,
-    "link": "https://www.villageofwaynesville.org/media/site/meetings/Agenda 12.07.2026.pdf",
+    "link": "https://www.villageofwaynesville.org/media/site/meetings/Council Agenda 12.21.2026.pdf",
     "votes": [
       {
-        "context": "Mrs. Miller moved to excuse Mr. Powell from tonight’s meeting, and Mr. Nation seconded.",
+        "context": "Mr. Nation moved to approve the minutes as written for the Council meeting on November 16, 2026, and Mrs. Miller seconded.",
+        "motion": "Nation",
+        "second": "Miller",
+        "rollCall": "7 yeas"
+      },
+      {
+        "context": "Mr. Colvin moved to accept the gift cards donated for the Village staff Christmas party, and Mr. Powell seconded.",
+        "motion": "Colvin",
+        "second": "Powell",
+        "rollCall": "7 yeas |"
+      },
+      {
+        "context": "Ordinance No. 2026-054 Ratifying the Health Reimbursement Program for Village Employees for the 2027 Plan Year, Authorizing Related Payments, and Declaring an Emergency Mrs. Miller moved to waive the two-reading rule for Ordinance 2026-054, and Mr. Powell seconded the motion.",
         "motion": "Miller",
         "second": "Powell",
-        "rollCall": "6 yeas"
+        "rollCall": "7 yeas |"
       },
       {
-        "context": "Mrs. Miller moved to approve the minutes for the Council meeting on November 2, 2026, as written, and Mr. Lauffer seconded.",
-        "motion": "Miller",
-        "second": "Lauffer",
-        "rollCall": "6 yeas"
-      },
-      {
-        "context": "Ordinance No. 2026-047 An Ordinance Appointing Jeffrey D. Forbes and the Law Firm of Wood & Lamping LLP as Law Director for the Village of Waynesville, Ohio, and Establishing the Compensation Mr. Gallagher moved to adopt Ordinance 2026-047, and Mr. Nation seconded the motion.",
-        "motion": "Gallagher",
-        "second": "Nation",
-        "rollCall": "6 yeas"
-      },
-      {
-        "context": "Ordinance No. 2026-048 An Ordinance Accepting and Confirming the Dedication of the Public Street Right-of-Way Extending Between Third Street and Main Street, Dedicated in Part as Chapman Street and in Part as Tyler Street, and Declaring that the Entire Right-of-Way Shall be Known as Chapman Street Mr. Gallagher moved to adopt Ordinance 2026-048, and Mr. Colvin seconded the motion.",
-        "motion": "Gallagher",
-        "second": "Colvin",
-        "rollCall": "6 yeas"
-      },
-      {
-        "context": "Ordinance No. 2026-051 An Ordinance Establishing Certain Positions and Amending the Base Pay Rates and Ranges of Village of Waynesville Employees Mr. Colvin moved to adopt Ordinance 2026-051, and Mr. Nation seconded the motion.",
+        "context": "Mr. Colvin moved to adopt Ordinance 2026-054 as an emergency, and Mr. Lauffer seconded the motion.",
         "motion": "Colvin",
-        "second": "Nation",
-        "rollCall": "6 yeas"
+        "second": "Lauffer",
+        "rollCall": "7 yeas i"
       },
       {
-        "context": "Ordinance No. 2026-052 Authorizing the Mayor to Execute an Amendment to the Employment Agreement with Gary L. Copeland Mr. Gallagher moved to adopt Ordinance 2026-052, and Mr. Lauffer seconded the motion.",
+        "context": "Ordinance No. 2026-055 Ratifying and Accepting the Dental and Life Insurance Plans for Village Employees and their Dependents for the 2027 Plan Year and Declaring an Emergency Mr. Gallagher moved to waive the two-reading rule for Ordinance 2026-055, and Mr. Nation seconded the motion.",
         "motion": "Gallagher",
-        "second": "Lauffer",
-        "rollCall": "6 yeas"
+        "second": "Nation",
+        "rollCall": "7 yeas |"
+      },
+      {
+        "context": "Mr. Gallagher moved to adopt Ordinance 2026-055 as an emergency, and Mrs. Miller seconded the motion.",
+        "motion": "Gallagher",
+        "second": "Miller",
+        "rollCall": "7 yeas"
       }
     ],
-    "voteCountTotal": 7,
+    "voteCountTotal": 12,
     "pagesScanned": 6
   }
 }

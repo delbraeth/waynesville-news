@@ -1,7 +1,28 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-18T11:06:10.832Z",
+  "updated": "2026-12-19T11:06:24.143Z",
   "items": [
+    {
+      "title": "🎄Today's WLS Fiscal Focus | Does our Electric Bill Take a Christmas Break❓ Even when “not a creature is stirring” at…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02x1G6HNKhxJG5GStCv5QgUno8KD7LS1wB7wPErPxAqPTY1EfZW3VxJ7ByERvHZpfsl",
+      "date": "Fri, 18 Dec 2026 21:12:15 GMT",
+      "dateLabel": "Fri, Dec 18",
+      "excerpt": "Wayne Local Schools, our electric meters are!💡 While empty classrooms provide opportunities to save on energy costs, our buildings still need heat to prevent frozen pipes, refrigerators to keep food cold, and security systems to keep our facilities safe. Even when school is out, many of the…"
+    },
+    {
+      "title": "After the final bell rang today, our WMS ➕WHS staff took some well-deserved time to relax, share, and kick off the…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid026opUN4cFWcwF53GvKydk71v6weRxMbTj9thAzst8wNHBN1nNvua4AsMgaf3WGHygl",
+      "date": "Fri, 18 Dec 2026 20:03:42 GMT",
+      "dateLabel": "Fri, Dec 18",
+      "excerpt": "holiday break together. It's always good to spend time with the people who make our schools such a special place to be!🧡 #WeAreWayneLocal"
+    },
+    {
+      "title": "WLS will be on break from December 21 through January 1. Monday, January 4, is a Teacher Professional Development Day.…",
+      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02Z9ERhoyHXkxDMxf67yPWCjbkx1tx98PLV8wn3pQZQuyzvP3Jt6T7ELSgn6rHSnQ6l",
+      "date": "Fri, 18 Dec 2026 19:49:38 GMT",
+      "dateLabel": "Fri, Dec 18",
+      "excerpt": "There will be no school on January 4. 🏫The first day back to school for students is Tuesday, January 5, 2027! 🎄Happy Holidays, Spartans!"
+    },
     {
       "title": "There’s only one day left to get your spirit wear orders in to guarantee they’ll be ready for Christmas! Everyone wants…",
       "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02eAGz1T4TxPZnJpgHZiYCJfWRfcbukLw45UHhB7KDzDVHsXX4RpRuJDMaeVppuPQFl",
@@ -36,27 +57,6 @@
       "date": "Tue, 15 Dec 2026 18:09:50 GMT",
       "dateLabel": "Tue, Dec 15",
       "excerpt": "Athletics running strong. From coordinating schedules and managing athletic events to supporting our student-athletes and coaches, they do a lot of behind-the-scenes work to make it all happen. While many see the wins and losses, what matters most are the opportunities ADs and coaches create for…"
-    },
-    {
-      "title": "🎉Big congratulations to our SRO Shannon Mermann for being recognized as the Officer of the Year by the Waynesville…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid025dn9hdD9wXT2ovo41KVRLMGw8zyJg8X1tggTV1bw53d6vANZHhKKUuA2n3nn9cofl",
-      "date": "Mon, 14 Dec 2026 16:34:01 GMT",
-      "dateLabel": "Mon, Dec 14",
-      "excerpt": "Police Department this past weekend!"
-    },
-    {
-      "title": "This month’s regular meeting of the Wayne Local Schools Board of Education is on Monday, December 14, at 6:00 p.m. in…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid0CgLNonw6Zg1GTxzbxyShtWBkchXkjz8a3LMqGDEpi5BXc5mBHwx9WqUKmTbaE1WYl",
-      "date": "Sun, 13 Dec 2026 20:26:13 GMT",
-      "dateLabel": "Sun, Dec 13",
-      "excerpt": "the Performing Arts Center, second floor, at 625 Dayton Rd. Attending a Board meeting is a great way to learn more about the planning, decisions, and discussions that help guide our schools and community. Please join us!"
-    },
-    {
-      "title": "💚Our kindergartners had a very merry, very green kind of week last week! They celebrated Grinch Week with plenty of…",
-      "link": "https://www.facebook.com/waynelocalschools/posts/pfbid02TSDLNstgmEYxb9gyjQUEviuw9sDd91VKUXh3eaFuJN9Dg549ckRcKyeMpwUCEeYul",
-      "date": "Sun, 13 Dec 2026 17:55:05 GMT",
-      "dateLabel": "Sun, Dec 13",
-      "excerpt": "silliness. As for stealing Christmas? Not a chance with this crew!"
     }
   ]
 }
