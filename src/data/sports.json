@@ -1,18 +1,7 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-19T11:07:16.679Z",
+  "updated": "2026-12-20T11:08:07.912Z",
   "results": [
-    {
-      "dateISO": "2026-12-12T13:15:00",
-      "sport": "Girls Basketball",
-      "level": "Varsity",
-      "opponent": "Oakwood",
-      "wayneScore": 23,
-      "opponentScore": 50,
-      "result": "L",
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/oakwood-dayton-vs-waynesville/12-12-2026/?c=44969140-c318-4f6b-a6e4-bf9b235ca1e2"
-    },
     {
       "dateISO": "2026-12-14T19:00:00",
       "sport": "Girls Basketball",
@@ -45,20 +34,20 @@
       "result": "W",
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/eaton-vs-waynesville/12-15-2026/?c=461394d5-b54e-47af-a0e1-5531e37ce7ba"
+    },
+    {
+      "dateISO": "2026-12-18T19:15:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Oakwood",
+      "wayneScore": 59,
+      "opponentScore": 50,
+      "result": "W",
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/oakwood-dayton-vs-waynesville/12-18-2026/?c=fc83dc9a-2e47-4ae1-beed-0b3674ac0e30"
     }
   ],
   "upcoming": [
-    {
-      "dateISO": "2026-12-19T12:00:00",
-      "sport": "Girls Basketball",
-      "level": "Varsity",
-      "opponent": "Dayton Christian",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/dayton-christian-miamisburg-vs-waynesville/12-19-2026/?c=88a293c5-37ce-48d9-995f-c391e90bb4bc"
-    },
     {
       "dateISO": "2026-12-22T18:00:00",
       "sport": "Boys Basketball",

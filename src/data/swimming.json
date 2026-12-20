@@ -1,14 +1,28 @@
 {
   "_note": "Waynesville swimming & diving at invitational and championship meets listed on swimmeet.com: results from the past 7 days (team place and points as posted) and meets in the next 14 days with Waynesville entered. Dual meets are not covered.",
-  "updated": "2026-12-19T11:07:17.966Z",
-  "results": [],
-  "upcoming": [
+  "updated": "2026-12-20T11:08:09.128Z",
+  "results": [
     {
       "meet": "Butler Holiday Invitational",
       "city": "Dayton, OH",
       "dateISO": "2026-12-19",
       "endISO": "2026-12-19",
-      "link": "https://www.swimmeet.com/butler26/"
+      "link": "https://www.swimmeet.com/butler26/",
+      "places": [
+        {
+          "team": "Girls",
+          "place": 7,
+          "of": 7,
+          "score": "51.5"
+        },
+        {
+          "team": "Boys",
+          "place": 6,
+          "of": 7,
+          "score": "89.5"
+        }
+      ]
     }
-  ]
+  ],
+  "upcoming": []
 }
