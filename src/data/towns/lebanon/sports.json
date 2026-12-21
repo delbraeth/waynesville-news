@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-20T11:18:39.668Z",
+  "updated": "2026-12-21T11:16:17.806Z",
   "results": [
     {
       "dateISO": "2026-12-14T18:30:00",
@@ -80,6 +80,17 @@
       "result": null,
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-west-clermont-cincinnati/12-22-2026/?c=a16e183a-2b33-42ef-9aff-c94e98704f2a"
+    },
+    {
+      "dateISO": "2026-12-27T17:15:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "McKinley Tech",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/inter-state/basketball/game/lebanon-oh-vs-mckinley-tech-washington-dc/12-27-2026/?c=6b901b44-1dcb-4a35-b35f-023be194f8eb"
     }
   ]
 }

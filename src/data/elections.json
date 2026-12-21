@@ -1,6 +1,6 @@
 {
   "_note": "elections source unreachable since 2026-12-02; cached data passed the 7-day staleness ceiling and was dropped rather than republished stale.",
-  "updated": "2026-12-21T11:07:29.815Z",
+  "updated": "2026-12-21T11:15:52.254Z",
   "election": {
     "dateISO": "2026-11-03",
     "label": "November 3, 2026 General Election",
@@ -63,5 +63,5 @@
   "issues": [],
   "resultsUrl": null,
   "lastGoodUpdated": "2026-12-02T11:37:46.917Z",
-  "sourceDownSince": "2026-12-21T11:07:29.816Z"
+  "sourceDownSince": "2026-12-21T11:15:52.255Z"
 }
