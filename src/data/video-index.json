@@ -154,6 +154,13 @@
       "bytes": 26189325,
       "seconds": 195,
       "stored": "2026-12-20T11:55:31.321Z"
+    },
+    "2026-12-21": {
+      "url": "https://audio.waynesville.news/video/2026-12-21.mp4?v=20261221112528",
+      "thumb": "https://audio.waynesville.news/video/2026-12-21.jpg?v=20261221112528",
+      "bytes": 32540687,
+      "seconds": 220,
+      "stored": "2026-12-21T11:25:29.087Z"
     }
   }
 }
