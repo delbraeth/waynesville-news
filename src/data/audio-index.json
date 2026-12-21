@@ -446,13 +446,13 @@
       "recorded": "2026-12-20T11:14:26.082Z"
     },
     "2026-12-21": {
-      "url": "https://audio.waynesville.news/audio/2026-12-21.mp3?v=20261221111119",
-      "seconds": 216,
-      "bytes": 1730185,
+      "url": "https://audio.waynesville.news/audio/2026-12-21.mp3?v=20261221111716",
+      "seconds": 220,
+      "bytes": 1762785,
       "chars": 2966,
       "model": "eleven_v4_turbo",
       "voice": "Brody",
-      "recorded": "2026-12-21T11:11:20.294Z"
+      "recorded": "2026-12-21T11:17:17.277Z"
     }
   }
 }
