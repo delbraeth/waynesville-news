@@ -1,44 +1,64 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-21T11:06:45.391Z",
+  "updated": "2026-12-22T11:07:13.176Z",
   "items": [
     {
-      "title": "Ohio Government Update: Brown Returns to Senate, Acton Announces Cabinet Nominations",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUhBcHk1aFl5ZjRWc0hUbENKRjh3c3RUd0xBME9rRlBhUDlac09hSG9oelRYd09NLWl0ZWhaaFFLX3dUUG1HNE9HcldESUNOdkw1Um8zNDVEdFl2N3NQdTRIUmI5NmhnWkgwbmxxWHE3MmRmLU5EV3BvTVNOUjcyaFIwMWhIc0pEbXNTdFYwU2NSd3pZZHNGanRRbXdxeldHNmszbTdwalBKenN1dkc2NVE5Y2lORmlvcVE?oc=5",
+      "title": "Warren County girls take 5th in Ohio",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmExcVNOM0wyRXEyRlBYa1hsUF83U1JiNll5YUFPMFQ5ZjU1cHZnX1JwR29RWkdZZmFJTmVwSE5BVUdXOXZoVmZXV1ltbVFyYXZNLTZEQ0s3N0M3d2xkaXhwaFBvbUZkdy1oVHZVZW5sQ0Z4My05Umx6RmwyVUlwQmdqUkZKLVljVWV1TVY1eFUzZjE0YXRXbHNxUQ?oc=5",
+      "source": "Times Observer",
+      "date": "Tue, 22 Dec 2026 07:32:43 GMT",
+      "sourceUrl": "https://www.timesobserver.com/sports/local-sports/2026/12/warren-county-girls-take-5th-in-ohio/",
+      "excerpt": "HUBBARD, Ohio — The Warren County girls wrestling team traveled across state borders to compete in the annual Hubbard Classic this weekend. Coming in as the returning team champions, the Dragons were looking to repeat their 2025 successes. They did not win the 46-team event, but they did finish in an impressive fifth place. It […]"
+    },
+    {
+      "title": "Truck Driver Safety Concerns Raised in Warren County Lead to State Legislation",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQXVvYmRna1ZPMXVUVnVhRWpwLURQSjR1N2hkN1BWbUlwb3Rrbk1IWUctdktWdGJ3c1FhUC04dFN3bnBMNjJPY2RzT0RLRFZ0SHNVdXZVX3ZDNHpOSWlfdFZuckpHOE5JVU1pZ21seGJyblVGMGhqRDdyT04ycVdybzl0QXpVdmxlbEI5eWltRkUwQ21iRUpDMExRN1BuSVBGQVZKcU9wTTlsSW9yVmlVOGRUSTJGWDNNSW5SRFRmNmlqaURZ?oc=5",
       "source": "Warren County Post",
-      "date": "Sat, 19 Dec 2026 21:55:07 GMT",
-      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/401380/ohio-government-update-brown-returns-senate-acton-announces-cabinet",
-      "excerpt": "Ohio's incoming state administration continued to take shape this week."
+      "date": "Tue, 22 Dec 2026 02:37:59 GMT",
+      "sourceUrl": "https://warrencountypost.com/g/maineville-oh/n/401588/truck-driver-safety-concerns-raised-warren-county-lead-state-legislation",
+      "excerpt": "Commercial truck driver safety has been a topic of concern in Warren County,"
     },
     {
       "title": "Warren County approves 2027 budget with $32 million in property tax relief",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFVmRmhrUDVNYjFGeDFEbHhUb2VGTEVralVWOGRzYjdoR2FpTXJfUUVfUThnTmtlM3VQRDY4ak1aV3JVYTEwNms0elk1aVRTc1hMS0lNQTRfM0MxcFVkeVNuRDQzT1k4bkNHbUxEZUk0LVdveWdnMGo2cVBTOF8tbFpHTnRjWmRIWHB3dVpQSXN6U2Y4aFpYMXRVTy1qZ0lkN19jN3IxQUVlQWt6NWdz?oc=5",
-      "source": "WCPO 9 News",
+      "source": "WCPO 9 Cincinnati",
       "date": "Fri, 18 Dec 2026 05:01:02 GMT"
+    },
+    {
+      "title": "Ohio Government Update: Brown Returns to Senate, Acton Announces Cabinet Nominations",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcUhBcHk1aFl5ZjRWc0hUbENKRjh3c3RUd0xBME9rRlBhUDlac09hSG9oelRYd09NLWl0ZWhaaFFLX3dUUG1HNE9HcldESUNOdkw1Um8zNDVEdFl2N3NQdTRIUmI5NmhnWkgwbmxxWHE3MmRmLU5EV3BvTVNOUjcyaFIwMWhIc0pEbXNTdFYwU2NSd3pZZHNGanRRbXdxeldHNmszbTdwalBKenN1dkc2NVE5Y2lORmlvcVE?oc=5",
+      "source": "Warren County Post",
+      "date": "Sat, 19 Dec 2026 21:55:07 GMT"
+    },
+    {
+      "title": "Landsman Proposes FDA-Like Federal Agency to Oversee Artificial Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDBRM01xa09RYzVmLVQtOFg0Um85UGhKUEoxMGMtaU0zN1htam1SMjFNZl82VEFHVXNzM2RIRHN5eHYwaGx4MUwxbU1nVWY0RENFZmZLNmVQd21WR2FiWG4yVkZINHFjTlJyY0FISmZjVmFYMWs2VmdrcVltY3REUUp5VXNOU1lLSHlfQlFDRUE3X2I1c1NwQmxrWUFfUl9WVzBzYXVwZmNScW9LRFprU1pjWERQWWFIdGZB?oc=5",
+      "source": "Warren County Post",
+      "date": "Mon, 21 Dec 2026 01:17:02 GMT",
+      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/401460/landsman-proposes-fda-federal-agency-oversee-artificial-intelligence",
+      "excerpt": "Should Artificial Intelligence Have Its Own FDA? Landsman Introduces Legislation"
+    },
+    {
+      "title": "Still Have Time To Enjoy Nights of Lights",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdVlrNV9qeU5UbmZoVWtURnF4ZFRJbHhZQ3paclltenhkb1NPQXpuQkUzbjlSLVA2OXQwUEhqOEpubUdxaUFFcGtVeHZ0V256d09oX3NYSzhjeVZDb1dQRW92aXQxM0ItWV9CcEdRTlM5VU9kZ3BxT0EydU9GTnRRaFVuRkFJcWF4Q3A5X1VSVQ?oc=5",
+      "source": "Warren County Post",
+      "date": "Mon, 21 Dec 2026 02:57:09 GMT"
     },
     {
       "title": "Two Landsman Bills Aimed at Lowering Drug Costs Pass U.S. House",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHFpUUN2dHJYdk8ycGlJandZck1xclppeXFzTXVGc1hXWE1qYVRGQ0I5QjlOTGZLRGRhSkhSc3ZSVW1YZXFSVEVhOWpSQ3JXRDZzcTZaQzBSdzVHbVFYTmtEbk9jd3VrZlMyaVA4d3h6THd1aThNZjhneHhQck1BdXJmZC1fdWs2WjdVc3BzZHg3M3VOTUVyRk1IUHo2SnFPb1VtM0kwdUU4S2JQNWc?oc=5",
       "source": "Warren County Post",
-      "date": "Sat, 19 Dec 2026 04:53:52 GMT"
-    },
-    {
-      "title": "Boys testify in trial of Warren County man accused of grooming, molesting children",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOU9lTmFIMlM1anQydUlDcTNDd0FDWXRVZG9Qc0ZpcVpDSGNrbHZWVGJDNGFaVE5aTWJZT1VrU3hVVGV5aUE2ak1KMVVxUk5ralV3eFk3eS1MbHcwS3JsY0pRTkFJYWlvcDJTTV9DVldYRkZSekJVbUdfc0lXUkVxejVTUVdKMzV0NmkzcnlWYzNXbGkt?oc=5",
-      "source": "WLWT",
-      "date": "Mon, 14 Dec 2026 22:38:00 GMT"
+      "date": "Sat, 19 Dec 2026 04:53:52 GMT",
+      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/401326/two-landsman-bills-aimed-lowering-drug-costs-pass-us-house",
+      "excerpt": "Landsman Bills to Lower Prescription Drug Costs Pass House"
     },
     {
       "title": "Scott Gully to Lead Warren County Government Beginning in January",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVF85cXVrYnR4aGIwNm9MczF4U3dGTTdUR0g5S0tUMzYzVVhrRGRFenVaeVMwQXczSFRmeFVWSDBwWFpxZE5yaEJXOGRPU3VDRnkyTV9kd3E1WUQ4cVZiTDBtWjVuTVB6dmN4cS12TFlEWVhyUkFiejNBV296aFlUYmx5aENDRUhHdXhRTmYwSFZCWDR5SEV6bU53dHBWdHkxTUhXOVBFNUpULXNVMmNJ?oc=5",
       "source": "Warren County Post",
-      "date": "Fri, 18 Dec 2026 02:51:35 GMT"
-    },
-    {
-      "title": "Warren County man found guilty of sex crimes involving neighborhood children",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSVI1c2VDUUFqTllLYTMweGtTaFcxTUtaejh0dzloU1VrRDl3bXR1Q0hMNjkyV2NxSWJaNW1VNHE2YVBhdGphcE5XUVZrdDQ3Q2Z3dHhkY1JYdS1sa2VnLVdkemlIWmxEZFRMLWRrY2ozT2I3SDk3ZHNkU0R5SW50ejBKSHlqOXVOQklaaGhfdVA2TERTU0dlNWZxSzk5T3poakE?oc=5",
-      "source": "WLWT",
-      "date": "Wed, 16 Dec 2026 22:17:00 GMT"
+      "date": "Fri, 18 Dec 2026 02:51:35 GMT",
+      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/401244/scott-gully-lead-warren-county-government-beginning-january",
+      "excerpt": "Experienced municipal finance director becomes second generation of Gully family to serve as Warren\nCounty Administrator"
     }
   ]
 }

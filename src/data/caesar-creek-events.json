@@ -1,17 +1,8 @@
 {
   "_note": "Caesar Creek State Park programs from the ODNR events calendar, next 60 days. Titles, times and meeting points reproduced from ODNR's own listing.",
-  "updated": "2026-12-21T11:07:08.746Z",
+  "updated": "2026-12-22T11:06:16.739Z",
   "source": "https://ohiodnr.gov/go-and-do/plan-a-visit/events-calendar/events-calendar?keyword=Caesar%20Creek",
   "items": [
-    {
-      "title": "Winter Solstice Walk and Talk",
-      "dateISO": "2026-12-21T18:00:00.000Z",
-      "endISO": "2026-12-21T20:00:00.000Z",
-      "dateLabel": "Mon, Dec 21 · 1:00 PM–3:00 PM",
-      "meetAt": "Nature Center",
-      "summary": "Meet at the Nature Center",
-      "link": "https://ohiodnr.gov/home/news-and-events/all-events/parks-wc-events/SW-Ohio/WinterSolsticeWalkandTalkCaesarCreek-12-21-26."
-    },
     {
       "title": "First Day Hike",
       "dateISO": "2027-01-01T18:00:00.000Z",
@@ -74,6 +65,15 @@
       "meetAt": "Nature Center",
       "summary": "Meet at the Nature Center",
       "link": "https://ohiodnr.gov/home/news-and-events/all-events/parks-wc-events/SW-Ohio/WinterWonderlandPerimeterHikeCaesarCreek-2-6-27."
+    },
+    {
+      "title": "Healthy Hearts Hike",
+      "dateISO": "2027-02-19T18:00:00.000Z",
+      "endISO": "2027-02-19T20:00:00.000Z",
+      "dateLabel": "Fri, Feb 19 · 1:00 PM–3:00 PM",
+      "meetAt": "Nature Center",
+      "summary": "Meet at the Nature Center",
+      "link": "https://ohiodnr.gov/home/news-and-events/all-events/parks-wc-events/SW-Ohio/HealthyHeartsHikeCaesarCreek-2-19-27."
     }
   ]
 }

@@ -1,19 +1,7 @@
 {
   "_note": "Mary L. Cook Public Library — upcoming programs from the library's WhoFi event calendar (https://marylcook-main-oh.whofi.com/calendar/full). \"items\": next 14 days, for the daily brief (dateISO is Eastern wall-clock marked Z). \"calendar\": next 45 days for the events calendar, real offsets, with sign-up details read from each program's page (scripts/lib/signup.mjs). Canceled events and closures excluded.",
-  "updated": "2026-12-21T11:07:04.593Z",
+  "updated": "2026-12-22T11:06:26.088Z",
   "items": [
-    {
-      "title": "Pick-up Gingerbread Man Trap Take and Make",
-      "dateISO": "2026-12-21T14:00:00Z",
-      "dateLabel": "Mon · Dec 21, 2:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358178/"
-    },
-    {
-      "title": "Getting Reel Film Club",
-      "dateISO": "2026-12-21T17:30:00Z",
-      "dateLabel": "Mon · Dec 21, 5:30 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/334491/"
-    },
     {
       "title": "The Loop Group (Fiber Crafts Club)",
       "dateISO": "2026-12-22T17:30:00Z",
@@ -43,26 +31,15 @@
       "dateISO": "2027-01-01T00:00:00Z",
       "dateLabel": "Fri · Jan 1, 12:00 AM",
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/5216/"
+    },
+    {
+      "title": "Winter Reading Bingo Challenge Begins",
+      "dateISO": "2027-01-04T09:00:00Z",
+      "dateLabel": "Mon · Jan 4, 9:00 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358145/"
     }
   ],
   "calendar": [
-    {
-      "title": "Pick-up Gingerbread Man Trap Take and Make",
-      "dateISO": "2026-12-21T14:00:00-05:00",
-      "endISO": "2026-12-21T15:00:00-05:00",
-      "dateLabel": "Mon, Dec 21 · 2:00 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358178/"
-    },
-    {
-      "title": "Getting Reel Film Club",
-      "dateISO": "2026-12-21T17:30:00-05:00",
-      "endISO": "2026-12-21T18:15:00-05:00",
-      "dateLabel": "Mon, Dec 21 · 5:30 PM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/334491/",
-      "signup": {
-        "required": true
-      }
-    },
     {
       "title": "The Loop Group (Fiber Crafts Club)",
       "dateISO": "2026-12-22T17:30:00-05:00",
@@ -384,6 +361,17 @@
       "endISO": "2027-01-28T18:30:00-05:00",
       "dateLabel": "Thu, Jan 28 · 5:30 PM",
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/358180/",
+      "signup": {
+        "required": true,
+        "opens": "2027-01-04"
+      }
+    },
+    {
+      "title": "Creative Writing Club",
+      "dateISO": "2027-02-04T17:30:00-05:00",
+      "endISO": "2027-02-04T18:30:00-05:00",
+      "dateLabel": "Thu, Feb 4 · 5:30 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358181/",
       "signup": {
         "required": true,
         "opens": "2027-01-04"

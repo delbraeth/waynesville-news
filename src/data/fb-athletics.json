@@ -1,7 +1,21 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-21T11:06:20.334Z",
+  "updated": "2026-12-22T11:06:16.799Z",
   "items": [
+    {
+      "title": "CONGRATULATIONS to our SWIM TEAM who had great success over the weekend at the Holiday Invite! #SPARTANPRIDE…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid021Z1t8bLmdeDYK2dM8Foeu5GVstQwpEJBLRAjk8gqsoEsaonD64Rcoe3YZdk9dUvJl",
+      "date": "Mon, 21 Dec 2026 19:21:07 GMT",
+      "dateLabel": "Mon, Dec 21",
+      "excerpt": ""
+    },
+    {
+      "title": "CONGRATULATIONS JETT! #SPARTANPRIDE🚨 Congratulations to our Gameday Grille and Patio Athletes of the Week! swblsports.c...",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02uZcmxgdX4JF1LhU4zvrAXZ3CTK4pEaSCRGuYgan9ubJB92BPv3YP2WxtNHUroQgyl",
+      "date": "Mon, 21 Dec 2026 17:10:32 GMT",
+      "dateLabel": "Mon, Dec 21",
+      "excerpt": "CONGRATULATIONS JETT! #SPARTANPRIDE 🚨 Congratulations to our Gameday Grille and Patio Athletes of the Week! swblsports.com/aowAwards.aspx"
+    },
     {
       "title": "Wrestling results from Versailles #SPARTANPRIDE…",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid032rv1QX4ftxbzQRzmMMax8XJRn6TMNqbrThZqz7rFoMJesWzaMD3PjmFuQziFQXTgl",
@@ -31,11 +45,11 @@
       "excerpt": ""
     },
     {
-      "title": "IT’S GAME DAY, SPARTANS! See you tonight at Brookville! Come loud and proud! Let’s pack the gym 🏀 JVB 4:30... JVA 5:45...",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02chk8Ehn6gS4ifcJm5bRrzWGK5UKGgLE5eBoUTBP9pLE3KAVDhPEwUGPfyQ2AQjjDl",
-      "date": "Fri, 11 Dec 2026 16:22:40 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "IT’S GAME DAY, SPARTANS! See you tonight at Brookville! Come loud and proud! Let’s pack the gym 🏀 JVB 4:30 JVA 5:45 VARSITY 7:15 ￼📍Brookville HS"
+      "title": "It’s SPARTAN GAME DAY! See everyone tonight at THE PIT! JVB 4:30... JVA 5:45 VARSITY 7:15 #SPARTANPRIDE",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid066DCz4xHEeAhZFf4a4Q4evssSgmKpy3xuJm9fPzvhChCxMFmqqLGYaiuteyVdQ16l",
+      "date": "Fri, 18 Dec 2026 18:15:39 GMT",
+      "dateLabel": "Fri, Dec 18",
+      "excerpt": "It’s SPARTAN GAME DAY! See everyone tonight at THE PIT! JVB 4:30 JVA 5:45 VARSITY 7:15 #SPARTANPRIDE"
     },
     {
       "title": "#SPARTANPRIDEWaynesville was tested against Eaton, but the Spartans remain unbeaten. Next up: Oakwood. #SpartanPride",
@@ -43,20 +57,6 @@
       "date": "Fri, 18 Dec 2026 01:49:16 GMT",
       "dateLabel": "Thu, Dec 17",
       "excerpt": "#SPARTANPRIDE Waynesville was tested against Eaton, but the Spartans remain unbeaten. Next up: Oakwood. #SpartanPride"
-    },
-    {
-      "title": "CONGRATULATIONS to our COMP CHEER SQUAD, this weeks Altafiber ATHLETES OF THE WEEK! #SPARTANPRIDE #AltafiberAthlete…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid034hq6sE2jFaknFjtT9oNMHE6ExbW6XXT3qUm7mTZBsPNjS9tjj4nJNetk1b4UAHRYl",
-      "date": "Thu, 17 Dec 2026 14:22:19 GMT",
-      "dateLabel": "Thu, Dec 17",
-      "excerpt": ""
-    },
-    {
-      "title": "*** Due to the Success of our Football Program clinic/performance dates have changed***…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid031H4qHu8hwVFXm8pt5Hv9WG71rAhFkC7EwwCCKgizE2rFJsqKetWCmqSWtPc5zjEXl",
-      "date": "Tue, 15 Dec 2026 17:34:41 GMT",
-      "dateLabel": "Tue, Dec 15",
-      "excerpt": "https://forms.gle/JiomuF3gtwWkcZce7"
     }
   ]
 }
