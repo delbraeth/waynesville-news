@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon Public Library Facebook posts via rss.app bridge. Title + link + short excerpt; the library's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-21T11:15:56.222Z",
+  "updated": "2026-12-22T11:13:42.291Z",
   "items": [
+    {
+      "title": "Christmas is almost here! 🎅📚 Please note that the Lebanon Public Library will be closed Thursday, December 24, and…",
+      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02UHFdcEAVzk64eJbUWdQf6WXiTFEMT7Z1fvr9bazvgSHtktmpEfYw7dJ8bMvm1bQEl",
+      "date": "Mon, 21 Dec 2026 15:09:33 GMT",
+      "dateLabel": "Mon, Dec 21",
+      "excerpt": "Friday, December 25 so our staff can enjoy the holiday with their families. Need something to read, watch, or listen to while we're closed? Our digital library is always open! Access eBooks, audiobooks, magazines, and more anytime through Libby. Hoopla and our online resources. We'll reopen with…"
+    },
     {
       "title": "We fully support your decision to learn a new language instead of tackling that growing stack of library books. 😂📚…",
       "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02Ps3XopzpgemERU17ix2BXu33jWaE83Z1GKankJ55BVyFxE8KedivcGA8jGFEdCDfl",
@@ -36,13 +43,6 @@
       "date": "Mon, 14 Dec 2026 15:07:45 GMT",
       "dateLabel": "Mon, Dec 14",
       "excerpt": "stock up on everything you need for cozy family time. ✅ Books for every age ✅ Audiobooks for holiday travel ✅ Board games for family game night ✅ Puzzles for snowy afternoons Whether you're hosting guests, traveling, or relaxing at home, we've got something for everyone to enjoy. Visit us before…"
-    },
-    {
-      "title": "🌙✨ What a night at the library! ✨🌙 Our Holiday Stuffie Sleepover crew had an unforgettable adventure! As soon as their…",
-      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02enkQPG2PK6wmbYNQ6b7zTF4WeVzkLeBE6pqHA4BbiDhx7VvoCwcBpXd51E6qWK23l",
-      "date": "Fri, 11 Dec 2026 17:00:31 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "families said goodnight, Fitzbearald and Elfie welcomed all of their new friends and kicked off the festivities. The stuffies wrote letters to Santa, helped decorate the Christmas tree, enjoyed a holiday story read by Fitzbearald, and explored the library after hours. Of course, all that fun…"
     }
   ]
 }

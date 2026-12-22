@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon Area Chamber of Commerce Facebook posts via rss.app bridge. Title + link + short excerpt; the chamber's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-21T11:15:56.312Z",
+  "updated": "2026-12-22T11:13:42.538Z",
   "items": [
+    {
+      "title": "JOIN THE CHAMBER! 🤝 Looking to grow your business, connect with your community, and get more involved locally? Chamber…",
+      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid0HBZzpvf1cqcUTtS1XYbgAxtiK7v4LFJFMtuQWKLgFo9gxq5ahxN6EqB5oxUgpnAhl",
+      "date": "Mon, 21 Dec 2026 13:00:14 GMT",
+      "dateLabel": "Mon, Dec 21",
+      "excerpt": "membership gives your business opportunities to: ✨ Build Connections: Network with local businesses, community leaders, and potential customers. 📣 Increase Visibility: Get your business in front of people looking to shop and support local. 📚 Grow & Learn: Access educational opportunities,…"
+    },
     {
       "title": "The Lebanon Area Chamber of Commerce | Ohio would like to Thank our Amazing ambassadors for all they do to support our…",
       "link": "https://www.facebook.com/lebanonchamber/posts/pfbid02ht5PJPhL6PuiaMM2PuoBMiHzpUVoNLmLiV2iw3VUY491SVop4g3XX9JSg8J4cNu1l",
@@ -15,20 +22,6 @@
       "date": "Tue, 15 Dec 2026 14:01:31 GMT",
       "dateLabel": "Tue, Dec 15",
       "excerpt": "December 19th, from 10 AM–8 PM for Last Minute – Late Night Shopping in Downtown Lebanon! Our final shopping event of the year is the perfect opportunity to finish up your holiday shopping, discover unique gifts, support local businesses, and enjoy everything Downtown Lebanon has to offer. ✨…"
-    },
-    {
-      "title": "Wrapping up the year with our monthly coffees and safety council meetings! We ❤️ our members and all they do for the…",
-      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid0PHWmqiSGYsbrvnXo3p4R6m87ojJvC3xeGAYDSCUgXtatbfi6FjuxJKnhCvHRfhKQl",
-      "date": "Fri, 11 Dec 2026 15:20:53 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "Lebanon Area Chamber of Commerce | Ohio and their communities!"
-    },
-    {
-      "title": "What an Incredible day showcasing these AMAZING Warren County students. The Warren County Career Pathway Expo…",
-      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid02VLd8651XpzFnVJBnhYo84VzCEiGMKrhCAPamaUyGwjR5U4Hm968FTq2nnHjhxY8gl",
-      "date": "Fri, 11 Dec 2026 15:01:35 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "represented students throughout the County culminating a semester of incredibly hard work in their field of interest. Today they presented their work to community members and businesses! Congratulations...Our future is bight because of you! #Lebanon #LittleMiami #WarrenCountyCareerCenter #Kings…"
     }
   ]
 }

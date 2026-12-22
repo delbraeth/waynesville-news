@@ -1,18 +1,7 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-21T11:16:17.806Z",
+  "updated": "2026-12-22T11:14:07.715Z",
   "results": [
-    {
-      "dateISO": "2026-12-14T18:30:00",
-      "sport": "Girls Basketball",
-      "level": "Varsity",
-      "opponent": "Winton Woods",
-      "wayneScore": 27,
-      "opponentScore": 73,
-      "result": "L",
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-winton-woods-cincinnati/12-14-2026/?c=58d7e372-d030-4bd6-8a3a-1d13b0077755"
-    },
     {
       "dateISO": "2026-12-15T19:30:00",
       "sport": "Boys Basketball",
@@ -45,20 +34,20 @@
       "result": "L",
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-milford/12-18-2026/?c=235551a0-4d5a-45ca-88ce-659ede4289a5"
-    }
-  ],
-  "upcoming": [
+    },
     {
       "dateISO": "2026-12-21T18:00:00",
       "sport": "Boys Basketball",
       "level": "JV",
       "opponent": "West Clermont",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
+      "wayneScore": 42,
+      "opponentScore": 48,
+      "result": "L",
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-west-clermont-cincinnati/jv/12-21-2026/?c=73756dd5-2038-4df0-9794-d170e1b4dd54"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "dateISO": "2026-12-22T17:30:00",
       "sport": "Girls Basketball",
@@ -71,7 +60,7 @@
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-west-clermont-cincinnati/12-22-2026/?c=80a75f69-2390-4bd2-926b-ed0057f1e9c5"
     },
     {
-      "dateISO": "2026-12-22T19:30:00",
+      "dateISO": "2026-12-22T19:15:00",
       "sport": "Boys Basketball",
       "level": "Varsity",
       "opponent": "West Clermont",

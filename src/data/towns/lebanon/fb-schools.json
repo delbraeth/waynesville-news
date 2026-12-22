@@ -1,6 +1,6 @@
 {
   "_note": "Recent Lebanon City Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-21T11:15:55.572Z",
+  "updated": "2026-12-22T11:13:40.925Z",
   "items": [
     {
       "title": "A festive day of learning, collaboration, and fun at Lebanon High School! As part of Ms. Osborne’s Fundamentals of Art…",
@@ -29,13 +29,6 @@
       "date": "Tue, 15 Dec 2026 18:33:57 GMT",
       "dateLabel": "Tue, Dec 15",
       "excerpt": "Ethan Maxwell, and Sawyer Brooks. Each month, staff choose students for these awards to recognize their outstanding efforts. Congrats to all on this well-deserved recognition. Way to go, Warriors!"
-    },
-    {
-      "title": "Yesterday, Lebanon High School students joined peers from across Warren County for the Warren County Career Pathway Expo…",
-      "link": "https://www.facebook.com/LebanonCitySchools/posts/pfbid0YWKHSBNcn7DpygGofbvHmvqfhcT7KUBXjZif79a9XvUqYGba8UA9aU8CxPfxCp3hl",
-      "date": "Fri, 11 Dec 2026 19:41:01 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "! This year's event brought students and local employers together to showcase student skills, explore career opportunities, and build connections with potential future employers. Through programs like Career Experience, Business Academy, AFJROTC, Project Lead the Way, and Warren County Career…"
     }
   ]
 }

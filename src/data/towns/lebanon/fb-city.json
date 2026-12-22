@@ -1,7 +1,21 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-21T11:15:56.134Z",
+  "updated": "2026-12-22T11:13:42.082Z",
   "items": [
+    {
+      "title": "Leaf Collection Reminder Our leaf collection crews are continuing their work throughout the City. To ensure your leaves…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02d8efcCp872JK4W6UMHvx6JGNxy98KBS2me1i59c2RMVraEZUcciG3sH1Xb7XE2Del",
+      "date": "Mon, 21 Dec 2026 20:03:02 GMT",
+      "dateLabel": "Mon, Dec 21",
+      "excerpt": "are picked up, please rake them into the street, along the curb line. The leaf collection equipment is designed to vacuum leaves directly from the street and cannot reach leaves that remain in yards or behind the curb. A few reminders to help our crews: 🍂 Rake leaves into the street along the…"
+    },
+    {
+      "title": "City Offices will be closed December 24 & 25 in observance of Christmas. We will reopen Monday, December 28. ……",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid021PBogMR45UoKV7qSKzh5y4DFE1ANuMmitR5WpHemEVMPgeJ9bkRd12qZ1iHxL7irl",
+      "date": "Mon, 21 Dec 2026 14:01:40 GMT",
+      "dateLabel": "Mon, Dec 21",
+      "excerpt": "#LebanonOhio #LebanonOH"
+    },
     {
       "title": "Did you know that more than half of home fire deaths occur between November and March? Winter is also an especially…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid08kxmrV42aM2y5p7h7ZKDEpn9WG5sj9DYkTwUCkfwqH4xvMUXU5bKfnjngNS2dzMfl",
@@ -43,20 +57,6 @@
       "date": "Mon, 14 Dec 2026 17:10:43 GMT",
       "dateLabel": "Mon, Dec 14",
       "excerpt": "Firefighter II/EMTs. If you’re ready to serve the Lebanon community, we’d love to hear from you. Find the job description, hiring process details, and application at lebanonohio.gov. Know someone who’d be a great fit? Share this post with them! ... #lebanonoh #lebanonohio #lebanonohiofire"
-    },
-    {
-      "title": "Today we celebrated our City staff members for their hard work, dedication and contribution to the City of Lebanon at…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02B72tSfo9LN4mNuAE412kM2UFa18NbwXfZLyLgJwuUZ4LKZA7D7DBkQmBMuPqRj7xl",
-      "date": "Fri, 11 Dec 2026 18:56:03 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "the Annual Staff Member Awards. The City would like to recognize the following individuals for their achievements: Staff Member of the Year: Joe Cox, Lebanon Municipal Court Joe goes above and beyond every day to support the Lebanon Municipal Court and our police agencies. Known for his positive…"
-    },
-    {
-      "title": "Enjoy free horse-drawn carriage rides and a visit with Santa at the Beedle Log Cabin on Saturday, December 12!…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02tbhKsdFVyXVWdDwJV5goCRrCKaNWC7XWL41bviGwUB87dhTQ3u61eAqPsfoY2fZpl",
-      "date": "Fri, 11 Dec 2026 18:00:54 GMT",
-      "dateLabel": "Fri, Dec 11",
-      "excerpt": "Horse-drawn carriage rides are from 1-6 pm, starting and ending in front of the City Building (50 S Broadway). Visit Santa at the Beedle Log Cabin (141 S Broadway) to share your holiday wishes from 2-4 pm. … #LebanonOhio #LebanonOH"
     }
   ]
 }
