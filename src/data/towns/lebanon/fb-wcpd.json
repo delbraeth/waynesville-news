@@ -1,7 +1,14 @@
 {
   "_note": "Recent Warren County Park District Facebook posts via rss.app bridge. Title + link + short excerpt; the Park District's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-22T11:13:41.436Z",
+  "updated": "2026-12-23T11:15:33.247Z",
   "items": [
+    {
+      "title": "It was a great morning for the 127th Audubon Christmas Bird Count Landen-Deerfield Park hike/bike trails 🪶 Thanks to…",
+      "link": "https://www.facebook.com/WarrenCountyParkDistrict/posts/pfbid023f7W7B8oYfbKaMiaZDwiT9yGbFsmifCj3EjQuThdobNkp4BpKgXD27nfFnUmgcQLl",
+      "date": "Tue, 22 Dec 2026 21:14:03 GMT",
+      "dateLabel": "Tue, Dec 22",
+      "excerpt": "everyone who joined us! We saw or heard 25 different species and had a great hike through the park!"
+    },
     {
       "title": "Warren County Park District Posted",
       "link": "https://www.facebook.com/WarrenCountyParkDistrict/posts/pfbid02u39N7VahAQwzg2ou6uzNnfENPpHPU2XhrZH4QXUfp3z3spUmbfru5seHRHkBA9w4l",

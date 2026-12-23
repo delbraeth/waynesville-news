@@ -1,7 +1,14 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-22T11:13:42.082Z",
+  "updated": "2026-12-23T11:15:33.849Z",
   "items": [
+    {
+      "title": "Shopping for holiday gifts? Find something for everyone on your list by shopping local in Lebanon! When you shop small,…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02ZC5EqFnvsCfyxZHxY4NXAbGftrWHMq8yCJtqwpvZRyx5caJ8YAdNaZKKhrm7SBsnl",
+      "date": "Tue, 22 Dec 2026 18:00:38 GMT",
+      "dateLabel": "Tue, Dec 22",
+      "excerpt": "you are directly supporting community members whose businesses help create jobs, boost the local economy and make Lebanon a unique destination for visitors. Explore more using the Explore Lebanon app! URL: https://lebanon-explore.glide.page/dl/f58fa5 … #LebanonOhio #LebanonOH"
+    },
     {
       "title": "Leaf Collection Reminder Our leaf collection crews are continuing their work throughout the City. To ensure your leaves…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid02d8efcCp872JK4W6UMHvx6JGNxy98KBS2me1i59c2RMVraEZUcciG3sH1Xb7XE2Del",
@@ -43,13 +50,6 @@
       "date": "Mon, 14 Dec 2026 21:20:25 GMT",
       "dateLabel": "Mon, Dec 14",
       "excerpt": "closed to all traffic beginning Tuesday, December 15, 2026, while railroad maintenance is completed. The project is expected to be completed in two days, weather permitting. Drivers are encouraged to plan ahead and use an alternative route during the closure. Please note the closure dates may be…"
-    },
-    {
-      "title": "Shopping for holiday gifts? Find something for everyone on your list by shopping local in Lebanon! When you shop small,…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0ou7MbvtbZHaYmGWrrupUg6sEesSVdvynwGzC6w5krGYdRqP8tEXFCFKGU2Rm6yDzl",
-      "date": "Mon, 14 Dec 2026 18:00:45 GMT",
-      "dateLabel": "Mon, Dec 14",
-      "excerpt": "you are directly supporting community members whose businesses help create jobs, boost the local economy and make Lebanon a unique destination for visitors. Explore more using the Explore Lebanon app! URL: https://lebanon-explore.glide.page/dl/f58fa5 … #LebanonOhio #LebanonOH"
     },
     {
       "title": "🚒 We’re hiring part-time Firefighter II/EMTs!🚑 The Lebanon Fire Division is accepting applications for part-time…",
