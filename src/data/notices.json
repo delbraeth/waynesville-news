@@ -1,7 +1,16 @@
 {
   "_note": "Village of Waynesville and Wayne Township notices posted in the past 14 days. Titles and synopses verbatim from each government's own site.",
-  "updated": "2026-12-22T11:06:16.815Z",
-  "items": [],
+  "updated": "2026-12-23T11:07:47.698Z",
+  "items": [
+    {
+      "source": "township",
+      "issuer": "Wayne Township",
+      "title": "Christmas Office Hours",
+      "dateISO": "2026-12-22",
+      "summary": "Christmas Holiday Office Closure Wayne Township’s public-facing offices will be closed on Thursday, December 24, and Friday, December 25, 2026, in observance of the Christmas holiday. Offices will resume normal business hours on Monday, December 28, 2026. Emergency services will remain operational throughout the holiday. In the event of an emergency, please Dial 911.…",
+      "link": "https://waynetwpwarrencooh.gov/christmas-office-hours/"
+    }
+  ],
   "sources": {
     "village": "https://www.villageofwaynesville.org/news/",
     "township": "https://waynetwpwarrencooh.gov/"

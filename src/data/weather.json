@@ -1,31 +1,31 @@
 {
   "_note": "Auto-refreshed from the NWS API (api.weather.gov, ILN/Wilmington office).",
   "location": "Waynesville, OH",
-  "tempF": 59,
-  "condition": "Mostly Sunny",
+  "tempF": 63,
+  "condition": "Light Rain",
   "periodName": "Today",
-  "highF": 59,
-  "lowF": 46,
+  "highF": 63,
+  "lowF": 30,
   "outlook": [
     {
-      "dayLabel": "Wednesday",
-      "highF": 64,
-      "lowF": 32,
-      "condition": "Rain then Slight Chance T-storms"
-    },
-    {
       "dayLabel": "Thursday",
-      "highF": 35,
+      "highF": 33,
       "lowF": 25,
-      "condition": "Chance Light Rain then Mostly Cloudy"
+      "condition": "Mostly Cloudy then Slight Chance Light Snow"
     },
     {
       "dayLabel": "Christmas Day",
-      "highF": 36,
-      "lowF": 32,
+      "highF": 37,
+      "lowF": 31,
       "condition": "Mostly Sunny"
+    },
+    {
+      "dayLabel": "Saturday",
+      "highF": 46,
+      "lowF": 34,
+      "condition": "Partly Sunny"
     }
   ],
   "alerts": [],
-  "updated": "2026-12-22T11:06:16.839Z"
+  "updated": "2026-12-23T11:06:12.648Z"
 }
