@@ -1,7 +1,21 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-23T11:15:33.849Z",
+  "updated": "2026-12-24T11:15:27.015Z",
   "items": [
+    {
+      "title": "We are excited to announce our first walk locations of the year! We are delighted to be able to partner with Warren…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02XexYTsvqKK2nW7dpgiFTBNQsmN1TnjjdVGuk2r3KfLTV42RFkCEEVyBvTHFSRhd4l",
+      "date": "Wed, 23 Dec 2026 15:04:37 GMT",
+      "dateLabel": "Wed, Dec 23",
+      "excerpt": "County Soil and Water Conservation District, City of Lebanon, Ohio - Government, and the Warren County Park District! For directions and more information visit our website: https://warren.osu.edu/…/fami…/healthy-people/wellness-walks"
+    },
+    {
+      "title": "Reminder: City Offices will be closed December 24 & 25 in observance of Christmas. We will reopen Monday, December 28…",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02mjxcfGjvHhV6iSxRr5gGuGtqQToct4E81gAwMDvYNhpGyvUNC6tk16b4vxg1wjTSl",
+      "date": "Wed, 23 Dec 2026 13:15:18 GMT",
+      "dateLabel": "Wed, Dec 23",
+      "excerpt": "#LebanonOhio #LebanonOH"
+    },
     {
       "title": "Shopping for holiday gifts? Find something for everyone on your list by shopping local in Lebanon! When you shop small,…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid02ZC5EqFnvsCfyxZHxY4NXAbGftrWHMq8yCJtqwpvZRyx5caJ8YAdNaZKKhrm7SBsnl",
@@ -15,13 +29,6 @@
       "date": "Mon, 21 Dec 2026 20:03:02 GMT",
       "dateLabel": "Mon, Dec 21",
       "excerpt": "are picked up, please rake them into the street, along the curb line. The leaf collection equipment is designed to vacuum leaves directly from the street and cannot reach leaves that remain in yards or behind the curb. A few reminders to help our crews: 🍂 Rake leaves into the street along the…"
-    },
-    {
-      "title": "City Offices will be closed December 24 & 25 in observance of Christmas. We will reopen Monday, December 28. ……",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid021PBogMR45UoKV7qSKzh5y4DFE1ANuMmitR5WpHemEVMPgeJ9bkRd12qZ1iHxL7irl",
-      "date": "Mon, 21 Dec 2026 14:01:40 GMT",
-      "dateLabel": "Mon, Dec 21",
-      "excerpt": "#LebanonOhio #LebanonOH"
     },
     {
       "title": "Did you know that more than half of home fire deaths occur between November and March? Winter is also an especially…",
@@ -50,13 +57,6 @@
       "date": "Mon, 14 Dec 2026 21:20:25 GMT",
       "dateLabel": "Mon, Dec 14",
       "excerpt": "closed to all traffic beginning Tuesday, December 15, 2026, while railroad maintenance is completed. The project is expected to be completed in two days, weather permitting. Drivers are encouraged to plan ahead and use an alternative route during the closure. Please note the closure dates may be…"
-    },
-    {
-      "title": "🚒 We’re hiring part-time Firefighter II/EMTs!🚑 The Lebanon Fire Division is accepting applications for part-time…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02QPBeHb77iWrV9Mcwizn4X7Zu4VxWDsEhAnxajSS8PFfD9k817Sihg5xL8KL4kJsKl",
-      "date": "Mon, 14 Dec 2026 17:10:43 GMT",
-      "dateLabel": "Mon, Dec 14",
-      "excerpt": "Firefighter II/EMTs. If you’re ready to serve the Lebanon community, we’d love to hear from you. Find the job description, hiring process details, and application at lebanonohio.gov. Know someone who’d be a great fit? Share this post with them! ... #lebanonoh #lebanonohio #lebanonohiofire"
     }
   ]
 }

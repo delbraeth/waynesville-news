@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon City Council agendas, packets and minutes posted on the City of Lebanon site (https://www.lebanonohio.gov/government/agendas_minutes/index.php), meetings in the past 120 days. Document labels and meeting dates as the city lists them.",
-  "updated": "2026-12-23T11:16:02.851Z",
+  "updated": "2026-12-24T11:15:55.138Z",
   "source": "https://www.lebanonohio.gov/government/agendas_minutes/index.php",
   "items": [
     {
@@ -259,25 +259,6 @@
         {
           "label": "Audio Recording",
           "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020260901.mp3"
-        }
-      ]
-    },
-    {
-      "dateISO": "2026-08-25",
-      "dateLabel": "Aug 25, 2026",
-      "kind": "Council Meeting",
-      "docs": [
-        {
-          "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-August%2025%202026.pdf"
-        },
-        {
-          "label": "Packet",
-          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Aug%2025%202026.pdf"
-        },
-        {
-          "label": "Minutes",
-          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/08-25-2026.pdf"
         }
       ]
     }

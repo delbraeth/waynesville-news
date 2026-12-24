@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-23T11:15:59.795Z",
+  "updated": "2026-12-24T11:15:52.180Z",
   "results": [
     {
       "dateISO": "2026-12-17T18:30:00",
@@ -45,6 +45,17 @@
       "result": "L",
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/lebanon-vs-west-clermont-cincinnati/12-22-2026/?c=80a75f69-2390-4bd2-926b-ed0057f1e9c5"
+    },
+    {
+      "dateISO": "2026-12-22T19:15:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "West Clermont",
+      "wayneScore": 46,
+      "opponentScore": 62,
+      "result": "L",
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-west-clermont-cincinnati/12-22-2026/?c=a16e183a-2b33-42ef-9aff-c94e98704f2a"
     }
   ],
   "upcoming": [
@@ -58,6 +69,28 @@
       "result": null,
       "isHome": true,
       "link": "https://www.maxpreps.com/inter-state/basketball/game/lebanon-oh-vs-mckinley-tech-washington-dc/12-27-2026/?c=6b901b44-1dcb-4a35-b35f-023be194f8eb"
+    },
+    {
+      "dateISO": "2026-12-30T17:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Harrison",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/harrison-vs-lebanon/jv/12-30-2026/?c=763c8902-78c0-4598-a827-8d0d7704c771"
+    },
+    {
+      "dateISO": "2026-12-30T18:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Harrison",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/harrison-vs-lebanon/12-30-2026/?c=d05f1532-5017-4adf-bfc6-6a849e83d51b"
     }
   ]
 }
