@@ -1,7 +1,14 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-23T11:06:13.845Z",
+  "updated": "2026-12-24T11:06:19.521Z",
   "items": [
+    {
+      "title": "Waynesville highlights from this morning’s tri-meet at Centerville High School #spartanpride…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02PgTKA3uVMKAC14BgCD6vLR2kfsJSmPWgjYuNgXAPZyhvjovUCbDTrUVJwYkJPLkNl",
+      "date": "Thu, 24 Dec 2026 02:43:52 GMT",
+      "dateLabel": "Wed, Dec 23",
+      "excerpt": ""
+    },
     {
       "title": "IT’S SPARTAN GAME DAY, WAYNESVILLE! Let’s pack the gym and cheer on our guys against Ross! See you tonight at WHS! JVB 4…",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0pAd4K4TbnDLxHL6qjRJXaJ3VUe7isXtymjvktDhJYrVasH1ZWgTXsNqehMAU5pzcl",
@@ -50,13 +57,6 @@
       "date": "Fri, 18 Dec 2026 22:55:04 GMT",
       "dateLabel": "Fri, Dec 18",
       "excerpt": ""
-    },
-    {
-      "title": "#SPARTANPRIDEWaynesville was tested against Eaton, but the Spartans remain unbeaten. Next up: Oakwood. #SpartanPride",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02cELSdiTUNmZGusnuCvhhVQPp7dF62Z11S1hpJaMPLP8vQivNUTGgzT3dhhRr5uuhl",
-      "date": "Fri, 18 Dec 2026 01:49:16 GMT",
-      "dateLabel": "Thu, Dec 17",
-      "excerpt": "#SPARTANPRIDE Waynesville was tested against Eaton, but the Spartans remain unbeaten. Next up: Oakwood. #SpartanPride"
     }
   ]
 }
