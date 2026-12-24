@@ -154,6 +154,13 @@
       "bytes": 27787330,
       "seconds": 222,
       "stored": "2026-12-23T11:39:30.310Z"
+    },
+    "2026-12-24": {
+      "url": "https://audio.waynesville.news/lebanon/video/2026-12-24.mp4?v=20261224113834",
+      "thumb": "https://audio.waynesville.news/lebanon/video/2026-12-24.jpg?v=20261224113834",
+      "bytes": 30386909,
+      "seconds": 224,
+      "stored": "2026-12-24T11:38:35.052Z"
     }
   }
 }
