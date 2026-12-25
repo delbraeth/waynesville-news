@@ -1,5 +1,5 @@
 {
-  "_note": "Real venues and sources, verified against each listed source on 2026-12-24; Warren County tourism calendar re-checked 2026-12-24 (daily automated refresh). Wayne Local school dates per The Spartan (September, October and November 2026) and the district Community Events & Activities newsletter (October 2026) and Board Meeting Recap (October and November 2026). Waynesville Elementary book fair, PTO meeting and Holiday Shop dates per the school’s upcoming-events graphic (November 2026). Mary L. Cook Public Library programs per the library's monthly newsletter (November 2026). Recurring items (rodeo, commissioners, ghost walk, Lions Club meetings on the 2nd and 4th Tuesdays) show the next occurrence. Warren County siren tests (first Wednesday of every month, noon, per the county Communications Center) are listed per date through June; keep adding the next months. Warren County Park District events page SUSPENDED as a source per Cap'n (2026-10-03): it sits behind a Cloudflare bot challenge (403 since 2026-09-24). Do not fetch it or report it as failing; its items from the 2026-12-06 check are kept until they expire. Resume only when Cap'n provides a working source. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Waynesville area vs. regional: an event counts as Waynesville-area when its venue names Waynesville, Corwin, Harveysburg, Oregonia, Ridgeville, Lytle, Mount Holly, Crosswick, Caesar Creek or ZIP 45068/45054/45065 (see src/lib/events.js); always put the town in the venue. Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online survey about Waynesville, or an out-of-town group serving Waynesville families). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
+  "_note": "Real venues and sources, verified against each listed source on 2026-12-25; Warren County tourism calendar re-checked 2026-12-25 (daily automated refresh). Wayne Local school dates per The Spartan (September, October and November 2026) and the district Community Events & Activities newsletter (October 2026) and Board Meeting Recap (October and November 2026). Waynesville Elementary book fair, PTO meeting and Holiday Shop dates per the school’s upcoming-events graphic (November 2026). Mary L. Cook Public Library programs per the library's monthly newsletter (November 2026). Recurring items (rodeo, commissioners, ghost walk, Lions Club meetings on the 2nd and 4th Tuesdays) show the next occurrence. Warren County siren tests (first Wednesday of every month, noon, per the county Communications Center) are listed per date through June; keep adding the next months. Warren County Park District events page SUSPENDED as a source per Cap'n (2026-10-03): it sits behind a Cloudflare bot challenge (403 since 2026-09-24). Do not fetch it or report it as failing; its items from the 2026-12-06 check are kept until they expire. Resume only when Cap'n provides a working source. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Waynesville area vs. regional: an event counts as Waynesville-area when its venue names Waynesville, Corwin, Harveysburg, Oregonia, Ridgeville, Lytle, Mount Holly, Crosswick, Caesar Creek or ZIP 45068/45054/45065 (see src/lib/events.js); always put the town in the venue. Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online survey about Waynesville, or an out-of-town group serving Waynesville families). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
   "items": [
     {
       "title": "Little Miami Scenic Trail",
@@ -109,16 +109,6 @@
       "note": "Downtown Waynesville’s annual evening celebrating Edgar Allan Poe, hosted by Green Feather Apothecary, Lewis Community Mercantile and other local businesses. Plans include trivia, cosplay and a scavenger hunt, with more details to come; check the event page for updates."
     },
     {
-      "title": "Bonus deer gun weekend at Caesar Creek State Park",
-      "dateISO": "2026-12-19T00:00:00-05:00",
-      "endISO": "2026-12-20T23:59:00-05:00",
-      "dateLabel": "Sat–Sun, Dec 19–20",
-      "venue": "Caesar Creek State Park, Waynesville",
-      "category": "Outdoors",
-      "source": "https://www.facebook.com/CaesarCreekStatePark/posts/pfbid0biJ1PZTCMmykERocXwRcSdurHCoUEvPzbDRvKH4MupEiMhE5CqVCEhGVynAbR4EYl",
-      "note": "Ohio’s bonus deer gun weekend. Hunter orange is required for all hunters and strongly recommended for anyone hiking or outdoors in the park. Before heading out, check the park’s hunting map for designated hunting areas, wear bright colors and stay on marked trails."
-    },
-    {
       "title": "Deer muzzleloader season at Caesar Creek State Park",
       "dateISO": "2027-01-02T00:00:00-05:00",
       "endISO": "2027-01-05T23:59:00-05:00",
@@ -197,19 +187,6 @@
       "note": "Warren County tests its outdoor warning (tornado) sirens at noon on the first Wednesday of every month, including the sirens that cover Waynesville. If you hear them then, it is only the monthly test. The county may cancel a test in extreme below-freezing temperatures, which can damage the sirens."
     },
     {
-      "title": "Meet & Greet Santa Claus at Stone House Tavern",
-      "dateISO": "2026-12-20T12:00:00-05:00",
-      "endISO": "2026-12-20T13:00:00-05:00",
-      "dateLabel": "Sun, Dec 20 · 12:00–1:00 PM",
-      "venue": "Stone House Tavern, 258 S. Main St., Waynesville",
-      "category": "Family",
-      "source": "/images/events/2026-12-20-santa-stone-house-tavern.webp",
-      "note": "Meet Santa at Stone House Tavern, with cookie decorating, letters to Santa and hot chocolate, per the tavern's flyer.",
-      "tags": [
-        "holiday"
-      ]
-    },
-    {
       "title": "Paint Party at the Library (Snowy Pine on Wooden Board)",
       "dateISO": "2027-01-16T10:30:00-05:00",
       "endISO": "2027-01-16T13:00:00-05:00",
@@ -280,6 +257,15 @@
       "category": "Government",
       "source": "https://commissioners.warrencountyohio.gov/News/AgendaMinutes/Index",
       "note": "Weekly commissioners session; agendas and minutes posted online"
+    },
+    {
+      "title": "Wayne Township Board of Trustees — Meeting",
+      "dateISO": "2026-12-29T19:00:00-05:00",
+      "dateLabel": "Tue, Dec 29 · 7:00 PM",
+      "venue": "Wayne Township Hearing Room, 6050 N. Clarksville Rd., Waynesville",
+      "category": "Government",
+      "source": "https://www.facebook.com/waynetownshipus/posts/pfbid02Hze3eky1qHRC7hfycUws1zeqNwQhnE76p1vfsxPcWSjS6a1d7m4iCWk1a4DanhqGl",
+      "note": "Regular meeting of the township trustees; the agenda is posted on the township’s Facebook page."
     }
   ]
 }

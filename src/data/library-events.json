@@ -1,13 +1,7 @@
 {
   "_note": "Mary L. Cook Public Library — upcoming programs from the library's WhoFi event calendar (https://marylcook-main-oh.whofi.com/calendar/full). \"items\": next 14 days, for the daily brief (dateISO is Eastern wall-clock marked Z). \"calendar\": next 45 days for the events calendar, real offsets, with sign-up details read from each program's page (scripts/lib/signup.mjs). Canceled events and closures excluded.",
-  "updated": "2026-12-24T11:07:08.325Z",
+  "updated": "2026-12-25T11:06:56.372Z",
   "items": [
-    {
-      "title": "Christmas Day",
-      "dateISO": "2026-12-25T00:00:00Z",
-      "dateLabel": "Fri · Dec 25, 12:00 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/5206/"
-    },
     {
       "title": "DIY New Year's Eve Headband Drop-in Program",
       "dateISO": "2026-12-29T17:00:00Z",
@@ -43,6 +37,18 @@
       "dateISO": "2027-01-06T10:30:00Z",
       "dateLabel": "Wed · Jan 6, 10:30 AM",
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/358171/"
+    },
+    {
+      "title": "Preschool Storytime",
+      "dateISO": "2027-01-07T10:30:00Z",
+      "dateLabel": "Thu · Jan 7, 10:30 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/358172/"
+    },
+    {
+      "title": "Teen Anime and Manga Club",
+      "dateISO": "2027-01-07T15:00:00Z",
+      "dateLabel": "Thu · Jan 7, 3:00 PM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366553/"
     }
   ],
   "calendar": [
