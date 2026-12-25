@@ -1,5 +1,5 @@
 {
-  "_note": "Real venues and sources, verified against each listed source on 2026-12-24: Lebanon Area Chamber of Commerce (carriage parade page), City of Lebanon events calendar, news posts and City Council page, Lebanon Public Library event pages, Harmon Museum / Warren County Historical Society pages and events calendar, LM&M Railroad event pages and booking calendar, and the Turtlecreek Township Board of Trustees page and calendar. Recurring meetings (City Council on the 2nd and 4th Tuesdays, Turtlecreek trustees on the 2nd Monday and last Tuesday) are listed per date through February. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Lebanon area vs. regional: an event counts as Lebanon-area when its venue names Lebanon or Turtlecreek (one word) or ZIP 45036 (see src/lib/events.js and the town's localPlaces); always put the town in the venue. South Lebanon is a separate village: set \"local\": false on its events, since its name contains \"Lebanon\". Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online program from a Lebanon organization). For sign-ups, use \"registrationUrl\" plus \"signup\": {\"required\": true} (optional \"opens\": \"YYYY-MM-DD\"). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
+  "_note": "Real venues and sources, verified against each listed source on 2026-12-25: Lebanon Area Chamber of Commerce (carriage parade page), City of Lebanon events calendar, news posts and City Council page, Lebanon Public Library event pages, Harmon Museum / Warren County Historical Society pages and events calendar, LM&M Railroad event pages and booking calendar, and the Turtlecreek Township Board of Trustees page and calendar. Recurring meetings (City Council on the 2nd and 4th Tuesdays, Turtlecreek trustees on the 2nd Monday and last Tuesday) are listed per date through February. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Lebanon area vs. regional: an event counts as Lebanon-area when its venue names Lebanon or Turtlecreek (one word) or ZIP 45036 (see src/lib/events.js and the town's localPlaces); always put the town in the venue. South Lebanon is a separate village: set \"local\": false on its events, since its name contains \"Lebanon\". Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online program from a Lebanon organization). For sign-ups, use \"registrationUrl\" plus \"signup\": {\"required\": true} (optional \"opens\": \"YYYY-MM-DD\"). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
   "items": [
     {
       "title": "Holiday Exhibits at the Harmon Museum",
@@ -406,20 +406,6 @@
       "category": "Library",
       "source": "https://lebanonpl.libnet.info/event/18009475",
       "note": "A relaxed drop-in morning for children ages 0–5 and their caregivers, with toys, building materials, sensory activities, puzzles and imaginative play stations, plus complimentary coffee for grown-ups. Come and go as you like; children must come with an adult."
-    },
-    {
-      "title": "The Game’s Afoot; or Holmes for the Holidays (Lebanon Theatre Company)",
-      "dateISO": "2026-12-11T19:30:00-05:00",
-      "endISO": "2026-12-20T14:00:00-05:00",
-      "dateLabel": "Dec 11–13 and 18–20 · Fri & Sat 7:30 PM, Sun 2 PM",
-      "venue": "Mechanic Street Playhouse, 10 S. Mechanic St., Lebanon",
-      "category": "Family",
-      "source": "https://lebanontheatrecompany.thundertix.com/events/254342",
-      "cost": "$22 general admission",
-      "note": "Lebanon Theatre Company stages a holiday comedy: in December 1936, Broadway star William Gillette, famous for playing Sherlock Holmes, invites his fellow cast members to his Connecticut castle for Christmas Eve. Several performances are sold out; check the ticket page for seats.",
-      "tags": [
-        "holiday"
-      ]
     },
     {
       "title": "Dial M for Murder (Lebanon Theatre Company)",

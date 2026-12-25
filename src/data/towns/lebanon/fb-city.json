@@ -1,6 +1,6 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-24T11:15:27.015Z",
+  "updated": "2026-12-25T11:14:58.479Z",
   "items": [
     {
       "title": "We are excited to announce our first walk locations of the year! We are delighted to be able to partner with Warren…",
@@ -50,13 +50,6 @@
       "date": "Wed, 16 Dec 2026 18:15:26 GMT",
       "dateLabel": "Wed, Dec 16",
       "excerpt": "these simple steps. … #LebanonOhio #LebanonOH"
-    },
-    {
-      "title": "Road Closure: McClure Road Railroad Crossing Starting December 15, 2026 The McClure Road Railroad Crossing will be…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0zwdMkaQnSnNh4Rvveazx6KmxmJYHAZVMUt98MEGToXTir1zP4WJSnfuvDFNxvP7ml",
-      "date": "Mon, 14 Dec 2026 21:20:25 GMT",
-      "dateLabel": "Mon, Dec 14",
-      "excerpt": "closed to all traffic beginning Tuesday, December 15, 2026, while railroad maintenance is completed. The project is expected to be completed in two days, weather permitting. Drivers are encouraged to plan ahead and use an alternative route during the closure. Please note the closure dates may be…"
     }
   ]
 }

@@ -1,7 +1,21 @@
 {
   "_note": "Recent Warren County Park District Facebook posts via rss.app bridge. Title + link + short excerpt; the Park District's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-24T11:15:26.752Z",
+  "updated": "2026-12-25T11:14:58.212Z",
   "items": [
+    {
+      "title": "We are excited to announce our first walk locations of the year! We are delighted to be able to partner with Warren…",
+      "link": "https://www.facebook.com/WarrenCountyParkDistrict/posts/pfbid0W1qbpHNbeuV6cf7euGoXspgoEtYvy1tzdMHbiNDvLsRUWzQYcQ8VQYMhVA667VzGl",
+      "date": "Thu, 24 Dec 2026 18:16:30 GMT",
+      "dateLabel": "Thu, Dec 24",
+      "excerpt": "County Soil and Water Conservation District, City of Lebanon, Ohio - Government, and the Warren County Park District! For directions and more information visit our website: https://warren.osu.edu/…/fami…/healthy-people/wellness-walks"
+    },
+    {
+      "title": "Looking for a unique last-minute gift? Consider our Beginning Beekeeping class, presented by WCOB- Warren County Ohio…",
+      "link": "https://www.facebook.com/WarrenCountyParkDistrict/posts/pfbid0JwFFPnWh8R7QKcWhHjVXLqmzDdjN5zbYe2X2BA6VMBWt9UQ7juh2hGyueHXz1GC1l",
+      "date": "Thu, 24 Dec 2026 16:24:57 GMT",
+      "dateLabel": "Thu, Dec 24",
+      "excerpt": "Beekeepers in partnership with Warren County Park District!"
+    },
     {
       "title": "It was a great morning for the 127th Audubon Christmas Bird Count Landen-Deerfield Park hike/bike trails 🪶 Thanks to…",
       "link": "https://www.facebook.com/WarrenCountyParkDistrict/posts/pfbid023f7W7B8oYfbKaMiaZDwiT9yGbFsmifCj3EjQuThdobNkp4BpKgXD27nfFnUmgcQLl",
