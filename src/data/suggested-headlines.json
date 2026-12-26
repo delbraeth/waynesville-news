@@ -1,6 +1,6 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-25T11:06:38.268Z",
+  "updated": "2026-12-26T11:06:35.627Z",
   "items": [
     {
       "title": "Measles Cases Rise Across Ohio; None Reported in Warren County",
@@ -33,14 +33,6 @@
       "date": "Mon, 21 Dec 2026 01:17:02 GMT",
       "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/401460/landsman-proposes-fda-federal-agency-oversee-artificial-intelligence",
       "excerpt": "Should Artificial Intelligence Have Its Own FDA? Landsman Introduces Legislation"
-    },
-    {
-      "title": "Two Landsman Bills Aimed at Lowering Drug Costs Pass U.S. House",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWHFpUUN2dHJYdk8ycGlJandZck1xclppeXFzTXVGc1hXWE1qYVRGQ0I5QjlOTGZLRGRhSkhSc3ZSVW1YZXFSVEVhOWpSQ3JXRDZzcTZaQzBSdzVHbVFYTmtEbk9jd3VrZlMyaVA4d3h6THd1aThNZjhneHhQck1BdXJmZC1fdWs2WjdVc3BzZHg3M3VOTUVyRk1IUHo2SnFPb1VtM0kwdUU4S2JQNWc?oc=5",
-      "source": "Warren County Post",
-      "date": "Sat, 19 Dec 2026 04:53:52 GMT",
-      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/401326/two-landsman-bills-aimed-lowering-drug-costs-pass-us-house",
-      "excerpt": "Landsman Bills to Lower Prescription Drug Costs Pass House"
     }
   ]
 }
