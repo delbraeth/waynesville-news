@@ -1,18 +1,7 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-25T11:15:07.581Z",
+  "updated": "2026-12-26T11:13:46.168Z",
   "results": [
-    {
-      "dateISO": "2026-12-18T19:30:00",
-      "sport": "Boys Basketball",
-      "level": "Varsity",
-      "opponent": "Milford",
-      "wayneScore": 36,
-      "opponentScore": 55,
-      "result": "L",
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-milford/12-18-2026/?c=235551a0-4d5a-45ca-88ce-659ede4289a5"
-    },
     {
       "dateISO": "2026-12-21T18:00:00",
       "sport": "Boys Basketball",

@@ -1,7 +1,23 @@
 {
   "_note": "City of Lebanon and Turtlecreek Township notices posted in the past 14 days. Titles and synopses verbatim from each government's own site.",
-  "updated": "2026-12-25T11:15:09.399Z",
+  "updated": "2026-12-26T11:13:49.232Z",
   "items": [
+    {
+      "source": "township",
+      "issuer": "Turtlecreek Township",
+      "title": "NOTICE OF REGULAR MEETING FOR THE BOARD OF DIRECTORS OF THE TURTLECREEK-MONROE RACEWAY JOINT ECONOMIC DEVELOPMENT DISTRICT",
+      "dateISO": "2026-12-23",
+      "summary": "Notice of REGULAR Meeting for the Board of directors of the TURTLECREEK-MONROE RACEWAY joint economic development district The Board of Directors (the “Board”) of the Turtlecreek-Monroe Raceway Joint Economic Development District will hold a regular meeting on Wednesday, December 30, 2026, at 1:00 p.m. at the Offices of Turtlecreek Township, 670 North State Route 123, Lebanon,…",
+      "link": "https://turtlecreektwpwcoh.gov/notice-of-regular-meeting-for-the-board-of-directors-of-the-turtlecreek-monroe-raceway-joint-economic-development-district/"
+    },
+    {
+      "source": "township",
+      "issuer": "Turtlecreek Township",
+      "title": "NOTICE OF REGULAR MEETING FOR THE BOARD OF DIRECTORS OF THE LEBANON-TURTLECREEK JOINT ECONOMIC DEVELOPMENT DISTRICT",
+      "dateISO": "2026-12-23",
+      "summary": "Notice of REGULAR Meeting for the Board of directors of the LEBANON-TURTLECREEK joint economic development district The Board of Directors (the “Board”) of the Lebanon-Turtlecreek Joint Economic Development District (the “District”) will hold a regular meeting on December 29, 2026 at 1 p.m. via Teams at the following link: https://teams.microsoft.com/meet/2228988806593167?p=ZozjLqbuYY0XPlJEZ8. The…",
+      "link": "https://turtlecreektwpwcoh.gov/notice-of-regular-meeting-for-the-board-of-directors-of-the-lebanon-turtlecreek-joint-economic-development-district/"
+    },
     {
       "source": "city",
       "issuer": "City of Lebanon",
@@ -13,6 +29,6 @@
   ],
   "sources": {
     "city": "https://www.lebanonohio.gov/news/index.php",
-    "township": "FAILED"
+    "township": "https://turtlecreektwpwcoh.gov/"
   }
 }

@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon Area Chamber of Commerce Facebook posts via rss.app bridge. Title + link + short excerpt; the chamber's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-25T11:14:58.666Z",
+  "updated": "2026-12-26T11:13:26.561Z",
   "items": [
+    {
+      "title": "Merry Christmas from the Lebanon Area Chamber of Commerce! 🎄✨ Wishing our members, local businesses, families, and…",
+      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid028hgtP4dS1XFjDcvZLrEa7uQ8exvEv57GN2qetk6YdxVVrA9JhpG3kcjQXNvSXbxYl",
+      "date": "Fri, 25 Dec 2026 14:15:00 GMT",
+      "dateLabel": "Fri, Dec 25",
+      "excerpt": "friends a joyful holiday season filled with warmth, peace, and togetherness. Thank you for helping make our community shine!"
+    },
     {
       "title": "JOIN THE CHAMBER! 🤝 Looking to grow your business, connect with your community, and get more involved locally? Chamber…",
       "link": "https://www.facebook.com/lebanonchamber/posts/pfbid0HBZzpvf1cqcUTtS1XYbgAxtiK7v4LFJFMtuQWKLgFo9gxq5ahxN6EqB5oxUgpnAhl",
@@ -15,13 +22,6 @@
       "date": "Fri, 18 Dec 2026 19:18:06 GMT",
       "dateLabel": "Fri, Dec 18",
       "excerpt": "organization! Delicious meal at the The Golden Lamb to celebrate Christmas and a successful year!"
-    },
-    {
-      "title": "🎁 CHRISTMAS IS COMING — READY OR NOT! 🎄 Still have a little shopping to do? We've got you covered! Join us Saturday,…",
-      "link": "https://www.facebook.com/lebanonchamber/posts/pfbid03J9BANNLBDpopZmTUbQpj2MK2dPrsfBs2xzHohcDtjjNqhqCZe6GXry5qok69NPxl",
-      "date": "Tue, 15 Dec 2026 14:01:31 GMT",
-      "dateLabel": "Tue, Dec 15",
-      "excerpt": "December 19th, from 10 AM–8 PM for Last Minute – Late Night Shopping in Downtown Lebanon! Our final shopping event of the year is the perfect opportunity to finish up your holiday shopping, discover unique gifts, support local businesses, and enjoy everything Downtown Lebanon has to offer. ✨…"
     }
   ]
 }

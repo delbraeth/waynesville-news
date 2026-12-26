@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon Public Library Facebook posts via rss.app bridge. Title + link + short excerpt; the library's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-25T11:14:58.577Z",
+  "updated": "2026-12-26T11:13:25.728Z",
   "items": [
+    {
+      "title": "Merry Christmas from all of us at Lebanon Public Library! 🎄❤️ We hope your day is filled with warmth, laughter, and…",
+      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02AugZ2bBJ4KedpvqSEssjTT6RDL2Q7DXRazpE9b3FCEdbMXLKDGeTuwxQ6C6EiBkQl",
+      "date": "Fri, 25 Dec 2026 15:06:36 GMT",
+      "dateLabel": "Fri, Dec 25",
+      "excerpt": "special moments with the people you love. Thank you for making our library such a wonderful part of this community. We're grateful for every story, smile, and memory we've shared with you this year. Wishing you a very Merry Christmas! ✨ #LebanonPublicLibrary #MerryChristmas #Community"
+    },
     {
       "title": "Some of the best gifts don't come wrapped. ❤️📚 A story that makes you laugh. A book that takes you somewhere new. A…",
       "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid0kbZWpWQD7HibLWiCVdr7bivaNfd8Gooxg9yY8yLsaj4o8KBxeVkiYLna7ziMq8JVl",
@@ -43,13 +50,6 @@
       "date": "Wed, 16 Dec 2026 15:08:56 GMT",
       "dateLabel": "Wed, Dec 16",
       "excerpt": "finally putting your feet up at the end of the day, Hoopla has entertainment the whole family can enjoy. Stream movies, listen to audiobooks, enjoy music, and more, all with your library card. Find what you need, whenever you need it this holiday season: https://buff.ly/OWodngQ…"
-    },
-    {
-      "title": "We all have our own way of enjoying a good book during the holidays! 📚🎄 Which holiday reader are you? 🎁 The Gift…",
-      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02koMGuaybhvH5kfyLPq4Vd6w783F1HAZjb1XY7hZWqar3RAj4UcBr7QP7nkgSEMbRl",
-      "date": "Tue, 15 Dec 2026 19:31:04 GMT",
-      "dateLabel": "Tue, Dec 15",
-      "excerpt": "Wrapper: Always gifting book recs to everyone. ☕ The Cozy Reader: A blanket, warm drink, and a good book. 📚 The Book Hoarder: Stocking up on enough books to last until January. 🎄 The Holiday Romantic: Reading every Christmas romance you can find. Tell us which one sounds most like you!…"
     }
   ]
 }
