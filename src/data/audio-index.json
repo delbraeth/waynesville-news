@@ -490,6 +490,15 @@
       "voice": "Brody",
       "sponsor": "Patrick Cassidy Travel",
       "recorded": "2026-12-25T11:11:53.583Z"
+    },
+    "2026-12-26": {
+      "url": "https://audio.waynesville.news/audio/2026-12-26.mp3?v=20261226111120",
+      "seconds": 221,
+      "bytes": 1770518,
+      "chars": 2950,
+      "model": "eleven_v4_turbo",
+      "voice": "Alyson",
+      "recorded": "2026-12-26T11:11:21.229Z"
     }
   }
 }
