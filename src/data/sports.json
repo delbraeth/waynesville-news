@@ -1,18 +1,7 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-26T11:06:28.611Z",
+  "updated": "2026-12-27T11:07:20.950Z",
   "results": [
-    {
-      "dateISO": "2026-12-19T12:00:00",
-      "sport": "Girls Basketball",
-      "level": "Varsity",
-      "opponent": "Dayton Christian",
-      "wayneScore": 65,
-      "opponentScore": 29,
-      "result": "W",
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/dayton-christian-miamisburg-vs-waynesville/12-19-2026/?c=88a293c5-37ce-48d9-995f-c391e90bb4bc"
-    },
     {
       "dateISO": "2026-12-22T18:00:00",
       "sport": "Boys Basketball",
@@ -93,6 +82,29 @@
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/cincinnati-hills-christian-academy-vs-waynesville/12-30-2026/?c=a76d8782-9fb9-4829-bcf0-10949bff680e",
       "maxprepsTime": "19:30"
+    },
+    {
+      "dateISO": "2027-01-02T12:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Madison",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/madison-middletown-vs-waynesville/jv/1-2-2027/?c=3dcc18a5-c563-49ce-bd84-92c63ba6946b"
+    },
+    {
+      "dateISO": "2027-01-02T13:15:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Madison",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/madison-middletown-vs-waynesville/1-2-2027/?c=d8e0a95b-6943-4605-8c7a-80c8127f765f",
+      "maxprepsTime": "12:45"
     }
   ]
 }
