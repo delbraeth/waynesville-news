@@ -1,36 +1,30 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-27T11:07:12.175Z",
+  "updated": "2026-12-28T11:06:35.496Z",
   "items": [
+    {
+      "title": "December Through Rex's Lens: The Beauty of Caesar Creek",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObW91TmVqbl9VM0drM1R6SzVuN2h4emVSUTdMdU90aUxoMjA0OFFNNXdnc2RUNDlSNU0wVVFXNU5kMWl5R3dpM2JIWnEyT01XMHJIcUNpYkdMNXlRaWJlRjBxMWI5QXZPbDdhU2YxX1M3U2F4dmx0SFRiWm5vVUdSeUNRS1BtSzh3dkl3ZWd5dmJqTG1DZXlmcENEOHVYU2RyWWsw?oc=5",
+      "source": "Warren County Post",
+      "date": "Mon, 28 Dec 2026 02:39:30 GMT"
+    },
+    {
+      "title": "Warren County School, Ohio Girls' Varsity Softball Schedule & Scores 2011-2012",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeUVmRFBycGdFSl9aeXpUOU9FeDZTTmFvbnk5ZEI3ZkgtaHh6RlpJVndic0NGSHNHaWdNRDB6V3ZEcW5fODA3YkRHMkFWWDdCOUhKZVg1QVlMVzd6Nk9Qb1FHZWJtbjZPSFdVMmFEc19zYy1ya2FwZWFZOFI1T1owSTQ3Rk54NkItYjZoQzJBcG0xNXVLWjdCWGo4MDFfOVMzMHU2RzgtdHRPdW9LZTFhTW85Z0Q2aHhrVVRV?oc=5",
+      "source": "Pittsburgh Post-Gazette",
+      "date": "Sun, 27 Dec 2026 00:04:00 GMT"
+    },
     {
       "title": "Measles Cases Rise Across Ohio; None Reported in Warren County",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHpjb0ZxMmNqS1JHM1RqUTZ4MkFBZFctZUh0MEtwVF9pWDNrdmhGRFFDRFR2WmVXVy0yNDRnbE92a1RVZW5kamg3d2Z6NnlQMl9NMVV0SUU0eEdwU0VpN29WMEY0VmlBam00MXh0aWlrVVNmbDljeTk4cWNINUFIc01fWWZZZGczaFVnODBzM3RXR2pZaThZQjJCaFJQQlU3cTY3VXZ6WmJhZ1VfSGc?oc=5",
       "source": "Warren County Post",
-      "date": "Wed, 23 Dec 2026 04:05:40 GMT",
-      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/401702/measles-cases-rise-across-ohio-none-reported-warren-county",
-      "excerpt": "The Warren County Health District is encouraging residents to review their immunization records"
-    },
-    {
-      "title": "Warren County girls take 5th in Ohio",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRmExcVNOM0wyRXEyRlBYa1hsUF83U1JiNll5YUFPMFQ5ZjU1cHZnX1JwR29RWkdZZmFJTmVwSE5BVUdXOXZoVmZXV1ltbVFyYXZNLTZEQ0s3N0M3d2xkaXhwaFBvbUZkdy1oVHZVZW5sQ0Z4My05Umx6RmwyVUlwQmdqUkZKLVljVWV1TVY1eFUzZjE0YXRXbHNxUQ?oc=5",
-      "source": "Times Observer",
-      "date": "Tue, 22 Dec 2026 07:33:46 GMT",
-      "sourceUrl": "https://www.timesobserver.com/sports/local-sports/2026/12/warren-county-girls-take-5th-in-ohio/",
-      "excerpt": "HUBBARD, Ohio — The Warren County girls wrestling team traveled across state borders to compete in the annual Hubbard Classic this weekend. Coming in as the returning team champions, the Dragons were looking to repeat their 2025 successes. They did not win the 46-team event, but they did finish in an impressive fifth place. It […]"
+      "date": "Wed, 23 Dec 2026 04:05:40 GMT"
     },
     {
       "title": "Shawnee Lodge Winter History Series Explores Southern Ohio's Past",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTGpQM2dXMDRTVEItWnFVS0VmeVRldFRvSFhncGExMWNJQ1dMaUtlLUdtb1NsUldkRVpSNlR5Q1dkTEhWRWV0SDlJcnVFRmRSYkZNR1N1UkczM0VPdmhQVlB5Q0pwdjViQzY3ZFZqbERBOHRydklXNFJJVHRjOVhGS05heEFsMEROVjRNeW8xcWdXVWNZZk1xVGFyZ1JLWkRzVGtVdE9QLUVMalZWaUxFZElHQ3JoQQ?oc=5",
       "source": "Warren County Post",
-      "date": "Thu, 24 Dec 2026 01:19:19 GMT",
-      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/401754/shawnee-lodge-winter-history-series-explores-southern-ohios-past",
-      "excerpt": "Four engaging programs highlight wine, moonshine, scouting, ironmaking, and the people who shaped the region"
-    },
-    {
-      "title": "Landsman Proposes FDA-Like Federal Agency to Oversee Artificial Intelligence",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNDBRM01xa09RYzVmLVQtOFg0Um85UGhKUEoxMGMtaU0zN1htam1SMjFNZl82VEFHVXNzM2RIRHN5eHYwaGx4MUwxbU1nVWY0RENFZmZLNmVQd21WR2FiWG4yVkZINHFjTlJyY0FISmZjVmFYMWs2VmdrcVltY3REUUp5VXNOU1lLSHlfQlFDRUE3X2I1c1NwQmxrWUFfUl9WVzBzYXVwZmNScW9LRFprU1pjWERQWWFIdGZB?oc=5",
-      "source": "Warren County Post",
-      "date": "Mon, 21 Dec 2026 01:17:02 GMT"
+      "date": "Thu, 24 Dec 2026 01:19:19 GMT"
     }
   ]
 }

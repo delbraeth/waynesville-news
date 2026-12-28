@@ -1,5 +1,5 @@
 {
-  "_note": "Real venues and sources, verified against each listed source on 2026-12-27; Warren County tourism calendar re-checked 2026-12-26 (daily automated refresh). Wayne Local school dates per The Spartan (September, October and November 2026) and the district Community Events & Activities newsletter (October 2026) and Board Meeting Recap (October and November 2026). Waynesville Elementary book fair, PTO meeting and Holiday Shop dates per the school’s upcoming-events graphic (November 2026). Mary L. Cook Public Library programs per the library's monthly newsletter (November 2026). Recurring items (rodeo, commissioners, ghost walk, Lions Club meetings on the 2nd and 4th Tuesdays) show the next occurrence. Warren County siren tests (first Wednesday of every month, noon, per the county Communications Center) are listed per date through June; keep adding the next months. Warren County Park District events page SUSPENDED as a source per Cap'n (2026-10-03): it sits behind a Cloudflare bot challenge (403 since 2026-09-24). Do not fetch it or report it as failing; its items from the 2026-12-06 check are kept until they expire. Resume only when Cap'n provides a working source. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Waynesville area vs. regional: an event counts as Waynesville-area when its venue names Waynesville, Corwin, Harveysburg, Oregonia, Ridgeville, Lytle, Mount Holly, Crosswick, Caesar Creek or ZIP 45068/45054/45065 (see src/lib/events.js); always put the town in the venue. Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online survey about Waynesville, or an out-of-town group serving Waynesville families). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
+  "_note": "Real venues and sources, verified against each listed source on 2026-12-28; Warren County tourism calendar re-checked 2026-12-28 (daily automated refresh). Wayne Local school dates per The Spartan (September, October and November 2026) and the district Community Events & Activities newsletter (October 2026) and Board Meeting Recap (October and November 2026). Waynesville Elementary book fair, PTO meeting and Holiday Shop dates per the school’s upcoming-events graphic (November 2026). Mary L. Cook Public Library programs per the library's monthly newsletter (November 2026). Recurring items (rodeo, commissioners, ghost walk, Lions Club meetings on the 2nd and 4th Tuesdays) show the next occurrence. Warren County siren tests (first Wednesday of every month, noon, per the county Communications Center) are listed per date through June; keep adding the next months. Warren County Park District events page SUSPENDED as a source per Cap'n (2026-10-03): it sits behind a Cloudflare bot challenge (403 since 2026-09-24). Do not fetch it or report it as failing; its items from the 2026-12-06 check are kept until they expire. Resume only when Cap'n provides a working source. Event notes and dateLabels are shown to readers: write them for readers (what, when, where, and a helpful pointer like \"check the event website for times\" when a detail is missing). Never put editorial or process notes in them (\"not published\", \"confirm before printing\", \"corrected from\", \"checked on\"); record corrections in the commit message instead. Tag Christmas-season community events (tree lightings, Santa visits, holiday markets, single-date light shows) with \"holiday\" so they also appear on the Holiday Lights guide. Waynesville area vs. regional: an event counts as Waynesville-area when its venue names Waynesville, Corwin, Harveysburg, Oregonia, Ridgeville, Lytle, Mount Holly, Crosswick, Caesar Creek or ZIP 45068/45054/45065 (see src/lib/events.js); always put the town in the venue. Optional \"cost\" (e.g. \"Free\", \"$5 adults, kids free\") and \"accessibility\" (e.g. \"Wheelchair accessible; parking behind the building\") show as a line under the event, only when the organizer or its source says so. Set \"local\": true or false to override (e.g. an online survey about Waynesville, or an out-of-town group serving Waynesville families). Optional \"orgs\": [\"<exact name from churches.json>\"] ties an event to a church on the Churches page when its venue doesn't name the church.",
   "items": [
     {
       "title": "Little Miami Scenic Trail",
@@ -31,21 +31,6 @@
       "source": "https://www.sixflags.com/kingsisland/events/winterfest",
       "note": "Per Kings Island: holiday event on select nights. Opening weekend hours Nov 27 & 29 5–10 PM, Nov 28 4–10 PM. December open dates on the park calendar: Dec 4–6, 11–23 and 26–31; check the calendar for each night's hours.",
       "cost": "Free for ages 65+ (born on or before Dec. 31, 1961) with Kings Island’s free 2026 Senior Admission: register on the park’s ticket site, limit two per order, ID required at the gate, parking not included. Others need a ticket or season pass."
-    },
-    {
-      "title": "North Pole Express (LM&M Railroad)",
-      "dateISO": "2026-11-20T12:00:00-05:00",
-      "endISO": "2026-12-23T20:00:00-05:00",
-      "dateLabel": "Select days, Nov 20 – Dec 23",
-      "venue": "LM&M Railroad, downtown Lebanon",
-      "category": "Family",
-      "source": "https://www.lebanonrr.com/holiday-special-events/north-pole-express/",
-      "note": "A 1 hour 15 minute ride on a train decorated with holiday lights, with Santa and his elves aboard. Every child gets a souvenir bell and a holiday cookie, and hot chocolate is sold at the station to take on board. Departures run on select days through Dec. 23, from late morning into the evening; see the railroad’s booking calendar for each day’s times. Tickets are sold online. The railroad’s ticket office and gift shop are on South Street off Mechanic Street; questions: (513) 933-8022.",
-      "cost": "Coach Class from $40, Deluxe Class from $50 (all ages)",
-      "tags": [
-        "holiday"
-      ],
-      "local": false
     },
     {
       "title": "Winter Spirit Clinic — Waynesville High School Competition Cheerleaders",
@@ -242,12 +227,12 @@
     },
     {
       "title": "Wayne Township Board of Trustees — Meeting",
-      "dateISO": "2026-12-29T19:00:00-05:00",
-      "dateLabel": "Tue, Dec 29 · 7:00 PM",
+      "dateISO": "2026-12-29T12:00:00-05:00",
+      "dateLabel": "Tue, Dec 29 · 12:00 PM (noon)",
       "venue": "Wayne Township Hearing Room, 6050 N. Clarksville Rd., Waynesville",
       "category": "Government",
       "source": "https://www.facebook.com/waynetownshipus/posts/pfbid02Hze3eky1qHRC7hfycUws1zeqNwQhnE76p1vfsxPcWSjS6a1d7m4iCWk1a4DanhqGl",
-      "note": "Regular meeting of the township trustees; the agenda is posted on the township’s Facebook page."
+      "note": "Meeting of the township trustees, called to order at noon per the agenda posted on the township’s Facebook page."
     }
   ]
 }

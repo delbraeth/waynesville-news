@@ -1,15 +1,8 @@
 {
   "_note": "Wayne Local Schools district calendar (public Google Calendar embedded at https://www.wayne-local.com/calendars/wayne-local-schools/). District's own titles. Built by scripts/fetch-school-calendar.mjs; dates the district hasn't entered yet come from school-calendar-manual.json in the town's data folder.",
-  "updated": "2026-12-27T11:07:30.936Z",
+  "updated": "2026-12-28T11:06:54.161Z",
   "source": "https://www.wayne-local.com/calendars/wayne-local-schools/",
   "items": [
-    {
-      "title": "No School - Thanksgiving Break",
-      "date": "2026-11-23",
-      "endDate": "2026-11-27",
-      "allDay": true,
-      "kind": "no-school"
-    },
     {
       "title": "WLS Community Levy Listening Session",
       "dateISO": "2026-12-07T23:00:00.000Z",
