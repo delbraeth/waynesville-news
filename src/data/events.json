@@ -233,6 +233,46 @@
       "category": "Government",
       "source": "https://www.facebook.com/waynetownshipus/posts/pfbid02Hze3eky1qHRC7hfycUws1zeqNwQhnE76p1vfsxPcWSjS6a1d7m4iCWk1a4DanhqGl",
       "note": "Meeting of the township trustees, called to order at noon per the agenda posted on the township’s Facebook page."
+    },
+    {
+      "title": "Comet 2P/Encke closest to Earth",
+      "dateISO": "2027-02-03T00:00:00-05:00",
+      "endISO": "2027-02-03T23:59:00-05:00",
+      "dateLabel": "Wed, Feb 3",
+      "venue": "Night sky over Waynesville",
+      "category": "Outdoors",
+      "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2P",
+      "note": "Comet Encke passes about 58 million miles from Earth, per NASA’s Jet Propulsion Laboratory. It is only about 9 degrees from the Sun that day, so it will be lost in the Sun’s glare. It reaches perihelion, its closest point to the Sun, on Feb. 10."
+    },
+    {
+      "title": "Comet C/2025 Y1 (ATLAS) closest to Earth",
+      "dateISO": "2027-06-22T00:00:00-04:00",
+      "endISO": "2027-06-22T23:59:00-04:00",
+      "dateLabel": "Tue, Jun 22",
+      "venue": "Night sky over Waynesville",
+      "category": "Outdoors",
+      "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=C%2F2025%20Y1",
+      "note": "Comet ATLAS passes about 181 million miles from Earth, per NASA’s Jet Propulsion Laboratory, high in the night sky in Ophiuchus. JPL’s brightness estimate is about magnitude 12, so it will take a telescope. It reaches perihelion, its closest point to the Sun, on Oct. 13."
+    },
+    {
+      "title": "Comet 45P/Honda–Mrkos–Pajdušáková closest to Earth",
+      "dateISO": "2027-07-21T00:00:00-04:00",
+      "endISO": "2027-07-21T23:59:00-04:00",
+      "dateLabel": "Wed, Jul 21",
+      "venue": "Night sky over Waynesville",
+      "category": "Outdoors",
+      "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=45P",
+      "note": "Comet 45P passes about 50 million miles from Earth, per NASA’s Jet Propulsion Laboratory. JPL’s brightness estimate is about magnitude 12, so it will take a telescope. It reaches perihelion, its closest point to the Sun, on Aug. 30."
+    },
+    {
+      "title": "Comet 104P/Kowal 2 closest to Earth",
+      "dateISO": "2027-09-23T00:00:00-04:00",
+      "endISO": "2027-09-23T23:59:00-04:00",
+      "dateLabel": "Thu, Sep 23",
+      "venue": "Night sky over Waynesville",
+      "category": "Outdoors",
+      "source": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=104P",
+      "note": "Comet 104P/Kowal 2 passes about 88 million miles from Earth, per NASA’s Jet Propulsion Laboratory. JPL’s brightness estimate is about magnitude 15, so it will take a large telescope. It reaches perihelion, its closest point to the Sun, on Oct. 12."
     }
   ]
 }
