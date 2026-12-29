@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon Public Library Facebook posts via rss.app bridge. Title + link + short excerpt; the library's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-28T11:16:52.805Z",
+  "updated": "2026-12-29T11:15:33.572Z",
   "items": [
+    {
+      "title": "Ring in the New Year with a good book! 🎊📚 Please note our upcoming New Year's holiday hours: 🕙 New Year's Eve…",
+      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid0RgYjitHaqQXeXDaWXcQLSnvkXBYP8PB9dfWdpCtBTePvVaHa5Epzz1t2epTyBDdQl",
+      "date": "Mon, 28 Dec 2026 15:08:38 GMT",
+      "dateLabel": "Mon, Dec 28",
+      "excerpt": "(December 31): Open 10:00 AM - 5:00 PM 🎆 New Year's Day (January 1): Closed While our building may be closed, our digital collection never takes a holiday! Enjoy eBooks, audiobooks, magazines, and more anytime through Libby, Hoopla, and our online resources. We'll be back to regular hours on…"
+    },
     {
       "title": "Merry Christmas from all of us at Lebanon Public Library! 🎄❤️ We hope your day is filled with warmth, laughter, and…",
       "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02AugZ2bBJ4KedpvqSEssjTT6RDL2Q7DXRazpE9b3FCEdbMXLKDGeTuwxQ6C6EiBkQl",
@@ -29,13 +36,6 @@
       "date": "Mon, 21 Dec 2026 15:09:33 GMT",
       "dateLabel": "Mon, Dec 21",
       "excerpt": "Friday, December 25 so our staff can enjoy the holiday with their families. Need something to read, watch, or listen to while we're closed? Our digital library is always open! Access eBooks, audiobooks, magazines, and more anytime through Libby. Hoopla and our online resources. We'll reopen with…"
-    },
-    {
-      "title": "We fully support your decision to learn a new language instead of tackling that growing stack of library books. 😂📚…",
-      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02Ps3XopzpgemERU17ix2BXu33jWaE83Z1GKankJ55BVyFxE8KedivcGA8jGFEdCDfl",
-      "date": "Fri, 18 Dec 2026 17:07:52 GMT",
-      "dateLabel": "Fri, Dec 18",
-      "excerpt": "December is National Learn a Foreign Language Month! With Transparent Language, you can start learning a new language or build on what you already know, all at your own pace and for FREE with your library card. https://buff.ly/djsmf08 And don't worry, we won't tell your TBR pile. 🤫…"
     }
   ]
 }
