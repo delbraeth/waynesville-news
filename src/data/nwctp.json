@@ -1,6 +1,6 @@
 {
   "_note": "North Warren County Transportation Plan project site, tracked via ArcGIS Online's public REST API (items published by the project account, with page text). `changes` lists items first seen as new/updated/removed, newest first, dated by the Eastern date of the run that noticed them. Titles and text are as published. Built by scripts/fetch-nwctp.mjs.",
-  "updated": "2026-12-28T11:16:50.868Z",
+  "updated": "2026-12-29T11:07:56.784Z",
   "hub": "https://northwarrencountytransportationplan-burgessniple.hub.arcgis.com",
   "items": [
     {
@@ -9,6 +9,13 @@
       "title": "North Warren County Transportation Plan Comments",
       "modified": "2026-12-22T17:46:26.000Z",
       "link": "https://survey123.arcgis.com/share/8dae095ab7eb47b1a235a0a20577e5e8"
+    },
+    {
+      "id": "590efe179f174044b27af34b5e25dfeb",
+      "type": "StoryMap Theme",
+      "title": "Buckeye Hills Regional Council",
+      "modified": "2026-12-15T19:35:04.000Z",
+      "link": "https://www.arcgis.com/home/item.html?id=590efe179f174044b27af34b5e25dfeb"
     },
     {
       "id": "ef1881134f464a43bcd072d6ab490aa5",
@@ -129,6 +136,14 @@
     }
   ],
   "changes": [
+    {
+      "date": "2026-12-29",
+      "kind": "new",
+      "id": "590efe179f174044b27af34b5e25dfeb",
+      "type": "StoryMap Theme",
+      "title": "Buckeye Hills Regional Council",
+      "link": "https://www.arcgis.com/home/item.html?id=590efe179f174044b27af34b5e25dfeb"
+    },
     {
       "date": "2026-12-23",
       "kind": "updated",

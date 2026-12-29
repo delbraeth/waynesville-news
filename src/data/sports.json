@@ -1,6 +1,6 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-28T11:06:43.668Z",
+  "updated": "2026-12-29T11:07:01.161Z",
   "results": [
     {
       "dateISO": "2026-12-22T18:00:00",
@@ -51,24 +51,14 @@
     {
       "dateISO": "2026-12-30T18:00:00",
       "sport": "Girls Basketball",
-      "level": "JV",
-      "opponent": "Carlisle",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/carlisle-vs-waynesville/jv/12-30-2026/?c=0e7da2e1-803e-47a6-8fcf-a758c8408d64"
-    },
-    {
-      "dateISO": "2026-12-30T18:45:00",
-      "sport": "Girls Basketball",
       "level": "Varsity",
       "opponent": "Carlisle",
       "wayneScore": null,
       "opponentScore": null,
       "result": null,
       "isHome": false,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/carlisle-vs-waynesville/12-30-2026/?c=0471b08f-a6e8-4439-89a0-3628a06154f3"
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/carlisle-vs-waynesville/12-30-2026/?c=0471b08f-a6e8-4439-89a0-3628a06154f3",
+      "maxprepsTime": "18:45"
     },
     {
       "dateISO": "2026-12-30T19:15:00",
@@ -84,17 +74,6 @@
     },
     {
       "dateISO": "2027-01-02T12:00:00",
-      "sport": "Girls Basketball",
-      "level": "JV",
-      "opponent": "Madison",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/madison-middletown-vs-waynesville/jv/1-2-2027/?c=3dcc18a5-c563-49ce-bd84-92c63ba6946b"
-    },
-    {
-      "dateISO": "2027-01-02T13:15:00",
       "sport": "Girls Basketball",
       "level": "Varsity",
       "opponent": "Madison",
