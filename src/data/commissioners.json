@@ -1,8 +1,28 @@
 {
   "_note": "Warren County Commissioners — most recently posted agendas, minutes and resolutions, grouped by meeting date (dates/labels/links only, reproduced from the county's index; the documents are scanned PDFs on the county site).",
-  "updated": "2026-12-29T11:15:24.633Z",
+  "updated": "2026-12-30T11:08:00.984Z",
   "source": "https://commissioners.warrencountyohio.gov/News/AgendaMinutes/Index",
   "items": [
+    {
+      "dateISO": "2027-01-05T16:00:00.000Z",
+      "dateLabel": "Jan 5, 2027",
+      "agendas": [
+        {
+          "label": "Regular Session 2",
+          "link": "https://commissioners.warrencountyohio.gov/doc/AgendaMinutes/Agenda%5C2027%5C010527%20Regular%20Session%202.pdf"
+        },
+        {
+          "label": "Organizational Meeting",
+          "link": "https://commissioners.warrencountyohio.gov/doc/AgendaMinutes/Agenda%5C2027%5C010527%20Organizational%20Meeting.pdf"
+        },
+        {
+          "label": "General Session 1",
+          "link": "https://commissioners.warrencountyohio.gov/doc/AgendaMinutes/Agenda%5C2027%5C010527%20General%20Session%201.pdf"
+        }
+      ],
+      "minutes": [],
+      "resolutions": []
+    },
     {
       "dateISO": "2026-12-15T16:00:00.000Z",
       "dateLabel": "Dec 15, 2026",
@@ -136,25 +156,6 @@
       "resolutions": [
         {
           "link": "https://commissioners.warrencountyohio.gov/doc/Resolutions%5C2026%5C111026.pdf"
-        }
-      ]
-    },
-    {
-      "dateISO": "2026-10-27T16:00:00.000Z",
-      "dateLabel": "Oct 27, 2026",
-      "agendas": [
-        {
-          "link": "https://commissioners.warrencountyohio.gov/doc/AgendaMinutes/Agenda%5C2026%5C102726.pdf"
-        }
-      ],
-      "minutes": [
-        {
-          "link": "https://commissioners.warrencountyohio.gov/doc/AgendaMinutes/Minutes%5C2026%5C102726.pdf"
-        }
-      ],
-      "resolutions": [
-        {
-          "link": "https://commissioners.warrencountyohio.gov/doc/Resolutions%5C2026%5C102726.pdf"
         }
       ]
     }

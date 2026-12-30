@@ -1,53 +1,20 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-29T11:07:01.161Z",
+  "updated": "2026-12-30T11:07:26.029Z",
   "results": [
-    {
-      "dateISO": "2026-12-22T18:00:00",
-      "sport": "Boys Basketball",
-      "level": "JV",
-      "opponent": "Ross",
-      "wayneScore": 45,
-      "opponentScore": 41,
-      "result": "W",
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/game/ross-hamilton-vs-waynesville/jv/12-22-2026/?c=a0171de1-4c0b-4f1e-8572-2a1cab982540"
-    },
-    {
-      "dateISO": "2026-12-22T19:15:00",
-      "sport": "Boys Basketball",
-      "level": "Varsity",
-      "opponent": "Ross",
-      "wayneScore": 54,
-      "opponentScore": 59,
-      "result": "L",
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/game/ross-hamilton-vs-waynesville/12-22-2026/?c=dbd46ea3-a8a4-49ba-9aef-1a043d12d088"
-    }
-  ],
-  "upcoming": [
-    {
-      "dateISO": "2026-12-29T16:30:00",
-      "sport": "Boys Basketball",
-      "level": "JV",
-      "opponent": "Dayton Christian",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/game/dayton-christian-miamisburg-vs-waynesville/jv/12-29-2026/?c=f8558cc1-320d-49eb-8c75-c45115f737cc"
-    },
     {
       "dateISO": "2026-12-29T19:15:00",
       "sport": "Boys Basketball",
       "level": "Varsity",
       "opponent": "Dayton Christian",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
+      "wayneScore": 69,
+      "opponentScore": 53,
+      "result": "W",
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/dayton-christian-miamisburg-vs-waynesville/12-29-2026/?c=7b4c779b-ad52-4da0-8f5a-e9001d1b64d7"
-    },
+    }
+  ],
+  "upcoming": [
     {
       "dateISO": "2026-12-30T18:00:00",
       "sport": "Girls Basketball",
@@ -81,8 +48,29 @@
       "opponentScore": null,
       "result": null,
       "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/girls/game/madison-middletown-vs-waynesville/1-2-2027/?c=d8e0a95b-6943-4605-8c7a-80c8127f765f",
-      "maxprepsTime": "12:45"
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/madison-middletown-vs-waynesville/1-2-2027/?c=d8e0a95b-6943-4605-8c7a-80c8127f765f"
+    },
+    {
+      "dateISO": "2027-01-05T18:00:00",
+      "sport": "Boys Basketball",
+      "level": "JV",
+      "opponent": "Carlisle",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/carlisle-vs-waynesville/jv/1-5-2027/?c=56083c57-a5b9-4ada-9267-1809bf6e38c8"
+    },
+    {
+      "dateISO": "2027-01-05T19:15:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Carlisle",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/carlisle-vs-waynesville/1-5-2027/?c=10fa16ef-f8a9-43ec-9c78-91c9129bf726"
     }
   ]
 }

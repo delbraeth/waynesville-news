@@ -1,7 +1,14 @@
 {
   "_note": "Recent Wayne Township (Warren Co.) Facebook posts via rss.app bridge. Title + link + short excerpt; the township's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-29T11:06:20.245Z",
+  "updated": "2026-12-30T11:06:15.000Z",
   "items": [
+    {
+      "title": "Board of Trustees Meeting 12/29/2026…",
+      "link": "https://www.facebook.com/waynetownshipus/posts/pfbid031Nkf2ftoKuwoxC6ki25f8nzCxR1anKj8U44ncbQHJcbYRCPBC2m8wy3viRuMstaJl",
+      "date": "Tue, 29 Dec 2026 23:02:28 GMT",
+      "dateLabel": "Tue, Dec 29",
+      "excerpt": ""
+    },
     {
       "title": "On behalf of the Wayne Township Board of Trustees, we wish all our residents, employees, and community partners a happy,…",
       "link": "https://www.facebook.com/waynetownshipus/posts/pfbid02k13zzeqsMHWjwhrpZNrsumzD7MxUWJMqi2ZsUoRFoEefHgy9md2rjWdtrbGSJPCsl",
