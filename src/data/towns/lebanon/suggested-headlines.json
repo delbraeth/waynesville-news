@@ -1,18 +1,20 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2026-12-29T11:15:42.754Z",
+  "updated": "2026-12-30T11:15:01.174Z",
   "items": [
+    {
+      "title": "Turtle Creek Daughter’s of ﻿the American Revolution (TCDAR) Celebrate 100 Years",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTlJXVEdNa1E4eHZFSDlvU0s5YnhoVTRpZThDMGtwMXNtNGhsdkttOVRGM2lhcUZMTmwxSjBqYU9YY3ItUDJvaEtiSXNYbEl3cm5ma2JEX0NGeXZSdmRoOU9idzcyTFB2NkhhNVlhSnQzYk8yVHNxRF96LTBoQ3VDeWRVcUgxRVFxaHFwUlJUYUhXSjBOY1g3c29nMGs3WmJCa3NGZ1JfRDVDNzN1bGJZV2FUbERrTzV4T0xj?oc=5",
+      "source": "Warren County Post",
+      "date": "Wed, 30 Dec 2026 02:36:25 GMT",
+      "sourceUrl": "https://warrencountypost.com/g/lebanon-oh/n/402109/turtle-creek-daughters-american-revolution-tcdar-celebrate-100-years",
+      "excerpt": "TCDAR held its 100-year celebration"
+    },
     {
       "title": "David Hallquist Obituary (2026) - Lebanon, Oh Formerly Of Stillwater, Mn, MN - Stillwater Gazette",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWVZkSXN0Z0JIYWN6SzJabG1ubkQwaGxEUWllaTcteXdkbGUxZlZfVFNkd3NFbHpFYk1malh5ajJvZGlwLXNxREJSZHNoYTJFYTd5blR3Q2dMajF4OFVjYkRvdnpnVC15SHN2Z1NUVUd6ek5oaEJRb0pxQnR4YVlGMGFrUTVSVkZSZ0FuelY1REhnSVRxeDN2Ym8wTGtzdw?oc=5",
       "source": "Legacy | Obituary",
       "date": "Tue, 29 Dec 2026 05:50:54 GMT"
-    },
-    {
-      "title": "Harmer Home Team Centers Fourth Quarter on Lebanon, Ohio New Construction, Led by Ken Harmer",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYS1UUm9HY050cGlfVV9NOFNzSHFFdnN5dlNzX0xrNDR4ckxvWFZkQmNiVGw1amNwQk9JOEVOX1haMXo4bGJtYnl0RFBWVlkyZGlxbHpjTmdld05FMU96SFhwUlNqNWFOV3N0b3l6WWl5OEZoNmxBUVZsbF94Q2RGVnBoTEdEZ1RYdTQwaVU1SXc0QjBzbHVLSkdjazNoRzlmTDA3UEw2QTh3SmtJSm1tS0tCV1BBY1lERXVwR3d6d1piX2YxSnFNb2tCa0lIMEZiamlyVWxZbEVOQjRoZ2lFLU1hRQ?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "date": "Thu, 24 Dec 2026 04:37:39 GMT"
     }
   ]
 }
