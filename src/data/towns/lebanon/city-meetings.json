@@ -1,8 +1,23 @@
 {
   "_note": "Lebanon City Council agendas, packets and minutes posted on the City of Lebanon site (https://www.lebanonohio.gov/government/agendas_minutes/index.php), meetings in the past 120 days. Document labels and meeting dates as the city lists them.",
-  "updated": "2026-12-30T11:15:10.451Z",
+  "updated": "2026-12-31T11:14:32.674Z",
   "source": "https://www.lebanonohio.gov/government/agendas_minutes/index.php",
   "items": [
+    {
+      "dateISO": "2027-01-05",
+      "dateLabel": "Jan 5, 2027",
+      "kind": "Work Session",
+      "docs": [
+        {
+          "label": "Agenda",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2027/Agenda/Agenda%20-%20Jan%205%202027.pdf"
+        },
+        {
+          "label": "Packet",
+          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2027/Packet/Council%20Packet%20-%20Jan%205%202027.pdf"
+        }
+      ]
+    },
     {
       "dateISO": "2026-12-08",
       "dateLabel": "Dec 8, 2026",
@@ -236,29 +251,6 @@
         {
           "label": "Minutes",
           "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/09-08-2026.pdf"
-        }
-      ]
-    },
-    {
-      "dateISO": "2026-09-01",
-      "dateLabel": "Sep 1, 2026",
-      "kind": "Work Session",
-      "docs": [
-        {
-          "label": "Agenda",
-          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Agenda/Agenda%20-%20Sep%201%202026.pdf"
-        },
-        {
-          "label": "Packet",
-          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Packet/Council%20Packet%20-%20Sept%201%202026.pdf"
-        },
-        {
-          "label": "Minutes",
-          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Minutes/09-01-2026.pdf"
-        },
-        {
-          "label": "Audio Recording",
-          "link": "https://www.lebanonohio.gov/Documents/Government/Agenda%20and%20Minutes/City%20Council%20Work%20Session%20Meeting%20Agendas%20and%20Minutes/2026/Audio%20Recording/WS%2020260901.mp3"
         }
       ]
     }
