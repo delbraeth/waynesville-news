@@ -1,7 +1,21 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-30T11:06:14.305Z",
+  "updated": "2026-12-31T11:06:14.981Z",
   "items": [
+    {
+      "title": "Congratulations to CHCA JV for winning the JV Championship in the Lonnie Schear Memorial Holiday Tournament - and…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid038FopfgyVGe4Su55TDmmW6C2HuKJUntKy6G6dddFg53G2Wjz6b6iAKYH8Eu4bknHEl",
+      "date": "Thu, 31 Dec 2026 03:03:30 GMT",
+      "dateLabel": "Wed, Dec 30",
+      "excerpt": "Congratulations to OUR Waynesville Spartans for winning the Varsity Championship! Thank you to our sponsors and everyone who came out to support all of the participating teams. Most of all, thank you to Lonnie Schear’s family! #SPARTANPRIDE"
+    },
+    {
+      "title": "The Lady Spartans are in action tonight at Carlisle! Varsity Only, 7 PM…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0iGufJVvu9W5jryBrXDD62ZMTUQ14McrUDQdcLoBPZUGpbkX8BopCxWcJriy6CkHvl",
+      "date": "Wed, 30 Dec 2026 13:25:52 GMT",
+      "dateLabel": "Wed, Dec 30",
+      "excerpt": ""
+    },
     {
       "title": "Congratulations to our Spartans on their victories tonight!! 👏🏽 JV won 52-17 against Dayton Christian! Varsity won 69-…",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid021riHw1eNGAVftkAUb4UD1sy817aEAziyaN5CuTRK2afafaTx1sMV58ffNmQaX76Jl",
@@ -43,20 +57,6 @@
       "date": "Sat, 26 Dec 2026 18:19:20 GMT",
       "dateLabel": "Sat, Dec 26",
       "excerpt": ""
-    },
-    {
-      "title": "Waynesville highlights from this morning’s tri-meet at Centerville High School #spartanpride…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid02PgTKA3uVMKAC14BgCD6vLR2kfsJSmPWgjYuNgXAPZyhvjovUCbDTrUVJwYkJPLkNl",
-      "date": "Thu, 24 Dec 2026 02:43:52 GMT",
-      "dateLabel": "Wed, Dec 23",
-      "excerpt": ""
-    },
-    {
-      "title": "IT’S SPARTAN GAME DAY, WAYNESVILLE! Let’s pack the gym and cheer on our guys against Ross! See you tonight at WHS! JVB 4…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0pAd4K4TbnDLxHL6qjRJXaJ3VUe7isXtymjvktDhJYrVasH1ZWgTXsNqehMAU5pzcl",
-      "date": "Tue, 22 Dec 2026 16:38:57 GMT",
-      "dateLabel": "Tue, Dec 22",
-      "excerpt": ":30 JVA 5:45 VARSITY 7:15 #SPARTANPRIDE"
     }
   ]
 }

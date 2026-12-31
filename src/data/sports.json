@@ -1,6 +1,6 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-30T11:07:26.029Z",
+  "updated": "2026-12-31T11:07:16.340Z",
   "results": [
     {
       "dateISO": "2026-12-29T19:15:00",
@@ -12,33 +12,21 @@
       "result": "W",
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/dayton-christian-miamisburg-vs-waynesville/12-29-2026/?c=7b4c779b-ad52-4da0-8f5a-e9001d1b64d7"
-    }
-  ],
-  "upcoming": [
+    },
     {
       "dateISO": "2026-12-30T18:00:00",
       "sport": "Girls Basketball",
       "level": "Varsity",
       "opponent": "Carlisle",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
+      "wayneScore": 35,
+      "opponentScore": 39,
+      "result": "L",
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/carlisle-vs-waynesville/12-30-2026/?c=0471b08f-a6e8-4439-89a0-3628a06154f3",
-      "maxprepsTime": "18:45"
-    },
-    {
-      "dateISO": "2026-12-30T19:15:00",
-      "sport": "Boys Basketball",
-      "level": "Varsity",
-      "opponent": "CHCA",
-      "wayneScore": null,
-      "opponentScore": null,
-      "result": null,
-      "isHome": true,
-      "link": "https://www.maxpreps.com/oh/basketball/game/cincinnati-hills-christian-academy-vs-waynesville/12-30-2026/?c=a76d8782-9fb9-4829-bcf0-10949bff680e",
-      "maxprepsTime": "19:30"
-    },
+      "maxprepsTime": "19:00"
+    }
+  ],
+  "upcoming": [
     {
       "dateISO": "2027-01-02T12:00:00",
       "sport": "Girls Basketball",
@@ -71,6 +59,29 @@
       "result": null,
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/game/carlisle-vs-waynesville/1-5-2027/?c=10fa16ef-f8a9-43ec-9c78-91c9129bf726"
+    },
+    {
+      "dateISO": "2027-01-06T18:00:00",
+      "sport": "Girls Basketball",
+      "level": "JV",
+      "opponent": "Valley View",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/valley-view-germantown-vs-waynesville/jv/1-6-2027/?c=3a6c914d-f8e3-44bc-a0d1-675c45422c8a"
+    },
+    {
+      "dateISO": "2027-01-06T19:15:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Valley View",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/valley-view-germantown-vs-waynesville/1-6-2027/?c=1d621907-5810-41b1-8022-92277cabdc8b",
+      "maxprepsTime": "18:45"
     }
   ]
 }
