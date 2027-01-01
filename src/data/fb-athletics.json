@@ -1,7 +1,14 @@
 {
   "_note": "Recent Waynesville Spartans Athletics Facebook posts via rss.app bridge. Title + link + short excerpt; the athletic department's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-31T11:06:14.981Z",
+  "updated": "2027-01-01T11:06:17.021Z",
   "items": [
+    {
+      "title": "2026 was a record breaking year for Waynesville Athletics. Bring on 2027! #SPARTANPRIDE…",
+      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0XsjzwdoqSVYPuq2L54S2YSyfFHvbkYtRATt3E791X2fv4iTEG1ezGwgMu2kAJFRTl",
+      "date": "Fri, 01 Jan 2027 05:01:17 GMT",
+      "dateLabel": "Fri, Jan 1",
+      "excerpt": ""
+    },
     {
       "title": "Congratulations to CHCA JV for winning the JV Championship in the Lonnie Schear Memorial Holiday Tournament - and…",
       "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid038FopfgyVGe4Su55TDmmW6C2HuKJUntKy6G6dddFg53G2Wjz6b6iAKYH8Eu4bknHEl",
@@ -50,13 +57,6 @@
       "date": "Sat, 26 Dec 2026 21:43:27 GMT",
       "dateLabel": "Sat, Dec 26",
       "excerpt": "Carryout and Waynesville LCNB Bank, for their support and for helping make this tournament possible. We are so grateful for your continued investment in our program and community! We can't wait to see our community show up, pack the gyms, and bring the ENERGY! Let's make this a couple of great…"
-    },
-    {
-      "title": "🎉 CONGRATULATIONS to Lainey Bors, this week’s Altafiber ATHLETE OF THE WEEK! 🎉 #SPARTANPRIDE #AltafiberAthlete…",
-      "link": "https://www.facebook.com/waynesvilleAth/posts/pfbid0idDhL27UdGkF3P1gdWhSUzosZhx88byXyGbvGHfhi94aSisYpt22kRfAeoaN2Mqyl",
-      "date": "Sat, 26 Dec 2026 18:19:20 GMT",
-      "dateLabel": "Sat, Dec 26",
-      "excerpt": ""
     }
   ]
 }

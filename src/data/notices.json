@@ -1,9 +1,18 @@
 {
   "_note": "Village of Waynesville and Wayne Township notices posted in the past 14 days. Titles and synopses verbatim from each government's own site.",
-  "updated": "2026-12-31T11:07:53.128Z",
-  "items": [],
+  "updated": "2027-01-01T11:08:03.209Z",
+  "items": [
+    {
+      "source": "township",
+      "issuer": "Wayne Township",
+      "title": "New Year’s Holiday Office Closure",
+      "dateISO": "2026-12-28",
+      "summary": "In observance of the New Year’s holiday, Wayne Township administrative offices will close at noon on Thursday, December 31, 2026, and remain closed on Friday, January 1, 2027. Normal business hours will resume on Monday, January 4, 2027. On behalf of the Wayne Township Board of Trustees and our entire Township staff, we wish…",
+      "link": "https://waynetwpwarrencooh.gov/new-years-holiday-office-closure/"
+    }
+  ],
   "sources": {
     "village": "https://www.villageofwaynesville.org/news/",
-    "township": "FAILED"
+    "township": "https://waynetwpwarrencooh.gov/"
   }
 }

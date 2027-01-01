@@ -1,13 +1,7 @@
 {
   "_note": "Mary L. Cook Public Library — upcoming programs from the library's WhoFi event calendar (https://marylcook-main-oh.whofi.com/calendar/full). \"items\": next 14 days, for the daily brief (dateISO is Eastern wall-clock marked Z). \"calendar\": next 45 days for the events calendar, real offsets, with sign-up details read from each program's page (scripts/lib/signup.mjs). Canceled events and closures excluded.",
-  "updated": "2026-12-31T11:07:31.525Z",
+  "updated": "2027-01-01T11:07:39.904Z",
   "items": [
-    {
-      "title": "New Year's Day",
-      "dateISO": "2027-01-01T00:00:00Z",
-      "dateLabel": "Fri · Jan 1, 12:00 AM",
-      "link": "https://marylcook-main-oh.whofi.com/calendar/event/5216/"
-    },
     {
       "title": "Winter Reading Bingo Challenge Begins",
       "dateISO": "2027-01-04T09:00:00Z",
@@ -49,6 +43,12 @@
       "dateISO": "2027-01-09T10:00:00Z",
       "dateLabel": "Sat · Jan 9, 10:00 AM",
       "link": "https://marylcook-main-oh.whofi.com/calendar/event/368474/"
+    },
+    {
+      "title": "Interactive Movie Kit Pick-up (The Lego Movie)",
+      "dateISO": "2027-01-11T09:00:00Z",
+      "dateLabel": "Mon · Jan 11, 9:00 AM",
+      "link": "https://marylcook-main-oh.whofi.com/calendar/event/366523/"
     }
   ],
   "calendar": [

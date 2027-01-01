@@ -1,6 +1,6 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-31T11:07:16.340Z",
+  "updated": "2027-01-01T11:07:29.905Z",
   "results": [
     {
       "dateISO": "2026-12-29T19:15:00",
@@ -24,6 +24,17 @@
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/carlisle-vs-waynesville/12-30-2026/?c=0471b08f-a6e8-4439-89a0-3628a06154f3",
       "maxprepsTime": "19:00"
+    },
+    {
+      "dateISO": "2026-12-30T19:15:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "CHCA",
+      "wayneScore": 57,
+      "opponentScore": 23,
+      "result": "W",
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/game/cincinnati-hills-christian-academy-vs-waynesville/12-30-2026/?c=a76d8782-9fb9-4829-bcf0-10949bff680e"
     }
   ],
   "upcoming": [

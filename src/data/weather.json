@@ -1,39 +1,31 @@
 {
   "_note": "Auto-refreshed from the NWS API (api.weather.gov, ILN/Wilmington office).",
   "location": "Waynesville, OH",
-  "tempF": 43,
-  "condition": "Areas Of Fog then Mostly Sunny",
-  "periodName": "Today",
-  "highF": 43,
-  "lowF": 30,
+  "tempF": 46,
+  "condition": "Mostly Cloudy",
+  "periodName": "New Year's Day",
+  "highF": 46,
+  "lowF": 32,
   "outlook": [
     {
-      "dayLabel": "New Year's Day",
-      "highF": 46,
-      "lowF": 36,
-      "condition": "Partly Sunny"
-    },
-    {
       "dayLabel": "Saturday",
-      "highF": 45,
-      "lowF": 30,
-      "condition": "Mostly Sunny"
+      "highF": 44,
+      "lowF": 29,
+      "condition": "Sunny"
     },
     {
       "dayLabel": "Sunday",
       "highF": 46,
       "lowF": 34,
       "condition": "Mostly Sunny"
-    }
-  ],
-  "alerts": [
+    },
     {
-      "event": "Special Weather Statement",
-      "headline": "Special Weather Statement issued December 31 at 1:56AM EST by NWS Wilmington OH",
-      "severity": "Moderate",
-      "expires": "2026-12-31T08:30:00-05:00",
-      "url": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.1eb270a39249f934c4760142d2c243ead6a3f597.001.1"
+      "dayLabel": "Monday",
+      "highF": 50,
+      "lowF": 41,
+      "condition": "Chance Light Rain"
     }
   ],
-  "updated": "2026-12-31T11:06:14.357Z"
+  "alerts": [],
+  "updated": "2027-01-01T11:06:15.783Z"
 }
