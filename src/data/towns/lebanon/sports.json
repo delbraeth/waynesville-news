@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2026-12-31T11:14:29.972Z",
+  "updated": "2027-01-01T11:14:54.769Z",
   "results": [
     {
       "dateISO": "2026-12-27T17:15:00",
@@ -36,6 +36,17 @@
       "result": null,
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/game/kings-kings-mill-vs-lebanon/1-5-2027/?c=2c81ff70-2a1c-42a3-89f3-8a8c47310529"
+    },
+    {
+      "dateISO": "2027-01-07T18:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Kings",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/kings-kings-mill-vs-lebanon/1-7-2027/?c=71541a5a-3fe1-46d9-8471-2286c6691724"
     }
   ]
 }

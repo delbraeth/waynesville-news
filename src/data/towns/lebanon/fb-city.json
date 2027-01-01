@@ -1,7 +1,14 @@
 {
   "_note": "Recent City of Lebanon Facebook posts via rss.app bridge. Title + link + short excerpt; the city's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-31T11:13:53.489Z",
+  "updated": "2027-01-01T11:14:41.475Z",
   "items": [
+    {
+      "title": "City Offices will be closed tomorrow, January 1, in observance of New Year’s Day. We will reopen Monday, January 4. ……",
+      "link": "https://www.facebook.com/LebanonOH/posts/pfbid0K1jB1DDMkNHHry6svn531VEAURYqRiFHegjEzPedgvbuB7Hq26g1J87WuxGoAL9Zl",
+      "date": "Thu, 31 Dec 2026 14:00:54 GMT",
+      "dateLabel": "Thu, Dec 31",
+      "excerpt": "#LebanonOhio #LebanonOH"
+    },
     {
       "title": "Applications are now open for the 2027 Citizens Academy! Have you ever wondered how the City of Lebanon operates? Join…",
       "link": "https://www.facebook.com/LebanonOH/posts/pfbid0Y6JLE13WqzCf8zPVUiaStKKs25aP6SNc2ThVXoPPUvTLpmoBXa9tpVQFAfQaKUxql",
@@ -36,13 +43,6 @@
       "date": "Tue, 22 Dec 2026 18:00:38 GMT",
       "dateLabel": "Tue, Dec 22",
       "excerpt": "you are directly supporting community members whose businesses help create jobs, boost the local economy and make Lebanon a unique destination for visitors. Explore more using the Explore Lebanon app! URL: https://lebanon-explore.glide.page/dl/f58fa5 … #LebanonOhio #LebanonOH"
-    },
-    {
-      "title": "Leaf Collection Reminder Our leaf collection crews are continuing their work throughout the City. To ensure your leaves…",
-      "link": "https://www.facebook.com/LebanonOH/posts/pfbid02d8efcCp872JK4W6UMHvx6JGNxy98KBS2me1i59c2RMVraEZUcciG3sH1Xb7XE2Del",
-      "date": "Mon, 21 Dec 2026 20:03:02 GMT",
-      "dateLabel": "Mon, Dec 21",
-      "excerpt": "are picked up, please rake them into the street, along the curb line. The leaf collection equipment is designed to vacuum leaves directly from the street and cannot reach leaves that remain in yards or behind the curb. A few reminders to help our crews: 🍂 Rake leaves into the street along the…"
     }
   ]
 }

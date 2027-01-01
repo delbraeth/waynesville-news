@@ -1,7 +1,14 @@
 {
   "_note": "Recent Lebanon Public Library Facebook posts via rss.app bridge. Title + link + short excerpt; the library's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2026-12-31T11:13:53.568Z",
+  "updated": "2027-01-01T11:14:41.704Z",
   "items": [
+    {
+      "title": "Join us for a hilarious, action-packed virtual conversation with #1 international bestselling author Jeff Kinney as he…",
+      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02j7Q1EVmmkRdMYwzM1oM5A7FFFYD7fV5X8ALRSf4XzjDA44W6EtJXWSE1KV9BLHgxl",
+      "date": "Thu, 31 Dec 2026 15:12:23 GMT",
+      "dateLabel": "Thu, Dec 31",
+      "excerpt": "introduces the 21st book in his globally beloved series, Diary of a Wimpy Kid: Fight or Flight on Thursday, January 7th at 4 pm via digital live-stream in partnership with Lebanon Public Library. Register and ask questions of the author here: https://buff.ly/jAFJwTL #Online #authortalk…"
+    },
     {
       "title": "Start the new year with a great book! Ring in 2027 with our January lineup of Online Author Talks. Register, submit…",
       "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid0Fqbgj3T8qcHuGdT1dF3ZWv39uzxnmWUSjnw5scieX4W2esACZqQhW6gqDSPmSRWSl",
@@ -36,13 +43,6 @@
       "date": "Tue, 22 Dec 2026 17:09:45 GMT",
       "dateLabel": "Tue, Dec 22",
       "excerpt": "be discovered! 🎄❤️ Whatever your holiday movie mood, Hoopla and Kanopy have plenty of festive films to explore, all FREE with your library card! Links in the Comments ⬇️ But first, we have to ask... What's the ONE Christmas movie you absolutely HAVE to watch every year? 👀 Bonus points if you…"
-    },
-    {
-      "title": "Christmas is almost here! 🎅📚 Please note that the Lebanon Public Library will be closed Thursday, December 24, and…",
-      "link": "https://www.facebook.com/LebanonPublicLibrary/posts/pfbid02UHFdcEAVzk64eJbUWdQf6WXiTFEMT7Z1fvr9bazvgSHtktmpEfYw7dJ8bMvm1bQEl",
-      "date": "Mon, 21 Dec 2026 15:09:33 GMT",
-      "dateLabel": "Mon, Dec 21",
-      "excerpt": "Friday, December 25 so our staff can enjoy the holiday with their families. Need something to read, watch, or listen to while we're closed? Our digital library is always open! Access eBooks, audiobooks, magazines, and more anytime through Libby. Hoopla and our online resources. We'll reopen with…"
     }
   ]
 }
