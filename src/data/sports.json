@@ -1,6 +1,6 @@
 {
   "_note": "Waynesville Spartans schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (waynesvillesports.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2027-01-01T11:07:29.905Z",
+  "updated": "2027-01-02T11:07:46.319Z",
   "results": [
     {
       "dateISO": "2026-12-29T19:15:00",
@@ -93,6 +93,28 @@
       "isHome": false,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/valley-view-germantown-vs-waynesville/1-6-2027/?c=1d621907-5810-41b1-8022-92277cabdc8b",
       "maxprepsTime": "18:45"
+    },
+    {
+      "dateISO": "2027-01-08T18:00:00",
+      "sport": "Boys Basketball",
+      "level": "JV",
+      "opponent": "Madison",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/game/madison-middletown-vs-waynesville/jv/1-8-2027/?c=8f45a0a5-4f35-471d-afad-f7535b2fca0f"
+    },
+    {
+      "dateISO": "2027-01-08T19:15:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Madison",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/game/madison-middletown-vs-waynesville/1-8-2027/?c=69112d9e-d69e-403a-8252-30025f44391b"
     }
   ]
 }

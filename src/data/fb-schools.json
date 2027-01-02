@@ -1,5 +1,13 @@
 {
   "_note": "Recent Wayne Local Schools Facebook posts via rss.app bridge. Title + link + short excerpt; the district's own words. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2027-01-01T11:06:16.241Z",
-  "items": []
+  "updated": "2027-01-02T11:06:22.064Z",
+  "items": [
+    {
+      "title": "🐾Guess who turned three today? Happy Birthday, Welkin!🥳 Circle Tail, Inc…",
+      "link": "https://www.facebook.com/reel/2019495399189498/",
+      "date": "Fri, 01 Jan 2027 19:02:54 GMT",
+      "dateLabel": "Fri, Jan 1",
+      "excerpt": ""
+    }
+  ]
 }
