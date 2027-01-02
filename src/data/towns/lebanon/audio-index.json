@@ -279,6 +279,15 @@
       "model": "eleven_v4_turbo",
       "voice": "Alyson",
       "recorded": "2027-01-01T11:22:10.027Z"
+    },
+    "2027-01-02": {
+      "url": "https://audio.waynesville.news/lebanon/audio/2027-01-02.mp3?v=20270102112231",
+      "seconds": 247,
+      "bytes": 1975109,
+      "chars": 3174,
+      "model": "eleven_v4_turbo",
+      "voice": "Alyson",
+      "recorded": "2027-01-02T11:22:32.114Z"
     }
   }
 }
