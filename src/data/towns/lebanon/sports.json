@@ -1,6 +1,6 @@
 {
   "_note": "Lebanon Warriors schedule + results (MaxPreps), past 7 days / next 7 days. Scraped directly from each sport's own schedule page (football, volleyball, soccer -- varsity + JV), not the school hub page, which has been observed to silently omit some contests. Scores and matchups reproduced verbatim from MaxPreps' own markup; each links to their game page. Start times, \"scrimmage\" and \"canceled\" come from the school's athletics site (lebanonwarriors.com) when it lists the game; \"maxprepsTime\" is MaxPreps' time when they differ.",
-  "updated": "2027-01-01T11:14:54.769Z",
+  "updated": "2027-01-02T11:16:06.261Z",
   "results": [
     {
       "dateISO": "2026-12-27T17:15:00",
@@ -23,6 +23,17 @@
       "result": "L",
       "isHome": true,
       "link": "https://www.maxpreps.com/inter-state/basketball/game/lebanon-oh-vs-sanford-hockessin-de/12-28-2026/?c=44482721-49bd-4c8c-ad3b-bd11b660c16c"
+    },
+    {
+      "dateISO": "2026-12-30T18:30:00",
+      "sport": "Girls Basketball",
+      "level": "Varsity",
+      "opponent": "Harrison",
+      "wayneScore": 63,
+      "opponentScore": 35,
+      "result": "W",
+      "isHome": true,
+      "link": "https://www.maxpreps.com/oh/basketball/girls/game/harrison-vs-lebanon/12-30-2026/?c=d05f1532-5017-4adf-bfc6-6a849e83d51b"
     }
   ],
   "upcoming": [
@@ -47,6 +58,28 @@
       "result": null,
       "isHome": true,
       "link": "https://www.maxpreps.com/oh/basketball/girls/game/kings-kings-mill-vs-lebanon/1-7-2027/?c=71541a5a-3fe1-46d9-8471-2286c6691724"
+    },
+    {
+      "dateISO": "2027-01-08T17:45:00",
+      "sport": "Boys Basketball",
+      "level": "JV",
+      "opponent": "Walnut Hills",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-walnut-hills-cincinnati/jv/1-8-2027/?c=7d984ae8-ab59-4cd9-90e8-ebcb36ff4c70"
+    },
+    {
+      "dateISO": "2027-01-08T19:15:00",
+      "sport": "Boys Basketball",
+      "level": "Varsity",
+      "opponent": "Walnut Hills",
+      "wayneScore": null,
+      "opponentScore": null,
+      "result": null,
+      "isHome": false,
+      "link": "https://www.maxpreps.com/oh/basketball/game/lebanon-vs-walnut-hills-cincinnati/1-8-2027/?c=ced77cf3-3831-49fc-8edf-b28f3d8a33c2"
     }
   ]
 }

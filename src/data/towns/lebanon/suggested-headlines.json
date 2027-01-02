@@ -1,7 +1,15 @@
 {
   "_note": "Candidate local headlines (Google News RSS). Published as a quoted headline (or, when available, a short publisher-written excerpt) + source + link; never reproduce article body text.",
-  "updated": "2027-01-01T11:14:48.392Z",
+  "updated": "2027-01-02T11:15:58.768Z",
   "items": [
+    {
+      "title": "Warren County Neighbors Foster 170 Shelter Pets After Lebanon Fire",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN0g0aWo5SE5CbDczQlZBNGhiQXFXVmpvcWJPbG91bHFEdFJjSldEMHNZRE1hZEQ0bXpCNVp3SjdDY2tHWXZ2aURSQlVYS1FlXzZOdl9Nb2FneGxfTURQcW82dTdiZm9rd1ZyT0E2bWsxNlA2TEFCc2NoYlIzOUs1djItMFVfdklzQ3ZMV3pwbHR0XzdPaDFnZ3B0SUoyVEFGZmQyeVp4ekVERDlHQVBqZXdIQURHLW14a3lVVUFrMFpoTlNsZlhkRC02Yw?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "Sat, 02 Jan 2027 03:50:49 GMT",
+      "sourceUrl": "https://www.newsbreak.com/newsforce-24-7-411463152/5103428846652-warren-county-neighbors-foster-170-shelter-pets-after-lebanon-fire",
+      "excerpt": "LEBANON, Ohio — The kennels at the Humane Association of Warren County were supposed to ring in the new year full. Instead, they emptied in about two hours"
+    },
     {
       "title": "Bonnie Lewis, Lebanon, Ohio",
       "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTnB2RHNLTElSMFpqamQ3YjFwSjh3YTMxQ2IzcXd6dzF3QmRrWm5DM3Z4ZU5VWllZVUZmbkJHXzRwbXNPWWd4dXVPd1JQcWo1MUlBZnNoTnpnN2lDMFBIc2pObi05ckczVnJ1cVIxWjVHellsY3BFb2toM2JKSk1TSWpPQ2ZVT2NjTnhEdllVUEZ6NWJQclB5QmRkQWdJbFnSAaQBQVVfeXFMUEtQUFJsMW5ia1ZfdGlFdkZUMzd1WW15YnVKQ3d3UzdvREk5T2hqZ0g4TTk3UEV5aWM3RUIzalM5TUM2MVhNQ1VjQ3M0YUZkWEdaTTc0ZVRIVXlrN1pndDludDNkQWE1YUFWdFR5NlJfWC1yV0xHWjdPalVoeG5JZVpjSGVqU0tZWUR2Q3JHRkdPNzdSVWl0eGNGWE13T014WUE1TEo?oc=5",
@@ -13,6 +21,12 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejBGRWhQaDNQdzY2QWtwZzFkVjBXdTBlZndqVWpNVVlHSWoyVVE4YUpxblc0UXBxTXJjcGR3bDdnOGxvTmVKZnU2bnlxSFRyMVRaWkpxaVozTVlDYnd5RzZWOTdBNEZaVXgwM29zdGlaRWU5TldyTXhiYVlzd0dMZ3pfVjhyOWNUTVJveDBIWjBhd2tabm4xaQ?oc=5",
       "source": "WCPO 9 Cincinnati",
       "date": "Thu, 31 Dec 2026 01:13:01 GMT"
+    },
+    {
+      "title": "🏥 Lebanon, OH Healthcare Jobs: Multiple Local Openings",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOC1aT1RDdXcteFNsQXM0cmZZX1lHMDJGTldFX0x4RE4xS0JfZmR3cHB4S1k5bUVzRjZoMGdiTlFXUnRnN2tPQUZNeDhRRWNYNFpzWjFwdDhmV2Q5Yi1lTWVlOVA3dGpvUjU3NHA4eGJhU2NrTjU3SEU3cFJ5SlpyQlE2UndpRW9VdkVPSmF4ZGdZTUk2MVBXRWZDMGEzUWIzVlRjR1ZacEo5X0hrci1xSWhUTjJ1dm40RUZ6Z0VBSTU?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "Tue, 29 Dec 2026 20:28:58 GMT"
     }
   ]
 }

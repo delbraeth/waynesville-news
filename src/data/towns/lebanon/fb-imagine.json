@@ -1,7 +1,21 @@
 {
   "_note": "Recent posts from the Imagine Lebanon citizens' Facebook group via rss.app bridge. Background for the writer only (story leads to verify); never auto-listed. Anything used directly is attributed to the group and linked; members, private residents, are never named. Fail-safe: kept from last run if the bridge is down.",
-  "updated": "2027-01-01T11:14:42.376Z",
+  "updated": "2027-01-02T11:15:20.872Z",
   "items": [
+    {
+      "title": "Imagine Lebanon | 2026 Year…",
+      "link": "https://www.facebook.com/groups/imaginelebanon/posts/1959174918584672/",
+      "date": "Fri, 01 Jan 2027 23:00:03 GMT",
+      "dateLabel": "Fri, Jan 1",
+      "excerpt": "in Review | Community Life and Civic Engagement"
+    },
+    {
+      "title": "Imagine Lebanon | 2026 Year…",
+      "link": "https://www.facebook.com/groups/imaginelebanon/posts/1957326212102876/",
+      "date": "Fri, 01 Jan 2027 12:00:02 GMT",
+      "dateLabel": "Fri, Jan 1",
+      "excerpt": "in Review | Parks, Recreation, and Community Spaces"
+    },
     {
       "title": "Imagine Lebanon | 2026 Year…",
       "link": "https://www.facebook.com/groups/imaginelebanon/posts/1957319432103554/",
@@ -43,20 +57,6 @@
       "date": "Tue, 29 Dec 2026 23:00:02 GMT",
       "dateLabel": "Tue, Dec 29",
       "excerpt": "in Review | City Finances"
-    },
-    {
-      "title": "Imagine Lebanon | Looking Back…",
-      "link": "https://www.facebook.com/groups/imaginelebanon/posts/1955147702320727/",
-      "date": "Tue, 29 Dec 2026 02:28:15 GMT",
-      "dateLabel": "Mon, Dec 28",
-      "excerpt": "at 2026"
-    },
-    {
-      "title": "🌟 Welcome to Imagine Lebanon!…",
-      "link": "https://www.facebook.com/groups/imaginelebanon/posts/1949548059547358/",
-      "date": "Thu, 24 Dec 2026 22:09:19 GMT",
-      "dateLabel": "Thu, Dec 24",
-      "excerpt": "🌟"
     }
   ]
 }
